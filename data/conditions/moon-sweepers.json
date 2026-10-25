@@ -1,0 +1,194 @@
+{
+  "title": "Moon Sweepers — условия закрытия",
+  "groups": [
+    {
+      "title": "Цели",
+      "goals": [
+        {
+          "n": 1,
+          "title": "Базовый цикл: уборка, сдача, запуск контейнера, первый сектор целиком",
+          "done": true,
+          "date": "2026-10-25",
+          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/2cc52cf1d9d19186e554bfc69713d30f951221d6.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/26e97687bcfa02ee02c56e0e649fb27377865b41.jpg",
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/d3387bbb16b97e3dd4f0b93e2686614c8d5acad5.jpg",
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/425e86ea63ec104d46fba87a966fded8f4b48638.jpg"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "Прочитать Field Manual до конца",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/612ddb269880245e448d346a7cb25ae2bf6237c6/ss_612ddb269880245e448d346a7cb25ae2bf6237c6.1920x1080.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        },
+        {
+          "n": 3,
+          "title": "Forward Jetpack и Gravity Boots: получить и применить",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/20a903f07aa2753cc99f11e26f08784f52ce5560/ss_20a903f07aa2753cc99f11e26f08784f52ce5560.1920x1080.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        },
+        {
+          "n": 4,
+          "title": "Самому построить закрытое здание: фундамент → все стены по кругу → крыша",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/dfa019b7d256412ddd4db7349da5c41d6e4407c6/ss_dfa019b7d256412ddd4db7349da5c41d6e4407c6.1920x1080.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/991b71b20ad8ef79568f368fc1e345a1145bc484/ss_991b71b20ad8ef79568f368fc1e345a1145bc484.1920x1080.jpg",
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/f906fb3c0fee2925122330a79e6e99b262247fe7.jpg"
+          ]
+        },
+        {
+          "n": 5,
+          "title": "Пыль сама едет по ленте к приёмнику",
+          "done": true,
+          "date": "2026-10-25",
+          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/bbe9bf3079ea0511db89047545506ba07c4351cc.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e9fe23641e5bf08387202dcfabf5450a6a0c5de2/ss_e9fe23641e5bf08387202dcfabf5450a6a0c5de2.1920x1080.jpg"
+          ]
+        },
+        {
+          "n": 6,
+          "title": "Самому собрать производство: солнечная панель → Pressure chamber → Stone press, сдать блок Moon stone",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/bbba14e5a9ccae08e2bededc277afba9e3962095/ss_bbba14e5a9ccae08e2bededc277afba9e3962095.1920x1080.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/97f7ee1528784482fe81959261e1763fccede379/ss_97f7ee1528784482fe81959261e1763fccede379.1920x1080.jpg"
+          ]
+        },
+        {
+          "n": 7,
+          "title": "Самому поставить Robot vacuum Mk I, включить, провести ленту к приёмнику",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/96be25d2fcd970087569af58184ede859f213256/library_hero.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        },
+        {
+          "n": 8,
+          "title": "Push sweeper и Mega vacuum rover: на каждой поубирать и выгрузить бункер в силос",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.1920x1080.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.1920x1080.jpg"
+          ]
+        },
+        {
+          "n": 9,
+          "title": "Crew transport: загрузить капсулы, перевезти, выгрузить",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/63b9ea049e9f963379a0c671043965a8241818f9/ss_63b9ea049e9f963379a0c671043965a8241818f9.1920x1080.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        },
+        {
+          "n": 10,
+          "title": "Трюк в воздухе на любой машине",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/ef100480401f17baa3c1b2917d3a50900e2360e0.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        },
+        {
+          "n": 11,
+          "title": "Экспедиция: 13 мест (список ниже) + 1 флаг + 1 телепорт",
+          "done": false,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Moon_Soft_Landings.svg/960px-Moon_Soft_Landings.svg.png",
+          "link": "https://en.wikipedia.org/wiki/Moon_landing",
+          "gallery": [
+            "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/960px-Aldrin_Apollo_11_original.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/33/Luna_and_Lunokhod.png",
+            "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/ChangE-4%2C_Yutu-2.png/960px-ChangE-4%2C_Yutu-2.png",
+            "https://upload.wikimedia.org/wikipedia/commons/8/82/Chandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%283x2_cropped%29.jpg"
+          ],
+          "checklist": [
+            {
+              "label": "Места экспедиции",
+              "items": [
+                {
+                  "title": "Apollo 11",
+                  "done": false
+                },
+                {
+                  "title": "Apollo 15",
+                  "done": false
+                },
+                {
+                  "title": "Luna 2",
+                  "done": false
+                },
+                {
+                  "title": "Beresheet",
+                  "done": false
+                },
+                {
+                  "title": "Lunokhod 1",
+                  "done": false
+                },
+                {
+                  "title": "Chang'e 4 and Yutu-2",
+                  "done": false
+                },
+                {
+                  "title": "Chang'e 6",
+                  "done": false
+                },
+                {
+                  "title": "Luna 9",
+                  "done": false
+                },
+                {
+                  "title": "Surveyor 1",
+                  "done": false
+                },
+                {
+                  "title": "Vikram and Pragyan",
+                  "done": false
+                },
+                {
+                  "title": "Odysseus (IM-1)",
+                  "done": false
+                },
+                {
+                  "title": "SLIM",
+                  "done": false
+                },
+                {
+                  "title": "Blue Ghost Mission 1",
+                  "done": false
+                },
+                {
+                  "title": "1 флаг (любой)",
+                  "done": false
+                },
+                {
+                  "title": "1 телепорт между станциями",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "title": "Увидеть, как J.O.O.N.A.S. выстреливает капсулу в Capsule catcher (кто построил — неважно)",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/8b52f4d76b549f7ac09b70d6a8b0f7a2e5c005d0.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        },
+        {
+          "n": 13,
+          "title": "Лаунж: 1 матч в аэрохоккей и 1 партия в шахматы, против друга или компьютера, результат любой",
+          "done": false,
+          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/50784b64b55f122a65046ee1b4e9ed05c076a17e.jpg",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+        }
+      ]
+    }
+  ]
+}

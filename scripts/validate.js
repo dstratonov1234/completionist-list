@@ -273,8 +273,10 @@ async function checkImages() {
       const [url, where] = list[i++];
       const head = () => fetch(url, { method: "HEAD", redirect: "follow", headers: { "User-Agent": "Mozilla/5.0" } });
       try {
-        // одна повторная попытка: CDN иногда рвёт соединение при пачке параллельных запросов
-        const res = await head().catch(() => new Promise((r) => setTimeout(r, 800)).then(head));
+        // одна повторная попытка: CDN иногда рвёт соединение при пачке параллельных запросов;
+        // на 429 (Wikimedia ограничивает частоту) — ещё две, с паузой
+        let res = await head().catch(() => new Promise((r) => setTimeout(r, 800)).then(head));
+        for (let k = 0; res.status === 429 && k < 2; k++) res = await new Promise((r) => setTimeout(r, 2500 * (k + 1))).then(head);
         const type = res.headers.get("content-type") ?? "";
         if (!res.ok || !type.startsWith("image/")) errors.push(`${where}: картинка не открывается (${res.status} ${type}) ${url}`);
       } catch (e) {

@@ -1,0 +1,59 @@
+{
+  "model": "gpt-image-2.5-flare",
+  "assets": [
+    {
+      "name": "regolith",
+      "prompt": "Seamless tileable texture of the lunar surface seen straight from above: light cool grey regolith powder with a fine grain, a few small shallow craters with soft rims and gentle shadows, scattered tiny pebbles, two or three faint astronaut boot prints, stylized clean 3D game look, soft even lighting from the upper left, low contrast, no text, no objects.",
+      "size": "1024x1024",
+      "background": "opaque",
+      "quality": "high",
+      "max_width": 800,
+      "format": "webp"
+    },
+    {
+      "name": "swept",
+      "prompt": "Seamless tileable texture of lunar regolith seen straight from above that has just been swept clean with a wide push broom: smooth lighter pale grey surface with long soft parallel curved broom streak marks running diagonally, very fine grain, almost no pebbles, clean and tidy, stylized clean 3D game look, even soft lighting, low contrast, no text.",
+      "size": "1024x1024",
+      "background": "opaque",
+      "quality": "high",
+      "max_width": 800,
+      "format": "webp"
+    },
+    {
+      "name": "dust",
+      "prompt": "Seamless tileable texture of a thin layer of soft grey lunar dust powder seen from above on a fully transparent background: uneven patchy clumps and soft drifts of fine powder with grainy edges, some areas thicker and some thin, warm-neutral grey, no surface underneath, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 800,
+      "format": "webp"
+    },
+    {
+      "name": "earth",
+      "prompt": "The planet Earth seen from space as a perfect sphere, vivid blue oceans, green and tan continents, soft white swirling clouds, thin glowing blue atmosphere rim, slightly stylized clean 3D game render, lit from the left with a soft shadow on the right side, isolated on a fully transparent background, no stars, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 520,
+      "format": "webp"
+    },
+    {
+      "name": "capsule",
+      "prompt": "An original small cargo dust container rocket pointing straight up, stylized cute clean 3D game render: glossy white cylindrical capsule with orange stripes and a small round window, rounded nose cone, little fins, a bright orange and yellow rocket flame and soft white exhaust puff below it, side view, isolated on a fully transparent background, no text, no logos.",
+      "size": "1024x1536",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 360,
+      "format": "webp"
+    },
+    {
+      "name": "broom",
+      "prompt": "A single wide push broom for cleaning, stylized cute clean 3D game render: long glossy white handle with an orange grip, a wide white broom head with dense orange bristles, lying diagonally from the upper right to the lower left, a few little puffs of grey dust at the bristles, isolated on a fully transparent background, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 420,
+      "format": "webp"
+    }
+  ]
+}
