@@ -1,7 +1,11 @@
-/* Legend of Grimrock — «Тайник за стеной».
-   Сеточное подземелье: каменные стены, факелы в железных держателях, решётки, ниши с полкой, потайные стены.
-   Баннер — кусок стены с дверным проёмом в коридор; наведение — коридор к баннеру, факелы загораются;
-   заставка — шаги по клеткам к глухой стене, стена уходит в пол; страница — тайная комната с нишами. */
+/* Legend of Grimrock — «Каноничный экран исследователя горы Гримрок».
+   Баннер: укреплённые ворота со ступенчатым силуэтом, 6-прутьевой 3D-порткулисой, руной на замковом камне и 7 факелами.
+   Заставка: плавный подъём решётки над 3D-коридором → 3 шага к стене с названием → сдвиг тяжёлой плиты в пол.
+   Страница: цельный экран данжен-кроулера Legend of Grimrock:
+     верхняя каменная балка (потайная кнопка-кирпич, логотип, 7 факелов с воздухом сверху, 7/7),
+     левый видоискатель 1-го лица (3D-альков, поднятая порткулиса, парные факелы, золотая печать трофея),
+     правый HUD-стек (пергаментная автокарта с 2-строчной подписью, 6-кнопочный компас, 3×3 «Руны света» с активной руной, 2×2 слоты отряда),
+     внизу — просторное кованое хранилище всех 7 трофейных камер (4 + 3) с полными названиями и печатями. */
 
 .gbanner[data-game="legend-of-grimrock"],
 .stage-layer[data-game="legend-of-grimrock"],
@@ -12,10 +16,12 @@
   --lg-ink: #070708;
   --lg-stone: #3c4146;
   --lg-bone: #ece4d0;
-  --lg-gold: #e9c46a;
-  --lg-gold-dim: #b9965a;
+  --lg-gold: #ecc568;
+  --lg-gold-bright: #f7de97;
+  --lg-gold-dim: #b59254;
   --lg-fire: #f2b04a;
   --lg-cold: #4aa3d8;
+  --lg-parchment: #dac496;
 }
 
 .lg-sr {
@@ -27,25 +33,16 @@
   white-space: nowrap;
 }
 
-/* ---------- решётка: тонкие кованые прутья, на перекрестьях — заклёпки ---------- */
-.lg-ban-grate,
-.lg-grate {
-  background:
-    radial-gradient(circle, #b08a62 0 1.4px, #6e5038 2.2px, #2a1e14 3.6px, rgba(0, 0, 0, 0) 4.4px) 50% 50% / var(--cell) var(--cell),
-    linear-gradient(90deg, rgba(0, 0, 0, 0) calc(50% - 3px), #120d09 calc(50% - 3px), #5a4431 calc(50% - 1.5px), #8a6a4a 50%, #3c2b1d calc(50% + 1.5px), #100b08 calc(50% + 3px), rgba(0, 0, 0, 0) calc(50% + 3px)) 50% 0 / var(--cell) 100%,
-    linear-gradient(180deg, rgba(0, 0, 0, 0) calc(50% - 2.5px), #120d09 calc(50% - 2.5px), #6a5038 calc(50% - 1px), #8a6a4a 50%, #2e2116 calc(50% + 1.5px), #100b08 calc(50% + 2.5px), rgba(0, 0, 0, 0) calc(50% + 2.5px)) 0 50% / 100% var(--cell);
-}
-
 /* ---------- название, высеченное золотом ---------- */
 .lg-logo { display: inline-flex; flex-direction: column; align-items: center; font-family: var(--t-display, serif); line-height: 0.92; white-space: nowrap; }
-.lg-logo small { display: block; margin-bottom: 0.08em; padding: 0 0.5em 0.14em; color: #dcc893; font-size: 0.27em; font-weight: 500; letter-spacing: 0.34em; text-indent: 0.34em; text-transform: uppercase; border-bottom: 1px solid rgba(220, 200, 147, 0.5); text-shadow: 0 1px 2px #000; }
-.lg-logo b { display: block; font-size: 1em; font-weight: 700; letter-spacing: 0.035em; text-transform: uppercase; color: transparent; background: linear-gradient(180deg, #fff7d6 0%, #f3d88f 26%, #c8953f 50%, #f6e0a0 64%, #a06d28 86%, #7a4e1a 100%); -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 1px 0 #2e1d06) drop-shadow(0 2px 1px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 12px rgba(0, 0, 0, 0.55)); }
+.lg-logo small { display: block; margin-bottom: 0.08em; padding: 0 0.5em 0.14em; color: #e8d6a3; font-size: 0.28em; font-weight: 500; letter-spacing: 0.34em; text-indent: 0.34em; text-transform: uppercase; border-bottom: 1px solid rgba(232, 214, 163, 0.55); text-shadow: 0 1px 2px #000; }
+.lg-logo b { display: block; font-size: 1em; font-weight: 700; letter-spacing: 0.035em; text-transform: uppercase; color: transparent; background: linear-gradient(180deg, #fff8dc 0%, #f4da92 26%, #c8953f 50%, #f6e0a0 64%, #a06d28 86%, #7a4e1a 100%); -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 1px 0 #2e1d06) drop-shadow(0 2px 1px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 12px rgba(0, 0, 0, 0.55)); }
 
 /* ---------- факел: держатель, пламя, свечение ---------- */
 .lg-torch { position: relative; display: block; width: 18px; aspect-ratio: 336 / 1453; pointer-events: none; }
-.lg-torch-sconce { position: absolute; inset: 0; display: block; width: 100%; height: 100%; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.7)); }
-.lg-torch-flame { position: absolute; left: 50%; bottom: 90%; display: block; width: 130%; height: auto; aspect-ratio: 359 / 1518; max-width: none; transform-origin: 50% 100%; transform: translateX(-50%) scale(0.18, 0.12); opacity: 0; mix-blend-mode: screen; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1.4), opacity 0.25s ease; }
-.lg-torch-glow { position: absolute; left: 50%; bottom: 100%; width: 1100%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(255, 196, 110, 0.5) 0, rgba(255, 150, 60, 0.18) 34%, rgba(255, 130, 50, 0) 68%); mix-blend-mode: screen; opacity: 0; transform: translate(-50%, 50%); transition: opacity 0.5s ease; }
+.lg-torch-sconce { position: absolute; inset: 0; display: block; width: 100%; height: 100%; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.75)); }
+.lg-torch-flame { position: absolute; left: 50%; bottom: 90%; display: block; width: 130%; height: auto; aspect-ratio: 359 / 1518; max-width: none; transform-origin: 50% 100%; transform: translateX(-50%) scale(0.18, 0.12); opacity: 0; mix-blend-mode: screen; transition: transform 0.42s cubic-bezier(0.2, 0.7, 0.2, 1.4), opacity 0.24s ease; }
+.lg-torch-glow { position: absolute; left: 50%; bottom: 100%; width: 720%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(255, 196, 110, 0.46) 0, rgba(255, 150, 60, 0.16) 34%, rgba(255, 130, 50, 0) 68%); mix-blend-mode: screen; opacity: 0; transform: translate(-50%, 50%); transition: opacity 0.45s ease; pointer-events: none; }
 .lg-torch.on .lg-torch-flame { opacity: 1; transform: translateX(-50%) scale(1); animation: lg-flicker calc(0.42s + var(--i, 0) * 0.037s) ease-in-out infinite alternate; }
 .lg-torch.on .lg-torch-glow { opacity: 1; animation: lg-glow calc(0.9s + var(--i, 0) * 0.07s) ease-in-out infinite alternate; }
 
@@ -58,73 +55,284 @@
 @keyframes lg-glow { from { opacity: 0.82; } to { opacity: 1; } }
 
 /* ====================================================================================
-   Главная: кусок стены подземелья с дверным проёмом
+   Главная: эталонные укреплённые ворота с 6-прутьевой 3D-порткулисой и светящейся руной
    ==================================================================================== */
 
 .gbanner[data-game="legend-of-grimrock"] {
+  position: relative;
+  z-index: 2;
+  margin-top: 20px;
+  margin-bottom: 4px;
   overflow: visible;
   border: 0;
   border-radius: 0;
   box-shadow: none;
   background: transparent;
-  /* тень по силуэту кладки вместе с выступающими блоками */
-  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.7));
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.72));
+  transition: filter 0.3s ease;
 }
 
 .lg-ban { position: relative; display: block; height: 210px; }
 
-.lg-ban-wall { position: absolute; inset: 0; background: url(assets/wall.webp) 0 0 / 260px; box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.1); }
-/* верх стены неровный: блоки в размер кирпича выступают на один-два ряда, у каждого — светлая верхняя грань */
-.lg-ban-cap { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); display: flex; align-items: flex-end; pointer-events: none; }
-.lg-ban-cap i { display: block; min-width: 0; background: url(assets/wall.webp) 0 0 / 260px; filter: brightness(0.5); box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.22), inset 1px 0 0 rgba(0, 0, 0, 0.7), inset -1px 0 0 rgba(255, 255, 255, 0.06); }
-/* свет факелов на камне и сумрак по краям */
-.lg-ban-wall::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 18% 70% at 40.6% 46%, rgba(255, 168, 80, 0.32), rgba(255, 150, 60, 0) 72%), radial-gradient(ellipse 14% 70% at 97.4% 46%, rgba(255, 168, 80, 0.26), rgba(255, 150, 60, 0) 72%), radial-gradient(ellipse 32% 90% at 22% 50%, rgba(14, 12, 10, 0.45), rgba(8, 8, 9, 0.86) 100%), linear-gradient(180deg, rgba(5, 5, 6, 0.55), rgba(5, 5, 6, 0.25) 40%, rgba(5, 5, 6, 0.65)); transition: opacity 0.5s ease; }
+.lg-ban-wall {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: url(assets/wall.webp) 0 0 / 260px;
+  clip-path: polygon(
+    10px 0,
+    100% 0,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    42% 100%,
+    42% calc(100% - 9px),
+    10px calc(100% - 9px),
+    0 calc(100% - 19px),
+    0 10px
+  );
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.14), inset 0 -2px 0 rgba(0, 0, 0, 0.78);
+}
 
-/* дверной проём: каменный откос, за ним коридор, сверху — решётка */
-.lg-ban-door { position: absolute; right: 5.2%; top: 22px; bottom: 22px; width: 50%; overflow: hidden; background: #050505; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.9); }
-/* откос проёма: тот же камень, светлее, со скошенными гранями и тенью внутрь */
-.lg-ban-jamb { position: absolute; right: calc(5.2% - 12px); top: 10px; bottom: 10px; width: calc(50% + 24px); background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(0, 0, 0, 0.28)), url(assets/wall.webp) 40% 30% / 230px; box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.12), inset 0 -2px 0 rgba(0, 0, 0, 0.7), inset 2px 0 0 rgba(255, 255, 255, 0.06), inset -2px 0 0 rgba(0, 0, 0, 0.6), 0 6px 12px rgba(0, 0, 0, 0.6); filter: brightness(1.18); }
+.lg-ban-pilaster {
+  position: absolute;
+  top: 8px;
+  bottom: 12px;
+  width: 11px;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(0, 0, 0, 0.45)), url(assets/wall.webp) 0 20% / 220px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 -2px 0 rgba(0, 0, 0, 0.8), 0 4px 8px rgba(0, 0, 0, 0.75);
+}
+.lg-ban-pilaster.l { left: 0; bottom: 18px; }
+.lg-ban-pilaster.r { right: 0; }
+
+.lg-ban-sill {
+  position: absolute;
+  right: calc(6.2% - 14px);
+  bottom: -2px;
+  width: calc(49% + 28px);
+  height: 11px;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.18), rgba(0, 0, 0, 0.55)), url(assets/floor.webp) 50% 50% / 240px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -2px 0 rgba(0, 0, 0, 0.85), 0 4px 8px rgba(0, 0, 0, 0.8);
+}
+
+.lg-ban-cap {
+  position: absolute;
+  left: 10px;
+  width: calc(41.5% - 10px);
+  bottom: calc(100% - 1px);
+  display: flex;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 2;
+}
+.lg-ban-cap i {
+  display: block;
+  min-width: 0;
+  background: url(assets/wall.webp) 0 0 / 260px;
+  filter: brightness(0.76) contrast(1.06);
+  box-shadow: inset 0 2px 0 rgba(235, 240, 248, 0.28), inset 1px 0 0 rgba(0, 0, 0, 0.75), inset -1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.lg-ban-crown {
+  position: absolute;
+  right: calc(6.2% - 14px);
+  top: -16px;
+  width: calc(49% + 28px);
+  z-index: 4;
+  pointer-events: none;
+}
+.lg-ban-arch {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 54px;
+  object-fit: fill;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.78));
+  transition: filter 0.35s ease;
+}
+.lg-ban-rune {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: 24px;
+  height: 24px;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  opacity: 0.45;
+  transition: opacity 0.35s ease, filter 0.35s ease, transform 0.35s ease;
+}
+.lg-ban-rune svg { width: 100%; height: 100%; display: block; }
+.lg-ban-rune path { fill: none; stroke: #9c865e; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.35s ease; }
+
+.lg-ban-wall::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 46% 96% at 22% 52%, rgba(255, 178, 78, 0.54), rgba(255, 144, 52, 0.18) 56%, rgba(255, 130, 44, 0) 78%),
+    radial-gradient(ellipse 18% 82% at 42% 48%, rgba(255, 186, 92, 0.56), rgba(255, 148, 56, 0) 72%),
+    radial-gradient(ellipse 16% 82% at 96% 48%, rgba(255, 186, 92, 0.52), rgba(255, 148, 56, 0) 72%);
+  opacity: 0;
+  transition: opacity 0.42s ease;
+}
+
+/* мягкий физически естественный отсвет от 7 горящих факелов на ближайших камнях уже в покое (резко усиливается на hover!) */
+.lg-ban-wall::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 26% 52% at 22% 56%, rgba(255, 162, 70, 0.25), rgba(255, 138, 52, 0.06) 54%, rgba(0, 0, 0, 0) 76%),
+    radial-gradient(ellipse 14% 64% at 42% 48%, rgba(255, 160, 74, 0.26), rgba(255, 150, 60, 0) 70%),
+    radial-gradient(ellipse 12% 64% at 96% 48%, rgba(255, 160, 74, 0.24), rgba(255, 150, 60, 0) 70%),
+    radial-gradient(ellipse 36% 92% at 22% 52%, rgba(12, 13, 18, 0.36), rgba(6, 7, 10, 0.86) 100%),
+    linear-gradient(180deg, rgba(4, 5, 8, 0.54), rgba(5, 6, 9, 0.26) 44%, rgba(4, 4, 6, 0.66));
+  transition: opacity 0.45s ease;
+}
+
+.lg-ban-jamb {
+  position: absolute;
+  right: calc(6.2% - 10px);
+  top: 12px;
+  bottom: 9px;
+  width: calc(49% + 20px);
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.32)), url(assets/wall.webp) 40% 30% / 230px;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.14), inset 0 -2px 0 rgba(0, 0, 0, 0.72), inset 2px 0 0 rgba(255, 255, 255, 0.07), inset -2px 0 0 rgba(0, 0, 0, 0.62), 0 6px 12px rgba(0, 0, 0, 0.65);
+  filter: brightness(1.14);
+}
+
+.lg-ban-door {
+  position: absolute;
+  right: 6.2%;
+  top: 22px;
+  bottom: 18px;
+  width: 49%;
+  z-index: 2;
+  overflow: hidden;
+  background: #080706;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.92);
+}
+
 .lg-ban-view { position: absolute; inset: 0; }
-.lg-ban-view img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%; transform-origin: 52% 50%; transition: transform 0.95s linear(0, 0.06 6%, 0.5 26%, 0.52 44%, 0.6 52%, 0.98 74%, 1); }
-.lg-ban-depth { position: absolute; inset: 0; box-shadow: inset 0 18px 26px rgba(0, 0, 0, 0.85), inset 0 -12px 20px rgba(0, 0, 0, 0.6), inset 18px 0 24px rgba(0, 0, 0, 0.6), inset -18px 0 24px rgba(0, 0, 0, 0.6); pointer-events: none; }
-.lg-ban-grate { --cell: 36px; position: absolute; left: -2px; right: -2px; top: 0; height: 104%; filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.8)); transform: translateY(-12%); transition: transform 1s linear(0, 0.18 14%, 0.17 22%, 0.42 38%, 0.41 46%, 0.7 64%, 0.69 72%, 1); }
+.lg-ban-view img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  transform-origin: 52% 50%;
+  filter: brightness(0.88) saturate(0.94) contrast(1.04);
+  transition: transform 0.95s linear(0, 0.06 6%, 0.5 26%, 0.52 44%, 0.6 52%, 0.98 74%, 1), filter 0.45s ease;
+}
 
-.lg-ban-torch { position: absolute; z-index: 2; width: 15px; top: 86px; }
-.lg-ban-torch .lg-torch-flame { width: 100%; }
-.lg-ban-torch.l { left: calc(100% - 5.2% - 50% - 36px); }
-.lg-ban-torch.r { right: calc(5.2% - 26px); }
-.lg-ban-torch .lg-torch-glow { width: 900%; }
+.lg-ban-depth {
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 16px 22px rgba(0, 0, 0, 0.74), inset 0 -10px 18px rgba(0, 0, 0, 0.5), inset 14px 0 20px rgba(0, 0, 0, 0.5), inset -14px 0 20px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  z-index: 2;
+}
 
-/* слева — высеченное название и факелы по числу условий */
-.lg-ban-side { position: absolute; z-index: 2; left: 3.5%; top: 0; bottom: 0; width: 38%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
-.lg-ban-title { font-size: 46px; }
-/* над рядом — место под пламя (его высота ≈ 4,2 ширины факела), чтобы огонь не лез на название */
-.lg-ban-marks { --tw: 10px; display: flex; align-items: flex-end; gap: 17px; margin-top: calc(var(--tw) * 4.1); }
+.lg-ban-portcullis {
+  position: absolute;
+  left: -1%;
+  right: -1%;
+  top: 0;
+  height: 105%;
+  z-index: 3;
+  pointer-events: none;
+  transform: translateY(-20%);
+  filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.85));
+  transition: transform 0.92s linear(0, 0.18 14%, 0.17 22%, 0.42 38%, 0.41 46%, 0.7 64%, 0.69 72%, 1);
+}
+.lg-ban-portcullis img { display: block; width: 100%; height: 100%; object-fit: fill; }
+
+.lg-ban-torch { position: absolute; z-index: 5; width: 14px; top: 88px; }
+.lg-ban-torch .lg-torch-flame { width: 96%; filter: brightness(0.84); transition: transform 0.35s ease, filter 0.35s ease; }
+.lg-ban-torch .lg-torch-glow { display: none; }
+.lg-ban-torch.l { left: calc(100% - 6.2% - 49% - 31px); }
+.lg-ban-torch.r { right: 18px; }
+
+.lg-ban-side {
+  position: absolute;
+  z-index: 3;
+  left: 3.2%;
+  top: 0;
+  bottom: 8px;
+  width: 38.5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.lg-ban-title { font-size: 44px; transition: filter 0.35s ease; }
+.lg-ban-marks { --tw: 10px; display: flex; align-items: flex-end; gap: 16px; margin-top: calc(var(--tw) * 4.1); }
 .lg-ban-marks .lg-torch { width: var(--tw); }
-.lg-ban-marks .lg-torch-flame { width: 100%; }
+.lg-ban-marks .lg-torch-flame { width: 96%; }
+.lg-ban-marks .lg-torch-glow { width: 420%; opacity: 0.72; }
 .lg-ban-marks .lg-torch:not(.on) .lg-torch-sconce { filter: brightness(0.86) drop-shadow(0 2px 2px rgba(0, 0, 0, 0.7)); }
 .lg-ban-count { color: var(--lg-bone); font: 600 17px/1 var(--t-display, serif); letter-spacing: 0.12em; text-shadow: 0 1px 3px #000; }
 .lg-ban-count b { color: var(--lg-gold); font-size: 22px; }
 
-/* выделение: решётка с лязгом уходит вверх, камера — два шага вперёд, факелы вспыхивают */
 .gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) { outline: none; box-shadow: none; }
-.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-grate { transform: translateY(-104%); }
-.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-view img { transform: scale(1.16); animation: lg-bob 0.95s ease-in-out 1; }
-.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-torch.on .lg-torch-flame { animation-duration: 0.3s; }
-.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-torch .lg-torch-glow { width: 1300%; }
-.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-wall::after { opacity: 0.86; }
-.gbanner[data-game="legend-of-grimrock"]:focus-visible .lg-ban-title { filter: drop-shadow(0 0 6px rgba(255, 220, 150, 0.8)); }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-portcullis { transform: translateY(-89%); }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-view img {
+  transform: scale(1.16);
+  filter: brightness(1.18) saturate(1.14) contrast(1.04);
+  animation: lg-bob 0.95s ease-in-out 1;
+}
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-rune {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.14);
+  filter: drop-shadow(0 0 5px rgba(255, 210, 96, 0.95)) drop-shadow(0 0 12px rgba(255, 152, 48, 0.9));
+}
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-rune path { stroke: #fff2be; }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-torch .lg-torch-flame { width: 118%; filter: brightness(1.18); animation-duration: 0.28s; }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-marks .lg-torch.on .lg-torch-flame { width: 112%; animation-duration: 0.3s; }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-marks .lg-torch-glow { width: 540%; opacity: 1; }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-wall::before { opacity: 1; }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-wall::after { opacity: 0.56; }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-title { filter: drop-shadow(0 0 12px rgba(255, 198, 96, 0.65)); }
+.gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-arch { filter: brightness(1.14) drop-shadow(0 6px 8px rgba(0, 0, 0, 0.78)); }
 
-/* голова чуть проседает на каждом шаге */
+.gbanner[data-game="legend-of-grimrock"]:focus-visible {
+  filter:
+    drop-shadow(0 0 2px #f8d882)
+    drop-shadow(0 0 7px rgba(248, 216, 130, 0.85))
+    drop-shadow(0 10px 14px rgba(0, 0, 0, 0.72));
+}
+.gbanner[data-game="legend-of-grimrock"]:focus-visible .lg-ban-title { filter: drop-shadow(0 0 12px rgba(255, 226, 152, 0.9)); }
+
 @keyframes lg-bob { 0%, 48%, 100% { translate: 0 0; } 18% { translate: 0 4px; } 70% { translate: 0 4px; } }
 
 @media (max-width: 600px) {
-  .lg-ban { height: 178px; }
-  .lg-ban-door { right: 4%; top: 18px; bottom: 18px; width: 47%; }
-  .lg-ban-jamb { right: calc(4% - 9px); top: 9px; bottom: 9px; width: calc(47% + 18px); }
-  .lg-ban-side { left: 2.5%; width: 40%; gap: 4px; }
-  .lg-ban-title { font-size: 22px; }
-  .lg-ban-marks { --tw: 7px; gap: 9px; }
+  .gbanner[data-game="legend-of-grimrock"] { margin-top: 18px; }
+  .lg-ban { height: 176px; }
+  /* монолитная ровная нижняя грань на 375px без торчащей полоски слева */
+  .lg-ban-wall { clip-path: none; }
+  .lg-ban-pilaster { display: none; }
+  .lg-ban-cap { left: 0; width: 46%; }
+  .lg-ban-cap i { max-height: 10px; }
+  .lg-ban-crown { right: calc(3.6% - 7px); top: -12px; width: calc(46% + 14px); }
+  .lg-ban-arch { max-height: 30px; }
+  .lg-ban-rune { width: 14px; height: 14px; }
+  .lg-ban-sill { right: calc(3.6% - 7px); bottom: 0; width: calc(46% + 14px); height: 7px; }
+  .lg-ban-jamb { right: calc(3.6% - 6px); top: 10px; bottom: 7px; width: calc(46% + 12px); }
+  .lg-ban-door { right: 3.6%; top: 16px; bottom: 13px; width: 46%; }
+  .lg-ban-portcullis { transform: translateY(-88%); }
+  .lg-ban-view img { filter: brightness(1.05) saturate(1.04); }
+  .lg-ban-side { left: 0; bottom: 0; width: 48%; padding: 0 11px; gap: 5px; }
+  .lg-ban-title { font-size: clamp(16.5px, 4.5vw, 18.5px); }
+  .lg-ban-title small { font-size: 0.46em; color: #f8ebc0; font-weight: 700; letter-spacing: 0.22em; text-indent: 0.22em; border-bottom-color: rgba(248, 235, 192, 0.68); }
+  .lg-ban-marks { --tw: 6px; gap: 10px; margin-top: calc(var(--tw) * 4.0); }
+  .lg-ban-marks .lg-torch-flame { width: 92%; }
+  .lg-ban-marks .lg-torch-glow { width: 320%; }
   .lg-ban-count { font-size: 13px; }
   .lg-ban-count b { font-size: 16px; }
   .lg-ban-torch { display: none; }
@@ -132,51 +340,47 @@
 
 @media (prefers-reduced-motion: reduce) {
   .lg-ban-view img,
-  .lg-ban-grate { transition: none; }
+  .lg-ban-portcullis { transition: none; }
   .gbanner[data-game="legend-of-grimrock"]:is(:hover, :focus-visible, .picked) .lg-ban-view img { animation: none; }
 }
 
 /* ====================================================================================
-   Коридор (фон при наведении и заставка): клетки из камня в перспективе
+   Коридор (фон при наведении и заставка)
    ==================================================================================== */
 
 .stage-layer[data-game="legend-of-grimrock"] { background: #040405; }
-
 .lg-st { position: absolute; inset: 0; overflow: hidden; background: #040405; }
 
 .lg-hall { position: absolute; inset: 0; overflow: hidden; perspective: 900px; perspective-origin: var(--bcx, 50%) var(--bcy, 50%); }
 .lg-world { position: absolute; left: var(--bcx, 50%); top: var(--bcy, 50%); width: 0; height: 0; transform-style: preserve-3d; }
 
-.lg-pl { position: absolute; left: 0; top: 0; display: block; transform-origin: 0 0; backface-visibility: visible; filter: brightness(var(--b, 0.5)); }
-/* поверхности — сплошные на всю длину коридора (размер и привязка узора задаются в theme.js) */
+.lg-pl { position: absolute; left: 0; top: 0; display: block; transform-origin: 0 0; backface-visibility: visible; filter: brightness(var(--b, 0.5)) sepia(0.08); }
 .lg-pl.floor { background-image: url(assets/floor.webp); background-size: 700px; }
 .lg-pl.ceil { background-image: url(assets/ceiling.webp); background-size: 700px; }
 .lg-pl.wall { background-image: url(assets/wall.webp); background-size: 640px; }
 .lg-pl.endwall { width: 1400px; height: 1000px; background: url(assets/wall.webp) center / 900px; }
 
-/* свет факела — мягкое пятно чуть впереди стены и на полу: целиком внутри своей коробки, без обрезанных краёв */
 .lg-glow { position: absolute; left: 0; top: 0; display: block; transform-origin: 0 0; opacity: 0; transition: opacity 0.7s ease var(--d, 0s); pointer-events: none; }
-.lg-glow.wall { width: 640px; height: 560px; background: radial-gradient(closest-side, rgba(255, 172, 84, 0.42), rgba(255, 146, 62, 0.15) 55%, rgba(255, 130, 50, 0)); }
-.lg-glow.floor { width: 420px; height: 760px; background: radial-gradient(closest-side, rgba(255, 162, 72, 0.34), rgba(255, 140, 60, 0.1) 55%, rgba(255, 130, 50, 0)); }
+.lg-glow.wall { width: 640px; height: 560px; background: radial-gradient(closest-side, rgba(255, 172, 84, 0.44), rgba(255, 146, 62, 0.16) 55%, rgba(255, 130, 50, 0)); }
+.lg-glow.floor { width: 420px; height: 760px; background: radial-gradient(closest-side, rgba(255, 162, 72, 0.36), rgba(255, 140, 60, 0.12) 55%, rgba(255, 130, 50, 0)); }
 
-/* факел в коридоре — «плакат», всегда лицом к камере */
-/* коробка факела вмещает и пламя: в 3D-сцене всё, что вылезает за коробку, срезается, а наложение даёт рамку */
-.lg-hall-torch { position: absolute; left: 0; top: 0; width: 74px; aspect-ratio: 1 / 8.4; transform-origin: 0 0; }
+.lg-hall-torch { position: absolute; left: 0; top: 0; width: 70px; aspect-ratio: 1 / 8.4; transform-origin: 0 0; }
 .lg-hall-torch .lg-torch-sconce { top: auto; bottom: 0; height: 51.4%; filter: brightness(calc(var(--b, 0.5) + 0.15)); }
 .lg-hall-torch .lg-torch-flame { bottom: 46.3%; width: 96%; mix-blend-mode: normal; }
 .lg-hall-torch .lg-torch-glow { display: none; }
 
-.lg-hall-fog { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 70% 70% at var(--bcx, 50%) var(--bcy, 50%), rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.5)); }
-/* темнота вдаль — по экрану вокруг точки схода: чем ближе к ней, тем дальше камень (радиус ∝ 1 / расстояние);
-   глухая стена в конце коридора — на расстоянии, где тьма ещё не сплошная */
-.lg-hall-depth { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(840px 600px at var(--bcx, 50%) var(--bcy, 50%), rgba(3, 3, 4, 0.55) 0, rgba(3, 3, 4, 0.55) 19%, rgba(3, 3, 4, 0.4) 25%, rgba(3, 3, 4, 0.25) 33%, rgba(3, 3, 4, 0.11) 50%, rgba(3, 3, 4, 0) 83%); }
+.lg-hall-fog {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 64% 62% at var(--bcx, 50%) var(--bcy, 50%), rgba(255, 170, 82, 0.06) 0, rgba(0, 0, 0, 0.18) 46%, rgba(4, 4, 6, 0.72) 100%);
+}
+.lg-hall-depth { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(840px 600px at var(--bcx, 50%) var(--bcy, 50%), rgba(3, 3, 4, 0.52) 0, rgba(3, 3, 4, 0.52) 19%, rgba(3, 3, 4, 0.36) 25%, rgba(3, 3, 4, 0.22) 33%, rgba(3, 3, 4, 0.1) 50%, rgba(3, 3, 4, 0) 83%); }
 
-/* пылинки в свете факелов */
 .lg-motes { position: absolute; inset: 0; pointer-events: none; }
 .lg-motes i { position: absolute; left: var(--x); top: var(--y); width: 2px; height: 2px; border-radius: 50%; background: rgba(255, 222, 170, 0.75); box-shadow: 0 0 4px rgba(255, 200, 130, 0.6); opacity: 0; animation: lg-mote var(--t) linear var(--d) infinite; animation-play-state: paused; }
 @keyframes lg-mote { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 0.8; } 85% { opacity: 0.6; } 100% { opacity: 0; transform: translate(40px, -120px); } }
 
-/* фон при наведении: коридор проступает, факелы загораются от ближних к дальним */
 .stage-layer[data-game="legend-of-grimrock"] .lg-hall-torch .lg-torch-flame,
 .stage-layer[data-game="legend-of-grimrock"] .lg-hall-torch .lg-torch-glow { transition-delay: var(--d); }
 .stage-layer.on .lg-glow { opacity: 1; }
@@ -185,13 +389,42 @@
 .stage-layer.on .lg-motes i { animation-play-state: running; }
 
 /* ====================================================================================
-   Заставка: шаги к глухой стене, стена уходит в пол (слой живёт и на главной)
+   Заставка: плавный подъём решётки → шаги по 3D-коридору → спуск плиты в пол
    ==================================================================================== */
 
 .lg-gate { position: fixed; inset: 0; z-index: 75; overflow: hidden; pointer-events: none; }
-/* свой коридор (вход без наведения) проявляется поверх; обычно идём по коридору с фона главной */
+
+.lg-gate-shroud {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(ellipse 68% 64% at 50% 50%, rgba(4, 4, 6, 0.1) 0, rgba(4, 4, 6, 0.58) 64%, rgba(4, 4, 6, 0.88) 100%);
+  pointer-events: none;
+}
+.lg-gate-warmth {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 36% 78% at 0% 42%, rgba(255, 168, 78, 0.36), rgba(255, 146, 56, 0.1) 46%, rgba(255, 140, 50, 0) 76%),
+    radial-gradient(ellipse 36% 78% at 100% 42%, rgba(255, 168, 78, 0.36), rgba(255, 146, 56, 0.1) 46%, rgba(255, 140, 50, 0) 76%);
+}
+.lg-gate-bars {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(-100%);
+  pointer-events: none;
+  filter: brightness(0.72);
+}
+.lg-gate-bars img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.lg-gate.walled .lg-gate-shroud,
+.lg-gate.walled .lg-gate-warmth,
+.lg-gate.walled .lg-gate-bars { opacity: 0 !important; }
+
 .lg-gate .lg-hall,
-.lg-gate .lg-hall-fog { opacity: 0; transition: opacity 0.2s ease; }
+.lg-gate .lg-hall-fog { opacity: 0; transition: opacity 0.34s ease; }
 .lg-gate.in .lg-hall,
 .lg-gate.in .lg-hall-fog { opacity: 1; }
 .lg-gate .lg-glow { opacity: 1; transition: none; }
@@ -199,204 +432,978 @@
 .lg-gate .lg-hall-torch .lg-torch-glow { opacity: 1; transition: none; }
 .lg-gate.walled .lg-hall,
 .lg-gate.walled .lg-hall-fog { visibility: hidden; }
-/* название, высеченное на дальней стене коридора: растёт с каждым шагом */
-.lg-endtitle { position: absolute; left: 0; top: 0; display: block; font-style: normal; transform-origin: 0 0; }
+
+.lg-endtitle { position: absolute; left: 0; top: 0; display: block; font-style: normal; transform-origin: 0 0; opacity: 0; }
 .lg-endtitle .lg-logo { font-size: var(--fs); }
 .lg-endtitle::before { content: ""; position: absolute; z-index: -1; inset: -30% -12%; background: radial-gradient(closest-side, rgba(6, 6, 7, 0.78), rgba(6, 6, 7, 0.4) 60%, rgba(6, 6, 7, 0)); }
 
-/* глухая стена во весь экран: тот же камень, что у стены коридора; в мерцающем свете двух факелов */
 .lg-wall { position: absolute; inset: -2px; opacity: 0; }
-.lg-wall::before { content: ""; position: absolute; inset: 0; background: url(assets/wall.webp) center / var(--tile) var(--tile); filter: brightness(var(--b, 0.6)); }
+.lg-wall::before { content: ""; position: absolute; inset: 0; background: url(assets/wall.webp) center / var(--tile) var(--tile); filter: brightness(var(--b, 0.56)) sepia(0.08); }
 .lg-gate.walled .lg-wall { opacity: 1; }
-.lg-wall::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 75% at 50% 46%, rgba(0, 0, 0, 0) 40%, rgba(3, 3, 4, 0.62)); pointer-events: none; }
-.lg-wall-glow { position: absolute; top: 0; bottom: 0; width: 46%; mix-blend-mode: screen; opacity: 0; transition: opacity 0.6s ease; animation: lg-waver 0.7s ease-in-out infinite alternate; }
+.lg-wall::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 75% at 50% 46%, rgba(0, 0, 0, 0) 40%, rgba(3, 3, 4, 0.64)); pointer-events: none; }
+.lg-wall-glow { position: absolute; top: 0; bottom: 0; width: 46%; mix-blend-mode: screen; opacity: 0; transition: none; animation: lg-waver 0.7s ease-in-out infinite alternate; }
 .lg-gate.walled .lg-wall-glow { opacity: 1; }
-@keyframes lg-waver { from { filter: brightness(0.82); } to { filter: brightness(1.12); } }
-.lg-wall-glow.l { left: 0; background: radial-gradient(ellipse 70% 80% at 0 40%, rgba(255, 170, 84, 0.5), rgba(255, 150, 60, 0.12) 45%, rgba(255, 150, 60, 0) 75%); }
-.lg-wall-glow.r { right: 0; background: radial-gradient(ellipse 70% 80% at 100% 40%, rgba(255, 170, 84, 0.5), rgba(255, 150, 60, 0.12) 45%, rgba(255, 150, 60, 0) 75%); animation-duration: 0.83s; }
+@keyframes lg-waver { from { filter: brightness(0.9); } to { filter: brightness(1.1); } }
+.lg-wall-glow.l { left: 0; background: radial-gradient(ellipse 70% 80% at 0 40%, rgba(255, 170, 84, 0.54), rgba(255, 150, 60, 0.14) 45%, rgba(255, 150, 60, 0) 75%); }
+.lg-wall-glow.r { right: 0; background: radial-gradient(ellipse 70% 80% at 100% 40%, rgba(255, 170, 84, 0.54), rgba(255, 150, 60, 0.14) 45%, rgba(255, 150, 60, 0) 75%); animation-duration: 0.83s; }
 .lg-gate.direct .lg-wall-glow { transition: none; }
-.lg-wall-title { position: absolute; z-index: 2; left: 50%; top: 47%; font-size: clamp(54px, 9vw, 150px); opacity: 0; transform: translate(-50%, -50%) scale(0.96); transition: opacity 0.6s ease, transform 1.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
-/* под названием — тень высеченной ниши, чтобы золото не спорило с кладкой */
+
+.lg-wall-title { position: absolute; z-index: 2; left: 50%; top: 47%; font-size: clamp(54px, 9vw, 150px); opacity: 0; transform: translate(-50%, -50%) scale(0.96); transition: opacity 0.45s ease, transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .lg-wall-title::before { content: ""; position: absolute; z-index: -1; inset: -30% -12%; background: radial-gradient(closest-side, rgba(6, 6, 7, 0.78), rgba(6, 6, 7, 0.4) 60%, rgba(6, 6, 7, 0)); }
 .lg-gate.titled .lg-wall-title { opacity: 1; transform: translate(-50%, -50%) scale(1); }
 .lg-gate.titled:not(.direct) .lg-wall-title { transition: none; }
-/* верхняя грань уходящей стены: толщина камня и тень на комнату */
-.lg-wall-edge { position: absolute; left: 0; right: 0; top: 0; height: 30px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.55)), url(assets/wall.webp) 0 0 / 300px; filter: brightness(0.8); box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.25), inset 0 -3px 0 rgba(0, 0, 0, 0.7), 0 -30px 40px rgba(0, 0, 0, 0.7); opacity: 0; }
+.lg-wall-edge { position: absolute; left: 0; right: 0; top: 0; height: 34px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.18), rgba(0, 0, 0, 0.55)), url(assets/wall.webp) 0 0 / 300px; filter: brightness(0.84); box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), inset 0 -3px 0 rgba(0, 0, 0, 0.75), 0 -30px 44px rgba(0, 0, 0, 0.78); opacity: 0; }
 
-/* стена со скрежетом уходит в пол: толчок, тяжёлый разгон; у пола — пыль */
-.lg-gate.sink .lg-wall { animation: lg-sink 1.3s cubic-bezier(0.5, 0, 0.75, 0.3) forwards; }
+.lg-gate.sink .lg-wall { animation: lg-sink 1.18s cubic-bezier(0.32, 0.05, 0.58, 1) forwards; }
 .lg-gate.sink .lg-wall-edge { opacity: 1; }
 @keyframes lg-sink {
   0% { transform: translateY(0); }
-  6% { transform: translateY(-5px); }
-  12% { transform: translateY(7px); }
-  18% { transform: translateY(5px); }
-  30% { transform: translateY(26px); }
+  7% { transform: translateY(-4px); }
+  14% { transform: translateY(8px); }
+  45% { transform: translateY(36vh); }
+  75% { transform: translateY(74vh); }
   100% { transform: translateY(108vh); }
 }
 .lg-dust { position: absolute; inset: 0; pointer-events: none; }
 .lg-dust i { position: absolute; left: var(--x); bottom: -10px; width: var(--s); height: var(--s); border-radius: 50%; background: radial-gradient(circle, rgba(170, 160, 140, 0.55), rgba(170, 160, 140, 0) 70%); opacity: 0; }
 .lg-gate.sink .lg-dust i { animation: lg-puff var(--t) ease-out var(--w) forwards; }
 @keyframes lg-puff { 0% { opacity: 0; transform: translate(0, 0) scale(1); } 20% { opacity: 0.9; } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(5); } }
-
 .lg-gate.direct .lg-wall { transition: none; }
 
 /* ====================================================================================
-   Страница: тайная комната
+   Страница: каноничный экран Legend of Grimrock (первый экран 1280×800 — полный HUD + просторное хранилище 4+3)
    ==================================================================================== */
 
 .lg-backdrop { position: fixed; inset: 0; z-index: -2; pointer-events: none; }
-.lg-backdrop i { position: absolute; inset: 0; background: #060607; }
-.lg-backdrop b { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 70% at 50% 30%, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5)); }
+.lg-backdrop i { position: absolute; inset: 0; background: #050507; }
+.lg-backdrop b { position: absolute; inset: 0; background: radial-gradient(ellipse 88% 72% at 50% 24%, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.66)); }
 
-/* курсор — факел в руке */
 .lg-torchlight { position: fixed; z-index: 5; left: 0; top: 0; width: 660px; height: 660px; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(255, 190, 110, 0.16) 0, rgba(255, 160, 80, 0.07) 36%, rgba(255, 140, 60, 0) 68%); mix-blend-mode: screen; opacity: 0; transition: opacity 0.5s ease; will-change: transform; }
 .lg-torchlight.on { opacity: 1; }
 
-/* стена комнаты — тот же камень, что у стены заставки */
-.lg-page { position: relative; min-height: 100vh; overflow-x: clip; padding: 0 clamp(16px, 4vw, 56px) 90px; color: var(--lg-bone); font-family: var(--t-body, serif); background: radial-gradient(ellipse 80% 60% at 50% 10%, rgba(0, 0, 0, 0), rgba(4, 4, 5, 0.35)), linear-gradient(180deg, rgba(5, 5, 7, 0.42), rgba(5, 5, 7, 0.56)), url(assets/wall.webp) 50% 0 / 420px; }
-
-/* шапка: табличка «назад», название над входом, ряд факелов по числу условий, счёт на железной табличке */
-.lg-head { position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px; padding: 64px 0 8px; }
-.lg-back { position: absolute; left: 0; top: 18px; display: inline-flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 12px; color: var(--lg-gold); font: 600 13px/1 var(--t-display, serif); letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; border: 13px solid transparent; border-image: url(assets/panel.webp) 92 fill / 15px stretch; text-shadow: 0 1px 2px #000; transition: filter 0.2s ease; }
-.lg-back::before { content: "◂"; font-size: 15px; }
-.lg-back:hover,
-.lg-back:focus-visible { filter: brightness(1.35); outline: none; }
-.lg-back:focus-visible span { text-decoration: underline; text-underline-offset: 4px; }
-.lg-head-title { display: block; text-decoration: none; transition: opacity 0.7s ease; }
-.lg-intro .lg-head-title { opacity: 0; transition: none; }
-.lg-head-logo { font-size: clamp(50px, 8vw, 104px); }
-.lg-head-progress { display: flex; flex-direction: column; align-items: center; gap: 18px; }
-/* над рядом — место под пламя (≈ 4,2 ширины факела) */
-.lg-head-torches { --tw: 20px; display: flex; align-items: flex-end; gap: clamp(24px, 4vw, 52px); margin-top: calc(var(--tw) * 4.1); }
-.lg-head-torches .lg-torch { width: var(--tw); }
-.lg-head-torches .lg-torch-flame { width: 100%; }
-.lg-head-torches .lg-torch:not(.on) .lg-torch-sconce { filter: brightness(0.86) drop-shadow(0 3px 3px rgba(0, 0, 0, 0.7)); }
-/* выполненные загораются по одному, когда открылась страница */
-.lg-head-torches .lg-torch.on:not(.burn) .lg-torch-flame { opacity: 0; transform: translateX(-50%) scale(0.18, 0.12); animation: none; }
-.lg-head-torches .lg-torch.on:not(.burn) .lg-torch-glow { opacity: 0; animation: none; }
-.lg-head-count { display: flex; align-items: baseline; gap: 6px; padding: 14px 26px 13px; color: var(--lg-bone); font: 600 22px/1 var(--t-display, serif); border: 20px solid transparent; border-image: url(assets/panel.webp) 92 fill / 22px stretch; text-shadow: 0 1px 2px #000; }
-.lg-head-count b { color: var(--lg-gold); font-size: 30px; }
-.lg-head-count i { font-style: normal; color: var(--lg-gold-dim); }
-.lg-head-count small { margin-left: 10px; color: rgba(236, 228, 208, 0.75); font: 400 14px/1 var(--t-heading, serif); letter-spacing: 0.06em; }
-
-/* ---------- ниши в стене ---------- */
-.lg-room { --cols: 3; --gap: 84px; display: flex; flex-wrap: wrap; justify-content: center; gap: 70px var(--gap); max-width: 1240px; margin: 58px auto 0; }
-.lg-niche { position: relative; display: flex; flex-direction: column; align-items: center; width: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); }
-@media (max-width: 1080px) { .lg-room { --cols: 2; --gap: 70px; } }
-@media (max-width: 680px) { .lg-room { --cols: 1; } }
-
-/* тёплый свет от факела выполненной ниши на камне вокруг */
-.lg-niche::before { content: ""; position: absolute; z-index: 0; left: -10%; right: -10%; top: -6%; height: 78%; background: radial-gradient(ellipse 52% 52% at 70% 44%, rgba(255, 160, 70, 0.24), rgba(255, 140, 60, 0) 72%); opacity: 0; transition: opacity 1.2s ease 0.4s; pointer-events: none; }
-.lg-niche.open::before { opacity: 1; animation: lg-glow 0.9s ease-in-out 1.6s infinite alternate; }
-
-.lg-keystone { position: relative; z-index: 3; margin-bottom: -10px; padding: 5px 18px 4px; color: var(--lg-gold-dim); font: 600 21px/1 var(--t-display, serif); letter-spacing: 0.08em; background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(0, 0, 0, 0.3)), url(assets/wall.webp) 30% 20% / 220px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), inset 0 -2px 0 rgba(0, 0, 0, 0.6), 0 4px 8px rgba(0, 0, 0, 0.7); text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.9), 0 1px 0 rgba(255, 255, 255, 0.12); transition: color 0.8s ease 0.5s, text-shadow 0.8s ease 0.5s; }
-.lg-niche.open .lg-keystone { color: #f4d98e; text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.9), 0 0 10px rgba(255, 190, 90, 0.55); }
-
-/* каменный откос ниши, внутри — проём с гранями глубины; снизу выступает полка */
-.lg-frame { position: relative; z-index: 1; width: 100%; padding: 16px 16px 0; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.22)), url(assets/wall.webp) 50% 50% / 300px; box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.1), inset 0 -2px 0 rgba(0, 0, 0, 0.6), 0 16px 26px rgba(0, 0, 0, 0.6); }
-/* грани проёма: верх в тени, низ и левая грань ловят свет факела справа — ниша получает глубину */
-.lg-hole { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #060607; border: 11px solid; border-color: #08090a #15171a #2a2c2f #1d1f22; transition: border-color 1.1s ease 0.5s; }
-.lg-niche.open .lg-hole { border-color: #0e0b09 #241e19 #5c4935 #6a5038; }
-.lg-pic { position: absolute; inset: 0; }
-.lg-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; cursor: zoom-in; transition: filter 1.2s ease, transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
-.lg-pic.fig { background: radial-gradient(ellipse 60% 60% at 50% 50%, #26262c, #0b0b0d); }
-.lg-pic.fig img { object-fit: contain; }
-.lg-hole-shade { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 22px 30px rgba(0, 0, 0, 0.82), inset 0 -4px 8px rgba(0, 0, 0, 0.35), inset 14px 0 22px rgba(0, 0, 0, 0.6), inset -14px 0 22px rgba(0, 0, 0, 0.6); }
-/* у выполненной — тёплый свет внутри и блик, который один раз проходит по добыче */
-.lg-hole::before { content: ""; position: absolute; z-index: 1; inset: 0; background: radial-gradient(ellipse 70% 90% at 88% 20%, rgba(255, 176, 90, 0.3), rgba(255, 150, 60, 0.08) 50%, rgba(255, 150, 60, 0) 75%); mix-blend-mode: screen; opacity: 0; transition: opacity 1.2s ease 0.6s; pointer-events: none; }
-.lg-hole::after { content: ""; position: absolute; z-index: 1; top: -20%; bottom: -20%; left: -60%; width: 40%; background: linear-gradient(100deg, rgba(255, 236, 190, 0), rgba(255, 236, 190, 0.28), rgba(255, 236, 190, 0)); mix-blend-mode: screen; opacity: 0; pointer-events: none; }
-.lg-niche.open .lg-hole::before { opacity: 1; }
-.lg-niche.open .lg-hole::after { animation: lg-glint 1.3s ease-in-out 1.1s 1; }
-@keyframes lg-glint { 0% { opacity: 0; transform: translateX(0) skewX(-12deg); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateX(420%) skewX(-12deg); } }
-
-.lg-grate { --cell: 54px; position: absolute; z-index: 2; left: -3px; right: -3px; top: 0; height: 104%; pointer-events: none; filter: drop-shadow(0 5px 4px rgba(0, 0, 0, 0.85)); transition: transform 1.05s linear(0, 0.16 13%, 0.15 21%, 0.4 37%, 0.39 45%, 0.7 63%, 0.69 71%, 1); }
-.lg-shelf { position: relative; display: block; height: 18px; margin: 0 -16px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.35)), url(assets/floor.webp) 50% 50% / 240px; box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.14), 0 9px 14px rgba(0, 0, 0, 0.75); }
-/* картинки галереи — миниатюры в кованых рамках, прибитые к табличке */
-.lg-plaque-gallery { display: flex; gap: 10px; margin-top: 2px; }
-.lg-plaque-gallery img { display: block; width: 64px; height: 46px; object-fit: cover; cursor: zoom-in; border: 3px solid #2a2219; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.6), 0 0 0 1px #7a6248, 0 4px 6px rgba(0, 0, 0, 0.7); transition: transform 0.2s ease, filter 0.2s ease; }
-.lg-plaque-gallery img:hover,
-.lg-plaque-gallery img:focus-visible { transform: translateY(-2px); filter: brightness(1.15); }
-.lg-niche.todo .lg-plaque-gallery img { filter: grayscale(0.5) brightness(0.8); }
-
-/* факел в держателе на откосе ниши */
-.lg-niche-torch { position: absolute; z-index: 3; right: -9px; top: 26%; width: 17px; }
-
-/* невыполненная: за решёткой, в холодном сумраке, факел не горит */
-.lg-niche.todo .lg-pic img { filter: grayscale(0.5) brightness(0.84) contrast(1.04); }
-.lg-niche.todo .lg-hole-shade { background: linear-gradient(180deg, rgba(60, 110, 160, 0.05), rgba(30, 60, 100, 0.14)); }
-.lg-niche.todo .lg-niche-torch .lg-torch-sconce { filter: brightness(0.8) drop-shadow(0 3px 3px rgba(0, 0, 0, 0.7)); }
-
-/* выполненная: пока не попала в кадр — тоже за решёткой; открылась — решётка уходит, факел вспыхивает */
-.lg-niche.done:not(.open) .lg-pic img { filter: brightness(0.8) saturate(0.8); }
-.lg-niche.done:not(.open) .lg-niche-torch .lg-torch-flame { opacity: 0; transform: translateX(-50%) scale(0.18, 0.12); animation: none; }
-.lg-niche.done:not(.open) .lg-niche-torch .lg-torch-glow { opacity: 0; animation: none; }
-.lg-niche.done .lg-niche-torch .lg-torch-flame { transition-delay: 0.55s; }
-.lg-niche.done .lg-niche-torch .lg-torch-glow { transition-delay: 0.6s; }
-.lg-niche.open .lg-grate { transform: translateY(-104%); }
-.lg-niche.open .lg-pic img { transform: scale(1.02); filter: saturate(1.08) contrast(1.04); }
-.lg-niche.open:is(:hover, :focus-within) .lg-pic img { transform: scale(1.05); }
-.lg-niche.todo:is(:hover, :focus-within) .lg-pic img { filter: grayscale(0.25) brightness(0.95); }
-
-/* табличка с условием: светлый камень с фаской и заклёпками, буквы высечены */
-.lg-plaque { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 9px; width: 92%; margin-top: 20px; padding: 17px 24px 16px; text-align: center; background: radial-gradient(ellipse 80% 70% at 50% 45%, rgba(14, 14, 16, 0.55), rgba(14, 14, 16, 0.2)), linear-gradient(180deg, rgba(40, 42, 46, 0.55), rgba(20, 21, 24, 0.75)), url(assets/ceiling.webp) 30% 30% / 900px; box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.55), inset 0 0 0 3px rgba(255, 255, 255, 0.07), inset 0 3px 0 rgba(255, 255, 255, 0.1), 0 8px 14px rgba(0, 0, 0, 0.55); }
-.lg-plaque::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 9px 9px, #9aa0a6 0 1.6px, #3a3d40 2.4px 3.4px, rgba(0, 0, 0, 0) 4px), radial-gradient(circle at calc(100% - 9px) 9px, #9aa0a6 0 1.6px, #3a3d40 2.4px 3.4px, rgba(0, 0, 0, 0) 4px), radial-gradient(circle at 9px calc(100% - 9px), #9aa0a6 0 1.6px, #3a3d40 2.4px 3.4px, rgba(0, 0, 0, 0) 4px), radial-gradient(circle at calc(100% - 9px) calc(100% - 9px), #9aa0a6 0 1.6px, #3a3d40 2.4px 3.4px, rgba(0, 0, 0, 0) 4px); }
-.lg-plaque h3 { margin: 0; color: #e6dbc2; font: 700 19px/1.32 var(--t-heading, serif); letter-spacing: 0.02em; text-shadow: 0 1px 0 rgba(255, 255, 255, 0.1), 0 -1px 1px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.5); text-wrap: balance; }
-/* длинное условие — строчными, капителью читается тяжело */
-.lg-plaque.long h3 { font: 700 17px/1.4 var(--t-body, serif); letter-spacing: 0; }
-.lg-niche.open .lg-plaque h3 { color: #f2dfae; }
-.lg-niche.todo .lg-plaque h3 { color: rgba(230, 219, 194, 0.78); }
-.lg-lore { color: var(--lg-gold); font: 500 12px/1 var(--t-display, serif); letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(233, 196, 106, 0.4); padding-bottom: 2px; }
-.lg-lore:hover,
-.lg-lore:focus-visible { color: #fff2c8; border-bottom-color: currentColor; outline: none; }
-.lg-lore:focus-visible { outline: 1px solid var(--lg-gold); outline-offset: 5px; }
-
-/* подробности — записка на пергаменте, как записки Тоорума */
-.lg-note { position: relative; z-index: 1; width: 86%; margin-top: 14px; padding: 24px 30px 26px; color: #3b2a16; font: italic 400 16px/1.45 var(--t-body, serif); background: url(assets/parchment.webp) center / 100% 100% no-repeat; transform: rotate(-1.2deg); filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.6)); }
-.lg-niche:nth-child(even) .lg-note { transform: rotate(1deg); }
-.lg-note p { margin: 0; }
-.lg-note p + p { margin-top: 6px; }
-.lg-note-quote { font-weight: 700; }
-.lg-note-list b { display: block; margin-top: 8px; font-style: normal; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
-.lg-note-list ul { margin: 4px 0 0; padding: 0; list-style: none; }
-.lg-note-list li { padding-left: 20px; position: relative; opacity: 0.72; }
-.lg-note-list li::before { content: "○"; position: absolute; left: 2px; }
-.lg-note-list li.on { opacity: 1; }
-.lg-note-list li.on::before { content: "✓"; }
-
-.lg-empty { max-width: 520px; margin: 0 auto; padding: 22px 28px; text-align: center; border: 20px solid transparent; border-image: url(assets/panel.webp) 92 fill / 22px stretch; }
-
-/* ---------- внизу: железные таблички с заклёпками ---------- */
-.lg-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 76px auto 0; }
-.lg-nav a { display: inline-flex; align-items: center; min-height: 52px; padding: 2px 16px; color: var(--lg-bone); font: 600 14px/1.1 var(--t-display, serif); letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: 16px solid transparent; border-image: url(assets/panel.webp) 92 fill / 18px stretch; text-shadow: 0 1px 2px #000; transition: filter 0.2s ease; }
-.lg-nav a.home { color: var(--lg-gold); }
-.lg-nav a:hover,
-.lg-nav a:focus-visible { filter: brightness(1.35); outline: none; }
-.lg-nav a:focus-visible span { text-decoration: underline; text-underline-offset: 4px; }
-
-@media (max-width: 760px) {
-  .lg-head { padding-top: 22px; }
-  .lg-back { position: static; align-self: flex-start; margin-bottom: 8px; }
+html[data-game="legend-of-grimrock"] body {
+  background:
+    radial-gradient(ellipse 56% 52% at 34% 36%, rgba(255, 162, 72, 0.14), rgba(0, 0, 0, 0) 70%),
+    linear-gradient(90deg, rgba(4, 4, 6, 0.88) 0%, rgba(5, 5, 8, 0.48) 14%, rgba(5, 5, 8, 0.42) 50%, rgba(5, 5, 8, 0.48) 86%, rgba(4, 4, 6, 0.88) 100%),
+    url(assets/wall.webp) 50% 0 / 380px;
 }
 
+.lg-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 100vh;
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 14px 20px 26px;
+  overflow-x: clip;
+  color: var(--lg-bone);
+  font-family: var(--t-body, serif);
+}
+
+/* ---------- верхняя каменная балка (достаточно воздуха сверху, чтобы пламя факелов дышало свободно!) ---------- */
+.lg-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px 8px;
+  background:
+    radial-gradient(ellipse 42% 140% at 72% 50%, rgba(255, 168, 76, 0.2), rgba(0, 0, 0, 0) 72%),
+    linear-gradient(180deg, rgba(20, 21, 25, 0.86), rgba(10, 11, 14, 0.94));
+  border: 1px solid rgba(236, 197, 104, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -2px 0 rgba(0, 0, 0, 0.85), 0 10px 20px rgba(0, 0, 0, 0.65);
+}
+
+.lg-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 34px;
+  padding: 2px 12px 2px 8px;
+  color: var(--lg-gold-bright);
+  font: 600 11.5px/1 var(--t-display, serif);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 9px solid transparent;
+  border-image: url(assets/panel.webp) 92 fill / 11px stretch;
+  text-shadow: 0 1px 2px #000;
+  transition: filter 0.2s ease, transform 0.15s ease;
+}
+.lg-secret-brick {
+  position: relative;
+  display: inline-block;
+  width: 22px;
+  height: 13px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, #5d646d 0%, #3a3f46 58%, #222529 100%);
+  border: 1px solid #121315;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -2px 0 rgba(0, 0, 0, 0.72), 0 0 0 2px #090a0c, 0 0 5px rgba(242, 176, 74, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+.lg-secret-brick::after { content: "◂"; position: absolute; inset: 0; display: grid; place-items: center; color: var(--lg-gold-bright); font: 700 10px/1 sans-serif; text-shadow: 0 1px 1px #000; }
+.lg-back:hover,
+.lg-back:focus-visible { filter: brightness(1.28); outline: none; }
+.lg-back:hover .lg-secret-brick,
+.lg-back:focus-visible .lg-secret-brick { transform: scale(0.92); box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.85), 0 0 0 2px #090a0c, 0 0 8px rgba(242, 196, 104, 0.75); }
+.lg-back:focus-visible { box-shadow: 0 0 0 2px var(--lg-gold-bright); }
+
+.lg-head-title { display: block; text-decoration: none; transition: opacity 0.6s ease; }
+.lg-intro .lg-head-title { opacity: 0; transition: none; }
+.lg-head-logo { font-size: clamp(28px, 3vw, 38px); }
+
+.lg-top-progress { display: flex; align-items: center; gap: 16px; }
+.lg-head-torches {
+  --tw: 7.5px;
+  display: flex;
+  align-items: flex-end;
+  gap: 13px;
+  margin-top: calc(var(--tw) * 2.2);
+}
+.lg-head-torches .lg-torch { width: var(--tw); }
+.lg-head-torches .lg-torch-flame { width: 96%; }
+.lg-head-torches .lg-torch-glow { width: 400%; }
+.lg-head-torches .lg-torch:not(.on) .lg-torch-sconce { filter: brightness(0.84) drop-shadow(0 2px 2px rgba(0, 0, 0, 0.75)); }
+.lg-head-torches .lg-torch.on:not(.burn) .lg-torch-flame { opacity: 0; transform: translateX(-50%) scale(0.18, 0.12); animation: none; }
+.lg-head-torches .lg-torch.on:not(.burn) .lg-torch-glow { opacity: 0; animation: none; }
+
+.lg-head-count {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 3px 12px 2px;
+  color: var(--lg-bone);
+  font: 600 17px/1 var(--t-display, serif);
+  text-shadow: 0 1px 2px #000;
+  white-space: nowrap;
+  border: 9px solid transparent;
+  border-image: url(assets/panel.webp) 92 fill / 11px stretch;
+}
+.lg-head-count b { color: var(--lg-gold-bright); font-size: 23px; }
+.lg-head-count i { font-style: normal; color: var(--lg-gold-dim); }
+.lg-head-count small { margin-left: 5px; color: #efe5cf; font: 500 12px/1 var(--t-heading, serif); letter-spacing: 0.05em; }
+
+/* ====================================================================================
+   Основной игровой экран (Cockpit): Вьюпорт 1-го лица слева + Тактический HUD справа + Полка 4+3
+   ==================================================================================== */
+
+.lg-cockpit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.62fr) minmax(365px, 424px);
+  grid-template-rows: auto auto;
+  gap: 16px 14px;
+  align-items: stretch;
+}
+.lg-cockpit-empty { grid-template-columns: 1fr; place-items: center; }
+
+/* ---------- ЛЕВАЯ ЧАСТЬ: просторное окно обзора текущей камеры от первого лица ---------- */
+.lg-viewport {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(180deg, rgba(16, 17, 20, 0.74), rgba(9, 10, 12, 0.94));
+  border: 1px solid rgba(255, 224, 158, 0.16);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.72);
+  padding: 10px 12px;
+  transition: box-shadow 0.35s ease;
+}
+
+.lg-viewport.lg-step .lg-vp-alcove { animation: lg-step-bob 0.32s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@keyframes lg-step-bob {
+  0% { transform: scale(0.975) translateY(4px); filter: brightness(0.84); }
+  50% { transform: scale(1.012) translateY(-2px); filter: brightness(1.08); }
+  100% { transform: scale(1) translateY(0); filter: brightness(1); }
+}
+
+.lg-viewport.lg-flare { box-shadow: 0 0 26px rgba(255, 168, 72, 0.35), 0 16px 32px rgba(0, 0, 0, 0.72); }
+.lg-viewport.lg-flare .lg-pic img { filter: brightness(1.14) saturate(1.12) contrast(1.04); }
+.lg-viewport.lg-arcane { box-shadow: 0 0 28px rgba(102, 196, 255, 0.36), 0 16px 32px rgba(0, 0, 0, 0.72); }
+.lg-viewport.lg-arcane .lg-hole::before {
+  background: radial-gradient(ellipse 75% 85% at 50% 42%, rgba(110, 205, 255, 0.28), rgba(255, 198, 108, 0.12) 55%, rgba(0, 0, 0, 0) 80%);
+}
+
+/* щедрая кинематографическая высота вьюпорта (~425px), позволяющая целиком видеть огненное ядро Undying One */
+.lg-vp-alcove {
+  position: relative;
+  width: 100%;
+  height: 430px;
+  background: #09090b;
+  overflow: visible;
+}
+
+.lg-keystone {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  padding: 3px 18px 2px;
+  color: #8f949b;
+  font: 700 16px/1 var(--t-display, serif);
+  letter-spacing: 0.1em;
+  background: linear-gradient(180deg, rgba(64, 68, 74, 0.94), rgba(26, 28, 32, 0.98)), url(assets/wall.webp) 30% 20% / 200px;
+  border: 1px solid #16181c;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 -2px 0 rgba(0, 0, 0, 0.78), 0 5px 10px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.95);
+  white-space: nowrap;
+  transition: color 0.5s ease, text-shadow 0.5s ease, border-color 0.5s ease;
+}
+.lg-viewport.open .lg-keystone {
+  color: var(--lg-gold-bright);
+  border-color: rgba(236, 197, 104, 0.48);
+  text-shadow: 0 -1px 0 #000, 0 0 10px rgba(255, 196, 98, 0.75);
+}
+.lg-ks-s { font-style: normal; color: #f3885e; margin-right: 7px; padding-right: 7px; border-right: 1px solid rgba(243, 136, 94, 0.45); }
+
+.lg-hole {
+  position: absolute;
+  inset: 11.2% 8.4%;
+  overflow: hidden;
+  background: radial-gradient(ellipse 75% 75% at 50% 42%, #2c2319, #111011 78%);
+  z-index: 1;
+}
+
+.lg-pic {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  background: radial-gradient(ellipse 72% 72% at 50% 46%, #2c241b 0%, #161517 66%, #0c0c0e 100%);
+}
+.lg-pic > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+  cursor: zoom-in;
+  transition: filter 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+/* нишевые предметы на нижней каменной полке (#3 Orb, #4 Blueberry Pie, #5 The Dismantler): фокус вниз на сам артефакт! */
+.lg-pic.lg-m-shelf > img { object-position: 50% 80%; }
+/* #6 Scavenger: морда и челюсти целиком */
+.lg-pic.lg-m-low > img { object-position: 50% 68%; filter: brightness(1.16) contrast(1.06) saturate(1.08); }
+
+/* квадратный постер (#7 Toorum's Quest II): мягкий размытый фон того же арта + чёткий contain без чёрных полос! */
+.lg-pic.lg-m-poster .lg-pic-bg {
+  position: absolute;
+  inset: -18px;
+  width: calc(100% + 36px);
+  height: calc(100% + 36px);
+  object-fit: cover;
+  filter: blur(16px) brightness(0.46) saturate(1.14);
+  pointer-events: none;
+  z-index: 0;
+}
+.lg-pic.lg-m-poster .lg-pic-fg {
+  position: absolute;
+  inset: auto;
+  left: 50%;
+  top: 53%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: auto;
+  height: calc(100% - 42px);
+  max-width: calc(100% - 28px);
+  object-fit: contain;
+  border: 2px solid rgba(236, 197, 104, 0.58);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.85);
+}
+
+.lg-alcove-sigil {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border: 2px solid rgba(236, 197, 104, 0.32);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 176, 74, 0.16), rgba(0, 0, 0, 0.35));
+}
+.lg-alcove-sigil svg { width: 48px; height: 48px; }
+.lg-alcove-sigil path { fill: none; stroke: var(--lg-gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.lg-hole-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  box-shadow: inset 0 20px 26px rgba(0, 0, 0, 0.8), inset 0 -8px 14px rgba(0, 0, 0, 0.42), inset 14px 0 20px rgba(0, 0, 0, 0.56), inset -14px 0 20px rgba(0, 0, 0, 0.56);
+}
+.lg-hole::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 46% 80% at 6% 30%, rgba(255, 178, 86, 0.22), rgba(0, 0, 0, 0) 70%),
+    radial-gradient(ellipse 46% 80% at 94% 30%, rgba(255, 178, 86, 0.22), rgba(0, 0, 0, 0) 70%);
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+  pointer-events: none;
+}
+.lg-viewport.open .lg-hole::before { opacity: 1; }
+
+.lg-portcullis {
+  position: absolute;
+  z-index: 3;
+  left: -1%;
+  right: -1%;
+  top: 0;
+  height: 104%;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.85));
+  transform: translateY(0%);
+  transition: transform 0.85s linear(0, 0.16 13%, 0.15 21%, 0.4 37%, 0.39 45%, 0.7 63%, 0.69 71%, 1);
+}
+.lg-portcullis img { display: block; width: 100%; height: 100%; object-fit: fill; }
+.lg-viewport.open .lg-portcullis { transform: translateY(-86%); }
+
+.lg-alcove-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+  z-index: 4;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.55));
+}
+
+.lg-vp-torch { position: absolute; z-index: 6; top: 34%; width: 15px; }
+.lg-vp-torch.l { left: 10px; }
+.lg-vp-torch.r { right: 10px; }
+.lg-vp-torch .lg-torch-glow { width: 420%; }
+
+.lg-viewport.todo .lg-pic img { filter: grayscale(0.55) brightness(0.76); }
+.lg-viewport.done:not(.open) .lg-vp-torch .lg-torch-flame { opacity: 0; transform: translateX(-50%) scale(0.18, 0.12); animation: none; }
+.lg-viewport.done:not(.open) .lg-vp-torch .lg-torch-glow { opacity: 0; animation: none; }
+.lg-viewport.open:is(:hover, :focus-within) .lg-pic.lg-m-cover > img,
+.lg-viewport.open:is(:hover, :focus-within) .lg-pic.lg-m-shelf > img { transform: scale(1.03); }
+
+/* нижняя плашка активной камеры: благородная золотая печать трофея + номер + полный заголовок + «Подробнее» */
+.lg-vp-footer { margin-top: 10px; }
+
+.lg-plaque {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 13px solid transparent;
+  border-image: url(assets/panel.webp) 92 fill / 15px stretch;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.65);
+}
+
+.lg-plaque-head { display: flex; align-items: center; gap: 10px; }
+
+/* чёткая резная золотая печать-медальон выполненного трофея (без запрещённых статусных слов!) */
+.lg-seal {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #4b3516 0%, #241708 100%);
+  border: 1.5px solid #f0c969;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 190, 0.35), 0 0 10px rgba(242, 184, 78, 0.45);
+}
+.lg-seal svg { width: 15px; height: 15px; fill: none; stroke: #ffebb0; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.lg-seal.todo { background: #1d2025; border-color: #5b636e; box-shadow: none; }
+.lg-seal.todo svg { stroke: #8f97a3; stroke-width: 1.8; }
+
+.lg-plaque-num {
+  flex-shrink: 0;
+  min-width: 28px;
+  padding: 4px 6px 3px;
+  text-align: center;
+  color: var(--lg-gold-bright);
+  font: 700 13px/1 var(--t-display, serif);
+  background: rgba(10, 10, 12, 0.78);
+  border: 1px solid rgba(236, 197, 104, 0.42);
+}
+.lg-plaque h2 {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  color: #f6e4ba;
+  font: 700 18.5px/1.32 var(--t-body, serif);
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.08), 0 -1px 2px rgba(0, 0, 0, 0.95);
+}
+
+.lg-lore {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  color: var(--lg-gold-bright);
+  font: 600 11px/1 var(--t-display, serif);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  text-decoration: none;
+  background: linear-gradient(180deg, #27231e 0%, #151413 100%);
+  border: 1px solid rgba(232, 192, 104, 0.52);
+  box-shadow: inset 0 1px 0 rgba(255, 234, 178, 0.18), 0 3px 6px rgba(0, 0, 0, 0.72);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.lg-lore i { font-style: normal; font-size: 13px; }
+.lg-lore:hover,
+.lg-lore:focus-visible { color: #fff6d6; border-color: #ffe399; background: linear-gradient(180deg, #3c3121 0%, #1d1812 100%); outline: none; }
+.lg-lore:focus-visible { box-shadow: 0 0 0 2px #ffe399; }
+
+.lg-plaque-gallery { display: flex; flex-wrap: wrap; gap: 10px; }
+.lg-thumb {
+  display: block;
+  width: 102px;
+  height: 66px;
+  padding: 3px;
+  background: linear-gradient(180deg, #4f4436, #211c16);
+  border: 1px solid #8c7254;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.75);
+}
+.lg-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; filter: brightness(1.1) contrast(1.05); }
+
+.lg-plaque-check { font-size: 14px; color: #e2d6bc; }
+.lg-note-list b { display: block; margin-top: 4px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--lg-gold); }
+.lg-note-list ul { margin: 3px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.lg-note-list li { padding-left: 16px; position: relative; opacity: 0.75; }
+.lg-note-list li::before { content: "○"; position: absolute; left: 0; }
+.lg-note-list li.on { opacity: 1; }
+.lg-note-list li.on::before { content: "✓"; color: var(--lg-gold-bright); }
+
+/* ---------- ПРАВАЯ КОЛОНКА: Каноничный тактический HUD Legend of Grimrock ---------- */
+.lg-hud {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.lg-hud-card {
+  padding: 5px;
+  border: 11px solid transparent;
+  border-image: url(assets/panel.webp) 92 fill / 13px stretch;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.7);
+}
+
+.lg-hud-label {
+  margin-bottom: 6px;
+  text-align: center;
+  color: #ebdcb6;
+  font: 600 10.5px/1 var(--t-display, serif);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px #000;
+}
+
+/* Автокарта этажа с 2-строчной полной подписью без обрыва слова */
+.lg-map-sheet {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 400 / 166;
+  overflow: hidden;
+  border: 2px solid #2b1f14;
+  background: radial-gradient(ellipse 88% 85% at 50% 48%, rgba(232, 212, 168, 0.96) 0%, rgba(208, 180, 128, 0.95) 68%, rgba(164, 132, 84, 0.96) 100%);
+  box-shadow: inset 0 0 22px rgba(58, 34, 14, 0.55), inset 0 1px 0 rgba(255, 244, 214, 0.35);
+}
+.lg-map-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.lg-map-pins { position: absolute; inset: 0; }
+.lg-map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 23px;
+  height: 23px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 3px;
+  cursor: pointer;
+  font: 700 10.5px/1 var(--t-display, serif);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.lg-map-pin.done {
+  color: #fce6a2;
+  background: radial-gradient(circle at 50% 35%, #5b3814, #281709);
+  border: 1.5px solid #e7b854;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.65), 0 0 8px rgba(242, 176, 74, 0.55);
+}
+.lg-map-pin.todo { color: #b4bcc4; background: #23262b; border: 1.5px solid #6c737c; }
+.lg-map-pin.active,
+.lg-map-pin:hover,
+.lg-map-pin:focus-visible {
+  transform: translate(-50%, -50%) scale(1.15);
+  border-color: #fff4c9;
+  box-shadow: 0 0 0 2px rgba(180, 36, 26, 0.92), 0 0 12px rgba(255, 210, 110, 0.9);
+  outline: none;
+  z-index: 3;
+}
+.lg-map-pin.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 2px);
+  width: 11px;
+  height: 10px;
+  transform: translateX(-50%);
+  background: #c8251a;
+  clip-path: polygon(50% 100%, 0 0, 50% 24%, 100% 0);
+  filter: drop-shadow(0 0 1px #fff4d2) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.85));
+  pointer-events: none;
+}
+
+.lg-map-caption {
+  margin-top: 6px;
+  padding: 5px 8px 3px;
+  color: #f0e5cb;
+  font: 700 13px/1.32 var(--t-body, serif);
+  background: rgba(10, 11, 13, 0.74);
+  border-top: 1px solid rgba(255, 224, 160, 0.14);
+}
+
+/* Средний ряд HUD: 6-кнопочный компас шагов + Матрица 3×3 «Руны света» */
+.lg-hud-mid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.lg-pad-card,
+.lg-spell-card { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+.lg-compass {
+  display: grid;
+  grid-template-columns: repeat(3, 38px);
+  grid-template-rows: repeat(2, 34px);
+  gap: 4px;
+  padding: 4px;
+  background: #0a0b0d;
+  border: 1px solid #3c4047;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.92);
+}
+.lg-pad-btn {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: #e6dbc2;
+  background: linear-gradient(180deg, #363b42 0%, #1e2126 60%, #141619 100%);
+  border: 1px solid #525862;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 2px rgba(0, 0, 0, 0.82);
+  cursor: pointer;
+  transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease, transform 0.1s ease;
+}
+.lg-pad-btn svg,
+.lg-keycap svg,
+.lg-mini-pad svg { display: block; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.lg-mini-pad svg { width: 9px; height: 9px; stroke-width: 2.2; }
+.lg-pad-btn:hover,
+.lg-pad-btn:focus-visible { color: var(--lg-gold-bright); border-color: var(--lg-gold); background: linear-gradient(180deg, #4b3f2b 0%, #262018 100%); outline: none; }
+.lg-pad-btn:active { transform: translateY(1px); }
+
+.lg-runes {
+  display: grid;
+  grid-template-columns: repeat(3, 29px);
+  grid-template-rows: repeat(3, 29px);
+  gap: 4px;
+  padding: 4px;
+  background: #0c0d10;
+  border: 1px solid #3c4048;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.92);
+}
+.lg-rune {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #2b2e33;
+  background: linear-gradient(180deg, #1d2024, #111214);
+  cursor: pointer;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.14s ease;
+}
+.lg-rune svg { width: 18px; height: 18px; display: block; }
+.lg-rune path { fill: none; stroke: #50565f; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.22s ease; }
+.lg-rune.on {
+  border-color: rgba(236, 197, 104, 0.54);
+  background: radial-gradient(circle at 50% 45%, rgba(242, 176, 74, 0.2), #161411 76%);
+}
+.lg-rune.on path { stroke: #e6c675; }
+/* активная световая руна '*' в матрице 3×3 перекликается золотым огнём с руной на замковом камне баннера! */
+.lg-rune.lit-hero {
+  border-color: #ffe89c;
+  background: radial-gradient(circle at 50% 45%, rgba(255, 206, 98, 0.56), #2a1d0b 78%);
+  box-shadow: 0 0 11px rgba(255, 196, 86, 0.72), inset 0 0 8px rgba(255, 232, 160, 0.55);
+}
+.lg-rune.lit-hero path { stroke: #fff8db; filter: drop-shadow(0 0 4px rgba(255, 224, 128, 0.95)); }
+.lg-rune:hover,
+.lg-rune:focus-visible { border-color: #fff0b8; outline: none; transform: scale(1.06); }
+.lg-rune.cast { box-shadow: 0 0 14px rgba(255, 210, 110, 0.95), inset 0 0 10px rgba(255, 232, 160, 0.9); }
+
+/* 2×2-сетка слотов отряда/рук Legend of Grimrock */
+.lg-hands-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.lg-hand {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 50px;
+  padding: 4px 8px;
+  color: #eee3ca;
+  font: 600 11.5px/1.15 var(--t-display, serif);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: left;
+  background: linear-gradient(180deg, #212429 0%, #131518 100%);
+  border: 1px solid #484d55;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85), 0 1px 0 rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+.lg-hand em { font-style: normal; flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lg-hand:hover,
+.lg-hand:focus-visible,
+.lg-hand.active { border-color: var(--lg-gold); background: linear-gradient(180deg, #332a1d 0%, #191511 100%); box-shadow: inset 0 0 10px rgba(242, 176, 74, 0.28); outline: none; }
+.lg-mini-torch { width: 8px; margin: 14px 4px 0 6px; flex-shrink: 0; }
+.lg-mini-torch .lg-torch-glow { width: 320%; }
+.lg-secret-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  color: #f39a6e;
+  background: radial-gradient(circle, rgba(164, 58, 30, 0.35), #161314);
+  border: 1px dashed rgba(224, 112, 68, 0.65);
+}
+.lg-secret-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.lg-hand-jump img,
+.lg-hand-relic img { width: 42px; height: 36px; object-fit: cover; border: 1px solid #6b5a44; flex-shrink: 0; }
+.lg-hand-jump img.lg-hm-poster { object-fit: contain; background: #16161c; }
+.lg-hand-jump img.lg-hm-shelf { object-position: 50% 80%; }
+.lg-hand-jump img.lg-hm-low { object-position: 50% 72%; }
+.lg-hand-relic img { cursor: zoom-in; }
+
+/* ---------- ПРОСТОРНОЕ КОВАНОЕ ХРАНИЛИЩЕ ВСЕХ 7 КАМЕР (4 в первом ряду + 3 центрированных во втором!) ---------- */
+.lg-shelf-wrap { grid-column: 1 / -1; }
+
+.lg-shelf {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.lg-slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: calc((100% - 42px) / 4);
+  padding: 0;
+  text-align: left;
+  color: #f0e4c6;
+  background: linear-gradient(180deg, #27211a 0%, #161310 100%);
+  border: 2px solid rgba(176, 146, 98, 0.5);
+  box-shadow: inset 0 1px 0 rgba(255, 232, 178, 0.16), inset 0 -1px 0 rgba(0, 0, 0, 0.72), 0 8px 18px rgba(0, 0, 0, 0.74);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.lg-slot.done.open {
+  border-color: rgba(232, 192, 102, 0.62);
+  box-shadow: inset 0 1px 0 rgba(255, 236, 186, 0.22), inset 0 -1px 0 rgba(0, 0, 0, 0.72), 0 8px 18px rgba(0, 0, 0, 0.74), 0 0 14px rgba(242, 176, 74, 0.14);
+}
+.lg-slot.lg-slot-secret {
+  border-style: dashed;
+  border-color: rgba(226, 134, 88, 0.68);
+}
+.lg-slot:hover,
+.lg-slot:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--lg-gold-bright);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.82), 0 0 16px rgba(242, 196, 104, 0.35);
+  outline: none;
+}
+/* чёткий рубиново-янтарный акцент активной камеры — в прямую пару с красной рамкой на пергаментной автокарте! */
+.lg-slot.active {
+  border-style: solid;
+  border-color: #f6b26b;
+  background: linear-gradient(180deg, #352b1e 0%, #1c1712 100%);
+  box-shadow: 0 0 0 2px #c7472a, 0 0 22px rgba(232, 108, 48, 0.48);
+}
+.lg-slot.active .lg-slot-num {
+  background: linear-gradient(180deg, #982518 0%, #5c140c 100%);
+  border-color: #ffd982;
+  color: #fff6db;
+  box-shadow: 0 0 8px rgba(232, 92, 48, 0.65);
+}
+
+.lg-slot-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 50%, #2a2219, #0e0e11 82%);
+  border-bottom: 1.5px solid rgba(236, 197, 104, 0.36);
+}
+.lg-slot-media > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+}
+/* ключевые объекты на нижней каменной полке (#3 Orb, #4 Blueberry Pie, #5 The Dismantler): фокус 85% — меч и пирог видны целиком! */
+.lg-slot-media.lg-sm-shelf > img { object-position: 50% 85%; }
+/* #6 Scavenger: морда и челюсти целиком */
+.lg-slot-media.lg-sm-low > img { object-position: 50% 76%; filter: brightness(1.2) contrast(1.06); }
+
+/* #7 S·VII (Toorum's Quest II): мягкий размытый фон обложки + квадратный постер в золотой рамке (ZERO чёрных полос!) */
+.lg-slot-media.lg-sm-poster .lg-slot-bg {
+  position: absolute;
+  inset: -14px;
+  width: calc(100% + 28px);
+  height: calc(100% + 28px);
+  object-fit: cover;
+  filter: blur(11px) brightness(0.46) saturate(1.15);
+  z-index: 0;
+}
+.lg-slot-media.lg-sm-poster .lg-slot-fg {
+  position: absolute;
+  inset: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: auto;
+  height: calc(100% - 14px);
+  max-width: calc(100% - 18px);
+  object-fit: contain;
+  border: 1.5px solid rgba(236, 197, 104, 0.65);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.85);
+}
+
+.lg-slot.todo .lg-slot-media img { filter: grayscale(0.6) brightness(0.7); }
+
+.lg-slot-num {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  z-index: 2;
+  padding: 3px 7px 2px;
+  font-style: normal;
+  color: var(--lg-gold-bright);
+  font: 700 11px/1 var(--t-display, serif);
+  background: rgba(8, 9, 11, 0.88);
+  border: 1px solid rgba(236, 197, 104, 0.6);
+  text-shadow: 0 1px 1px #000;
+}
+.lg-slot.todo .lg-slot-num { color: #9ea5ad; border-color: rgba(158, 165, 173, 0.45); }
+
+/* чёткая резная золотая печать-медальон с галочкой на каждой выполненной карточке (вместо размытой оранжевой точки!) */
+.lg-slot-seal {
+  position: absolute;
+  right: 7px;
+  top: 7px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #523916 0%, #241707 100%);
+  border: 1.5px solid #f4cf72;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 190, 0.35), 0 2px 6px rgba(0, 0, 0, 0.85), 0 0 8px rgba(242, 184, 78, 0.5);
+}
+.lg-slot-seal svg { width: 13px; height: 13px; fill: none; stroke: #fff0bc; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+.lg-slot-seal.todo { background: rgba(20, 22, 26, 0.9); border-color: #656d78; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.8); }
+.lg-slot-seal.todo svg { stroke: #9ca4b0; stroke-width: 1.8; }
+
+.lg-slot-rune { position: absolute; inset: 0; display: grid; place-items: center; }
+.lg-slot-rune svg { width: 34px; height: 34px; fill: none; stroke: var(--lg-gold); stroke-width: 1.6; }
+
+/* резная гранитная табличка с ПОЛНЫМИ названиями (НИКАКОГО обрезания слов многоточием!) */
+.lg-slot-body {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  padding: 9px 12px 10px;
+  background:
+    linear-gradient(180deg, rgba(28, 25, 22, 0.84) 0%, rgba(14, 13, 12, 0.94) 100%),
+    url(assets/wall.webp) center / 240px;
+  box-shadow: inset 0 1px 0 rgba(255, 232, 180, 0.1), inset 0 -10px 16px rgba(0, 0, 0, 0.45);
+}
+.lg-slot-title {
+  color: #f3e6c8;
+  font: 700 13px/1.3 var(--t-body, serif);
+  font-variant-numeric: lining-nums;
+  text-shadow: 0 1px 2px #000;
+  text-wrap: pretty;
+}
+.lg-slot.todo .lg-slot-title { color: rgba(226, 217, 196, 0.68); }
+
+.lg-empty { max-width: 520px; margin: 20px auto; padding: 22px 28px; text-align: center; border: 20px solid transparent; border-image: url(assets/panel.webp) 92 fill / 22px stretch; }
+
+/* ---------- нижняя навигация ---------- */
+.lg-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 12px;
+  margin-top: 6px;
+}
+.lg-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 1px 14px;
+  color: #f0e7d4;
+  font: 600 13px/1.1 var(--t-display, serif);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 12px solid transparent;
+  border-image: url(assets/panel.webp) 92 fill / 14px stretch;
+  text-shadow: 0 1px 2px #000;
+  transition: filter 0.2s ease, box-shadow 0.2s ease;
+}
+.lg-nav-btn.home { color: var(--lg-gold-bright); }
+.lg-nav-btn:hover,
+.lg-nav-btn:focus-visible { filter: brightness(1.3); outline: none; }
+.lg-nav-btn:focus-visible { box-shadow: 0 0 0 2px var(--lg-gold-bright); }
+
+.lg-keycap {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  font-style: normal;
+  color: var(--lg-gold-bright);
+  background: linear-gradient(180deg, #353940, #17191d);
+  border: 1px solid #595f69;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 2px 3px rgba(0, 0, 0, 0.8);
+}
+
+.lg-mini-pad {
+  display: inline-grid;
+  grid-template-columns: repeat(3, 13px);
+  grid-template-rows: repeat(2, 11px);
+  gap: 2px;
+  padding: 2px;
+  background: #090a0c;
+  border: 1px solid #494e56;
+}
+.lg-mini-pad i { display: grid; place-items: center; font-style: normal; color: #a8b0ba; background: #23262c; }
+.lg-mini-pad i.lit { color: #ffeaad; background: #4c381c; }
+
+/* ---------- планшеты ---------- */
+@media (max-width: 1080px) {
+  .lg-cockpit { grid-template-columns: 1fr; }
+  .lg-vp-alcove { height: auto; aspect-ratio: 16 / 10.2; }
+  .lg-slot { width: calc((100% - 28px) / 3); }
+}
+
+@media (max-width: 740px) {
+  .lg-slot { width: calc((100% - 14px) / 2); }
+}
+
+/* ---------- 375px мобильный ---------- */
 @media (max-width: 600px) {
-  .lg-head-torches { --tw: 12px; gap: 20px; }
-  .lg-head-count { font-size: 18px; }
-  .lg-head-count b { font-size: 24px; }
-  .lg-niche-torch { width: 14px; right: -7px; }
-  .lg-room { row-gap: 56px; }
-  .lg-grate { --cell: 46px; }
-  .lg-note { padding: 20px 24px 22px; font-size: 15px; }
+  .lg-screen { padding: 8px 10px 36px; gap: 10px; min-height: auto; }
+  .lg-topbar { flex-direction: column; align-items: center; gap: 6px; padding: 10px 10px 8px; }
+  .lg-back { align-self: flex-start; min-height: 30px; font-size: 10.5px; padding: 1px 9px 1px 6px; border-width: 8px; border-image-width: 10px; }
+  .lg-head-logo { font-size: 28px; }
+  .lg-top-progress { flex-direction: column; gap: 6px; }
+  .lg-head-torches { --tw: 8.5px; gap: 15px; margin-top: calc(var(--tw) * 3.4); }
+  .lg-head-count { font-size: 15px; padding: 3px 10px 2px; }
+  .lg-head-count b { font-size: 20px; }
+  .lg-head-count small { font-size: 11px; }
+
+  .lg-cockpit { gap: 10px; }
+  .lg-viewport { padding: 8px; }
+  .lg-vp-alcove { height: auto; aspect-ratio: 16 / 11; }
+  .lg-vp-torch { width: 12px; }
+  .lg-vp-torch.l { left: 6px; }
+  .lg-vp-torch.r { right: 6px; }
+  .lg-vp-torch .lg-torch-glow { width: 280%; }
+  .lg-keystone { top: -8px; padding: 2px 13px 2px; font-size: 14px; }
+  .lg-plaque { padding: 8px 10px; border-width: 10px; border-image-width: 12px; }
+  .lg-plaque-head { flex-wrap: wrap; gap: 7px; }
+  .lg-seal { width: 24px; height: 24px; }
+  .lg-seal svg { width: 13px; height: 13px; }
+  .lg-plaque h2 { font-size: 15.5px; flex-basis: calc(100% - 72px); }
+  .lg-lore { margin-left: auto; }
+
+  .lg-hud { gap: 10px; }
+  .lg-hud-card { border-width: 10px; border-image-width: 12px; }
+  .lg-map-sheet { aspect-ratio: 400 / 148; }
+  .lg-map-pin { width: 20px; height: 20px; font-size: 9.5px; }
+  .lg-map-caption { font-size: 12.5px; font-variant-numeric: lining-nums; }
+  .lg-hud-mid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .lg-pad-card,
+  .lg-spell-card { border-width: 7px; border-image-width: 9px; padding: 3px 2px; }
+  .lg-compass { grid-template-columns: repeat(3, 42px); grid-template-rows: repeat(2, 42px); gap: 4px; padding: 3px; }
+  .lg-runes { grid-template-columns: repeat(3, 42px); grid-template-rows: repeat(3, 42px); gap: 4px; padding: 3px; }
+  .lg-hand { height: 48px; padding: 4px 6px; font-size: 10.5px; }
+  .lg-hand-jump img,
+  .lg-hand-relic img { width: 38px; height: 34px; }
+
+  .lg-shelf { gap: 10px; }
+  .lg-slot { width: calc((100% - 10px) / 2); }
+  .lg-slot-media { height: 96px; }
+  .lg-slot-body { padding: 8px 9px 10px; }
+  .lg-slot-title { font-size: 12.5px; line-height: 1.32; }
+
+  /* 7-я карточка (нечётная последняя) на 375px — компактная горизонтальная трофейная карта без чёрных пустот! */
+  .lg-slot:last-child:nth-child(odd) {
+    width: 100%;
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .lg-slot:last-child:nth-child(odd) .lg-slot-media {
+    width: 118px;
+    height: 118px;
+    flex-shrink: 0;
+    border-bottom: 0;
+    border-right: 1px solid rgba(236, 197, 104, 0.35);
+  }
+  .lg-slot:last-child:nth-child(odd) .lg-slot-media.lg-sm-poster .lg-slot-fg {
+    inset: 0;
+    transform: none;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    border: 0;
+    box-shadow: none;
+  }
+  .lg-slot:last-child:nth-child(odd) .lg-slot-num { left: 130px; top: 10px; }
+  .lg-slot:last-child:nth-child(odd) .lg-slot-seal { right: 10px; top: 8px; }
+  .lg-slot:last-child:nth-child(odd) .lg-slot-body {
+    align-items: flex-end;
+    padding: 38px 12px 12px;
+  }
+  .lg-slot:last-child:nth-child(odd) .lg-slot-title { font-size: 13.5px; }
+
+  .lg-nav { gap: 8px; margin-top: 6px; }
+  .lg-nav-btn { min-height: 42px; font-size: 12px; padding: 1px 12px; border-width: 10px; border-image-width: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .lg-torch.on .lg-torch-flame,
   .lg-torch.on .lg-torch-glow,
-  .lg-niche.open::before,
-  .lg-niche.open .lg-hole::after,
   .lg-wall-glow,
-  .lg-motes i { animation: none; }
-  .lg-grate,
+  .lg-motes i,
+  .lg-viewport.lg-step .lg-vp-alcove { animation: none; }
+  .lg-portcullis,
   .lg-pic img,
   .lg-hole { transition: none; }
   .lg-torchlight { display: none; }
