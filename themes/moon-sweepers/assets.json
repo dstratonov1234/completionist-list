@@ -54,6 +54,15 @@
       "quality": "high",
       "max_width": 420,
       "format": "webp"
+    },
+    {
+      "name": "roomba",
+      "prompt": "A cute compact lunar autonomous disc robot vacuum cleaner seen from a slight three-quarter side angle facing right, stylized clean glossy 3D sci-fi game render: rounded white ceramic disc body with a bright signal-orange horizontal bumper stripe, small round orange sensor turret on top, glowing soft cyan LED lens on the front face, tiny orange side sweeper brush underneath, isolated on a fully transparent background, no text, no logos, no characters.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 360,
+      "format": "webp"
     }
   ]
 }

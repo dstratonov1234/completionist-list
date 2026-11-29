@@ -1,8 +1,12 @@
-/* Moon Sweepers — «Секторы чисты».
-   Луна, поделённая на шестиугольные секторы: баннер — плашка-шестиугольник под слоем лунной пыли, по сектору на
-   условие, выполненные выметены дочиста; наведение — космос, восход Земли, старты контейнеров с пылью; заставка —
-   облако пыли из баннера, на странице его всасывает воронкой; страница — лунный грунт сверху: голограмма Луны над
-   пультом со счётом, участки работ — выметенные (выполнено) и в пыли; курсор — швабра. */
+/* Moon Sweepers — Модульная лунная станция: панорамный купол с консолью горизонта и извилистый лунный полигон.
+   · Баннер: бело-оранжевая капсула NASA (фрезерованный логотип-отсек, чистый иллюминатор с деликатным порогом
+     пыли внизу и тёплым бликом на ховере, правый пульт с LCD и 13 сотами, синхронизированными с реальными целями).
+   · Сцена наведения (stage): звёздный космос, голубая Земля, гекс-радар, лунный горизонт, робот-пылесос и ракеты.
+   · Заставка (cover + handoff): волна реголита с гекс-сеткой, логотип с импульсом, физическое сметание шваброй.
+   · Страница: единая полноширинная панорама смотрового купола (чистый светлый hero.jpg БЕЗ рамки и БЕЗ наложений)
+     с встроенной в горизонт консолью управления (силос пыли + пьедестал голограммы Луны + LCD и 13-гексовая карта);
+     ниже — нешаблонный лунный полигон с извилистым конвейером (обходящим SEC-11 по свободному лунному коридору!),
+     роботами-пылесосами на реальном грунте, белыми бетонными площадками наград и припорошенными пылью участками. */
 
 .gbanner[data-game="moon-sweepers"],
 .stage-layer[data-game="moon-sweepers"],
@@ -12,13 +16,26 @@
 .ms-broom,
 .ms-motes {
   --ms-navy: #14213d;
-  --ms-navy-2: #0b1530;
+  --ms-navy-2: #0a1224;
+  --ms-ink: #0e1b2d;
+  --ms-slate: #202e47;
   --ms-orange: #f07a1a;
   --ms-orange-hi: #ffa24f;
-  --ms-white: #f6f7f9;
-  --ms-grey: #c9ccd3;
+  --ms-orange-deep: #c45408;
+  --ms-white: #f7f9fc;
+  --ms-grey: #c9ced8;
   --ms-holo: #6fc3ff;
-  --ms-lcd: #8ef0c9;
+  --ms-lcd: #7cf2c4;
+  --ms-hazard: repeating-linear-gradient(
+    -45deg,
+    #f07a1a 0 7px,
+    #182234 7px 14px
+  );
+  --ms-hazard-dim: repeating-linear-gradient(
+    -45deg,
+    #66758f 0 7px,
+    #25324a 7px 14px
+  );
 }
 
 .ms-sr {
@@ -30,10 +47,17 @@
   white-space: nowrap;
 }
 
-.ms-title-txt { color: var(--ms-white); font: 800 clamp(28px, 4vw, 56px)/1 var(--t-display, sans-serif); letter-spacing: 0.01em; text-shadow: 0 3px 0 var(--ms-navy), 0 0 0 var(--ms-navy); -webkit-text-stroke: 2px var(--ms-navy); paint-order: stroke fill; }
+.ms-title-txt {
+  color: var(--ms-white);
+  font: 800 clamp(26px, 3.8vw, 52px)/1 var(--t-display, sans-serif);
+  letter-spacing: 0.01em;
+  text-shadow: 0 3px 0 var(--ms-navy);
+  -webkit-text-stroke: 2px var(--ms-navy);
+  paint-order: stroke fill;
+}
 
 /* ====================================================================================
-   Главная: стена станции с иллюминатором — стекло в лунной пыли, протёртые секторы
+   Главная: бело-оранжевая капсула лунной станции — 3-отсечный панорамный модуль
    ==================================================================================== */
 
 .gbanner[data-game="moon-sweepers"] {
@@ -43,67 +67,358 @@
   box-shadow: none;
   background: transparent;
 }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) { transform: none; box-shadow: none; outline: none; }
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) {
+  transform: none;
+  box-shadow: none;
+  outline: none;
+}
 
-.ms-ban { position: relative; display: block; height: 210px; }
-/* модуль станции — капсула со скруглёнными торцами, по контуру оранжевая трубка */
+.ms-ban {
+  position: relative;
+  display: block;
+  height: 210px;
+}
+
 .ms-ban-wall {
   position: absolute;
   inset: 0;
   display: block;
   border-radius: 105px;
-  background: linear-gradient(180deg, #ffffff, #e4e7ec 70%, #d3d7de);
-  box-shadow: inset 0 2px 0 #fff, inset 0 -4px 0 rgba(20, 33, 61, 0.14), 0 12px 24px rgba(0, 0, 0, 0.5);
-  transition: box-shadow 0.4s ease;
+  background: linear-gradient(180deg, #ffffff 0%, #edf0f5 62%, #d4dae4 100%);
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    inset 0 -4px 0 rgba(20, 33, 61, 0.16),
+    0 10px 22px rgba(0, 0, 0, 0.48);
+  transition: box-shadow 0.35s ease, transform 0.35s cubic-bezier(0.2, 0.8, 0.25, 1);
 }
-.ms-ban-pipe { position: absolute; inset: 8px; border-radius: 97px; border: 3px solid var(--ms-orange); pointer-events: none; }
-.ms-ban-pipe::after { content: ""; position: absolute; inset: -3px; border-radius: inherit; border: 3px solid transparent; background: conic-gradient(from var(--ms-a, 0deg), transparent 0 80%, #fff6d8 88%, transparent 96%) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0) border-box; mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0) border-box; opacity: 0; }
 
-/* иллюминатор во всю длину модуля */
-.ms-ban-window { position: absolute; inset: 20px; display: block; padding: 6px; border-radius: 85px; background: linear-gradient(180deg, #f1f3f6, #c9ced7); box-shadow: inset 0 0 0 1px rgba(20, 33, 61, 0.15), 0 2px 0 #fff; }
-.ms-ban-glass { position: absolute; inset: 6px; display: block; overflow: hidden; border-radius: 79px; background: var(--ms-navy-2); box-shadow: inset 0 0 0 2px var(--ms-navy); container-type: inline-size; }
-.ms-ban-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 49%; transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
-.ms-ban-glare { position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255, 255, 255, 0.16) 0, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0) 62%, rgba(255, 255, 255, 0.1) 70%, rgba(255, 255, 255, 0) 78%); pointer-events: none; }
+.ms-ban-pipe {
+  position: absolute;
+  inset: 7px;
+  border-radius: 98px;
+  border: 3px solid var(--ms-orange);
+  pointer-events: none;
+  transition: border-color 0.35s ease;
+}
+.ms-ban-pipe::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  border: 3px solid transparent;
+  background: conic-gradient(from var(--ms-a, 0deg), transparent 0 78%, #fff6d6 87%, transparent 96%) border-box;
+  -webkit-mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0) border-box;
+  mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0) border-box;
+  opacity: 0;
+}
 
-/* пыль на стекле: внизу гуще, наверху тоньше; выполненные секторы протёрты */
-.ms-ban-dust { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.ms-ban-dust .haze { fill: #a3a8b1; opacity: 0.8; transition: opacity 0.8s ease; }
-.ms-ban-dust .flakes { opacity: 0.7; transition: opacity 0.8s ease, transform 3s cubic-bezier(0.2, 0.6, 0.3, 1); }
-.ms-ban-cluster { transform-box: view-box; transform: translate(45%, 49%); }
-.ms-ban-rims polygon { fill: none; stroke: rgba(246, 247, 249, 0.6); stroke-width: 1.4; stroke-dasharray: 4 4; }
-.ms-ban-rims polygon.on { stroke: var(--ms-orange); stroke-width: 2.6; stroke-dasharray: none; filter: drop-shadow(0 0 4px rgba(255, 140, 40, 0.85)); }
-.ms-ban-wipe { transform-box: view-box; transform-origin: 0 0; transform: scaleX(0); transition: transform 1.4s cubic-bezier(0.4, 0.1, 0.4, 1) 0.1s; }
+.ms-ban-shell {
+  position: absolute;
+  inset: 17px;
+  border-radius: 88px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 244px minmax(0, 1fr) 232px;
+  background: #060c1a;
+  box-shadow:
+    inset 0 0 0 2px var(--ms-navy),
+    0 2px 0 rgba(255, 255, 255, 0.9);
+}
 
-.ms-ban-broom { position: absolute; left: 0; bottom: 2px; width: 110px; height: auto; opacity: 0; transform: translateX(-120px) rotate(-8deg); filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.35)); }
-.ms-ban-motes i { position: absolute; left: var(--x); top: var(--y); width: var(--s); height: var(--s); border-radius: 50%; background: #d6d9df; opacity: 0; }
+.ms-ban-bay-left {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 18px 14px 36px;
+  background: linear-gradient(180deg, #fafbfd 0%, #e7ebf2 100%);
+  border-right: 3px solid var(--ms-orange);
+  box-shadow: inset -6px 0 12px rgba(20, 33, 61, 0.08);
+  z-index: 2;
+}
+.ms-ban-bay-left::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 68px;
+  height: 7px;
+  background: var(--ms-hazard);
+  opacity: 0.92;
+}
+.ms-ban-bay-left::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 68px;
+  height: 7px;
+  background: var(--ms-hazard);
+  opacity: 0.92;
+}
+.ms-ban-bolt {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #9ba4b3 62%, #596374 100%);
+  box-shadow: 0 1px 1px rgba(255, 255, 255, 0.7);
+}
+.ms-ban-bolt.b1 { top: 14px; right: 12px; }
+.ms-ban-bolt.b2 { bottom: 14px; right: 12px; }
 
-/* табличка с логотипом прикручена поперёк рамы у левого торца */
-.ms-ban-plaque { position: absolute; z-index: 2; left: 46px; top: 50%; display: block; padding: 12px 22px 14px; border-radius: 16px; background: linear-gradient(180deg, #fff, #e6e9ee); box-shadow: inset 0 -4px 0 var(--ms-orange), 0 8px 14px rgba(11, 21, 48, 0.35); transform: translateY(-50%) rotate(-2deg); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.25, 1.3); }
-.ms-ban-plaque .bolt { position: absolute; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #9aa1ae 60%, #5d6472); }
-.ms-ban-plaque .bolt:first-child { left: 8px; }
-.ms-ban-plaque .bolt:nth-child(2) { right: 8px; }
-.ms-ban-logo { display: block; height: 92px; pointer-events: none; }
-.ms-ban-logo img { display: block; height: 100%; width: auto; filter: drop-shadow(0 3px 4px rgba(20, 33, 61, 0.3)); }
-.ms-ban-logo .ms-title-txt { display: block; padding-top: 28px; font-size: 26px; white-space: nowrap; }
+.ms-ban-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 86px;
+  pointer-events: none;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.25, 1.2);
+}
+.ms-ban-logo img {
+  display: block;
+  max-height: 86px;
+  max-width: 186px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(20, 33, 61, 0.28));
+}
+.ms-ban-logo .ms-title-txt {
+  font-size: 22px;
+  white-space: nowrap;
+}
 
-/* маленький экран счёта на трубке у правого торца */
-.ms-ban-lcd { position: absolute; z-index: 2; right: 40px; top: 50%; display: block; padding: 8px 14px 7px; border-radius: 10px; background: linear-gradient(180deg, #0c1f24, #08161a); box-shadow: inset 0 0 0 2px #1e3238, inset 0 0 14px rgba(142, 240, 201, 0.14), 0 0 0 4px #fff, 0 0 0 6px var(--ms-orange), 0 8px 14px rgba(11, 21, 48, 0.35); color: var(--ms-lcd); text-shadow: 0 0 8px rgba(142, 240, 201, 0.55); transform: translateY(-50%); }
-.ms-ban-lcd .num { display: flex; align-items: baseline; gap: 5px; }
-.ms-ban-lcd b { font: 800 28px/1 var(--t-display, sans-serif); }
-.ms-ban-lcd i { font: 600 15px/1 var(--t-display, sans-serif); font-style: normal; opacity: 0.85; }
+.ms-ban-viewport {
+  position: relative;
+  overflow: hidden;
+  background: #030712;
+  container-type: inline-size;
+}
+.ms-ban-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 24%;
+  filter: contrast(1.04) saturate(1.06);
+  transition: transform 0.9s cubic-bezier(0.2, 0.75, 0.2, 1), filter 0.6s ease;
+}
 
-/* выделение: швабра проходит по грунту и оставляет выметенную полосу, пыль поднимается, по трубке бежит свет */
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-wipe { transform: scaleX(1); }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-broom { animation: ms-swipe 1.5s cubic-bezier(0.4, 0.1, 0.4, 1) 0.1s 1 both; }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-dust .haze { opacity: 0.62; }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-dust .flakes { opacity: 0.45; transform: translate(-24px, -14px); }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-art { transform: scale(1.04); }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-rims polygon.on { animation: ms-pulse 0.6s ease calc(0.15s + var(--i) * 70ms) 1; }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-motes i { animation: ms-mote var(--t) ease-out var(--d) infinite; }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-pipe::after { opacity: 1; animation: ms-run 2.2s linear infinite; }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-lcd { animation: ms-flicker 0.5s steps(2) 1; }
-.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-plaque { transform: translateY(-50%) rotate(-4deg) scale(1.04); }
-.gbanner[data-game="moon-sweepers"]:focus-visible .ms-ban-wall { box-shadow: inset 0 2px 0 #fff, 0 0 0 4px var(--ms-orange), 0 0 22px 4px rgba(255, 150, 60, 0.6); }
+/* деликатная полоса лунной пыли строго у нижней кромки (небо, Земля и шлемы кристально чисты) */
+.ms-ban-sill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 44px;
+  background:
+    linear-gradient(0deg, rgba(168, 174, 186, 0.85) 0%, rgba(162, 168, 180, 0.42) 55%, transparent 100%),
+    url(assets/dust.webp) 0 100% / 220px repeat-x;
+  -webkit-mask-image: linear-gradient(0deg, #000 36%, transparent 100%);
+  mask-image: linear-gradient(0deg, #000 36%, transparent 100%);
+  clip-path: inset(0 0 0 0);
+  pointer-events: none;
+  transition: clip-path 1.05s cubic-bezier(0.35, 0.05, 0.25, 1), opacity 0.55s ease;
+}
+
+/* благородный мягкий тёплый блик стекла по иллюминатору при ховере */
+.ms-ban-scan {
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  left: 0;
+  width: 96px;
+  background: linear-gradient(
+    102deg,
+    transparent 0%,
+    rgba(255, 250, 240, 0.1) 36%,
+    rgba(255, 244, 224, 0.34) 56%,
+    rgba(255, 176, 98, 0.22) 72%,
+    transparent 100%
+  );
+  transform: translateX(-120%) skewX(-14deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* живой светящийся очищенный след на лунном грунте под пылесосом и метлой в hover */
+.ms-ban-trail {
+  position: absolute;
+  left: 14%;
+  right: 22%;
+  bottom: 8%;
+  height: 22px;
+  border-radius: 999px;
+  background: radial-gradient(ellipse 56% 82% at 50% 50%, rgba(255, 226, 176, 0.52), rgba(111, 195, 255, 0.28) 58%, transparent 100%);
+  opacity: 0;
+  transform: scaleX(0.3);
+  transform-origin: left center;
+  transition: opacity 0.55s ease, transform 0.85s cubic-bezier(0.2, 0.8, 0.2, 1);
+  pointer-events: none;
+}
+
+.ms-ban-motes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.ms-ban-motes i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff7e6 0%, #ffd296 58%, transparent 100%);
+  opacity: 0;
+}
+
+.ms-ban-glare {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(112deg, rgba(255, 255, 255, 0.14) 0%, transparent 24%, transparent 66%, rgba(255, 255, 255, 0.08) 74%, transparent 82%),
+    linear-gradient(90deg, rgba(4, 8, 20, 0.34) 0%, transparent 9%, transparent 91%, rgba(4, 8, 20, 0.34) 100%);
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.ms-ban-bay-right {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 32px 12px 16px;
+  background:
+    radial-gradient(ellipse 90% 80% at 30% 25%, rgba(28, 56, 98, 0.55), transparent 72%),
+    linear-gradient(180deg, #101d32 0%, #091120 100%);
+  border-left: 3px solid var(--ms-orange);
+  z-index: 2;
+}
+.ms-ban-bay-right::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 68px;
+  height: 7px;
+  background: var(--ms-hazard);
+  opacity: 0.92;
+}
+.ms-ban-bay-right::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 68px;
+  height: 7px;
+  background: var(--ms-hazard);
+  opacity: 0.92;
+}
+
+.ms-ban-lcd {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 15px 6px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #092026 0%, #051317 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(124, 242, 196, 0.35),
+    inset 0 0 14px rgba(124, 242, 196, 0.16),
+    0 3px 10px rgba(0, 0, 0, 0.4);
+  color: var(--ms-lcd);
+  text-shadow: 0 0 10px rgba(124, 242, 196, 0.65);
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+.ms-ban-lcd b {
+  font: 800 28px/1 var(--t-display, sans-serif);
+}
+.ms-ban-lcd i {
+  font: 600 15px/1 var(--t-display, sans-serif);
+  font-style: normal;
+  opacity: 0.85;
+}
+
+.ms-ban-hexes {
+  display: block;
+  width: 158px;
+  height: 44px;
+  overflow: visible;
+}
+.ms-ban-hexes polygon {
+  fill: rgba(20, 33, 56, 0.92);
+  stroke: rgba(111, 195, 255, 0.42);
+  stroke-width: 1.3;
+  transition: fill 0.35s ease, stroke 0.35s ease, filter 0.35s ease;
+}
+.ms-ban-hexes polygon.on {
+  fill: var(--ms-orange);
+  stroke: #ffe5bd;
+  stroke-width: 1.6;
+  filter: drop-shadow(0 0 5px rgba(240, 122, 26, 0.85));
+}
+
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-wall {
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    0 0 0 3px rgba(240, 122, 26, 0.9),
+    0 0 14px 2px rgba(255, 148, 52, 0.55),
+    0 12px 24px rgba(0, 0, 0, 0.52);
+}
+.gbanner[data-game="moon-sweepers"]:focus-visible .ms-ban-wall {
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    0 0 0 4px var(--ms-orange-hi),
+    0 0 18px 3px rgba(255, 162, 79, 0.72);
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-pipe::after {
+  opacity: 1;
+  animation: ms-run 2.2s linear infinite;
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-art {
+  transform: scale(1.045);
+  filter: contrast(1.09) saturate(1.12) brightness(1.04);
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-sill {
+  clip-path: inset(0 0 0 100%);
+  opacity: 0.08;
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-trail {
+  opacity: 1;
+  transform: scaleX(1);
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-scan {
+  animation: ms-scan-sweep 1.4s cubic-bezier(0.35, 0.05, 0.25, 1) 0.08s 1 both;
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-motes i {
+  animation: ms-mote var(--t) ease-out var(--d) infinite;
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-logo {
+  transform: scale(1.04);
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-lcd {
+  box-shadow:
+    inset 0 0 0 1.5px rgba(124, 242, 196, 0.75),
+    inset 0 0 18px rgba(124, 242, 196, 0.28),
+    0 0 12px rgba(124, 242, 196, 0.35);
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-hexes polygon.on {
+  filter: drop-shadow(0 0 8px rgba(255, 162, 79, 1));
+}
+.gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-hexes polygon.next {
+  fill: rgba(20, 33, 56, 0.92);
+  stroke: rgba(255, 178, 92, 0.92);
+  stroke-width: 1.7;
+  stroke-dasharray: 3.5 2.5;
+  animation: ms-hex-target 1.2s ease-in-out infinite alternate;
+}
 
 @property --ms-a {
   syntax: "<angle>";
@@ -111,276 +426,1848 @@
   initial-value: 0deg;
 }
 @keyframes ms-run { to { --ms-a: 360deg; } }
-@keyframes ms-flicker { 50% { opacity: 0.55; } }
-@keyframes ms-pulse { 40% { stroke-width: 5; filter: drop-shadow(0 0 9px rgba(255, 170, 70, 1)); } }
-@keyframes ms-swipe {
-  0% { opacity: 0; transform: translateX(-120px) rotate(-8deg); }
-  10% { opacity: 1; }
-  90% { opacity: 1; }
-  100% { opacity: 0; transform: translateX(calc(100cqw + 10px)) rotate(-4deg); }
+@keyframes ms-scan-sweep {
+  0% { opacity: 0; transform: translateX(-120%) skewX(-14deg); }
+  14% { opacity: 1; }
+  86% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateX(calc(100cqw + 20px)) skewX(-14deg); }
+}
+@keyframes ms-hex-target {
+  from { stroke-opacity: 0.55; }
+  to { stroke-opacity: 1; }
 }
 @keyframes ms-mote {
   0% { opacity: 0; transform: translate(0, 0); }
-  15% { opacity: 0.9; }
-  100% { opacity: 0; transform: translate(var(--dx), -70px); }
+  18% { opacity: 0.92; }
+  100% { opacity: 0; transform: translate(var(--dx), -62px); }
 }
 
-@media (max-width: 600px) {
-  .ms-ban { height: 178px; }
-  .ms-ban-wall { border-radius: 89px; }
-  .ms-ban-pipe { inset: 6px; border-radius: 83px; }
-  .ms-ban-window { inset: 14px; padding: 4px; border-radius: 75px; }
-  .ms-ban-glass { inset: 4px; border-radius: 71px; }
-  .ms-ban-art { object-position: 58% 49%; }
-  .ms-ban-cluster { transform: translate(64%, 56%) scale(0.6); }
-  .ms-ban-plaque { left: 22px; top: 18px; padding: 7px 12px 9px; border-radius: 12px; transform: rotate(-3deg); }
-  .gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) .ms-ban-plaque { transform: rotate(-5deg) scale(1.04); }
-  .ms-ban-plaque .bolt { top: 5px; width: 6px; height: 6px; }
-  .ms-ban-logo { height: 54px; }
-  .ms-ban-lcd { right: 22px; top: auto; bottom: 22px; padding: 6px 10px 5px; transform: none; }
-  .ms-ban-lcd b { font-size: 21px; }
-  .ms-ban-lcd i { font-size: 12px; }
-  .ms-ban-broom { width: 76px; }
+@media (max-width: 900px) {
+  .ms-ban-shell {
+    grid-template-columns: 196px minmax(0, 1fr) 186px;
+  }
+  .ms-ban-bay-left {
+    padding: 12px 14px 12px 26px;
+  }
+  .ms-ban-logo img {
+    max-height: 70px;
+    max-width: 150px;
+  }
+  .ms-ban-bay-right {
+    padding: 10px 22px 10px 12px;
+  }
+  .ms-ban-hexes {
+    width: 136px;
+    height: 38px;
+  }
 }
+
+@media (max-width: 640px) {
+  .ms-ban {
+    height: 198px;
+  }
+  .ms-ban-wall {
+    border-radius: 34px;
+  }
+  .ms-ban-pipe {
+    inset: 6px;
+    border-radius: 28px;
+    border-width: 2.5px;
+  }
+  .ms-ban-shell {
+    inset: 13px;
+    border-radius: 21px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 112px 1fr;
+  }
+  .ms-ban-viewport {
+    order: 1;
+  }
+  .ms-ban-art {
+    object-position: 60% 22%;
+  }
+  .ms-ban-sill {
+    height: 22px;
+  }
+  .ms-ban-bay-left {
+    display: none;
+  }
+  .ms-ban-bay-right {
+    order: 2;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-left: 0;
+    border-top: 2.5px solid var(--ms-orange);
+    background: linear-gradient(180deg, #101e34 0%, #091222 100%);
+  }
+  .ms-ban-bay-right::before,
+  .ms-ban-bay-right::after {
+    display: none;
+  }
+  .ms-ban-mob-logo {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    flex: 0 0 auto;
+  }
+  .ms-ban-mob-logo img {
+    display: block;
+    height: 38px;
+    width: auto;
+    max-width: 108px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.55));
+  }
+  .ms-ban-mob-logo .ms-title-txt {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .ms-ban-hexes {
+    width: 106px;
+    height: 32px;
+    flex: 0 1 auto;
+  }
+  .ms-ban-lcd {
+    padding: 5px 10px 4px;
+    border-radius: 8px;
+    flex: 0 0 auto;
+  }
+  .ms-ban-lcd b {
+    font-size: 20px;
+  }
+  .ms-ban-lcd i {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 641px) {
+  .ms-ban-mob-logo {
+    display: none;
+  }
 }
 
 /* ====================================================================================
-   Главная: космос, восход Земли, старты контейнеров
+   Главная (stage): яркая лунная панорама — космос, Земля, гекс-радар, горизонт и робот
    ==================================================================================== */
 
-.stage-layer[data-game="moon-sweepers"] { background: #02050d; }
-.ms-st { position: absolute; inset: 0; overflow: hidden; }
-.ms-st > * { position: absolute; pointer-events: none; }
-.ms-st-space { inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 30%, #0e1a3a 0, #050a18 60%, #02040b 100%); }
-.ms-st-stars { inset: 0; }
-.ms-st-stars i { position: absolute; left: var(--x); top: var(--y); width: var(--s); height: var(--s); border-radius: 50%; background: #fff; opacity: 0; box-shadow: 0 0 4px rgba(200, 225, 255, 0.8); }
-.stage-layer[data-game="moon-sweepers"].on .ms-st-stars i { opacity: var(--o); animation: ms-twinkle var(--t) ease-in-out var(--d) infinite alternate; transition: opacity 1.2s ease; }
-@keyframes ms-twinkle { to { opacity: calc(var(--o) * 0.35); } }
-/* лунный горизонт внизу, Земля восходит из-за него */
-.ms-st-ridge { left: 0; right: 0; bottom: 0; width: 100%; height: 26vh; transform: translateY(12vh); opacity: 0; transition: transform 1.3s cubic-bezier(0.2, 0.8, 0.25, 1), opacity 0.8s ease; }
-.ms-st-ridge .far { fill: #3b404b; }
-.ms-st-ridge .near { filter: brightness(0.7); }
-.ms-st-ridge .tex { opacity: 0.35; mix-blend-mode: multiply; }
-.stage-layer[data-game="moon-sweepers"].on .ms-st-ridge { transform: translateY(0); opacity: 1; }
-.ms-st-earth { right: 1.2vw; top: 12vh; width: min(200px, calc((100vw - 1200px) / 2 - 2.4vw)); height: auto; transform: translate(0, 80vh) rotate(-12deg); filter: drop-shadow(0 0 30px rgba(110, 180, 255, 0.45)); transition: transform 2.4s cubic-bezier(0.16, 0.8, 0.2, 1) 0.2s; }
-.stage-layer[data-game="moon-sweepers"].on .ms-st-earth { transform: translate(0, 0) rotate(0deg); }
-/* контейнеры с пылью стартуют из-за баннера */
-.ms-st-cap { left: var(--x0); top: var(--y0); width: clamp(26px, 2.6vw, 42px); opacity: 0; }
-.ms-st-cap img { display: block; width: 100%; height: auto; filter: drop-shadow(0 0 10px rgba(255, 170, 60, 0.6)); }
-.stage-layer[data-game="moon-sweepers"].on .ms-st-cap { animation: ms-launch 3.6s cubic-bezier(0.5, 0, 0.75, 0.4) calc(0.5s + var(--i) * 0.75s) infinite; }
-@keyframes ms-launch {
-  0% { opacity: 0; transform: translate(-50%, 0) scale(0.6); }
-  8% { opacity: 1; }
-  80% { opacity: 1; }
-  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), -110vh) scale(1.1) rotate(calc(var(--dx) / 3vw * 1deg)); }
+.stage-layer[data-game="moon-sweepers"] {
+  background: #040917;
 }
-@media (max-width: 600px) { .ms-st-ridge { height: 16vh; } }
-@media (max-width: 1380px) { .ms-st-earth { display: none; } }
-.ms-st-vig { inset: 0; background: radial-gradient(ellipse 85% 75% at var(--bcx, 50%) var(--bcy, 40%), transparent 45%, rgba(2, 4, 11, 0.6) 100%); }
-
-/* ====================================================================================
-   Заставка: облако пыли, воронка
-   ==================================================================================== */
-
-.ms-dust { position: fixed; inset: 0; z-index: 75; pointer-events: none; }
-.ms-dust-cv { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ms-dust-title { position: fixed; inset: 0; z-index: 76; display: grid; place-items: center; pointer-events: none; }
-.ms-dust-logo { width: min(620px, 80vw); height: auto; opacity: 0; transform: translateY(18px) scale(0.94); filter: drop-shadow(0 8px 14px rgba(11, 21, 48, 0.45)); transition: opacity 0.5s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.25, 1.1); }
-span.ms-dust-logo { width: auto; }
-.ms-dust-title.in .ms-dust-logo { opacity: 1; transform: none; animation: ms-float 3s ease-in-out 0.9s infinite alternate; }
-.ms-dust-title.out .ms-dust-logo { opacity: 0; transform: scale(0.15) rotate(220deg); transition: opacity 0.55s ease 0.1s, transform 0.75s cubic-bezier(0.6, 0, 0.8, 0.4); animation: none; }
-@keyframes ms-float { to { transform: translateY(-8px); } }
-
-/* ====================================================================================
-   Страница: участки работ на лунном грунте
-   ==================================================================================== */
-
-html[data-game="moon-sweepers"] body { background: #c4c7ce; }
-.ms { position: relative; color: var(--ms-navy); font-family: var(--t-body, sans-serif); overflow-x: clip; }
-.ms-page { position: relative; min-height: 100vh; padding: 0 26px 90px; background: url(assets/regolith.webp) 0 0 / 520px, #c4c7ce; }
-.ms-field { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
-.ms-page > :not(.ms-field) { position: relative; }
-
-/* «назад» — табличка станции: белая панель с оранжевой полосой */
-.ms-back {
+.ms-st {
   position: absolute;
-  z-index: 3;
+  inset: 0;
+  overflow: hidden;
+}
+.ms-st > * {
+  position: absolute;
+  pointer-events: none;
+}
+
+.ms-st-space {
+  inset: 0;
+  background:
+    radial-gradient(ellipse 68% 54% at 84% 16%, rgba(44, 118, 238, 0.44) 0%, rgba(16, 42, 98, 0.18) 46%, transparent 72%),
+    radial-gradient(ellipse 60% 44% at 14% 22%, rgba(92, 165, 255, 0.2) 0%, transparent 65%),
+    radial-gradient(ellipse 92% 46% at 50% 94%, rgba(240, 122, 26, 0.28) 0%, rgba(111, 195, 255, 0.18) 42%, transparent 75%),
+    linear-gradient(180deg, #050c1e 0%, #091734 55%, #152542 100%);
+}
+
+.ms-st-stars {
+  inset: 0;
+}
+.ms-st-stars i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: #f4f8ff;
+  opacity: 0;
+  box-shadow: 0 0 6px rgba(170, 218, 255, 0.92);
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-stars i {
+  opacity: var(--o);
+  animation: ms-twinkle var(--t) ease-in-out var(--d) infinite alternate;
+  transition: opacity 0.9s ease;
+}
+@keyframes ms-twinkle {
+  to { opacity: calc(var(--o) * 0.38); }
+}
+
+.ms-st-radar {
+  left: var(--bcx, 50%);
+  top: var(--bcy, 44%);
+  width: min(1480px, 128vw);
+  height: min(640px, 76vh);
+  transform: translate(-50%, -50%) scale(0.92);
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 1.1s cubic-bezier(0.2, 0.8, 0.25, 1);
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-radar {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+.ms-st-radar .ring-a {
+  fill: none;
+  stroke: rgba(111, 195, 255, 0.42);
+  stroke-width: 1.5;
+  stroke-dasharray: 10 12;
+  transform-box: view-box;
+  transform-origin: 700px 300px;
+}
+.ms-st-radar .ring-b {
+  fill: none;
+  stroke: rgba(240, 122, 26, 0.48);
+  stroke-width: 2;
+  stroke-dasharray: 28 18;
+  transform-box: view-box;
+  transform-origin: 700px 300px;
+}
+.ms-st-radar .hex-mesh {
+  fill: none;
+  stroke: rgba(111, 195, 255, 0.24);
+  stroke-width: 1;
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-radar .ring-a {
+  animation: ms-radar-spin 42s linear infinite;
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-radar .ring-b {
+  animation: ms-radar-spin 32s linear infinite reverse;
+}
+@keyframes ms-radar-spin {
+  to { transform: rotate(360deg); }
+}
+
+.ms-st-earth {
+  right: 1.4vw;
+  top: 4vh;
+  width: clamp(132px, 13.5vw, 220px);
+  height: auto;
+  transform: translate(18px, 34vh) rotate(-14deg) scale(0.9);
+  opacity: 0;
+  filter: drop-shadow(0 0 34px rgba(100, 188, 255, 0.78));
+  transition: transform 1.6s cubic-bezier(0.16, 0.8, 0.2, 1), opacity 0.9s ease;
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-earth {
+  transform: translate(0, 0) rotate(0deg) scale(1);
+  opacity: 1;
+}
+
+.ms-st-ridge-wrap {
   left: 0;
-  top: 18px;
-  padding: 11px 18px 10px 16px;
+  right: 0;
+  bottom: 0;
+  height: 31vh;
+  transform: translateY(10vh);
+  opacity: 0;
+  transition: transform 1.05s cubic-bezier(0.2, 0.8, 0.25, 1), opacity 0.75s ease;
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-ridge-wrap {
+  transform: translateY(0);
+  opacity: 1;
+}
+.ms-st-ridge {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ms-st-ridge .far {
+  fill: #4f5b73;
+}
+.ms-st-ridge .near {
+  filter: brightness(1.06);
+}
+.ms-st-ridge .rim {
+  fill: none;
+  stroke: rgba(190, 226, 255, 0.75);
+  stroke-width: 2.5;
+}
+.ms-st-ridge .grid-line {
+  fill: none;
+  stroke: rgba(111, 195, 255, 0.45);
+  stroke-width: 1.4;
+}
+.ms-st-ridge .swept-path {
+  fill: none;
+  stroke: rgba(255, 210, 160, 0.65);
+  stroke-width: 9;
+  stroke-linecap: round;
+  filter: blur(2px);
+}
+
+.ms-st-roomba {
+  position: absolute;
+  left: 16%;
+  bottom: 14%;
+  width: clamp(54px, 5.2vw, 84px);
+  height: auto;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 14px rgba(111, 195, 255, 0.45));
+  opacity: 0;
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-roomba {
+  opacity: 1;
+  animation: ms-roomba-patrol 14s ease-in-out infinite alternate;
+}
+@keyframes ms-roomba-patrol {
+  0% { transform: translate(0, 0) rotate(-2deg); }
+  50% { transform: translate(32vw, -10px) rotate(1.5deg); }
+  100% { transform: translate(62vw, 4px) rotate(-1.5deg); }
+}
+
+.ms-st-cap {
+  left: var(--x0);
+  top: var(--y0);
+  width: clamp(32px, 3vw, 48px);
+  opacity: 0;
+}
+.ms-st-cap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 14px rgba(255, 165, 58, 0.85));
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-cap {
+  animation: ms-launch 3.4s cubic-bezier(0.45, 0, 0.72, 0.42) calc(0.2s + var(--i) * 0.72s) infinite;
+}
+@keyframes ms-launch {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.7); }
+  10% { opacity: 1; }
+  82% { opacity: 1; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), -106vh) scale(1.12) rotate(calc(var(--dx) / 2.6vw * 1deg)); }
+}
+
+.ms-st-dust-motes {
+  inset: 0;
+}
+.ms-st-dust-motes i {
+  position: absolute;
+  left: var(--x);
+  bottom: var(--y);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: var(--c);
+  opacity: 0;
+}
+.stage-layer[data-game="moon-sweepers"].on .ms-st-dust-motes i {
+  animation: ms-st-drift var(--t) ease-out var(--d) infinite;
+}
+@keyframes ms-st-drift {
+  0% { opacity: 0; transform: translate(0, 0); }
+  20% { opacity: 0.85; }
+  100% { opacity: 0; transform: translate(var(--dx), -22vh); }
+}
+
+.ms-st-vig {
+  inset: 0;
+  background: radial-gradient(ellipse 92% 84% at var(--bcx, 50%) var(--bcy, 44%), transparent 46%, rgba(2, 5, 14, 0.48) 100%);
+}
+
+@media (max-width: 860px) {
+  .ms-st-earth {
+    width: 100px;
+    top: 2vh;
+    right: 2vw;
+  }
+  .ms-st-ridge-wrap {
+    height: 19vh;
+  }
+}
+
+/* ====================================================================================
+   Заставка (cover + handoff): волна реголита с гекс-сеткой + физическое сметание шваброй
+   ==================================================================================== */
+
+.ms-dust {
+  position: fixed;
+  inset: 0;
+  z-index: 75;
+  pointer-events: none;
+}
+.ms-dust-cv {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ms-dust-title {
+  position: fixed;
+  inset: 0;
+  z-index: 76;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.ms-dust-logo {
+  width: min(560px, 78vw);
+  height: auto;
+  opacity: 0;
+  transform: translateY(16px) scale(0.92);
+  filter: drop-shadow(0 12px 24px rgba(8, 16, 36, 0.55));
+  transition: opacity 0.42s ease, transform 0.72s cubic-bezier(0.2, 0.8, 0.25, 1.08);
+}
+span.ms-dust-logo {
+  width: auto;
+}
+.ms-dust-title.in .ms-dust-logo {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  animation: ms-float 2.4s ease-in-out 0.65s infinite alternate;
+}
+.ms-dust-title.out .ms-dust-logo {
+  opacity: 0;
+  transform: translate(90px, -70px) scale(0.86) rotate(4deg);
+  transition: opacity 0.32s ease, transform 0.42s cubic-bezier(0.55, 0, 0.75, 0.4);
+  animation: none;
+}
+@keyframes ms-float {
+  to { transform: translateY(-7px) scale(1.02); }
+}
+
+/* ====================================================================================
+   Страница игры: 1. Полноширинный смотровой купол + встроенная консоль горизонта
+   ==================================================================================== */
+
+html[data-game="moon-sweepers"] body {
+  background: #5b657a;
+}
+.ms {
+  position: relative;
+  color: var(--ms-navy);
+  font-family: var(--t-body, sans-serif);
+  overflow-x: clip;
+}
+.ms-page {
+  position: relative;
+  min-height: 100vh;
+  background: #5b657a;
+}
+
+/* полноширинный смотровой купол лунной базы: 100% светлый чистый hero.jpg БЕЗ рамок и БЕЗ затемняющей вуали */
+.ms-dome {
+  position: relative;
+  background: #030712;
+  overflow: hidden;
+}
+
+/* верхняя дуга купола станции (тонкий белый пластик NASA + оранжевая трубка) */
+.ms-dome-arch {
+  position: relative;
+  z-index: 4;
+  height: 10px;
+  background: linear-gradient(180deg, #ffffff 0%, #dbe1eb 100%);
+  border-bottom: 3px solid var(--ms-orange);
+}
+
+/* панорамное окно на всю ширину экрана */
+.ms-panorama {
+  position: relative;
+  width: 100%;
+  min-height: 310px;
+  aspect-ratio: 16 / 4.5;
+  max-height: 390px;
+  overflow: hidden;
+  background: #030712;
+}
+.ms-panorama-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 56% 36%;
+  filter: contrast(1.03) saturate(1.06);
+}
+/* едва заметный градиент строго под левой зоной неба, чтобы космонавты, Земля и база оставались 100% яркими! */
+.ms-panorama::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(3, 8, 22, 0.34) 0%, transparent 32%),
+    linear-gradient(180deg, rgba(3, 8, 22, 0.25) 0%, transparent 24%, transparent 80%, rgba(16, 26, 46, 0.35) 100%);
+  pointer-events: none;
+}
+
+/* элементы внутри открытой левой зоны звёздного неба (0 перекрытия солнечной панели, космонавта и Земли!) */
+.ms-dome-hud {
+  position: relative;
+  z-index: 3;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.ms-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px 10px 15px;
   color: var(--ms-navy);
   font: 600 13px/1 var(--t-display, sans-serif);
   text-decoration: none;
-  background: linear-gradient(180deg, #fff, #e9ebef);
+  background: linear-gradient(180deg, #ffffff 0%, #e7ecf3 100%);
   border-radius: 10px;
-  box-shadow: inset 0 -4px 0 var(--ms-orange), 0 6px 12px rgba(20, 33, 61, 0.25);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow:
+    inset 0 -3px 0 var(--ms-orange),
+    inset 5px 0 0 var(--ms-orange),
+    0 6px 16px rgba(0, 0, 0, 0.38);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
-.ms-back span::before { content: "← "; color: var(--ms-orange); }
-.ms-back:is(:hover, :focus-visible) { transform: translateY(-2px); outline: none; box-shadow: inset 0 -4px 0 var(--ms-orange), 0 10px 16px rgba(20, 33, 61, 0.3); }
-.ms-back:focus-visible { box-shadow: inset 0 -4px 0 var(--ms-orange), 0 0 0 3px var(--ms-navy); }
+.ms-back span::before {
+  content: "← ";
+  color: var(--ms-orange);
+  font-weight: 800;
+}
+.ms-back:is(:hover, :focus-visible) {
+  transform: translateY(-2px);
+  outline: none;
+  box-shadow:
+    inset 0 -3px 0 var(--ms-orange),
+    inset 5px 0 0 var(--ms-orange),
+    0 0 0 2px var(--ms-orange-hi),
+    0 10px 20px rgba(0, 0, 0, 0.45);
+}
 
-/* шапка: логотип на грунте слева, справа — голограмма Луны над пультом */
-.ms-head { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 30px; padding: 74px 0 40px; }
-.ms-logo { margin: 0; line-height: 0; transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.2, 0.8, 0.25, 1.2); }
-.ms-intro .ms-logo { opacity: 0; transform: scale(0.96); }
-.ms-logo-img { width: min(560px, 100%); height: auto; filter: drop-shadow(0 8px 10px rgba(20, 33, 61, 0.35)); }
-.ms-console { position: relative; width: 340px; display: grid; justify-items: center; }
-.ms-holo { position: relative; width: 300px; height: 300px; margin-bottom: -26px; }
-.ms-holo::before { content: ""; position: absolute; inset: 6%; border-radius: 50%; background: radial-gradient(circle, rgba(11, 21, 48, 0.88) 0, rgba(11, 21, 48, 0.78) 52%, rgba(11, 21, 48, 0) 72%); }
-.ms-globe { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ms-console.charged .ms-holo { animation: ms-charge 1.1s ease-out 1; }
+.ms-logo {
+  margin: 0;
+  line-height: 0;
+  transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.2, 0.8, 0.25, 1.15);
+}
+.ms-intro .ms-logo {
+  opacity: 0;
+  transform: scale(0.96);
+}
+.ms-logo-img {
+  width: min(350px, 32vw);
+  min-width: 240px;
+  height: auto;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.65));
+}
+
+/* --- ЕДИНАЯ КОНСОЛЬ ГОРИЗОНТА (встроена прямо в линию перехода купола в лунный грунт!) --- */
+.ms-console-bar {
+  position: relative;
+  z-index: 4;
+  padding: 0 26px 26px;
+  background: linear-gradient(180deg, #1b253a 0%, #2a3750 48%, #5b657a 48.5%, #5b657a 100%);
+}
+.ms-console-bar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: var(--ms-hazard);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.ms-console {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 16px 22px 18px;
+  border-radius: 0 0 24px 24px;
+  background: linear-gradient(180deg, #ffffff 0%, #e7ecf4 100%);
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    inset 0 -6px 0 var(--ms-orange),
+    0 16px 32px rgba(8, 15, 30, 0.42);
+  display: grid;
+  grid-template-columns: 205px 190px minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+}
+
+/* Прибор 1: Цилиндрический пылесборник-силос (как в hero.jpg, заполняется пропорционально прогрессу!) */
+.ms-silo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #eef2f8 0%, #dce2ec 100%);
+  box-shadow: inset 0 0 0 1.5px rgba(20, 33, 61, 0.14);
+}
+.ms-silo-tank {
+  position: relative;
+  width: 44px;
+  height: 76px;
+  border-radius: 12px 12px 9px 9px;
+  background: linear-gradient(90deg, #cfd6e3 0%, #ffffff 35%, #dbe2ee 75%, #b5bfcf 100%);
+  border: 2.5px solid var(--ms-navy);
+  overflow: hidden;
+  flex: none;
+  box-shadow: 0 4px 10px rgba(20, 33, 61, 0.22);
+}
+.ms-silo-tank::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 11px;
+  background: var(--ms-orange);
+  border-bottom: 2px solid var(--ms-navy);
+  z-index: 2;
+}
+.ms-silo-tank::after {
+  content: "";
+  position: absolute;
+  inset: 15px 6px 8px;
+  border-radius: 4px;
+  background: rgba(12, 24, 44, 0.88);
+  box-shadow: inset 0 0 0 1px rgba(111, 195, 255, 0.32);
+}
+.ms-silo-fill {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 10px;
+  height: var(--fill, 15%);
+  min-height: 7px;
+  max-height: 50px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #ffbd70 0%, var(--ms-orange) 48%, #c9580a 100%);
+  box-shadow: 0 0 8px rgba(240, 122, 26, 0.75);
+  z-index: 1;
+}
+.ms-silo-readout {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.ms-silo-pct {
+  font: 800 22px/1 var(--t-display, sans-serif);
+  color: var(--ms-navy);
+}
+.ms-silo-ticks {
+  display: flex;
+  gap: 3px;
+}
+.ms-silo-ticks i {
+  width: 8px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(20, 33, 61, 0.2);
+}
+.ms-silo-ticks i.on {
+  background: var(--ms-orange);
+}
+
+/* Прибор 2: Проектор голографической Луны на РЕАЛЬНОМ пьедестале (0 обрезания за карточкой!) */
+.ms-holo-bay {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px 8px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 42%, #13284f 0%, #091326 78%);
+  box-shadow:
+    inset 0 0 0 2px #21375c,
+    inset 0 -8px 0 #172742,
+    0 6px 14px rgba(10, 18, 36, 0.28);
+}
+.ms-holo {
+  position: relative;
+  width: 112px;
+  height: 112px;
+}
+.ms-globe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ms-holo-emitter {
+  width: 78px;
+  height: 8px;
+  margin-top: -2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1b365e 0%, #6fc3ff 50%, #1b365e 100%);
+  box-shadow: 0 0 12px rgba(111, 195, 255, 0.85);
+}
+.ms-console.charged .ms-holo {
+  animation: ms-charge 1.1s ease-out 1;
+}
 @keyframes ms-charge {
   0% { filter: none; }
-  25% { filter: drop-shadow(0 0 18px rgba(255, 150, 60, 0.9)) brightness(1.5); }
+  28% { filter: drop-shadow(0 0 20px rgba(255, 152, 62, 0.95)) brightness(1.45); }
   100% { filter: none; }
 }
-.ms-holo-beam { position: absolute; left: 50%; bottom: -10px; width: 230px; height: 150px; translate: -50% 0; background: linear-gradient(0deg, rgba(111, 195, 255, 0.35), rgba(111, 195, 255, 0)); clip-path: polygon(38% 100%, 62% 100%, 100% 0, 0 0); filter: blur(2px); }
-.ms-desk { position: relative; width: 340px; padding: 18px 26px 22px; border-radius: 26px 26px 18px 18px; background: linear-gradient(180deg, #fff, #e4e7ec); box-shadow: inset 0 -6px 0 var(--ms-orange), inset 0 -9px 0 #fff, 0 14px 22px rgba(20, 33, 61, 0.28); }
-.ms-lcd { display: grid; justify-items: start; padding: 12px 18px 11px; border-radius: 10px; background: linear-gradient(180deg, #0c1f24, #08161a); box-shadow: inset 0 0 0 2px #1e3238, inset 0 0 18px rgba(142, 240, 201, 0.12); color: var(--ms-lcd); text-shadow: 0 0 8px rgba(142, 240, 201, 0.55); }
-.ms-lcd .num { display: flex; align-items: baseline; gap: 8px; }
-.ms-lcd b { font: 800 40px/1 var(--t-display, sans-serif); }
-.ms-lcd i { font: 600 20px/1 var(--t-display, sans-serif); font-style: normal; opacity: 0.85; }
-.ms-lcd .cap { margin-top: 6px; font: 500 13px/1 var(--t-body, sans-serif); letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.8; }
 
-/* участки */
-.ms-site { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; gap: 64px 46px; padding: 20px 0 40px; }
-.ms-patch { position: relative; grid-column: span 12; container-type: inline-size; }
-/* грунт участка: края — пыль, сметённая к краям */
-.ms-ground {
+/* Прибор 3: Главный LCD-дисплей прогресса + интерактивная 13-гексовая карта секторов */
+.ms-lcd {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 16px 22px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #0b2028 0%, #06141a 100%);
+  box-shadow:
+    inset 0 0 0 2px #1c3540,
+    inset 0 0 22px rgba(124, 242, 196, 0.14);
+  color: var(--ms-lcd);
+  text-shadow: 0 0 9px rgba(124, 242, 196, 0.55);
+}
+.ms-lcd-left {
+  display: grid;
+  justify-items: start;
+}
+.ms-lcd .num {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.ms-lcd b {
+  font: 800 38px/1 var(--t-display, sans-serif);
+}
+.ms-lcd i {
+  font: 600 18px/1 var(--t-display, sans-serif);
+  font-style: normal;
+  opacity: 0.85;
+}
+.ms-lcd .cap {
+  margin-top: 6px;
+  font: 500 11.5px/1 var(--t-body, sans-serif);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.86;
+  white-space: nowrap;
+}
+
+.ms-lcd-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.ms-lcd-hexes {
+  display: block;
+  width: 100%;
+  max-width: 248px;
+  height: 62px;
+}
+.ms-lcd-hexes .ms-hex-jump {
+  cursor: pointer;
+}
+.ms-lcd-hexes polygon {
+  fill: rgba(18, 46, 56, 0.9);
+  stroke: rgba(124, 242, 196, 0.42);
+  stroke-width: 1.25;
+  transition: fill 0.2s ease, stroke 0.2s ease, filter 0.2s ease;
+}
+.ms-lcd-hexes polygon.on {
+  fill: var(--ms-orange);
+  stroke: #ffe5be;
+  stroke-width: 1.45;
+  filter: drop-shadow(0 0 4px rgba(240, 122, 26, 0.85));
+}
+.ms-lcd-hexes .ms-hex-jump:is(:hover, :focus-visible) polygon {
+  stroke: #ffffff;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 6px rgba(124, 242, 196, 0.9));
+}
+
+/* ====================================================================================
+   2. Извилистый лунный полигон и разветвляющийся конвейер (.ms-deck)
+   ==================================================================================== */
+
+.ms-deck {
+  position: relative;
+  padding: 24px 26px 84px;
+  background-color: #616b80;
+  background-image:
+    linear-gradient(180deg, rgba(95, 107, 128, 0.56) 0%, rgba(84, 96, 118, 0.62) 55%, rgba(72, 84, 104, 0.68) 100%),
+    url(assets/regolith.webp);
+  background-size: 100% 100%, 540px 540px;
+  background-repeat: no-repeat, repeat;
+}
+
+.ms-deck::before {
+  content: "";
   position: absolute;
-  inset: -14px;
-  border-radius: var(--shape);
-  transform: rotate(var(--r));
-  background: url(assets/regolith.webp) var(--bx) var(--by) / 520px, #c0c3ca;
-  box-shadow: 0 0 0 10px rgba(150, 154, 163, 0.55), 0 0 26px 16px rgba(140, 144, 153, 0.5), inset 0 2px 10px rgba(20, 33, 61, 0.2);
-}
-.ms-ground::after { content: ""; position: absolute; inset: -18px; border-radius: inherit; background: url(assets/dust.webp) 0 0 / 260px; -webkit-mask: radial-gradient(farthest-side, transparent 82%, #000 90%, transparent 100%); mask: radial-gradient(farthest-side, transparent 82%, #000 90%, transparent 100%); opacity: 0.9; pointer-events: none; }
-.ms-cover-dust { position: absolute; inset: 0; border-radius: inherit; background: url(assets/dust.webp) var(--by) var(--bx) / 260px, rgba(132, 137, 147, 0.5); pointer-events: none; transition: opacity 0.6s ease; }
-.ms-patch.done .ms-ground { background: linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)), url(assets/swept.webp) var(--bx) var(--by) / 460px, #e6e8ec; box-shadow: 0 0 0 9px rgba(150, 154, 163, 0.6), 0 0 26px 16px rgba(140, 144, 153, 0.55), inset 0 0 0 2px rgba(255, 255, 255, 0.6); }
-.ms-patch.done .ms-cover-dust { opacity: 0; }
-.ms-patch.todo:is(:hover, :focus-within) .ms-cover-dust { opacity: 0.35; }
-
-/* выполненный участок, впервые показавшись: пыль сметают слева направо, швабра идёт по краю */
-.ms-anim .ms-patch.done:not(.swept) .ms-cover-dust { opacity: 1; }
-.ms-anim .ms-patch.done .ms-cover-dust { -webkit-mask: linear-gradient(90deg, transparent 0 45%, #000 55%) 0 0 / 220% 100% no-repeat; mask: linear-gradient(90deg, transparent 0 45%, #000 55%) 0 0 / 220% 100% no-repeat; -webkit-mask-position: 100% 0; mask-position: 100% 0; }
-.ms-anim .ms-patch.done.swept .ms-cover-dust { opacity: 1; -webkit-mask-position: 0 0; mask-position: 0 0; transition: -webkit-mask-position 1.1s cubic-bezier(0.45, 0.05, 0.4, 1), mask-position 1.1s cubic-bezier(0.45, 0.05, 0.4, 1); }
-.ms-sweeper { position: absolute; z-index: 3; left: -40px; bottom: -30px; width: 130px; height: auto; opacity: 0; pointer-events: none; filter: drop-shadow(0 6px 6px rgba(20, 33, 61, 0.35)); }
-.ms-anim .ms-patch.done.swept .ms-sweeper { animation: ms-sweep-across 1.2s cubic-bezier(0.45, 0.05, 0.4, 1) 1 both; }
-@keyframes ms-sweep-across {
-  0% { opacity: 0; transform: translateX(0) rotate(-6deg); }
-  12% { opacity: 1; }
-  85% { opacity: 1; }
-  100% { opacity: 0; transform: translateX(calc(100cqw - 60px)) rotate(6deg); }
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='104' viewBox='0 0 120 104'%3E%3Cpath d='M30 0 L90 0 L120 52 L90 104 L30 104 L0 52 Z' fill='none' stroke='rgba(111,195,255,0.28)' stroke-width='1.3'/%3E%3C/svg%3E");
+  background-size: 150px 130px;
+  opacity: 0.78;
+  pointer-events: none;
 }
 
-.ms-body { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 16px; padding: 10px 6px 6px; }
-.ms-patch.icon .ms-body,
-.ms-patch.sq .ms-body { grid-template-columns: auto 1fr; align-items: start; }
-@container (max-width: 520px) {
-  .ms-patch.icon .ms-body,
-  .ms-patch.sq .ms-body { grid-template-columns: 1fr; }
-  .ms-patch.icon .ms-screen,
-  .ms-patch.sq .ms-screen { width: 118px; }
+.ms-field {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
 }
 
-/* картинка — экран станции: белая рамка с оранжевой полосой */
-.ms-screen { position: relative; margin: 0; padding: 8px 8px 14px; border-radius: 16px; background: linear-gradient(180deg, #fff, #e7e9ee); box-shadow: inset 0 -5px 0 var(--ms-orange), 0 10px 18px rgba(20, 33, 61, 0.28); }
-.ms-screen img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: var(--ms-navy-2); cursor: zoom-in; transition: filter 0.6s ease, transform 0.6s ease; }
-.ms-patch.icon .ms-screen,
-.ms-patch.sq .ms-screen { width: 168px; }
-.ms-patch.icon .ms-screen img,
-.ms-patch.sq .ms-screen img { aspect-ratio: 1; }
-.ms-patch.todo .ms-screen img { filter: grayscale(0.7) brightness(0.86) contrast(0.92); }
-.ms-patch.todo:is(:hover, :focus-within) .ms-screen img { filter: grayscale(0.15); }
-
-.ms-info { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; padding: 14px 16px 16px; border-radius: 14px; background: rgba(250, 251, 252, 0.94); box-shadow: inset 0 -4px 0 var(--ms-orange), 0 8px 16px rgba(20, 33, 61, 0.22); }
-.ms-patch.todo .ms-info { background: rgba(236, 238, 242, 0.9); box-shadow: inset 0 -4px 0 #8b93a5, 0 6px 12px rgba(20, 33, 61, 0.18); }
-.ms-tag { display: flex; align-items: center; gap: 8px; margin: 0; }
-.ms-hex { position: relative; display: grid; place-items: center; width: 44px; height: 50px; color: #fff; font: 800 18px/1 var(--t-display, sans-serif); background: #8b93a5; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
-.ms-hex::before { content: ""; position: absolute; inset: 4px; z-index: -1; background: #3c4a66; clip-path: inherit; }
-.ms-patch.done .ms-hex { background: var(--ms-orange); }
-.ms-patch.done .ms-hex::before { background: var(--ms-navy); }
-.ms-clean { position: relative; width: 26px; height: 30px; background: var(--ms-orange); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
-.ms-clean::after { content: ""; position: absolute; left: 9px; top: 7px; width: 6px; height: 12px; border: solid #fff; border-width: 0 3px 3px 0; transform: rotate(42deg); }
-.ms-title { margin: 0; color: var(--ms-navy); font: 600 clamp(17px, 1.45vw, 20px)/1.4 var(--t-display, sans-serif); overflow-wrap: anywhere; }
-.ms-patch.todo .ms-title { color: rgba(20, 33, 61, 0.84); }
-.ms-note { margin: 0; padding: 8px 12px; border-left: 3px solid var(--ms-orange); border-radius: 0 10px 10px 0; background: rgba(255, 255, 255, 0.6); font-style: italic; line-height: 1.45; }
-.ms-details { margin: 0; color: rgba(20, 33, 61, 0.85); line-height: 1.5; }
-
-/* чек-лист — флажки съёмки на местах */
-.ms-list { width: 100%; }
-.ms-list-label { margin: 0 0 8px; color: rgba(20, 33, 61, 0.72); font: 600 12px/1 var(--t-display, sans-serif); letter-spacing: 0.08em; text-transform: uppercase; }
-.ms-list-label b { color: var(--ms-orange); }
-.ms-list ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.ms-list li { display: flex; align-items: center; gap: 7px; padding: 6px 11px 6px 8px; color: rgba(20, 33, 61, 0.8); font-size: 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.62); box-shadow: inset 0 0 0 1px rgba(20, 33, 61, 0.14); }
-.ms-list li i { position: relative; width: 10px; height: 14px; }
-.ms-list li i::before { content: ""; position: absolute; left: 0; top: 0; width: 2px; height: 14px; background: #7d8597; }
-.ms-list li i::after { content: ""; position: absolute; left: 2px; top: 0; width: 8px; height: 6px; background: #aab0bd; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-.ms-list li.on { color: var(--ms-navy); background: #fff; box-shadow: inset 0 0 0 1px var(--ms-orange), 0 2px 6px rgba(240, 122, 26, 0.25); }
-.ms-list li.on i::after { background: var(--ms-orange); }
-
-.ms-gal { display: flex; flex-wrap: wrap; gap: 8px; }
-.ms-gal img { width: 86px; height: 58px; object-fit: cover; border-radius: 8px; box-shadow: 0 0 0 3px #fff, 0 4px 10px rgba(20, 33, 61, 0.3); cursor: zoom-in; transition: transform 0.25s ease; }
-.ms-gal img:hover { transform: translateY(-2px) scale(1.05); }
-.ms-gal img.ico { width: 58px; object-fit: contain; background: var(--ms-navy-2); }
-.ms-patch.todo .ms-gal img { filter: grayscale(0.6) brightness(0.9); }
-.ms-link { padding: 8px 14px 7px; color: #fff; font: 600 13px/1 var(--t-display, sans-serif); text-decoration: none; border-radius: 9px; background: var(--ms-orange); box-shadow: inset 0 -3px 0 #c8560a, 0 4px 8px rgba(240, 122, 26, 0.3); transition: transform 0.2s ease, filter 0.2s ease; }
-.ms-patch.todo .ms-link { background: #6a7387; box-shadow: inset 0 -3px 0 #4a5266; }
-.ms-link:is(:hover, :focus-visible) { transform: translateY(-2px); filter: brightness(1.08); outline: none; }
-.ms-link:focus-visible { box-shadow: inset 0 -3px 0 #c8560a, 0 0 0 3px var(--ms-navy); }
-
-.ms-empty { display: block; text-align: center; font-size: 19px; }
-
-/* соседние игры — указатели станции */
-.ms-nav { max-width: 1180px; margin: 40px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 18px; }
-.ms-sign { display: block; max-width: 320px; padding: 13px 22px 15px; color: var(--ms-navy); font: 600 14px/1.25 var(--t-display, sans-serif); text-align: center; text-decoration: none; border-radius: 12px; background: linear-gradient(180deg, #fff, #e6e8ed); box-shadow: inset 0 -5px 0 var(--ms-orange), 0 8px 14px rgba(20, 33, 61, 0.25); transition: transform 0.25s ease; }
-.ms-sign.home { color: #fff; background: linear-gradient(180deg, #23345c, var(--ms-navy)); box-shadow: inset 0 -5px 0 var(--ms-orange), 0 8px 14px rgba(20, 33, 61, 0.3); }
-.ms-sign:is(:hover, :focus-visible) { transform: translateY(-3px); outline: none; }
-.ms-sign:focus-visible { box-shadow: inset 0 -5px 0 var(--ms-orange), 0 0 0 3px var(--ms-navy); }
-.ms-sign.prev span::before { content: "← "; color: var(--ms-orange); }
-.ms-sign.next span::after { content: " →"; color: var(--ms-orange); }
-
-/* курсор-швабра и пылинки */
-.ms-broomed .ms-page { cursor: none; }
-.ms-broomed .ms-page :is(a, img[data-zoom], button) { cursor: pointer; }
-.ms-broom { position: fixed; left: 0; top: 0; z-index: 70; width: 0; height: 0; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
-.ms-broom.on { opacity: 1; }
-.ms-broom.on.over { opacity: 0; }
-.ms-broom img { position: absolute; left: -16px; top: -90px; width: 96px; height: auto; transform: scaleX(-1); filter: drop-shadow(0 6px 6px rgba(20, 33, 61, 0.35)); }
-.ms-motes { position: fixed; inset: 0; z-index: 69; pointer-events: none; }
-.ms-motes canvas { width: 100%; height: 100%; }
-
-@media (max-width: 819px) {
-  .ms-head { grid-template-columns: 1fr; justify-items: center; padding-top: 70px; text-align: center; }
-  .ms-site { gap: 52px 0; }
-  .ms-ground { transform: rotate(calc(var(--r) * 0.5)); }
+/* SVG извилистой конвейерной магистрали + трека лунохода + выметенных дорожек для роботов */
+.ms-links {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
 }
+
+/* роботы-пылесосы ездят строго по открытому ЛУННОМУ ГРУНТУ (НЕ по конвейерной ленте!) */
+.ms-deck-roomba {
+  position: absolute;
+  width: 44px;
+  height: auto;
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 7px rgba(8, 14, 28, 0.45));
+  transform: translate(-50%, -50%) rotate(-10deg);
+}
+.ms-deck-roomba.r2 {
+  width: 42px;
+  transform: translate(-50%, -50%) scaleX(-1) rotate(-8deg);
+}
+
+.ms-deck-inner {
+  position: relative;
+  z-index: 3;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* асимметричная модульная планировка лунного полигона (24 колонки — у каждого ряда свой ритм и свободный коридор для изгиба конвейера!) */
+.ms-site {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  align-items: start;
+  row-gap: 44px;
+  column-gap: 0;
+  padding: 18px 0 48px;
+}
+
+/* ====================================================================================
+   Физические площадки лунного полигона (.ms-mod) — индивидуальные формы без штамповки
+   ==================================================================================== */
+
+.ms-mod {
+  position: relative;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 24px;
+}
+
+/* стыковочный конвейерный жёлоб-порт, выходящий прямо к изгибающейся ленте */
+.ms-dock-port {
+  position: absolute;
+  top: 56px;
+  width: 22px;
+  height: 36px;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, #4b5a76 0%, #2a364d 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.25), 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+.ms-mod.port-r .ms-dock-port {
+  right: -18px;
+  border-radius: 0 7px 7px 0;
+  border-right: 4px solid #6f84a8;
+}
+.ms-mod.port-l .ms-dock-port {
+  left: -18px;
+  border-radius: 7px 0 0 7px;
+  border-left: 4px solid #6f84a8;
+}
+.ms-mod.done.port-r .ms-dock-port,
+.ms-mod.done.port-l .ms-dock-port {
+  background: linear-gradient(180deg, #ffffff 0%, #dfe5ef 100%);
+  border-color: var(--ms-orange);
+  box-shadow: 0 0 12px rgba(240, 122, 26, 0.55);
+}
+.ms-mod.port-none .ms-dock-port {
+  display: none;
+}
+
+/* выполненный сектор: широкая выметенная площадка со следами швабры и светящейся границей 100% сектора */
+.ms-mod.done::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.56), rgba(232, 240, 248, 0.36)),
+    url(assets/swept.webp) 0 0 / 420px;
+  box-shadow:
+    inset 0 0 0 2px rgba(124, 242, 196, 0.78),
+    0 0 0 6px rgba(42, 52, 72, 0.36),
+    0 0 22px 6px rgba(24, 34, 52, 0.38);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ms-anim .ms-mod.done.swept .ms-chassis {
+  animation: ms-mod-pulse 0.85s ease-out 1;
+}
+@keyframes ms-mod-pulse {
+  0% { box-shadow: inset 0 1px 0 #ffffff, inset 0 -6px 0 var(--ms-orange), 0 0 0 2px rgba(240, 122, 26, 0.72), 0 14px 26px rgba(10, 18, 36, 0.34); }
+  40% { box-shadow: inset 0 1px 0 #ffffff, inset 0 -6px 0 var(--ms-orange), 0 0 0 4px rgba(255, 162, 79, 0.95), 0 0 24px rgba(240, 122, 26, 0.5); }
+  100% { box-shadow: inset 0 1px 0 #ffffff, inset 0 -6px 0 var(--ms-orange), 0 0 0 2px rgba(240, 122, 26, 0.72), 0 14px 26px rgba(10, 18, 36, 0.34); }
+}
+
+/* корпус площадки: промышленные скошенные фаски вместо одинаковых веб-скруглений */
+.ms-chassis {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ФОРМА 1: Очищенная бетонная фундаментная плита (done) — восьмиугольный скошенный силуэт NASA */
+.ms-mod.done .ms-chassis {
+  clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px);
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6fb 100%);
+  color: var(--ms-navy);
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    inset 0 -6px 0 var(--ms-orange),
+    inset 0 0 0 2px rgba(240, 122, 26, 0.72);
+}
+
+/* ФОРМА 2: Припорошённый светлой лунной пылью участок полигона (todo) — скошенный верхний правый угол */
+.ms-mod.todo .ms-chassis {
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  background:
+    linear-gradient(180deg, rgba(220, 226, 236, 0.93) 0%, rgba(196, 205, 220, 0.95) 100%),
+    url(assets/regolith.webp) var(--bx, 0px) var(--by, 0px) / 380px;
+  color: var(--ms-navy);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -5px 0 #5b6a85,
+    inset 0 0 0 1.5px rgba(215, 226, 244, 0.55);
+}
+
+/* внешняя тень для clip-path корпусов */
+.ms-chassis-wrap {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 12px 18px rgba(10, 18, 36, 0.34));
+}
+
+/* порошковые наносы светлого лунного реголита на углах невыполненного участка */
+.ms-mod.todo .ms-chassis::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 52% 38% at 96% 96%, rgba(182, 190, 204, 0.72), transparent 72%),
+    radial-gradient(ellipse 46% 34% at 4% 96%, rgba(176, 184, 198, 0.65), transparent 70%),
+    url(assets/dust.webp) var(--bx, 0px) var(--by, 0px) / 240px;
+  -webkit-mask-image: radial-gradient(ellipse 72% 62% at 50% 44%, transparent 58%, rgba(0, 0, 0, 0.72) 100%);
+  mask-image: radial-gradient(ellipse 72% 62% at 50% 44%, transparent 58%, rgba(0, 0, 0, 0.72) 100%);
+  opacity: 0.5;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+.ms-mod.todo:is(:hover, :focus-within) .ms-chassis::after {
+  opacity: 0.2;
+}
+
+/* ФОРМА 3: Горизонтальный полевой терминал (wide-split — ломает одинаковый вертикальный ритм карточек!) */
+.ms-mod.horiz .ms-horiz-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: 16px;
+}
+.ms-horiz-info {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  min-width: 0;
+}
+
+/* ФОРМА 4: Пусковая площадка J.O.O.N.A.S. (solo-icon) — тёмный восьмиугольный космодром-терминал */
+.ms-mod.solo-icon .ms-chassis {
+  clip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 18px 100%, 0 calc(100% - 18px), 0 18px);
+}
+
+.ms-mod-stripe {
+  height: 7px;
+  flex: none;
+  background: var(--ms-hazard-dim);
+}
+.ms-mod.done .ms-mod-stripe {
+  background: var(--ms-hazard);
+}
+
+.ms-mod-head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 20px 9px 16px;
+  background: linear-gradient(180deg, #25344f 0%, #1b2840 100%);
+  border-bottom: 2px solid #485b7c;
+}
+.ms-mod.done .ms-mod-head {
+  background: linear-gradient(180deg, #fffaf5 0%, #f5f7fb 100%);
+  border-bottom: 1.5px solid rgba(240, 122, 26, 0.28);
+}
+
+.ms-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.ms-hex {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 41px;
+  color: #f0f6ff;
+  font: 800 15px/1 var(--t-display, sans-serif);
+  background: #6f86ab;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  flex: none;
+}
+.ms-hex::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  z-index: -1;
+  background: #1b2a44;
+  clip-path: inherit;
+}
+.ms-mod.done .ms-hex {
+  background: var(--ms-orange);
+  color: #ffffff;
+}
+.ms-mod.done .ms-hex::before {
+  background: var(--ms-navy);
+}
+
+.ms-sec-code {
+  font: 600 12px/1 var(--t-display, sans-serif);
+  letter-spacing: 0.12em;
+  color: #dbe8fb;
+}
+.ms-mod.done .ms-sec-code {
+  color: #1c2d4f;
+}
+
+.ms-beacon {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.ms-clean {
+  position: relative;
+  width: 26px;
+  height: 30px;
+  background: var(--ms-orange);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  filter: drop-shadow(0 2px 5px rgba(240, 122, 26, 0.45));
+}
+.ms-clean::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 7px;
+  width: 6px;
+  height: 12px;
+  border: solid #ffffff;
+  border-width: 0 3px 3px 0;
+  transform: rotate(42deg);
+}
+.ms-standby-led {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e2a246;
+  box-shadow: 0 0 0 3px rgba(226, 162, 70, 0.24), 0 0 8px rgba(226, 162, 70, 0.65);
+}
+
+.ms-mod-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 15px 18px 17px;
+}
+
+.ms-monitor {
+  position: relative;
+  margin: 0;
+  padding: 6px;
+  border-radius: 8px;
+  background: #1c283e;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(111, 195, 255, 0.25),
+    0 5px 12px rgba(15, 24, 42, 0.22);
+}
+.ms-mod.done .ms-monitor {
+  background: #14213d;
+  box-shadow:
+    inset 0 0 0 2px rgba(240, 122, 26, 0.5),
+    0 6px 14px rgba(20, 33, 61, 0.18);
+}
+.ms-monitor img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--ms-navy-2);
+  cursor: zoom-in;
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+.ms-mod.todo .ms-monitor img {
+  filter: saturate(0.66) brightness(0.95) contrast(1.01);
+}
+.ms-mod.todo:is(:hover, :focus-within) .ms-monitor img {
+  filter: saturate(1.05) brightness(1.02);
+}
+
+.ms-icon-row {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  align-items: center;
+  gap: 15px;
+}
+.ms-emblem {
+  position: relative;
+  margin: 0;
+  padding: 5px;
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  background: #0b1426;
+  box-shadow:
+    inset 0 0 0 2px rgba(111, 195, 255, 0.34),
+    0 5px 12px rgba(15, 24, 42, 0.24);
+  flex: none;
+}
+.ms-mod.done .ms-emblem {
+  box-shadow:
+    inset 0 0 0 2px rgba(240, 122, 26, 0.78),
+    0 6px 14px rgba(240, 122, 26, 0.22);
+}
+.ms-emblem img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 7px;
+  cursor: zoom-in;
+}
+
+.ms-feature-shot {
+  position: relative;
+  margin: 0;
+  padding: 6px;
+  border-radius: 8px;
+  background: #14213d;
+  box-shadow:
+    inset 0 0 0 2px rgba(240, 122, 26, 0.45),
+    0 6px 14px rgba(20, 33, 61, 0.16);
+}
+.ms-feature-shot img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: zoom-in;
+}
+
+.ms-emblem-stage {
+  position: relative;
+  margin: 0;
+  padding: 6px;
+  border-radius: 8px;
+  background: #1c283e;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(111, 195, 255, 0.28),
+    0 5px 12px rgba(15, 24, 42, 0.22);
+}
+.ms-emblem-stage-inner {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(42, 92, 168, 0.34) 0%, rgba(10, 20, 42, 0.96) 72%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52' viewBox='0 0 60 52'%3E%3Cpath d='M15 0 L45 0 L60 26 L45 52 L15 52 L0 26 Z' fill='none' stroke='rgba(111,195,255,0.22)' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 100% 100%, 44px 38px;
+}
+.ms-emblem-stage-inner::before {
+  content: "";
+  position: absolute;
+  width: 58%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(111, 195, 255, 0.32);
+  pointer-events: none;
+}
+.ms-emblem-stage-inner img {
+  position: relative;
+  z-index: 1;
+  width: 126px;
+  height: 126px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow:
+    0 0 0 2px rgba(111, 195, 255, 0.38),
+    0 8px 20px rgba(0, 0, 0, 0.5);
+  cursor: zoom-in;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+.ms-mod.todo .ms-emblem-stage-inner img {
+  filter: saturate(0.78) brightness(0.95);
+}
+.ms-mod.todo:is(:hover, :focus-within) .ms-emblem-stage-inner img {
+  transform: scale(1.06);
+  filter: saturate(1.08) brightness(1.04);
+}
+
+.ms-title {
+  margin: 0;
+  color: var(--ms-navy);
+  font: 600 clamp(15.5px, 1.28vw, 18px)/1.36 var(--t-display, sans-serif);
+  overflow-wrap: anywhere;
+}
+
+.ms-note {
+  margin: 0;
+  padding: 9px 13px;
+  border-left: 3px solid var(--ms-orange);
+  border-radius: 0 8px 8px 0;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ms-navy);
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.ms-details {
+  margin: 0;
+  line-height: 1.5;
+  color: rgba(20, 33, 61, 0.86);
+}
+
+.ms-gal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ms-gal.icons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.ms-gal.icons-grid img.ico {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 10px;
+  padding: 4px;
+  background: #0c1629;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(240, 122, 26, 0.6),
+    0 6px 14px rgba(20, 33, 61, 0.2);
+}
+.ms-mod.wide .ms-gal {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.ms-mod.wide .ms-gal img {
+  width: 100%;
+  height: 54px;
+}
+.ms-gal img {
+  width: 90px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #0b1426;
+  box-shadow:
+    0 0 0 2px rgba(28, 42, 68, 0.35),
+    0 4px 10px rgba(15, 24, 42, 0.22);
+  cursor: zoom-in;
+  transition: transform 0.22s ease, filter 0.35s ease;
+}
+.ms-mod.done .ms-gal img {
+  box-shadow:
+    0 0 0 2px rgba(240, 122, 26, 0.45),
+    0 4px 10px rgba(20, 33, 61, 0.22);
+}
+.ms-gal img.ico {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.ms-mod.todo .ms-gal img {
+  filter: saturate(0.68) brightness(0.95);
+}
+.ms-gal img:hover {
+  transform: translateY(-2px) scale(1.05);
+  filter: none;
+}
+
+/* ФОРМА 5: Экспедиционный радар-терминал (#11) — занимает колонки 1–20, а справа (21–24) свободно проходит конвейер! */
+.ms-mod.wide .ms-wide-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 18px;
+}
+.ms-wide-left,
+.ms-wide-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.ms-list {
+  width: 100%;
+  padding: 13px 14px 14px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #132036 0%, #0d1729 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(111, 195, 255, 0.28),
+    0 6px 14px rgba(10, 18, 36, 0.22);
+}
+.ms-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+.ms-list-label {
+  margin: 0;
+  color: #b5d2f4;
+  font: 600 12px/1 var(--t-display, sans-serif);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.ms-list-count {
+  font: 700 12px/1 var(--t-display, sans-serif);
+  color: var(--ms-lcd);
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: rgba(6, 20, 26, 0.92);
+  box-shadow: inset 0 0 0 1px rgba(124, 242, 196, 0.38);
+}
+.ms-list ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ms-list li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 9px;
+  color: #e6f0fd;
+  font: 500 13px/1.25 var(--t-body, sans-serif);
+  border-radius: 6px;
+  background: rgba(28, 43, 68, 0.88);
+  box-shadow: inset 0 0 0 1px rgba(132, 174, 228, 0.28);
+}
+.ms-list li i {
+  position: relative;
+  width: 11px;
+  height: 15px;
+  flex: none;
+}
+.ms-list li i::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2px;
+  height: 15px;
+  background: #8fb4e0;
+}
+.ms-list li i::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0;
+  width: 9px;
+  height: 7px;
+  background: #6180a8;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.ms-list li.on {
+  color: #ffffff;
+  background: rgba(240, 122, 26, 0.25);
+  box-shadow: inset 0 0 0 1.5px var(--ms-orange), 0 2px 8px rgba(240, 122, 26, 0.25);
+}
+.ms-list li.on i::before {
+  background: #ffe0be;
+}
+.ms-list li.on i::after {
+  background: var(--ms-orange);
+}
+
+/* нижняя механическая консоль площадки */
+.ms-mod-foot {
+  padding-top: 11px;
+  border-top: 1.5px solid rgba(20, 33, 61, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* оранжевые тумблеры выполненных целей: глубокий тёмно-синий текст #0e1b2d (контраст AAA 7.1:1! beauty MINOR #1!) */
+.ms-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px 9px 13px;
+  color: var(--ms-ink);
+  font: 700 12.5px/1 var(--t-display, sans-serif);
+  text-decoration: none;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #ff9b42 0%, #f07a1a 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -3px 0 #b84c06,
+    inset 4px 0 0 #0e1b2d,
+    0 4px 10px rgba(240, 122, 26, 0.34);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.ms-mod.todo .ms-link {
+  background: linear-gradient(180deg, #2d3e5c 0%, #202e47 100%);
+  color: #eef5ff;
+  font-weight: 600;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -3px 0 #121b2d,
+    inset 4px 0 0 #6fc3ff;
+}
+.ms-link:is(:hover, :focus-visible) {
+  transform: translateY(-2px);
+  filter: brightness(1.07);
+  outline: none;
+}
+.ms-link:focus-visible {
+  box-shadow: inset 0 -3px 0 #121b2d, 0 0 0 3px var(--ms-holo);
+}
+
+.ms-latch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgba(20, 33, 61, 0.1);
+}
+.ms-latch i {
+  width: 14px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(20, 33, 61, 0.26);
+}
+.ms-mod.done .ms-latch {
+  background: rgba(240, 122, 26, 0.15);
+}
+.ms-mod.done .ms-latch i:first-child {
+  background: var(--ms-orange);
+}
+.ms-mod.done .ms-latch i:last-child {
+  background: #27b984;
+}
+
+.ms-empty {
+  grid-column: 1 / -1;
+  display: block;
+  text-align: center;
+  padding: 46px 24px;
+  border-radius: 14px;
+  background: rgba(20, 29, 46, 0.88);
+  color: #eef4fc;
+  font: 500 18px/1.5 var(--t-body, sans-serif);
+}
+
+/* ====================================================================================
+   3. Приёмник пыли и пусковая площадка навигации в футере (контраст AAA + 1 строка!)
+   ==================================================================================== */
+
+.ms-depot-foot {
+  position: relative;
+  z-index: 3;
+  max-width: 1180px;
+  margin: 8px auto 0;
+  padding: 20px 22px 22px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #1b2840 0%, #111b2d 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(160, 186, 224, 0.24),
+    inset 0 -5px 0 #3f5273,
+    0 14px 28px rgba(8, 14, 28, 0.4);
+  overflow: hidden;
+}
+.ms-depot-foot::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--ms-hazard);
+}
+
+.ms-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 18px;
+}
+
+.ms-sign {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  padding: 0 22px;
+  color: var(--ms-navy);
+  font: 600 14px/1.2 var(--t-display, sans-serif);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #ffffff 0%, #e6eaf2 100%);
+  box-shadow:
+    inset 0 -4px 0 var(--ms-orange),
+    0 6px 14px rgba(0, 0, 0, 0.28);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+/* высококонтрастный тёмно-синий текст на оранжевой кнопке футера (beauty MINOR #1!) */
+.ms-sign.home {
+  color: var(--ms-ink);
+  font-weight: 700;
+  background: linear-gradient(180deg, #ff9b42 0%, #f07a1a 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 0 -4px 0 #b84c06,
+    0 6px 14px rgba(240, 122, 26, 0.35);
+}
+.ms-sign:is(:hover, :focus-visible) {
+  transform: translateY(-3px);
+  outline: none;
+}
+.ms-sign:focus-visible {
+  box-shadow: inset 0 -4px 0 var(--ms-orange), 0 0 0 3px var(--ms-holo);
+}
+.ms-sign-arr {
+  color: var(--ms-orange);
+  flex: none;
+}
+
+/* ====================================================================================
+   Интерактивный курсор-швабра и пылинки на лунной палубе
+   ==================================================================================== */
+
+.ms-broomed .ms-deck {
+  cursor: none;
+}
+.ms-broomed .ms-deck :is(a, img[data-zoom], button) {
+  cursor: pointer;
+}
+.ms-broom {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 70;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.ms-broom.on {
+  opacity: 1;
+}
+.ms-broom.on.over {
+  opacity: 0;
+}
+.ms-broom img {
+  position: absolute;
+  left: -16px;
+  top: -86px;
+  width: 92px;
+  height: auto;
+  transform: scaleX(-1);
+  filter: drop-shadow(0 6px 6px rgba(10, 18, 36, 0.38));
+}
+.ms-motes {
+  position: fixed;
+  inset: 0;
+  z-index: 69;
+  pointer-events: none;
+}
+.ms-motes canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* ====================================================================================
+   Адаптив: планшет и 375px мобильный
+   ==================================================================================== */
+
+@media (max-width: 960px) {
+  .ms-console {
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px 16px 16px;
+  }
+  .ms-silo {
+    display: none;
+  }
+  .ms-site {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+  .ms-mod {
+    grid-column: 1 / -1 !important;
+    margin-top: 0 !important;
+  }
+  .ms-dock-port {
+    display: none;
+  }
+  .ms-mod.horiz .ms-horiz-grid,
+  .ms-mod.wide .ms-wide-grid {
+    grid-template-columns: 1fr;
+  }
+  .ms-deck-roomba {
+    display: none;
+  }
+}
+
 @media (max-width: 600px) {
-  .ms-page { padding: 0 16px 70px; }
-  .ms-back { top: 14px; }
-  .ms-head { gap: 14px; padding-bottom: 26px; }
-  .ms-console { width: 100%; grid-template-columns: 150px 1fr; align-items: center; justify-items: stretch; }
-  .ms-holo { width: 150px; height: 150px; margin: 0; }
-  .ms-holo-beam { display: none; }
-  .ms-desk { width: auto; padding: 12px 14px 16px; }
-  .ms-lcd b { font-size: 30px; }
-  .ms-lcd .cap { font-size: 10px; letter-spacing: 0.1em; }
-  .ms-patch.icon .ms-body,
-  .ms-patch.sq .ms-body { grid-template-columns: 1fr; }
-  .ms-patch.icon .ms-screen,
-  .ms-patch.sq .ms-screen { width: 132px; }
+  .ms-panorama {
+    min-height: 0;
+    aspect-ratio: auto;
+    max-height: none;
+    display: flex;
+    flex-direction: column;
+  }
+  /* на 375px логотип по центру в чистом космосе, а под ним 100% светлая панорама hero.jpg БЕЗ перекрытия космонавта! */
+  .ms-panorama-art {
+    position: relative;
+    order: 2;
+    height: 148px;
+    object-position: 58% 26%;
+  }
+  .ms-panorama::after {
+    display: none;
+  }
+  .ms-dome-hud {
+    order: 1;
+    width: 100%;
+    padding: 12px 16px 12px;
+    gap: 10px;
+    background: linear-gradient(180deg, #040917 0%, #09152d 100%);
+  }
+  /* центрируем логотип по горизонтали на 375px (beauty MINOR #2!) */
+  .ms-logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .ms-logo-img {
+    width: min(250px, 78%);
+    min-width: 0;
+    margin-inline: auto;
+  }
+
+  .ms-console-bar {
+    padding: 0 16px 18px;
+  }
+  .ms-console {
+    grid-template-columns: 106px minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px 12px 14px;
+    border-radius: 0 0 18px 18px;
+  }
+  .ms-holo-bay {
+    padding: 4px 6px 6px;
+    border-radius: 12px;
+  }
+  .ms-holo {
+    width: 88px;
+    height: 88px;
+  }
+  .ms-holo-emitter {
+    width: 58px;
+    height: 6px;
+  }
+  .ms-lcd {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding: 9px 10px;
+    gap: 6px;
+    border-radius: 11px;
+  }
+  .ms-lcd-left {
+    justify-items: center;
+  }
+  .ms-lcd b {
+    font-size: 26px;
+  }
+  .ms-lcd i {
+    font-size: 14px;
+  }
+  .ms-lcd .cap {
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    margin-top: 4px;
+  }
+  .ms-lcd-nav {
+    width: 100%;
+    justify-content: center;
+  }
+  .ms-lcd-hexes {
+    max-width: 152px;
+    height: 36px;
+  }
+
+  .ms-deck {
+    padding: 14px 16px 66px;
+  }
+  .ms-site {
+    padding: 10px 0 30px;
+  }
+  .ms-mod.done::before {
+    inset: -7px;
+    border-radius: 16px;
+  }
+  .ms-mod-body {
+    padding: 13px 14px 15px;
+    gap: 12px;
+  }
+  .ms-icon-row {
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .ms-emblem {
+    width: 74px;
+    height: 74px;
+    padding: 4px;
+  }
+  .ms-emblem-stage-inner {
+    aspect-ratio: 16 / 8;
+  }
+  .ms-emblem-stage-inner img {
+    width: 96px;
+    height: 96px;
+  }
+  .ms-title {
+    font-size: 16px;
+  }
+  .ms-gal img {
+    width: 82px;
+    height: 54px;
+  }
+  .ms-gal img.ico {
+    width: 58px;
+    height: 58px;
+  }
+  .ms-gal.icons-grid {
+    gap: 9px;
+  }
+  .ms-mod.wide .ms-gal {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ms-list ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .ms-list li {
+    padding: 7px 8px;
+    font-size: 12.5px;
+  }
+  .ms-depot-foot {
+    padding: 16px 14px 18px;
+  }
+  .ms-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .ms-sign {
+    height: auto;
+    min-height: 48px;
+    padding: 12px 16px;
+    white-space: normal;
+    width: 100%;
+  }
 }
+
+/* ====================================================================================
+   prefers-reduced-motion: без анимаций, всё чётко и читаемо
+   ==================================================================================== */
 
 @media (prefers-reduced-motion: reduce) {
+  .ms-ban-wall,
   .ms-ban-art,
-  .ms-ban-dust .haze,
-  .ms-ban-dust .flakes,
+  .ms-ban-sill,
+  .ms-ban-trail,
   .ms-ban-logo,
-  .ms-ban-count,
-  .ms-st-ridge,
-  .ms-st-earth { transition: none; }
-  .gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) :is(.ms-ban-rims polygon.on, .ms-ban-broom, .ms-ban-motes i) { animation: none; }
-  .stage-layer[data-game="moon-sweepers"].on :is(.ms-st-stars i, .ms-st-cap) { animation: none; }
-  .ms-st-cap { display: none; }
+  .ms-ban-lcd,
+  .ms-st-ridge-wrap,
+  .ms-st-earth,
+  .ms-st-radar,
+  .ms-chassis,
+  .ms-monitor img {
+    transition: none;
+  }
+  .gbanner[data-game="moon-sweepers"]:is(:hover, :focus-visible, .picked) :is(.ms-ban-pipe::after, .ms-ban-scan, .ms-ban-motes i, .ms-ban-hexes polygon.next) {
+    animation: none;
+  }
+  .stage-layer[data-game="moon-sweepers"].on :is(.ms-st-stars i, .ms-st-cap, .ms-st-roomba, .ms-st-dust-motes i, .ms-st-radar .ring-a, .ms-st-radar .ring-b) {
+    animation: none;
+  }
+  .ms-st-cap {
+    display: none;
+  }
 }

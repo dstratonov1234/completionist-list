@@ -19,20 +19,13 @@
         },
         {
           "n": 2,
-          "title": "Прочитать Field Manual до конца",
-          "done": false,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/612ddb269880245e448d346a7cb25ae2bf6237c6/ss_612ddb269880245e448d346a7cb25ae2bf6237c6.1920x1080.jpg",
-          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
-        },
-        {
-          "n": 3,
           "title": "Forward Jetpack и Gravity Boots: получить и применить",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/20a903f07aa2753cc99f11e26f08784f52ce5560/ss_20a903f07aa2753cc99f11e26f08784f52ce5560.1920x1080.jpg",
           "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
         },
         {
-          "n": 4,
+          "n": 3,
           "title": "Самому построить закрытое здание: фундамент → все стены по кругу → крыша",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/dfa019b7d256412ddd4db7349da5c41d6e4407c6/ss_dfa019b7d256412ddd4db7349da5c41d6e4407c6.1920x1080.jpg",
@@ -43,7 +36,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "title": "Пыль сама едет по ленте к приёмнику",
           "done": true,
           "date": "2026-10-25",
@@ -54,8 +47,8 @@
           ]
         },
         {
-          "n": 6,
-          "title": "Самому собрать производство: солнечная панель → Pressure chamber → Stone press, сдать блок Moon stone",
+          "n": 5,
+          "title": "Самому собрать производство: солнечное питание → Pressure chamber (Moon sand) + сырая пыль → Stone press, сдать блок Moon stone",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/bbba14e5a9ccae08e2bededc277afba9e3962095/ss_bbba14e5a9ccae08e2bededc277afba9e3962095.1920x1080.jpg",
           "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
@@ -64,43 +57,38 @@
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "title": "Самому поставить Robot vacuum Mk I, включить, провести ленту к приёмнику",
           "done": false,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/96be25d2fcd970087569af58184ede859f213256/library_hero.jpg",
+          "image": "https://images.steamusercontent.com/ugc/13083132722195429393/FB9823A28488E64966273B45E30533F8C3402310/",
           "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
         },
         {
-          "n": 8,
-          "title": "Push sweeper и Mega vacuum rover: на каждой поубирать и выгрузить бункер в силос",
+          "n": 7,
+          "title": "Уборочная техника и трюк: поубирать и выгрузить бункер в силос на Push sweeper и Mega vacuum rover + выполнить трюк в воздухе на любой машине с чистым приземлением (до зачёта награды)",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.1920x1080.jpg",
           "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
           "gallery": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.1920x1080.jpg"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.1920x1080.jpg",
+            "https://images.steamusercontent.com/ugc/14659439105090771554/ED52E8E221B88DF986929693EC80F1DA34DA7573/"
           ]
         },
         {
-          "n": 9,
-          "title": "Crew transport: загрузить капсулы, перевезти, выгрузить",
+          "n": 8,
+          "title": "Crew transport: прокатить напарника в коопе или перевезти и выгрузить капсулы",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/63b9ea049e9f963379a0c671043965a8241818f9/ss_63b9ea049e9f963379a0c671043965a8241818f9.1920x1080.jpg",
           "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
         },
         {
-          "n": 10,
-          "title": "Трюк в воздухе на любой машине",
+          "n": 9,
+          "title": "Экспедиция: обследовать 4 любых исторических места на Луне + распутать 1 флаг + совершить 1 телепорт между станциями",
           "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/ef100480401f17baa3c1b2917d3a50900e2360e0.jpg",
-          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
-        },
-        {
-          "n": 11,
-          "title": "Экспедиция: 13 мест (список ниже) + 1 флаг + 1 телепорт",
-          "done": false,
-          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Moon_Soft_Landings.svg/960px-Moon_Soft_Landings.svg.png",
+          "image": "https://images.steamusercontent.com/ugc/13778341465585069648/63C6815A4C65986BDB32C4DFD471F1EC00E8EFD3/",
           "link": "https://en.wikipedia.org/wiki/Moon_landing",
           "gallery": [
+            "https://images.steamusercontent.com/ugc/16257023141399454690/A4C44FCA6E175FF475D0482E5C9C8DBB51B39D19/",
             "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/960px-Aldrin_Apollo_11_original.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/33/Luna_and_Lunokhod.png",
             "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/ChangE-4%2C_Yutu-2.png/960px-ChangE-4%2C_Yutu-2.png",
@@ -108,66 +96,35 @@
           ],
           "checklist": [
             {
-              "label": "Места экспедиции",
+              "label": "Места экспедиции (любые 4)",
               "items": [
                 {
-                  "title": "Apollo 11",
+                  "title": "Историческое место #1 (например, Apollo 11)",
                   "done": false
                 },
                 {
-                  "title": "Apollo 15",
+                  "title": "Историческое место #2 (например, Lunokhod 1)",
                   "done": false
                 },
                 {
-                  "title": "Luna 2",
+                  "title": "Историческое место #3 (например, Chang'e 4 & Yutu-2)",
                   "done": false
                 },
                 {
-                  "title": "Beresheet",
+                  "title": "Историческое место #4 (например, Vikram & Pragyan)",
+                  "done": false
+                }
+              ]
+            },
+            {
+              "label": "Дополнительно",
+              "items": [
+                {
+                  "title": "Распутать 1 флаг (любой)",
                   "done": false
                 },
                 {
-                  "title": "Lunokhod 1",
-                  "done": false
-                },
-                {
-                  "title": "Chang'e 4 and Yutu-2",
-                  "done": false
-                },
-                {
-                  "title": "Chang'e 6",
-                  "done": false
-                },
-                {
-                  "title": "Luna 9",
-                  "done": false
-                },
-                {
-                  "title": "Surveyor 1",
-                  "done": false
-                },
-                {
-                  "title": "Vikram and Pragyan",
-                  "done": false
-                },
-                {
-                  "title": "Odysseus (IM-1)",
-                  "done": false
-                },
-                {
-                  "title": "SLIM",
-                  "done": false
-                },
-                {
-                  "title": "Blue Ghost Mission 1",
-                  "done": false
-                },
-                {
-                  "title": "1 флаг (любой)",
-                  "done": false
-                },
-                {
-                  "title": "1 телепорт между станциями",
+                  "title": "Совершить 1 телепорт между станциями",
                   "done": false
                 }
               ]
@@ -175,18 +132,21 @@
           ]
         },
         {
-          "n": 12,
+          "n": 10,
           "title": "Увидеть, как J.O.O.N.A.S. выстреливает капсулу в Capsule catcher (кто построил — неважно)",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/8b52f4d76b549f7ac09b70d6a8b0f7a2e5c005d0.jpg",
           "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
         },
         {
-          "n": 13,
+          "n": 11,
           "title": "Лаунж: 1 матч в аэрохоккей и 1 партия в шахматы, против друга или компьютера, результат любой",
           "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5335510/50784b64b55f122a65046ee1b4e9ed05c076a17e.jpg",
-          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/"
+          "image": "https://images.steamusercontent.com/ugc/13338753560781586744/BBB6D763F8E70917A59C44A9CEDA1ED31F912F19/",
+          "link": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+          "gallery": [
+            "https://images.steamusercontent.com/ugc/12211029851943118194/1961AFF08037C4CBF46A33B43A4265C346F87539/?imw=1024&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
+          ]
         }
       ]
     }

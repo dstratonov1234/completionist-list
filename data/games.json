@@ -1,6 +1,6 @@
 {
   "updated": "2026-10-25",
-  "build": "cc7eb9c463",
+  "build": "6caca6dc77",
   "games": [
     {
       "id": "shin-megami-tensei-v-vengeance",
@@ -558,7 +558,7 @@
       "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/06899499543e5ab78b2c0cda7786bf98e7d9e12f/logo_2x.png",
       "goals": {
         "done": 2,
-        "total": 13
+        "total": 11
       },
       "theme": {
         "bg": "#dfe2e8",
