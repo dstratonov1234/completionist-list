@@ -2,7 +2,7 @@
   "title": "Chained Beasts — условия закрытия",
   "groups": [
     {
-      "title": "Цели",
+      "title": "Сложности",
       "goals": [
         {
           "n": 1,
@@ -25,62 +25,65 @@
         },
         {
           "n": 3,
-          "title": "Победы на Centurion и Primus",
+          "title": "Победа на Centurion",
           "done": false,
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/efd976dda1b2db1f00fc18a63c7fa75d1b5ede2e/ss_efd976dda1b2db1f00fc18a63c7fa75d1b5ede2e.1920x1080.jpg",
-          "link": "https://chained-beasts.com/guides/difficulty-levels/#what-are-all-the-difficulty-names-and-modifiers",
-          "gallery": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/11b9af2ff2fa963edb66065a8861cf7d5e1a8d69/ss_11b9af2ff2fa963edb66065a8861cf7d5e1a8d69.1920x1080.jpg"
-          ]
+          "link": "https://chained-beasts.com/guides/difficulty-levels/#what-are-all-the-difficulty-names-and-modifiers"
         },
         {
           "n": 4,
-          "title": "Rhino",
+          "title": "Победа на Primus",
           "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/8bf6b9f3bc6e142972bd18cb1e4f635211d8445c.jpg",
-          "link": "https://chained-beasts.com/beasts/all-beasts/#what-does-each-beast-do"
-        },
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/061447f3ae89ae7867d542d25de1055e513a980c/ss_061447f3ae89ae7867d542d25de1055e513a980c.jpg",
+          "link": "https://chained-beasts.com/guides/difficulty-levels/#what-are-all-the-difficulty-names-and-modifiers",
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/8aeca91820ec02aa929135fdbf8664eee97aa215.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Звери",
+      "goals": [
         {
           "n": 5,
-          "title": "Bear",
+          "title": "Опробовать новых зверей в забегах (совмещая с #2–#4; для оставшихся — пройти минимум 1 акт на любой сложности)",
           "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/dbd74b10b7fd3e877f3a9663063a088832b4882b.jpg",
-          "link": "https://chained-beasts.com/beasts/all-beasts/#what-does-each-beast-do"
-        },
-        {
-          "n": 6,
-          "title": "Eagle",
-          "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/9d0d5c8dd1a8596c3b510141ae9b63f1391a19d7.jpg",
-          "link": "https://chained-beasts.com/beasts/all-beasts/#what-does-each-beast-do"
-        },
-        {
-          "n": 7,
-          "title": "Lion",
-          "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/5fa8c795497e0dd481edebd3308fcb84a6318448.jpg",
-          "link": "https://chained-beasts.com/beasts/all-beasts/#what-does-each-beast-do"
-        },
-        {
-          "n": 8,
-          "title": "Monkey",
-          "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/242a1ec75133ebdcb9fb835d76dfe36d8e52a927.jpg",
-          "link": "https://chained-beasts.com/beasts/all-beasts/#what-does-each-beast-do"
-        },
-        {
-          "n": 9,
-          "title": "Pouncing Panther (вариант II)",
-          "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/a1ebe7332db61187c580d4aca5fd8c3cabb0a40e.jpg",
-          "link": "https://chained-beasts.com/beasts/unlocks-and-variants/#how-do-variants-work"
-        },
-        {
-          "n": 10,
-          "title": "Reckless Rhino (вариант III)",
-          "done": false,
-          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/d9f6d8a17d2cf29f3628ec1e8d718f1ff024dbac.jpg",
-          "link": "https://chained-beasts.com/beasts/unlocks-and-variants/#how-do-variants-work"
+          "image": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/8bf6b9f3bc6e142972bd18cb1e4f635211d8445c.jpg",
+          "link": "https://chained-beasts.com/beasts/all-beasts/#what-does-each-beast-do",
+          "checklist": [
+            {
+              "label": "Новые звери",
+              "items": [
+                {
+                  "title": "Rhino",
+                  "done": false
+                },
+                {
+                  "title": "Bear",
+                  "done": false
+                },
+                {
+                  "title": "Eagle",
+                  "done": false
+                },
+                {
+                  "title": "Lion",
+                  "done": false
+                },
+                {
+                  "title": "Monkey",
+                  "done": false
+                }
+              ]
+            }
+          ],
+          "gallery": [
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/dbd74b10b7fd3e877f3a9663063a088832b4882b.jpg",
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/9d0d5c8dd1a8596c3b510141ae9b63f1391a19d7.jpg",
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/5fa8c795497e0dd481edebd3308fcb84a6318448.jpg",
+            "https://shared.akamai.steamstatic.com/community_assets/images/apps/3569420/242a1ec75133ebdcb9fb835d76dfe36d8e52a927.jpg"
+          ]
         }
       ]
     }

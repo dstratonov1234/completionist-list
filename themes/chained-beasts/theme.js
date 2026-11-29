@@ -5,10 +5,11 @@
 //    провисает цепь — звено на условие (выполненные раскалены добела) — к лавровому венку со счётом. Выделение —
 //    толпа вскакивает над краем мазка, цепь рывком натягивается, гладиаторы подаются вперёд, летят розы;
 //  · при наведении на главную — арена: сверху и снизу поднимаются трибуны, свет падает на баннер, толпа бросает розы;
-//  · заставка — экран закрашивают широкие мазки кистью, поверх с ударом падает логотип; на странице мазки срывает;
-//  · страница — знамёна под балками арены, каждое на своих цепях и качается: первое — знамя игры с лавровым венком
+//  · заставка — экран закрашивают широкие мазки кистью, за логотипом натягиваются цепи, логотип падает с ударом;
+//    на странице цепи рвутся и мазки срывает;
+//  · страница — знамёна на толстых цепях под балками арены, каждое качается: первое — знамя игры с лавровым венком
 //    (лист на условие, выполненные — золотые), дальше — по знамени на условие. Выполненные — с золотыми лентами по
-//    краям и венком внизу, толпа бросает им розы, когда они показываются; невыполненные — тёмные и пустые.
+//    краям и венком внизу, толпа бросает им розы, когда они показываются; невыполненные — в цепях и приглушённые.
 (() => {
   "use strict";
 
@@ -32,6 +33,12 @@
     }
   }
 
+  function warmFonts() {
+    for (const f of ['400 16px "Russo One"', '700 16px "Shantell Sans"', '400 16px "Pangolin"']) {
+      document.fonts?.load(f).catch(() => {});
+    }
+  }
+
   function seenBefore() {
     try {
       const seen = sessionStorage.getItem("cb-arena") === "1";
@@ -52,6 +59,9 @@
 
   const logoHtml = (game, esc, cls, alt = "") =>
     game.logo ? `<img class="${cls}" src="${esc(game.logo)}" alt="${alt}">` : `<span class="${cls} cb-title-txt">${esc(game.title)}</span>`;
+
+  // неразрывный пробел перед римскими цифрами в скобках («вариант III)»), чтобы не было висячего хвоста
+  const formatTitle = (escaped) => escaped.replace(/(вариант)\s+([IVX]+\)?)/gi, "$1&nbsp;$2");
 
   // лавровый венок прогресса: по листу на условие, по двум ветвям снизу вверх; выполненные — золотые
   function laurelSvg(items) {
@@ -99,7 +109,20 @@
       `<i class="cb-wipe-flash"></i>`;
     return [...layer.querySelectorAll("img")];
   }
+  function titleMarkup(game, esc) {
+    return `<i class="cb-wipe-chain l" aria-hidden="true"></i><i class="cb-wipe-chain r" aria-hidden="true"></i><span class="cb-wipe-shake">${logoHtml(game, esc, "cb-wipe-logo")}</span>`;
+  }
   const landMs = () => STAGGER * (STROKES - 1) + Math.round(SLIDE * 0.7);
+
+  // выверенные траектории роз на баннере: летят только в открытой зоне арены (не закрывают логотип, венок и морды зверей)
+  const BANNER_ROSES = [
+    { x: 29, dx: 18, dy: -116, rot: -260, d: 60 },
+    { x: 35, dx: -16, dy: -86, rot: 310, d: 210 },
+    { x: 40, dx: 22, dy: -124, rot: -190, d: 350 },
+    { x: 54, dx: 20, dy: -118, rot: 280, d: 130 },
+    { x: 57, dx: -12, dy: -82, rot: -310, d: 280 },
+    { x: 60, dx: 12, dy: -112, rot: 220, d: 410 },
+  ];
 
   GameThemes.register("chained-beasts", {
     // ---------- главная: мазок краски с ареной, цепью и венком ----------
@@ -107,34 +130,35 @@
       const A = b.assets;
       warm(["brush-crimson.webp", "brush-ink.webp", "crowd-mask.webp", "laurel.webp", "rose.webp"].map((n) => A + n));
       warm([b.game.hero, b.game.logo]);
-      // шрифты темы — заранее: без заставки (reduced motion) их подмена была бы видна
-      for (const f of ['16px "Rubik Dirt"', '16px "Pangolin"']) document.fonts?.load(f).catch(() => {});
+      warmFonts();
       const { done, total } = b.progress;
       // цепь провисает между логотипом и венком; натянутая — почти прямая
       const n = Math.max(total, 1);
       const links = Array.from({ length: n }, (_, i) => {
         const t = n > 1 ? i / (n - 1) : 0.5;
-        const sag = 46;
-        const W = 420;
+        const sag = 42;
+        const W = 380;
         const y0 = sag * 4 * t * (1 - t);
         const a0 = (Math.atan((sag * 4 * (1 - 2 * t)) / W) * 180) / Math.PI;
         const y1 = y0 * 0.08 - 4;
         const a1 = a0 * 0.08;
         return `<i class="cb-link ${i < done ? "on" : ""}" style="left:${f1(t * 100)}%;--y0:${f1(y0)}px;--a0:${f1(a0)}deg;--y1:${f1(y1)}px;--a1:${f1(a1)}deg;--d:${Math.round(Math.abs(t - 0.5) * 120)}ms"></i>`;
       }).join("");
-      const roses = Array.from({ length: 7 }, (_, i) => `<img class="cb-ban-rose" src="${A}rose.webp" alt="" style="--x:${f1(10 + rnd(i, 3) * 78)}%;--dx:${Math.round((rnd(i, 4) - 0.5) * 180)}px;--dy:${Math.round(-70 - rnd(i, 5) * 80)}px;--rot:${Math.round((rnd(i, 6) - 0.5) * 720)}deg;--d:${Math.round(rnd(i, 7) * 500)}ms">`).join("");
+      const roses = BANNER_ROSES.map((r) => `<img class="cb-ban-rose" src="${A}rose.webp" alt="" style="--x:${r.x}%;--dx:${r.dx}px;--dy:${r.dy}px;--rot:${r.rot}deg;--d:${r.d}ms">`).join("");
       b.el.innerHTML = `
         <span class="cb-ban">
           <span class="cb-ban-crowd" aria-hidden="true"><i></i></span>
-          <span class="cb-ban-stroke" aria-hidden="true">
-            ${b.art.hero('class="cb-ban-hero" alt=""')}
-            <i class="cb-ban-tint"></i>
-            <i class="cb-ban-flash"></i>
+          <span class="cb-ban-wrap" aria-hidden="true">
+            <span class="cb-ban-stroke">
+              ${b.art.hero('class="cb-ban-hero" alt=""')}
+              <i class="cb-ban-tint"></i>
+              <i class="cb-ban-flash"></i>
+            </span>
           </span>
+          <span class="cb-ban-roses" aria-hidden="true">${roses}</span>
           <span class="cb-ban-logo" aria-hidden="true">${logoHtml(b.game, b.esc, "cb-ban-logo-img")}</span>
           ${total ? `<span class="cb-ban-chain" aria-hidden="true" style="--n:${n}">${links}</span>
           <span class="cb-ban-score" aria-hidden="true"><img src="${A}laurel.webp" alt=""><b>${done}</b><i>/${total}</i></span>` : ""}
-          <span class="cb-ban-roses" aria-hidden="true">${roses}</span>
           <span class="cb-sr">${b.esc(b.game.title)}. ${total ? `Выполнено ${done} из ${total} условий закрытия` : "Условия ещё не заданы"}</span>
         </span>`;
     },
@@ -160,8 +184,9 @@
       const layer = t.layer("cb-wipe");
       const imgs = wipeScene(layer, t.assets, vh);
       const title = t.layer("cb-wipe-title");
-      title.innerHTML = `<span class="cb-wipe-shake">${logoHtml(t.game, t.esc, "cb-wipe-logo")}</span>`;
+      title.innerHTML = titleMarkup(t.game, t.esc);
       warm(["cloth.webp", "beam.webp", "laurel.webp"].map((n) => t.assets + n));
+      warmFonts();
       fetch(`data/conditions/${ID}.json`)
         .then((res) => (res.ok ? res.json() : null))
         .then((c) => warm((c?.groups ?? []).flatMap((gr) => gr.goals ?? []).slice(0, 6).map((g) => g.image)))
@@ -187,6 +212,7 @@
     // ---------- страница игры — знамёна под балками арены ----------
     page(ctx) {
       const { root, esc, assets, game } = ctx;
+      warmFonts();
       const groups = (ctx.conditions?.groups ?? []).filter((gr) => (gr.goals ?? []).length);
       const items = groups.flatMap((gr) => gr.goals);
       const done = items.filter((g) => g.done).length;
@@ -218,22 +244,27 @@
       return () => root.classList.remove("cb");
 
       // ---------- разметка ----------
+      function navItem(cls, href, label) {
+        return `<span class="cb-nav-wrap is-${cls}"><span class="cb-pennant-box"><a class="cb-pennant ${cls}" href="${href}"><span>${label}</span></a></span></span>`;
+      }
+
       function pageHtml() {
         const nb = ctx.neighbors ?? {};
         return `
-          <div class="cb-wall" aria-hidden="true"><i class="cb-wall-dark"></i><div class="cb-wall-crowd"></div></div>
+          <div class="cb-wall" aria-hidden="true">${ctx.art.hero('class="cb-wall-hero" alt=""')}<i class="cb-wall-stone"></i><i class="cb-wall-dark"></i></div>
+          <div class="cb-wall-crowd" aria-hidden="true"></div>
           <div class="cb-page">
             <a class="cb-back" href="#/"><span>К списку игр</span></a>
             <main class="cb-rack" aria-label="Условия закрытия">
               ${titleFlag()}
-              ${total ? items.map((g, i) => goalFlag(g, i)).join("") : `<article class="cb-flag goal todo empty" style="--len:46px"><div class="cb-swing">${hangers()}<div class="cb-cloth"><p class="cb-empty">Условия закрытия для этой игры ещё не заданы.</p></div></div></article>`}
+              ${total ? items.map((g, i) => goalFlag(g, i)).join("") : `<article class="cb-flag goal todo empty" style="--len:36px"><div class="cb-swing">${hangers()}<div class="cb-cloth"><p class="cb-empty">Условия закрытия для этой игры ещё не заданы.</p></div></div></article>`}
             </main>
             <nav class="cb-nav" aria-label="Другие игры">
               <i class="cb-beam" aria-hidden="true"></i>
               <div class="cb-nav-row">
-                ${nb.prev ? `<span class="cb-nav-wrap"><a class="cb-pennant prev" href="${esc(nb.prev.href)}"><span>${esc(nb.prev.title)}</span></a></span>` : ""}
-                <span class="cb-nav-wrap"><a class="cb-pennant home" href="#/"><span>К списку игр</span></a></span>
-                ${nb.next ? `<span class="cb-nav-wrap"><a class="cb-pennant next" href="${esc(nb.next.href)}"><span>${esc(nb.next.title)}</span></a></span>` : ""}
+                ${nb.prev ? navItem("prev", esc(nb.prev.href), esc(nb.prev.title)) : ""}
+                ${navItem("home", "#/", "К списку игр")}
+                ${nb.next ? navItem("next", esc(nb.next.href), esc(nb.next.title)) : ""}
               </div>
             </nav>
           </div>`;
@@ -246,10 +277,11 @@
       // знамя игры: логотип и лавровый венок прогресса
       function titleFlag() {
         return `
-          <article class="cb-flag title" style="--len:34px">
+          <article class="cb-flag title" style="--len:30px">
             <div class="cb-swing">
               ${hangers()}
               <div class="cb-cloth">
+                ${ctx.art.hero('class="cb-title-art" alt=""')}
                 <h1 class="cb-logo">${logoHtml(game, esc, "cb-logo-img", esc(game.title))}</h1>
                 ${
                   total
@@ -270,6 +302,9 @@
         const gallery = (g.gallery ?? []).map(ctx.safeUrl).filter(Boolean);
         const link = ctx.safeUrl(g.link);
         const cap = esc(g.title);
+        const titleHtml = formatTitle(cap);
+        // в первом ряду сдержанная живая вариация 30..32px в унисон с главным штандартом; ниже — 24..38px
+        const len = i === 0 ? 30 : i === 1 ? 32 : Math.round(24 + rnd(i, 1) * 14);
         const lists = (g.checklist ?? [])
           .filter((c) => (c.items ?? []).length)
           .map((c) => {
@@ -281,13 +316,13 @@
           })
           .join("");
         return `
-          <article class="cb-flag goal ${g.done ? "done" : "todo"}" style="--len:${Math.round(26 + rnd(i, 1) * 52)}px" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}" data-gallery>
+          <article class="cb-flag goal ${g.done ? "done" : "todo"}" style="--len:${len}px" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}" data-gallery>
             <div class="cb-swing">
               ${hangers()}
               <span class="cb-hex" aria-hidden="true">${esc(g.n)}</span>
               <div class="cb-cloth">
                 ${img ? `<figure class="cb-pic"><img src="${esc(img)}" alt="" decoding="async" data-zoom data-caption="${cap}"></figure>` : ""}
-                <h2 class="cb-title">${cap}</h2>
+                <h2 class="cb-title">${titleHtml}</h2>
                 ${g.note ? `<blockquote class="cb-note">${esc(g.note)}</blockquote>` : ""}
                 ${g.details ? `<p class="cb-details">${esc(g.details)}</p>` : ""}
                 ${lists}
@@ -324,9 +359,9 @@
           }
           if (row.length) rows.push(row);
           const frag = document.createDocumentFragment();
-          rows.forEach((r) => {
+          rows.forEach((r, idx) => {
             const el = document.createElement("div");
-            el.className = "cb-row";
+            el.className = idx === 0 ? "cb-row first" : "cb-row";
             el.style.setProperty("--slots", slots);
             el.innerHTML = `<i class="cb-beam" aria-hidden="true"></i><div class="cb-hang"></div>`;
             el.querySelector(".cb-hang").append(...r);
@@ -342,7 +377,7 @@
         }
       }
 
-      // квадратные иконки — в квадратном окне, скриншоты — в широком
+      // квадратные иконки — в квадратном окне, скриншоты — в гармоничном 5:4
       function pictures() {
         root.querySelectorAll(".cb-pic img").forEach((im) => {
           const mark = () => im.naturalWidth && im.parentElement.classList.toggle("wide", im.naturalWidth / im.naturalHeight > 1.25);
@@ -440,7 +475,7 @@
         }
       }
 
-      // ---------- вход: мазки срывает с экрана ----------
+      // ---------- вход: мазки срывает с экрана, цепи рвутся ----------
       function intro() {
         const handed = ctx.handoff?.layers.find((l) => l.classList.contains("cb-wipe"));
         const handedTitle = ctx.handoff?.layers.find((l) => l.classList.contains("cb-wipe-title"));
@@ -465,7 +500,7 @@
           wipeScene(layer, assets, window.innerHeight);
           layer.classList.add("in", "landed", "still");
           title = ctx.layer("cb-wipe-title");
-          title.innerHTML = `<span class="cb-wipe-shake">${logoHtml(game, esc, "cb-wipe-logo")}</span>`;
+          title.innerHTML = titleMarkup(game, esc);
           const T = title;
           const Lw = layer;
           decoded([...T.querySelectorAll("img")], 350).then(() => later(() => (T.classList.add("in"), Lw.classList.add("slam")), BUILD_LAG));

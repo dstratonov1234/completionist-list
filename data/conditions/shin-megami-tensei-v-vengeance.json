@@ -6,14 +6,14 @@
       "goals": [
         {
           "n": 1,
-          "title": "Лично пройти Canon of Creation до True Neutral, включая полный трёхфазный Lucifer",
+          "title": "Canon of Creation до финала True Neutral (включая трёхфазного Lucifer)",
           "done": false,
           "image": "https://static.wikia.nocookie.net/megamitensei/images/8/8c/Lucifer_SMTV.png/revision/latest/scale-to-width-down/1280?cb=20200722181359",
           "link": "https://megamitensei.fandom.com/wiki/Lucifer#Shin_Megami_Tensei_V:_Vengeance"
         },
         {
           "n": 2,
-          "title": "Лично пройти Canon of Vengeance до Law / Tao",
+          "title": "NG+ Reborn: Canon of Vengeance до финала Law / Tao",
           "done": false,
           "image": "https://static.wikia.nocookie.net/megamitensei/images/5/53/Tao_Isonokami_Render.png/revision/latest/scale-to-width-down/800?cb=20210911024759",
           "link": "https://megamitensei.fandom.com/wiki/Alignment#Shin_Megami_Tensei_V:_Vengeance",
@@ -22,18 +22,18 @@
       ]
     },
     {
-      "title": "Супербоссы и именные испытания (все на Normal)",
+      "title": "Супербоссы",
       "goals": [
         {
-          "n": 4,
-          "title": "Shiva — A Universe in Peril",
+          "n": 3,
+          "title": "Shiva — A Universe in Peril (совмещается с #1 True Neutral)",
           "done": false,
           "image": "https://static.wikia.nocookie.net/megamitensei/images/5/5e/00673_Shiva.png/revision/latest/scale-to-width-down/800?cb=20221028012738",
           "link": "https://megamitensei.fandom.com/wiki/Shiva#Shin_Megami_Tensei_V",
           "imageFit": "contain"
         },
         {
-          "n": 5,
+          "n": 4,
           "title": "Цепочка девяти Fiends и Demi-fiend",
           "done": false,
           "image": "https://static.wikia.nocookie.net/megamitensei/images/1/1f/Demi-fiend_%28SMTV_Render%29.png/revision/latest/scale-to-width-down/800?cb=20211111071638",
@@ -41,7 +41,7 @@
           "imageFit": "contain"
         },
         {
-          "n": 6,
+          "n": 5,
           "title": "Обычный Masakado — Guardian of Tokyo",
           "done": false,
           "image": "https://static.wikia.nocookie.net/megamitensei/images/0/0c/Masakado_A_%28Dx2_Art%29.png/revision/latest/scale-to-width-down/800?cb=20210813090946",
@@ -49,65 +49,79 @@
           "imageFit": "contain"
         },
         {
-          "n": 7,
+          "n": 6,
           "title": "Satan — The Great Adversary",
           "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/2/2f/Satan_SMT_IV_A.png/revision/latest/scale-to-width-down/800?cb=20240505205252",
+          "image": "https://static.wikia.nocookie.net/megamitensei/images/b/b4/00289_Satan.png/revision/latest/scale-to-width-down/800?cb=20221028011638",
           "link": "https://megamitensei.fandom.com/wiki/Satan#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 8,
-          "title": "A Goddess in Training — Artemis",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/8/8c/Artemis_SMT5.png/revision/latest/scale-to-width-down/800?cb=20211111065151",
-          "link": "https://megamitensei.fandom.com/wiki/Artemis#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 9,
-          "title": "The Rage of a Queen — Cleopatra",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/e/e2/Cleopatra_SMT5.png/revision/latest/scale-to-width-down/800?cb=20211021064702",
-          "link": "https://megamitensei.fandom.com/wiki/Cleopatra#Shin_Megami_Tensei_V",
-          "imageFit": "contain"
-        },
-        {
-          "n": 10,
-          "title": "The Doctor's Last Wish — Mephisto",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/b/b5/Mephisto_SMT5.png/revision/latest/scale-to-width-down/800?cb=20211021064722",
-          "link": "https://megamitensei.fandom.com/wiki/Mephisto#Shin_Megami_Tensei_V",
-          "imageFit": "contain"
-        },
-        {
-          "n": 11,
-          "title": "The Guardian of Light — Marici",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/0/0b/Marici_%28Dx2_Art%29.png/revision/latest/scale-to-width-down/800?cb=20210704104251",
-          "link": "https://megamitensei.fandom.com/wiki/Marici#Shin_Megami_Tensei_V:_Vengeance",
           "imageFit": "contain"
         }
       ]
     },
     {
-      "title": "Платные дополнения",
+      "title": "Побочные и DLC-боссы",
       "goals": [
         {
-          "n": 12,
-          "title": "Sakura Cinders of the East",
+          "n": 7,
+          "title": "Именные боссы встроенных DLC и патча 1.0.3",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/megamitensei/images/8/8c/Artemis_SMT5.png/revision/latest/scale-to-width-down/800?cb=20211111065151",
+          "link": "https://megamitensei.fandom.com/wiki/Artemis#Shin_Megami_Tensei_V:_Vengeance",
+          "imageFit": "contain",
+          "gallery": [
+            "https://static.wikia.nocookie.net/megamitensei/images/e/e2/Cleopatra_SMT5.png/revision/latest/scale-to-width-down/800?cb=20211021064702",
+            "https://static.wikia.nocookie.net/megamitensei/images/b/b5/Mephisto_SMT5.png/revision/latest/scale-to-width-down/800?cb=20211021064722",
+            "https://static.wikia.nocookie.net/megamitensei/images/0/0b/Marici_%28Dx2_Art%29.png/revision/latest/scale-to-width-down/800?cb=20210704104251"
+          ],
+          "checklist": [
+            {
+              "label": "Боссы",
+              "items": [
+                {
+                  "title": "A Goddess in Training — Artemis",
+                  "done": false
+                },
+                {
+                  "title": "The Rage of a Queen — Cleopatra",
+                  "done": false
+                },
+                {
+                  "title": "The Doctor's Last Wish — Mephisto",
+                  "done": false
+                },
+                {
+                  "title": "The Guardian of Light — Marici",
+                  "done": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "title": "Платные DLC-боссы: Konohana Sakuya и Dagda",
           "done": false,
           "image": "https://static.wikia.nocookie.net/megamitensei/images/1/11/Konohanasakuya_Artwork.png/revision/latest/scale-to-width-down/800?cb=20240424015850",
           "link": "https://megamitensei.fandom.com/wiki/Konohana_Sakuya#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 13,
-          "title": "Holy Will and Profane Dissent",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/9/9a/Dagda_SMTIV_Final.png/revision/latest/scale-to-width-down/800?cb=20211123031133",
-          "link": "https://megamitensei.fandom.com/wiki/Dagda#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
+          "imageFit": "contain",
+          "gallery": [
+            "https://static.wikia.nocookie.net/megamitensei/images/9/9a/Dagda_SMTIV_Final.png/revision/latest/scale-to-width-down/800?cb=20211123031133"
+          ],
+          "checklist": [
+            {
+              "label": "Платные дополнения",
+              "items": [
+                {
+                  "title": "Sakura Cinders of the East — Konohana Sakuya",
+                  "done": false
+                },
+                {
+                  "title": "Holy Will and Profane Dissent — Dagda",
+                  "done": false
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -115,108 +129,61 @@
       "title": "Сюжетные арки и новый геймплей",
       "goals": [
         {
-          "n": 14,
-          "title": "A Power Beyond Control → The Destined Leader",
+          "n": 9,
+          "title": "Ключевые сюжетные арки побочных боссов",
           "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/3/37/Amanozako.png/revision/latest/scale-to-width-down/800?cb=20221009051742",
-          "link": "https://megamitensei.fandom.com/wiki/Amanozako#Shin_Megami_Tensei_V",
-          "imageFit": "contain"
-        },
-        {
-          "n": 15,
-          "title": "От The Tyrant of Tennozu до A Plot Revealed",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/1/1a/Zeus_SMT5.png/revision/latest?cb=20210927110504",
+          "image": "https://static.wikia.nocookie.net/megamitensei/images/6/6f/Zeus_%28Dx2_Art%29.png/revision/latest/scale-to-width-down/800?cb=20230104040128",
           "link": "https://megamitensei.fandom.com/wiki/Zeus#Shin_Megami_Tensei_V",
-          "imageFit": "contain"
-        },
-        {
-          "n": 16,
-          "title": "The Golden Dragon's Arrival → The Benevolent One",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/a/a3/Kohryu_%28Dx2_Art%29.png/revision/latest/scale-to-width-down/800?cb=20210703223834",
-          "link": "https://megamitensei.fandom.com/wiki/Kohryu#Shin_Megami_Tensei_V_/_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 17,
-          "title": "Heroes of the Celts",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/7/70/Fionn_Mac_Cumhaill.png/revision/latest?cb=20210911014724",
-          "link": "https://megamitensei.fandom.com/wiki/Fionn_mac_Cumhaill#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 18,
-          "title": "Rascal of the Norse",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/d/df/SMTV_Idun_render.png/revision/latest/scale-to-width-down/800?cb=20240229192604",
-          "link": "https://megamitensei.fandom.com/wiki/Idun#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 19,
-          "title": "Supply Run",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/e/ef/Yuzuru_Atsuta_Render.png/revision/latest/scale-to-width-down/800?cb=20210911025353",
-          "link": "https://megamitensei.fandom.com/wiki/Yuzuru_Atsuta#Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 20,
-          "title": "Rite of Resurrection",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/d/d6/SMT5_Khonsu.png/revision/latest/scale-to-width-down/800?cb=20221009052437",
           "imageFit": "contain",
-          "link": "https://megamitensei.fandom.com/wiki/Khonsu#Shin_Megami_Tensei_V"
+          "gallery": [
+            "https://static.wikia.nocookie.net/megamitensei/images/a/a3/Kohryu_%28Dx2_Art%29.png/revision/latest/scale-to-width-down/800?cb=20210703223834",
+            "https://static.wikia.nocookie.net/megamitensei/images/4/4a/SH_Saturnus.png/revision/latest/scale-to-width-down/800?cb=20240505233425"
+          ],
+          "checklist": [
+            {
+              "label": "Арки",
+              "items": [
+                {
+                  "title": "The Tyrant of Tennozu → A Plot Revealed (Demeter и Zeus)",
+                  "done": false
+                },
+                {
+                  "title": "The Gold Dragon's Arrival → The Benevolent One (Huang Long)",
+                  "done": false
+                },
+                {
+                  "title": "God of Old, Devourer of Kin (Saturnus)",
+                  "done": false
+                }
+              ]
+            }
+          ]
         },
         {
-          "n": 21,
-          "title": "Guide to the Lost → Devotion to Order",
+          "n": 10,
+          "title": "Необычные мини-квесты Vengeance: Alice и Turbo Granny",
           "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/d/d6/Armaiti_%28DSSH_Art%29.png/revision/latest/scale-to-width-down/800?cb=20210912224709",
-          "link": "https://megamitensei.fandom.com/wiki/Armaiti#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 22,
-          "title": "The Hunter in White",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/2/22/Kresnik_%28Devil_Summoner_Art%29.png/revision/latest/scale-to-width-down/800?cb=20240504041231",
-          "link": "https://megamitensei.fandom.com/wiki/Kresnik#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 23,
-          "title": "Heroes of Heaven and Earth",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/1/11/00093_Yamata-no-Orochi.png/revision/latest/scale-to-width-down/800?cb=20220802230917",
-          "link": "https://megamitensei.fandom.com/wiki/Yamata-no-Orochi#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 24,
-          "title": "God of Old, Devourer of Kin",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/4/4a/SH_Saturnus.png/revision/latest/scale-to-width-down/800?cb=20240505233425",
-          "link": "https://megamitensei.fandom.com/wiki/Saturnus#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 25,
-          "title": "Alice's Wonderland",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/5/5f/Alice-0.png/revision/latest/scale-to-width-down/800?cb=20231020023714",
+          "image": "https://static.wikia.nocookie.net/megamitensei/images/3/33/P5X_Alice.png/revision/latest?cb=20240502082306",
           "link": "https://megamitensei.fandom.com/wiki/Alice#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
-        },
-        {
-          "n": 26,
-          "title": "Supersonic Racing",
-          "done": false,
-          "image": "https://static.wikia.nocookie.net/megamitensei/images/a/a9/Turbo_Ba_chan.png/revision/latest/scale-to-width-down/800?cb=20211127115658",
-          "link": "https://megamitensei.fandom.com/wiki/Turbo_Granny#Shin_Megami_Tensei_V:_Vengeance",
-          "imageFit": "contain"
+          "imageFit": "contain",
+          "gallery": [
+            "https://static.wikia.nocookie.net/megamitensei/images/a/a9/Turbo_Ba_chan.png/revision/latest/scale-to-width-down/800?cb=20211127115658"
+          ],
+          "checklist": [
+            {
+              "label": "Мини-квесты",
+              "items": [
+                {
+                  "title": "Alice's Wonderland",
+                  "done": false
+                },
+                {
+                  "title": "Supersonic Racing",
+                  "done": false
+                }
+              ]
+            }
+          ]
         }
       ]
     }

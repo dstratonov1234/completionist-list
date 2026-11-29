@@ -6,7 +6,7 @@
       "goals": [
         {
           "n": 1,
-          "title": "Основной сюжет: Monomon, Lurien, Herrah → Hollow Knight",
+          "title": "Основной сюжет: Monomon, Lurien, Herrah → The Hollow Knight",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4b/Screenshot_HK_Hollow_Knight_02.png/revision/latest/scale-to-width-down/800?cb=20200102140054",
@@ -14,37 +14,19 @@
         },
         {
           "n": 2,
-          "title": "Void Heart",
-          "done": true,
-          "date": "2026-10-16",
-          "image": "https://static.wikia.nocookie.net/hollowknight/images/1/14/Screenshot_HK_Void_01.png/revision/latest/scale-to-width-down/800?cb=20200805183750",
-          "link": "https://hollowknight.wiki/w/Void_Heart",
-          "gallery": [
-            "https://static.wikia.nocookie.net/hollowknight/images/5/5c/Screenshot_HK_Void_Heart_01.png/revision/latest/scale-to-width-down/800?cb=20200408155254"
-          ]
-        },
-        {
-          "n": 3,
-          "title": "Концовка Dream No More (бой с Radiance)",
+          "title": "Истинный финал: Void Heart и концовка Dream No More (The Radiance)",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/4/4b/Screenshot_HK_Dream_No_More.png/revision/latest/scale-to-width-down/800?cb=20200803152920",
           "link": "https://hollowknight.wiki/w/Endings_(Hollow_Knight)",
           "gallery": [
-            "https://static.wikia.nocookie.net/hollowknight/images/3/32/Screenshot_HK_Radiance_03.png/revision/latest/scale-to-width-down/800?cb=20200102210737"
+            "https://static.wikia.nocookie.net/hollowknight/images/3/32/Screenshot_HK_Radiance_03.png/revision/latest/scale-to-width-down/800?cb=20200102210737",
+            "https://static.wikia.nocookie.net/hollowknight/images/5/5c/Screenshot_HK_Void_Heart_01.png/revision/latest/scale-to-width-down/800?cb=20200408155254"
           ]
         },
         {
-          "n": 4,
-          "title": "Seer: Awoken Dream Nail и Ascension",
-          "done": true,
-          "date": "2026-10-16",
-          "image": "https://static.wikia.nocookie.net/hollowknight/images/7/79/Screenshot_HK_Seer_02.png/revision/latest/scale-to-width-down/800?cb=20200101233918",
-          "link": "https://hollowknight.wiki/w/Seer"
-        },
-        {
-          "n": 5,
-          "title": "Failed Champion, Soul Tyrant, Lost Kin",
+          "n": 3,
+          "title": "Dream-боссы: Failed Champion, Soul Tyrant, Lost Kin",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/9/9a/Screenshot_HK_Failed_Champion_01.png/revision/latest/scale-to-width-down/800?cb=20200122233823",
@@ -55,7 +37,7 @@
           ]
         },
         {
-          "n": 6,
+          "n": 4,
           "title": "Warrior Dreams: Xero, Gorb, Elder Hu, Marmu, No Eyes, Galien, Markoth",
           "done": true,
           "date": "2026-10-16",
@@ -67,11 +49,11 @@
           ]
         },
         {
-          "n": 7,
-          "title": "Nosk, Traitor Lord, Uumuu, Pale Lurker, The Collector, Watcher Knights, God Tamer, Enraged Guardian",
+          "n": 5,
+          "title": "Опциональные боссы: Nosk, The Collector, Hive Knight (Lifeblood)",
           "done": true,
           "date": "2026-10-16",
-          "image": "https://static.wikia.nocookie.net/hollowknight/images/7/77/Screenshot_HK_Traitor_Lord_04.png/revision/latest/scale-to-width-down/800?cb=20200102182556",
+          "image": "https://static.wikia.nocookie.net/hollowknight/images/1/19/Screenshot_HK_Hive_Knight_01.png/revision/latest/scale-to-width-down/800?cb=20200124134449",
           "link": "https://hollowknight.wiki/w/Bosses_(Hollow_Knight)",
           "gallery": [
             "https://static.wikia.nocookie.net/hollowknight/images/6/61/Screenshot_HK_Nosk_05.png/revision/latest/scale-to-width-down/800?cb=20200124140257",
@@ -79,18 +61,7 @@
           ]
         },
         {
-          "n": 8,
-          "title": "Nailmasters Mato, Sheo, Oro",
-          "done": true,
-          "date": "2026-10-16",
-          "image": "https://static.wikia.nocookie.net/hollowknight/images/0/0d/Screenshot_HK_Nailmaster_Oro_01.png/revision/latest/scale-to-width-down/800?cb=20190403034104",
-          "link": "https://hollowknight.wiki/w/Nailmaster_Oro",
-          "gallery": [
-            "https://static.wikia.nocookie.net/hollowknight/images/a/ae/Screenshot_HK_Nailmaster_Mato_04.png/revision/latest/scale-to-width-down/800?cb=20210112201443"
-          ]
-        },
-        {
-          "n": 9,
+          "n": 6,
           "title": "Colosseum of Fools: три испытания",
           "done": true,
           "date": "2026-10-16",
@@ -98,7 +69,7 @@
           "link": "https://hollowknight.wiki/w/Colosseum_of_Fools"
         },
         {
-          "n": 10,
+          "n": 7,
           "title": "White Palace + Path of Pain",
           "done": true,
           "date": "2026-10-16",
@@ -109,51 +80,92 @@
           ]
         },
         {
-          "n": 11,
-          "title": "Истории Quirrel, Grey Mourner, Cloth, Tiso, Bretta, Zote, Hornet",
+          "n": 8,
+          "title": "Истории персонажей и мастера Халлоунеста",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/4/47/Screenshot_HK_Quirrel_01.png/revision/latest/scale-to-width-down/800?cb=20191028021106",
-          "link": "https://hollowknight.wiki/w/Quirrel",
+          "link": "https://hollowknight.wiki/w/NPCs_(Hollow_Knight)",
           "gallery": [
             "https://static.wikia.nocookie.net/hollowknight/images/7/79/Screenshot_HK_Cloth_01.png/revision/latest/scale-to-width-down/800?cb=20200101233722",
-            "https://static.wikia.nocookie.net/hollowknight/images/6/67/Screenshot_HK_Grey_Mourner_07.png/revision/latest/scale-to-width-down/800?cb=20200621115928"
+            "https://static.wikia.nocookie.net/hollowknight/images/8/86/Screenshot_HK_Last_Stag_02.png/revision/latest/scale-to-width-down/800?cb=20200103110046",
+            "https://static.wikia.nocookie.net/hollowknight/images/7/79/Screenshot_HK_Seer_02.png/revision/latest/scale-to-width-down/800?cb=20200101233918",
+            "https://static.wikia.nocookie.net/hollowknight/images/0/0d/Screenshot_HK_Nailmaster_Oro_01.png/revision/latest/scale-to-width-down/800?cb=20190403034104"
+          ],
+          "checklist": [
+            {
+              "label": "Истории персонажей",
+              "items": [
+                {
+                  "title": "Quirrel — финальная встреча у Blue Lake",
+                  "done": true
+                },
+                {
+                  "title": "The Last Stag — открытие Stag Nest в Howling Cliffs",
+                  "done": true
+                },
+                {
+                  "title": "Cloth — завершение линии (Queen's Gardens или Dirtmouth)",
+                  "done": true
+                },
+                {
+                  "title": "Tiso — финал пути в Kingdom's Edge",
+                  "done": true
+                },
+                {
+                  "title": "Zote — спасение в Greenpath и Deepnest, встреча в Колизее и Dirtmouth",
+                  "done": true
+                },
+                {
+                  "title": "Bretta — спасение в Fungal Wastes и открытие подвала в Dirtmouth",
+                  "done": true
+                },
+                {
+                  "title": "Grey Mourner — доставка Delicate Flower на могилу в Queen's Gardens",
+                  "done": true
+                }
+              ]
+            },
+            {
+              "label": "Провидица и мастера гвоздя",
+              "items": [
+                {
+                  "title": "Seer — Awoken Dream Nail (1800 Essence) и Ascension (2400 Essence)",
+                  "done": true
+                },
+                {
+                  "title": "Nailmasters Mato, Sheo, Oro — изучить все 3 Nail Arts (Cyclone Slash, Great Slash, Dash Slash)",
+                  "done": true
+                }
+              ]
+            }
           ]
         },
         {
-          "n": 12,
-          "title": "Hidden Dreams: Grey Prince Zote, White Defender (5 из 5), Stag Nest",
+          "n": 9,
+          "title": "Hidden Dreams: Grey Prince Zote и White Defender (по 1 победе), Hidden Station",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/6/67/Screenshot_HK_Grey_Prince_Zote_05.png/revision/latest/scale-to-width-down/800?cb=20200125133605",
           "link": "https://hollowknight.wiki/w/Hidden_Dreams",
           "gallery": [
-            "https://static.wikia.nocookie.net/hollowknight/images/9/9b/Screenshot_HK_White_Defender_01.png/revision/latest/scale-to-width-down/800?cb=20220622094953",
-            "https://static.wikia.nocookie.net/hollowknight/images/8/86/Screenshot_HK_Last_Stag_02.png/revision/latest/scale-to-width-down/800?cb=20200103110046"
+            "https://static.wikia.nocookie.net/hollowknight/images/9/9b/Screenshot_HK_White_Defender_01.png/revision/latest/scale-to-width-down/800?cb=20220622094953"
           ]
         },
         {
-          "n": 13,
-          "title": "Grimm Troupe: Troupe Master Grimm + финал квеста (Banishment)",
+          "n": 10,
+          "title": "The Grimm Troupe: Troupe Master Grimm и финал квеста (Banishment)",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/b/b5/Screenshot_HK_Grimm_05.png/revision/latest/scale-to-width-down/800?cb=20200106141859",
-          "link": "https://hollowknight.wiki/w/Grimm_Troupe",
+          "link": "https://hollowknight.wiki/w/The_Grimm_Troupe",
           "gallery": [
             "https://static.wikia.nocookie.net/hollowknight/images/4/44/Screenshot_HK_Brumm_03.png/revision/latest/scale-to-width-down/800?cb=20200102173048"
           ]
         },
         {
-          "n": 14,
-          "title": "Lifeblood: Hive Knight",
-          "done": true,
-          "date": "2026-10-16",
-          "image": "https://static.wikia.nocookie.net/hollowknight/images/1/19/Screenshot_HK_Hive_Knight_01.png/revision/latest/scale-to-width-down/800?cb=20200124134449",
-          "link": "https://hollowknight.wiki/w/Hive_Knight"
-        },
-        {
-          "n": 15,
-          "title": "Pantheon of the Master (Oro & Mato), Pantheon of the Artist (Paintmaster Sheo)",
+          "n": 11,
+          "title": "Pantheon of the Master (Brothers Oro & Mato) и Pantheon of the Artist (Paintmaster Sheo)",
           "done": true,
           "date": "2026-10-16",
           "image": "https://static.wikia.nocookie.net/hollowknight/images/4/40/Screenshot_HK_Brothers_Oro_%26_Mato_04.png/revision/latest/scale-to-width-down/800?cb=20200116124416",
@@ -163,27 +175,27 @@
           ]
         },
         {
-          "n": 16,
-          "title": "Pantheon of the Sage",
+          "n": 12,
+          "title": "Pantheon of the Sage (Great Nailsage Sly)",
           "done": false,
           "image": "https://static.wikia.nocookie.net/hollowknight/images/3/39/Screenshot_HK_Great_Nailsage_Sly_02.png/revision/latest/scale-to-width-down/800?cb=20200116125000",
           "link": "https://hollowknight.wiki/w/Pantheon_of_the_Sage"
         },
         {
-          "n": 17,
-          "title": "Pantheon of the Knight",
+          "n": 13,
+          "title": "Pantheon of the Knight (Pure Vessel)",
           "done": false,
           "image": "https://static.wikia.nocookie.net/hollowknight/images/c/c4/Screenshot_HK_Pure_Vessel_01.png/revision/latest/scale-to-width-down/800?cb=20200116125445",
           "link": "https://hollowknight.wiki/w/Pantheon_of_the_Knight"
         },
         {
-          "n": 18,
-          "title": "Pantheon of Hallownest → концовка Embrace the Void",
+          "n": 14,
+          "title": "Nightmare King Grimm (Hall of Gods, Attuned)",
           "done": false,
-          "image": "https://static.wikia.nocookie.net/hollowknight/images/7/7e/Screenshot_HK_Absolute_Radiance_01.png/revision/latest/scale-to-width-down/800?cb=20200116125819",
-          "link": "https://hollowknight.wiki/w/Pantheon_of_Hallownest",
+          "image": "https://static.wikia.nocookie.net/hollowknight/images/9/98/Screenshot_HK_Nightmare_King_Grimm_01.png/revision/latest/scale-to-width-down/800?cb=20200125132506",
+          "link": "https://hollowknight.wiki/w/Nightmare_King_Grimm",
           "gallery": [
-            "https://static.wikia.nocookie.net/hollowknight/images/6/63/Screenshot_HK_Pantheon_of_Hallownest_03.png/revision/latest/scale-to-width-down/800?cb=20210417132034"
+            "https://static.wikia.nocookie.net/hollowknight/images/e/e1/Godhome_Arena_Nightmare_King_Grimm.png/revision/latest/scale-to-width-down/800?cb=20190618180838"
           ]
         }
       ]

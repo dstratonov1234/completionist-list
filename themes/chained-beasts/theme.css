@@ -1,7 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Russo+One&family=Shantell+Sans:wght@700&display=swap");
+
 /* Chained Beasts — «Вердикт толпы».
    Комикс-тушь на малиновом: баннер — один мазок краски с ареной, логотипом и цепью к лавровому венку; наведение —
-   трибуны поднимаются, толпа бросает розы; заставка — экран закрашивают мазки кистью, логотип падает с ударом;
-   страница — рваные знамёна на цепях под балками арены, первое — знамя игры с лавровым венком прогресса. */
+   трибуны поднимаются, толпа бросает розы; заставка — экран закрашивают мазки кистью, за логотипом натягиваются цепи;
+   страница — рваные знамёна на толстых цепях под балками арены на фоне Колизея из официального арта. */
 
 .gbanner[data-game="chained-beasts"],
 .stage-layer[data-game="chained-beasts"],
@@ -17,8 +19,12 @@
   --cb-paint: #f4ecd8;
   --cb-teal: #4fe0cf;
   --cb-gold: #f2c14e;
+  --cb-gold-hi: #ffe39a;
   --cb-gold-lo: #9a6716;
-  --cb-chain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='28'%3E%3Cellipse cx='7' cy='8' rx='5' ry='7.2' fill='none' stroke='%230b0710' stroke-width='4.2'/%3E%3Cellipse cx='7' cy='8' rx='5' ry='7.2' fill='none' stroke='%23857b91' stroke-width='2'/%3E%3Crect x='5.2' y='13' width='3.6' height='15.5' rx='1.8' fill='%23564e63' stroke='%230b0710' stroke-width='1.3'/%3E%3C/svg%3E");
+  --cb-display: "Russo One", var(--t-display, sans-serif);
+  --cb-comic: "Shantell Sans", var(--t-body, sans-serif);
+  --cb-chain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='34'%3E%3Cellipse cx='10' cy='10' rx='6.8' ry='8.8' fill='none' stroke='%230b0710' stroke-width='5.5'/%3E%3Cellipse cx='10' cy='10' rx='6.8' ry='8.8' fill='none' stroke='%23a89eb6' stroke-width='2.6'/%3E%3Cellipse cx='9' cy='8.5' rx='5.2' ry='6.5' fill='none' stroke='%23e8e0f0' stroke-width='1' stroke-dasharray='7 24'/%3E%3Crect x='7' y='16' width='6' height='18' rx='3' fill='%236c637c' stroke='%230b0710' stroke-width='2.2'/%3E%3Crect x='8.5' y='18' width='1.6' height='12' rx='0.8' fill='%23cdc4d8'/%3E%3C/svg%3E");
+  --cb-chain-h: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='22'%3E%3Cellipse cx='11' cy='11' rx='9' ry='6.8' fill='none' stroke='%230b0710' stroke-width='5.2'/%3E%3Cellipse cx='11' cy='11' rx='9' ry='6.8' fill='none' stroke='%23dfd6c2' stroke-width='2.4'/%3E%3Crect x='17' y='8' width='19' height='6' rx='3' fill='%23cfc5b0' stroke='%230b0710' stroke-width='2.2'/%3E%3C/svg%3E");
 }
 
 .cb-sr {
@@ -30,7 +36,14 @@
   white-space: nowrap;
 }
 
-.cb-title-txt { color: var(--cb-paint); font: 400 clamp(28px, 4vw, 56px)/1 var(--t-display, sans-serif); letter-spacing: 0.02em; text-shadow: 3px 3px 0 var(--cb-ink); }
+.cb-title-txt {
+  color: var(--cb-paint);
+  font: 400 clamp(28px, 4vw, 56px)/1 var(--cb-display);
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 2px var(--cb-ink);
+  paint-order: stroke fill;
+  text-shadow: 3px 3px 0 var(--cb-ink);
+}
 
 /* ====================================================================================
    Главная: мазок краски с ареной, цепью и венком
@@ -47,14 +60,14 @@
 }
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) { transform: none; box-shadow: none; outline: none; }
 
-.cb-ban { --lw: 330px; position: relative; display: block; height: 210px; }
+.cb-ban { --lw: 312px; position: relative; display: block; height: 210px; }
 
 /* толпа сидит за мазком; при выделении вскакивает над его краем */
 .cb-ban-crowd {
   position: absolute;
   z-index: 0;
-  left: 1%;
-  right: 1%;
+  left: 2%;
+  right: 2%;
   top: -54px;
   height: 104px;
   filter: drop-shadow(0 -2px 0 #ff8aa6) drop-shadow(0 -1px 6px rgba(255, 150, 170, 0.6));
@@ -72,43 +85,76 @@
   mask-composite: intersect;
 }
 
+/* внешняя обёртка мазка: строго внутри границ .cat-inner, несёт золотое сияние фокуса по силуэту */
+.cb-ban-wrap {
+  position: absolute;
+  z-index: 1;
+  inset: -6px 6px;
+  transition: filter 0.3s ease;
+}
+
 /* сам мазок: края — край мазка кистью, внутри — арена и гладиаторы */
 .cb-ban-stroke {
   position: absolute;
-  z-index: 1;
-  inset: -6px -1%;
+  inset: 0;
   overflow: hidden;
-  background: var(--cb-red-deep);
+  background: linear-gradient(90deg, #9a0a36 0%, #c90c44 48%, #c90c44 76%, #8f0d3b 94%, #6a0928 100%);
   -webkit-mask: url(assets/brush-crimson.webp) center / 100% 100% no-repeat;
   mask: url(assets/brush-crimson.webp) center / 100% 100% no-repeat;
 }
+
+/* официальный арт: сдвинут вниз под верхний рваный край мазка, чтобы уши/грива льва и клинок волка читались целиком */
 .cb-ban-hero {
   position: absolute;
-  right: -3%;
-  top: -14%;
-  height: 165%;
-  width: auto;
-  max-width: none;
-  -webkit-mask: linear-gradient(90deg, transparent 0, #000 16%);
-  mask: linear-gradient(90deg, transparent 0, #000 16%);
-  transform-origin: 75% 60%;
+  right: 1.4%;
+  top: 13.5%;
+  width: 68%;
+  height: 86.5%;
+  object-fit: cover;
+  object-position: 100% 0%;
+  -webkit-mask: linear-gradient(90deg, transparent 0, #000 19%), linear-gradient(180deg, transparent 0, #000 1.6%);
+  -webkit-mask-composite: source-in;
+  mask: linear-gradient(90deg, transparent 0, #000 19%), linear-gradient(180deg, transparent 0, #000 1.6%);
+  mask-composite: intersect;
+  transform-origin: 78% 58%;
   transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.25, 1.1);
 }
-.cb-ban-tint { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(40, 4, 16, 0.7) 0, rgba(60, 6, 22, 0.35) 34%, transparent 55%); }
-.cb-ban-flash { position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 40%, rgba(255, 236, 214, 0.55), transparent 60%); opacity: 0; }
+.cb-ban-tint { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(40, 4, 16, 0.68) 0, rgba(60, 6, 22, 0.3) 30%, transparent 50%); }
+.cb-ban-flash { position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 42%, rgba(255, 236, 214, 0.48), transparent 58%); opacity: 0; }
 
-.cb-ban-logo { position: absolute; z-index: 3; left: 3%; top: 50%; height: 168px; transform: translateY(-50%) rotate(-3deg); transform-origin: 30% 50%; transition: transform 0.5s cubic-bezier(0.3, 1.6, 0.5, 1); }
+/* розы летят в открытой зоне арены (под логотипом и счётчиком, не закрывая зверей), с комиксной чёрной обводкой */
+.cb-ban-roses { position: absolute; z-index: 2; inset: 0; pointer-events: none; }
+.cb-ban-rose {
+  position: absolute;
+  left: var(--x);
+  bottom: 10px;
+  width: 42px;
+  height: auto;
+  opacity: 0;
+  filter: drop-shadow(1.5px 0 0 #0b0710) drop-shadow(-1.5px 0 0 #0b0710) drop-shadow(0 1.5px 0 #0b0710) drop-shadow(0 -1.5px 0 #0b0710) drop-shadow(2px 3px 0 rgba(11, 7, 16, 0.55));
+}
+
+.cb-ban-logo {
+  position: absolute;
+  z-index: 4;
+  left: 3.4%;
+  top: 50%;
+  height: 158px;
+  transform: translateY(-50%) rotate(-3deg);
+  transform-origin: 30% 50%;
+  transition: transform 0.5s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
 .cb-ban-logo img { display: block; height: 100%; width: auto; filter: drop-shadow(4px 5px 0 rgba(11, 7, 16, 0.55)); }
-.cb-ban-logo .cb-title-txt { display: block; padding-top: 50px; font-size: 40px; white-space: nowrap; }
+.cb-ban-logo .cb-title-txt { display: block; padding-top: 48px; font-size: 38px; white-space: nowrap; }
 
-/* цепь от логотипа к венку: звено на условие, выполненные раскалены */
+/* цепь от логотипа к венку: первое золотое звено вынесено чуть правее контура логотипа для мгновенной читаемости */
 .cb-ban-chain {
-  --lk: clamp(10px, calc(100cqw / var(--n) * 0.56), 26px);
+  --lk: clamp(10px, calc(100cqw / var(--n) * 0.56), 24px);
   --step: calc(100cqw / max(var(--n) - 1, 1));
   position: absolute;
-  z-index: 2;
-  left: calc(3% + var(--lw) - 34px);
-  width: min(24%, 300px);
+  z-index: 3;
+  left: calc(3.4% + var(--lw) - 22px);
+  width: min(19%, 222px);
   top: 50%;
   height: 0;
   container-type: inline-size;
@@ -130,48 +176,87 @@
 .cb-link.on { border-color: #ffc94a; box-shadow: 0 0 0 1.8px var(--cb-ink), inset 0 0 0 1.8px var(--cb-ink), 0 0 10px 3px rgba(255, 170, 60, 0.9); }
 .cb-link.on::after { background: #ffc94a; }
 
-.cb-ban-score { position: absolute; z-index: 3; left: calc(3% + var(--lw) - 34px + min(24%, 300px) + 6px); top: 50%; width: 118px; aspect-ratio: 520 / 481; transform: translateY(-48%); transition: transform 0.45s cubic-bezier(0.3, 1.7, 0.5, 1); }
-.cb-ban-score img { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(3px 4px 0 rgba(11, 7, 16, 0.5)); }
+.cb-ban-score {
+  position: absolute;
+  z-index: 4;
+  left: calc(3.4% + var(--lw) - 22px + min(19%, 222px) + 6px);
+  top: 50%;
+  width: 112px;
+  aspect-ratio: 520 / 481;
+  transform: translateY(-48%);
+  transition: transform 0.45s cubic-bezier(0.3, 1.7, 0.5, 1);
+}
+.cb-ban-score img { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(3px 4px 0 rgba(11, 7, 16, 0.6)); }
 .cb-ban-score b,
-.cb-ban-score i { position: absolute; left: 0; right: 0; text-align: center; color: var(--cb-paint); font-style: normal; font-family: var(--t-display, sans-serif); -webkit-text-stroke: 1.5px var(--cb-ink); paint-order: stroke fill; text-shadow: 2px 2px 0 var(--cb-ink); }
-.cb-ban-score b { top: 22%; font-size: 40px; line-height: 1; }
-.cb-ban-score i { top: 60%; font-size: 17px; line-height: 1; opacity: 0.9; }
-
-.cb-ban-roses { position: absolute; z-index: 4; inset: 0; pointer-events: none; }
-.cb-ban-rose { position: absolute; left: var(--x); bottom: -10px; width: 50px; height: auto; opacity: 0; filter: drop-shadow(1.5px 0 0 #f4ecd8) drop-shadow(-1.5px 0 0 #f4ecd8) drop-shadow(0 1.5px 0 #f4ecd8) drop-shadow(0 -1.5px 0 #f4ecd8) drop-shadow(2px 3px 0 rgba(11, 7, 16, 0.5)); }
+.cb-ban-score i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: var(--cb-paint);
+  font-style: normal;
+  font-weight: 400;
+  font-family: var(--cb-display);
+  -webkit-text-stroke: 3px var(--cb-ink);
+  paint-order: stroke fill;
+  text-shadow: 2px 3px 0 var(--cb-ink);
+}
+.cb-ban-score b { top: 20%; font-size: 38px; line-height: 1; }
+.cb-ban-score i { top: 59%; font-size: 16px; line-height: 1; -webkit-text-stroke-width: 2.5px; color: var(--cb-gold-hi); }
 
 /* выделение: толпа вскакивает, цепь рывком натягивается, гладиаторы подаются вперёд, летят розы */
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-crowd { transform: translateY(0); animation: cb-cheer 0.5s ease-in-out 0.45s infinite alternate; }
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-link { transform: translate(-50%, calc(-50% + var(--y1) * var(--sk, 1))) rotate(calc(var(--a1) * var(--ska, 1))); }
-.gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-hero { transform: scale(1.06) translateX(-1.5%); }
+.gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-hero { transform: scale(1.04) translateX(-1.2%); }
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-flash { animation: cb-flash 0.6s ease-out 1; }
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-logo { transform: translateY(-50%) rotate(-5deg) scale(1.05); }
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-score { transform: translateY(-48%) scale(1.1) rotate(4deg); }
 .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-rose { animation: cb-rose 1.15s cubic-bezier(0.2, 0.7, 0.4, 1) var(--d) 1 both; }
-.gbanner[data-game="chained-beasts"]:focus-visible .cb-ban-stroke { background: var(--cb-paint); }
-.gbanner[data-game="chained-beasts"]:focus-visible .cb-ban::after { content: ""; position: absolute; z-index: 0; inset: -14px -1.6%; background: var(--cb-paint); -webkit-mask: url(assets/brush-ink.webp) center / 100% 100% no-repeat; mask: url(assets/brush-ink.webp) center / 100% 100% no-repeat; }
+
+/* фокус клавиатуры: благородный имперско-золотой ореол строго по контуру мазка */
+.gbanner[data-game="chained-beasts"]:focus-visible .cb-ban-wrap {
+  filter: drop-shadow(0 0 2px #ffe39a) drop-shadow(0 0 7px rgba(242, 193, 78, 0.85)) drop-shadow(0 0 11px rgba(226, 23, 79, 0.55));
+}
+.gbanner[data-game="chained-beasts"]:focus-visible .cb-ban-score {
+  filter: drop-shadow(0 0 8px rgba(255, 227, 154, 0.75));
+}
 
 @keyframes cb-cheer { to { transform: translateY(-5px); } }
 @keyframes cb-flash { 30% { opacity: 1; } }
 @keyframes cb-rose {
-  0% { opacity: 0; transform: translate(0, 30px) rotate(0); }
-  12% { opacity: 1; }
+  0% { opacity: 0; transform: translate(0, 8px) rotate(0); }
+  14% { opacity: 1; }
   70% { opacity: 1; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)); }
-  100% { opacity: 0; transform: translate(calc(var(--dx) * 1.1), calc(var(--dy) + 40px)) rotate(var(--rot)); }
+  100% { opacity: 0; transform: translate(calc(var(--dx) * 1.08), calc(var(--dy) + 26px)) rotate(var(--rot)); }
 }
 
 @media (max-width: 600px) {
-  .cb-ban { --lw: 196px; height: 178px; }
-  .cb-ban-logo { top: 8px; height: 100px; transform: rotate(-3deg); }
+  .cb-ban { --lw: 184px; height: 182px; }
+  .cb-ban-wrap { inset: -4px 2px; }
+  .cb-ban-stroke { background: linear-gradient(90deg, #9a0a36 0%, #c90c44 58%, #8f0d3b 95%, #6a0928 100%); }
+  .cb-ban-logo { left: 3%; top: 10px; height: 94px; transform: rotate(-3deg); }
   .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-logo { transform: rotate(-5deg) scale(1.05); }
-  .cb-ban-hero { right: -30%; top: -6%; height: 140%; }
+  /* на 375px: только синегривый лев и щит справа с полными ушами/гривой, без обрывка волка за логотипом */
+  .cb-ban-hero {
+    right: 0;
+    top: 12%;
+    width: 53%;
+    height: 88%;
+    object-fit: cover;
+    object-position: 95% 0%;
+    -webkit-mask: linear-gradient(90deg, transparent 0, #000 26%), linear-gradient(180deg, transparent 0, #000 1.6%);
+    -webkit-mask-composite: source-in;
+    mask: linear-gradient(90deg, transparent 0, #000 26%), linear-gradient(180deg, transparent 0, #000 1.6%);
+    mask-composite: intersect;
+  }
+  .cb-ban-tint { background: linear-gradient(90deg, rgba(40, 4, 16, 0.62) 0, rgba(60, 6, 22, 0.22) 48%, transparent 66%); }
   .cb-ban-score { left: 4%; top: 104px; width: 70px; transform: none; }
   .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) .cb-ban-score { transform: scale(1.08) rotate(4deg); }
-  .cb-ban-chain { --lk: clamp(13px, calc(100cqw / var(--n) * 0.6), 20px); left: calc(4% + 78px); width: 44%; top: 136px; }
-  .cb-ban-chain .cb-link { border-width: 2.5px; }
-  .cb-ban-chain { --sk: 0.45; --ska: 1.1; }
-  .cb-ban-score b { font-size: 24px; }
-  .cb-ban-score i { font-size: 11px; }
+  /* цепь идёт от золотого венка и плавно смыкается с цепью кистеня Льва, не обрываясь посреди фигуры */
+  .cb-ban-chain { --lk: clamp(11px, calc(100cqw / var(--n) * 0.56), 16px); left: calc(4% + 73px); width: 29%; top: 138px; --sk: 0.36; --ska: 1.0; }
+  .cb-ban-chain .cb-link { border-width: 2.4px; }
+  .cb-ban-score b { font-size: 24px; -webkit-text-stroke-width: 2px; }
+  .cb-ban-score i { font-size: 11px; -webkit-text-stroke-width: 1.8px; }
   .gbanner[data-game="chained-beasts"] { margin-top: 46px; }
   .cb-ban-crowd { top: -40px; height: 70px; transform: translateY(46px); }
 }
@@ -205,7 +290,7 @@
 /* броски из толпы: по дуге над ареной */
 .cb-st-throw { left: var(--x0); bottom: 16vh; opacity: 0; animation: cb-tx var(--t) linear var(--d) infinite paused; }
 .cb-st-throw > span { display: block; animation: cb-ty var(--t) var(--d) infinite paused; }
-.cb-st-throw img { display: block; width: clamp(34px, 3vw, 54px); height: auto; filter: drop-shadow(1.5px 0 0 #f4ecd8) drop-shadow(-1.5px 0 0 #f4ecd8) drop-shadow(0 1.5px 0 #f4ecd8) drop-shadow(0 -1.5px 0 #f4ecd8); animation: cb-spin var(--t) linear var(--d) infinite paused; }
+.cb-st-throw img { display: block; width: clamp(34px, 3vw, 54px); height: auto; filter: drop-shadow(1.5px 0 0 #0b0710) drop-shadow(-1.5px 0 0 #0b0710) drop-shadow(0 1.5px 0 #0b0710) drop-shadow(0 -1.5px 0 #0b0710); animation: cb-spin var(--t) linear var(--d) infinite paused; }
 .stage-layer[data-game="chained-beasts"].on .cb-st-throw { opacity: 1; transition: opacity 0.6s ease 0.9s; }
 .stage-layer[data-game="chained-beasts"].on :is(.cb-st-throw, .cb-st-throw > span, .cb-st-throw img) { animation-play-state: running; }
 @keyframes cb-tx { to { transform: translateX(var(--tx)); } }
@@ -220,7 +305,7 @@
 .cb-st-vig { inset: 0; background: radial-gradient(ellipse 85% 75% at var(--bcx, 50%) var(--bcy, 40%), transparent 40%, rgba(8, 2, 6, 0.65) 100%); }
 
 /* ====================================================================================
-   Заставка: мазки кистью закрашивают экран, логотип падает с ударом
+   Заставка: мазки кистью закрашивают экран, цепь натягивается, логотип падает с ударом
    ==================================================================================== */
 
 .cb-wipe { position: fixed; inset: 0; z-index: 75; overflow: hidden; pointer-events: none; }
@@ -233,14 +318,16 @@
   height: var(--h);
   max-width: none;
   object-fit: fill;
+  -webkit-mask: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+  mask: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
   transform: translate(calc(-50% + var(--from) * 160vw), -50%) rotate(var(--r));
   transition: transform 430ms cubic-bezier(0.25, 0.9, 0.3, 1) calc(var(--i) * 75ms);
   will-change: transform;
 }
 .cb-wipe.in .cb-stroke { transform: translate(-50%, -50%) rotate(var(--r)); }
 .cb-wipe.still .cb-stroke { transition: none; }
-.cb-wipe.out .cb-stroke { transform: translate(calc(-50% - var(--from) * 170vw), -50%) rotate(calc(var(--r) * -1)); transition: transform 520ms cubic-bezier(0.45, 0, 0.7, 0.45) calc(var(--o) * 60ms); }
-.cb-wipe.out .cb-wipe-base { opacity: 0; transition: opacity 0.28s ease 0.04s; }
+.cb-wipe.out .cb-stroke { transform: translate(calc(-50% - var(--from) * 170vw), -50%) rotate(calc(var(--r) * -1)); transition: transform 500ms cubic-bezier(0.45, 0, 0.7, 0.45) calc(var(--o) * 55ms); }
+.cb-wipe.out .cb-wipe-base { opacity: 0; transition: opacity 0.2s ease 0.16s; }
 .cb-wipe-flash {
   position: absolute;
   left: 50%;
@@ -253,13 +340,42 @@
   mask: radial-gradient(circle, transparent 16%, #000 30%, #000 50%, transparent 64%);
   opacity: 0;
 }
-.cb-wipe-title { position: fixed; inset: 0; z-index: 76; display: grid; place-items: center; pointer-events: none; transition: opacity 0.32s ease, transform 0.45s ease; }
-.cb-wipe-shake { display: block; }
+.cb-wipe-title {
+  position: fixed;
+  inset: 0;
+  z-index: 76;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  transition: transform 360ms cubic-bezier(0.55, 0, 0.88, 0.35), opacity 140ms ease 200ms;
+}
+/* две половины комиксной цепи, натянутые за логотипом и резко рвущиеся при открытии */
+.cb-wipe-chain {
+  position: absolute;
+  top: 50%;
+  width: 54vw;
+  height: 22px;
+  margin-top: -11px;
+  background: var(--cb-chain-h) 0 50% / 36px 22px repeat-x;
+  filter: drop-shadow(0 4px 0 rgba(11, 7, 16, 0.65));
+  opacity: 0;
+  transition: transform 0.36s cubic-bezier(0.2, 0.85, 0.3, 1.1), opacity 0.2s ease;
+}
+.cb-wipe-chain.l { left: -2vw; transform: translateX(-56vw) rotate(-3deg); transform-origin: 100% 50%; }
+.cb-wipe-chain.r { right: -2vw; transform: translateX(56vw) rotate(3deg); transform-origin: 0% 50%; }
+.cb-wipe-title.in .cb-wipe-chain { opacity: 0.95; }
+.cb-wipe-title.in .cb-wipe-chain.l { transform: translateX(0) rotate(-2deg); }
+.cb-wipe-title.in .cb-wipe-chain.r { transform: translateX(0) rotate(-2deg); }
+.cb-wipe-title.out .cb-wipe-chain.l { transform: translateX(-68vw) rotate(-12deg); opacity: 0; transition: transform 280ms cubic-bezier(0.5, 0, 0.85, 0.3), opacity 160ms ease 120ms; }
+.cb-wipe-title.out .cb-wipe-chain.r { transform: translateX(68vw) rotate(12deg); opacity: 0; transition: transform 280ms cubic-bezier(0.5, 0, 0.85, 0.3), opacity 160ms ease 120ms; }
+
+.cb-wipe-shake { position: relative; z-index: 1; display: block; }
 .cb-wipe-logo { display: block; width: min(700px, 82vw); height: auto; opacity: 0; transform: scale(1.7) rotate(-6deg); filter: drop-shadow(6px 8px 0 rgba(11, 7, 16, 0.55)); }
 span.cb-wipe-logo { width: auto; }
 .cb-wipe-title.in .cb-wipe-logo { animation: cb-slam 0.4s cubic-bezier(0.25, 0.9, 0.3, 1.15) forwards; }
 .cb-wipe-title.in .cb-wipe-shake { animation: cb-shake 0.32s linear 0.22s 1; }
-.cb-wipe-title.out { opacity: 0; transform: scale(1.12); }
+/* логотип резко вылетает вместе со срывом мазков, не превращаясь в бледный силуэт */
+.cb-wipe-title.out { opacity: 0; transform: translateX(58vw) scale(1.1) rotate(5deg); }
 .cb-wipe.landed:not(.still) .cb-wipe-flash,
 .cb-wipe.still.slam .cb-wipe-flash { animation: cb-burst 0.42s ease-out 0.22s 1 both; }
 @keyframes cb-slam {
@@ -280,138 +396,365 @@ span.cb-wipe-logo { width: auto; }
 }
 
 /* ====================================================================================
-   Страница: знамёна под балками арены
+   Страница: знамёна под балками арены на фоне Колизея
    ==================================================================================== */
 
 html[data-game="chained-beasts"] body { background: #14060d; }
-.cb { position: relative; color: var(--cb-paint); font-family: var(--t-body, sans-serif); overflow-x: clip; }
+.cb { position: relative; min-height: 100vh; color: var(--cb-paint); font-family: var(--t-body, sans-serif); overflow-x: clip; }
 
-.cb-wall { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: url(assets/arena.webp) center / cover, #5f0b26; }
-.cb-wall-dark { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 70% at 50% 30%, transparent 30%, rgba(14, 4, 12, 0.7) 100%), linear-gradient(180deg, rgba(20, 6, 14, 0.15), rgba(18, 8, 30, 0.6)); }
-.cb-wall-crowd { position: absolute; left: -2%; right: -2%; bottom: -1vh; height: 20vh; background: #0a0308; -webkit-mask: url(assets/crowd-mask.webp) 20% 100% / auto 100% repeat-x; mask: url(assets/crowd-mask.webp) 20% 100% / auto 100% repeat-x; opacity: 0.92; }
-.cb-page { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 78px 26px 22vh; }
+/* сквозной фон всей высоты страницы: наверху — официальный Колизей из hero.jpg, ниже — каменное подтрибунье,
+   отблески факелов и силуэты фоновых цепей, чтобы нижние ряды не висели в плоской черноте */
+.cb-wall {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 65% 420px at 50% 1100px, rgba(160, 18, 62, 0.22), transparent 72%),
+    radial-gradient(ellipse 65% 420px at 50% 1750px, rgba(150, 16, 56, 0.2), transparent 72%),
+    radial-gradient(ellipse 55% 320px at 14% 1380px, rgba(220, 74, 48, 0.14), transparent 68%),
+    radial-gradient(ellipse 55% 320px at 86% 1520px, rgba(220, 74, 48, 0.14), transparent 68%),
+    url(assets/arena.webp) 50% 0 / 100% 820px no-repeat,
+    #180610;
+}
+/* официальный арт Колизея и штандартов арены (левая 60%-зона reference/hero.jpg — только арена, копья и цепи, без обрезков персонажей) */
+.cb-wall-hero {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 168%;
+  max-width: none;
+  height: 760px;
+  object-fit: cover;
+  object-position: 0% 10%;
+  opacity: 0.44;
+  filter: saturate(1.12) contrast(1.1);
+  mix-blend-mode: luminosity;
+  -webkit-mask: linear-gradient(180deg, #000 0%, #000 56%, transparent 96%);
+  mask: linear-gradient(180deg, #000 0%, #000 56%, transparent 96%);
+}
+/* каменная кладка подтрибунья и далёкие висячие цепи в нижних рядах */
+.cb-wall-stone {
+  position: absolute;
+  inset: 640px 0 0;
+  opacity: 0.38;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='320' viewBox='0 0 280 320'%3E%3Cpath d='M0 0h280v320H0zM38 320V144a102 102 0 0 1 204 0v176h-18V144a84 84 0 0 0-168 0v176z' fill='%23080207' fill-rule='evenodd'/%3E%3Cpath d='M0 80h280M0 160h280M0 240h280M140 0v80M70 80v80M210 80v80M140 160v80M70 240v80M210 240v80' stroke='%23641638' stroke-width='1.5' opacity='0.55'/%3E%3C/svg%3E") 50% 0 / 280px 320px repeat;
+  -webkit-mask: linear-gradient(180deg, transparent 0%, #000 18%);
+  mask: linear-gradient(180deg, transparent 0%, #000 18%);
+}
+.cb-wall-dark {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 92% 720px at 50% 240px, transparent 28%, rgba(14, 4, 12, 0.62) 100%),
+    linear-gradient(180deg, rgba(165, 10, 56, 0.28) 0, rgba(20, 6, 14, 0.22) 520px, rgba(16, 5, 14, 0.45) 100%);
+}
+.cb-wall-crowd {
+  position: fixed;
+  left: -2%;
+  right: -2%;
+  bottom: -1vh;
+  z-index: 0;
+  height: 16vh;
+  pointer-events: none;
+  background: #0a0308;
+  -webkit-mask: url(assets/crowd-mask.webp) 20% 100% / auto 100% repeat-x;
+  mask: url(assets/crowd-mask.webp) 20% 100% / auto 100% repeat-x;
+  opacity: 0.9;
+}
+.cb-page { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 58px 26px 18vh; }
 
-/* «назад» — бирка на гвозде */
+/* «назад» — бирка на гвозде: чёткая золотая стрелка и чистый шрифт */
 .cb-back {
   position: absolute;
   z-index: 4;
   left: 22px;
-  top: 18px;
+  top: 14px;
   padding: 10px 26px 10px 18px;
   color: var(--cb-paint);
-  font: 400 15px/1 var(--t-display, sans-serif);
-  letter-spacing: 0.03em;
+  font: 400 15px/1 var(--cb-display);
+  letter-spacing: 0.04em;
   text-decoration: none;
   background: url(assets/cloth.webp) 0 0 / 260px, var(--cb-navy);
   clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%);
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45));
   transform: rotate(-2deg);
   transform-origin: 10px 50%;
   transition: transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1), filter 0.2s ease;
 }
-.cb-back span::before { content: "← "; color: var(--cb-red); }
-.cb-back:is(:hover, :focus-visible) { transform: rotate(-6deg); filter: brightness(1.25); outline: none; }
+.cb-back span::before { content: "← "; color: var(--cb-gold-hi); text-shadow: 1px 1px 0 var(--cb-ink); }
+.cb-back:is(:hover, :focus-visible) { transform: rotate(-6deg); filter: brightness(1.22) drop-shadow(0 6px 8px rgba(0, 0, 0, 0.55)); outline: none; }
 .cb-back:focus-visible { box-shadow: inset 0 0 0 2px var(--cb-gold); }
 
-.cb-row { position: relative; margin-bottom: 64px; padding-top: 22px; }
+.cb-row { position: relative; margin-bottom: 58px; padding-top: 34px; }
+.cb-row.first { margin-bottom: 84px; }
 .cb-beam { position: absolute; z-index: 2; left: -30px; right: -30px; top: 0; height: 42px; background: url(assets/beam.webp) 0 50% / auto 100% repeat-x; filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.55)); }
 .cb-beam::before,
 .cb-beam::after { content: ""; position: absolute; top: 50%; width: 22px; height: 22px; margin-top: -11px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #8a8494, #3a3442 60%, #15101c); box-shadow: 0 0 0 2px var(--cb-ink); }
 .cb-beam::before { left: 6px; }
 .cb-beam::after { right: 6px; }
-.cb-hang { display: grid; grid-template-columns: repeat(var(--slots), minmax(0, 1fr)); gap: 44px; align-items: start; padding: 0 8px; }
+.cb-hang { display: grid; grid-template-columns: repeat(var(--slots), minmax(0, 1fr)); gap: 40px; align-items: start; padding: 0 8px; }
 
 .cb-flag { position: relative; z-index: 1; grid-column: span var(--span, 1); padding-top: var(--len); }
 .cb-swing { position: relative; transform-origin: 50% calc(-1 * var(--len) - 2px); }
-.cb-chain { position: absolute; top: calc(-1 * var(--len) - 4px); height: calc(var(--len) + 10px); width: 14px; background: var(--cb-chain) 0 0 / 14px 28px repeat-y; filter: drop-shadow(2px 3px 2px rgba(0, 0, 0, 0.5)); }
-.cb-chain.l { left: 16%; }
-.cb-chain.r { right: 16%; }
+/* толстые комиксные цепи подвеса */
+.cb-chain { position: absolute; top: calc(-1 * var(--len) - 10px); height: calc(var(--len) + 16px); width: 20px; background: var(--cb-chain) 0 0 / 20px 34px repeat-y; filter: drop-shadow(2px 3px 2px rgba(0, 0, 0, 0.55)); }
+.cb-chain.l { left: 15%; }
+.cb-chain.r { right: 15%; }
 .cb-rod { position: absolute; z-index: 2; top: -6px; left: -9px; right: -9px; height: 14px; border-radius: 7px; background: linear-gradient(180deg, #a1693c, #5a3418 70%, #3a200e); box-shadow: 0 0 0 2px var(--cb-ink), 0 4px 6px rgba(0, 0, 0, 0.45); }
 .cb-rod::before,
 .cb-rod::after { content: ""; position: absolute; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff1c2, #d9a542 55%, #7a4c0c); box-shadow: 0 0 0 2px var(--cb-ink); }
 .cb-rod::before { left: -6px; }
 .cb-rod::after { right: -6px; }
 
-/* полотнище: рваный низ, золотые ленты по краям у выполненных */
+/* полотнище: рваный низ, чёткая комиксная вышитая золотая тесьма по краям у выполненных (без неонового размытия) */
 .cb-cloth {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  padding: 40px 18px 114px;
+  gap: 11px;
+  padding: 34px 16px 104px;
   background: url(assets/cloth.webp) 0 0 / 340px, var(--cb-navy);
-  box-shadow: inset 0 0 0 2px rgba(11, 7, 16, 0.8), inset 0 18px 22px -14px rgba(0, 0, 0, 0.7);
+  box-shadow: inset 0 0 0 2px rgba(11, 7, 16, 0.85), inset 0 18px 22px -14px rgba(0, 0, 0, 0.72);
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 22px), 94% calc(100% - 6px), 87% calc(100% - 26px), 79% 100%, 70% calc(100% - 18px), 61% calc(100% - 4px), 52% calc(100% - 28px), 44% calc(100% - 8px), 35% calc(100% - 24px), 27% 100%, 18% calc(100% - 20px), 9% calc(100% - 3px), 0 calc(100% - 24px));
   filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.5));
 }
 .cb-flag:nth-child(even) .cb-cloth { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), 92% calc(100% - 28px), 84% calc(100% - 4px), 75% calc(100% - 22px), 66% 100%, 57% calc(100% - 20px), 48% calc(100% - 6px), 39% calc(100% - 26px), 30% calc(100% - 2px), 21% calc(100% - 18px), 12% calc(100% - 30px), 5% calc(100% - 8px), 0 calc(100% - 16px)); }
+
+/* чёткая комиксная золотая тесьма с тушевой обводкой — заканчивается аккуратно выше зубцов рваного края */
 .cb-flag.done .cb-cloth::before,
 .cb-flag.done .cb-cloth::after,
 .cb-flag.title .cb-cloth::before,
-.cb-flag.title .cb-cloth::after { content: ""; position: absolute; top: 0; bottom: 0; width: 7px; background: linear-gradient(90deg, #7a4c0c, #ffe39a 45%, #d9a542 70%, #7a4c0c); box-shadow: 0 0 10px rgba(255, 190, 80, 0.55); }
+.cb-flag.title .cb-cloth::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 32px;
+  width: 8px;
+  background:
+    repeating-linear-gradient(180deg, rgba(11, 7, 16, 0.28) 0 2px, transparent 2px 12px),
+    linear-gradient(90deg, #8a560f 0%, #f5cf6d 42%, #d99b2a 72%, #7d4c0b 100%);
+  border-left: 2px solid var(--cb-ink);
+  border-right: 2px solid var(--cb-ink);
+  border-bottom: 2px solid var(--cb-ink);
+  box-shadow: none;
+}
 .cb-flag.done .cb-cloth::before,
-.cb-flag.title .cb-cloth::before { left: 6px; }
+.cb-flag.title .cb-cloth::before { left: 5px; }
 .cb-flag.done .cb-cloth::after,
-.cb-flag.title .cb-cloth::after { right: 6px; }
+.cb-flag.title .cb-cloth::after { right: 5px; }
 .cb-flag.done .cb-cloth { background: linear-gradient(180deg, rgba(197, 13, 68, 0.45), rgba(197, 13, 68, 0) 42%), url(assets/cloth.webp) 0 0 / 340px, var(--cb-navy-2); }
 
-/* номер — шестигранник, как уровень у Trainer */
-.cb-hex { position: absolute; top: -13px; left: 50%; z-index: 3; display: grid; place-items: center; width: 46px; height: 40px; translate: -50% 0; color: #fff; font: 400 21px/1 var(--t-display, sans-serif); background: #5d6bd8; clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); text-shadow: 2px 2px 0 var(--cb-ink); }
+/* номер — шестигранник, чистая заливка без гранж-сыпи; на золоте — чернильная цифра */
+.cb-hex {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 42px;
+  translate: -50% 0;
+  color: var(--cb-paint);
+  font: 400 20px/1 var(--cb-display);
+  background: #5d6bd8;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  -webkit-text-stroke: 2px var(--cb-ink);
+  paint-order: stroke fill;
+  text-shadow: 1px 2px 0 var(--cb-ink);
+}
 .cb-hex::before { content: ""; position: absolute; inset: 3px; z-index: -1; background: linear-gradient(180deg, #8e9bff, #4351b8); clip-path: inherit; }
-.cb-flag.done .cb-hex { background: #fff1c2; }
-.cb-flag.done .cb-hex::before { background: linear-gradient(180deg, #ffe39a, #c98a1c); }
-.cb-flag.todo .cb-hex { background: #6d6680; }
-.cb-flag.todo .cb-hex::before { background: linear-gradient(180deg, #4b4560, #2e2a3d); }
+.cb-flag.done .cb-hex {
+  color: #1a0b12;
+  background: #fff1c2;
+  -webkit-text-stroke: 0;
+  text-shadow: 0 1px 0 rgba(255, 248, 220, 0.8);
+}
+.cb-flag.done .cb-hex::before { background: linear-gradient(180deg, #ffe39a, #cf8f1c); }
+.cb-flag.todo .cb-hex { background: #7f7796; color: var(--cb-paint); }
+.cb-flag.todo .cb-hex::before { background: linear-gradient(180deg, #524b6b, #312c42); }
 
-.cb-pic { position: relative; width: 100%; margin: 6px 0 0; aspect-ratio: 1; overflow: hidden; background: var(--cb-ink); box-shadow: 0 0 0 3px var(--cb-ink), 0 0 0 5px rgba(244, 236, 216, 0.16); }
-.cb-pic.wide { aspect-ratio: 16 / 10; }
+/* единый квадратный ритм 1:1 у всех медиа: портреты — во всю рамку, 16:9 скриншоты — целиком (без обреза NIGHT I / TRAINER!)
+   в квадратном комиксном паспарту арены с полосатым фоном и золотой рамкой */
+.cb-pic {
+  position: relative;
+  width: 100%;
+  margin: 4px 0 0;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--cb-ink);
+  box-shadow: 0 0 0 3px var(--cb-ink), 0 0 0 5px rgba(244, 236, 216, 0.18);
+}
 .cb-pic img { display: block; width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease; }
+.cb-pic.wide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  padding: 0 4px;
+  background:
+    linear-gradient(180deg, rgba(11, 7, 16, 0.52) 0, transparent 22%, transparent 78%, rgba(11, 7, 16, 0.52) 100%),
+    repeating-linear-gradient(90deg, rgba(197, 13, 68, 0.2) 0 14px, transparent 14px 28px),
+    radial-gradient(ellipse at 50% 50%, #2d1a46 0%, #10081a 88%);
+}
+.cb-pic.wide img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  box-shadow: 0 0 0 2px var(--cb-ink), 0 0 0 3.5px rgba(242, 193, 78, 0.34);
+}
 .cb-flag.done .cb-pic:hover img { transform: scale(1.05); }
-.cb-flag.todo .cb-pic img { filter: saturate(0.4) brightness(0.6) contrast(1.05); }
-.cb-flag.todo .cb-pic::after { content: ""; position: absolute; inset: 0; background: rgba(35, 26, 61, 0.42); mix-blend-mode: multiply; pointer-events: none; transition: opacity 0.5s ease; }
-.cb-flag.todo:is(:hover, :focus-within) .cb-pic img { filter: saturate(0.85) brightness(0.9); }
+/* приглушённые, но отчётливо читаемые образы у невыполненных; мелкие скриншоты 16:9 — чуть светлее для ясности HUD */
+.cb-flag.todo .cb-pic img { filter: saturate(0.56) brightness(0.86) contrast(1.06); }
+.cb-flag.todo .cb-pic.wide img { filter: saturate(0.74) brightness(0.95) contrast(1.07); }
+.cb-flag.todo .cb-pic::after { content: ""; position: absolute; inset: 0; background: rgba(45, 34, 78, 0.14); pointer-events: none; transition: opacity 0.5s ease; }
+.cb-flag.todo .cb-pic.wide::after { background: rgba(45, 34, 78, 0.08); }
+.cb-flag.todo:is(:hover, :focus-within) .cb-pic img { filter: saturate(0.95) brightness(0.98) contrast(1.04); }
 .cb-flag.todo:is(:hover, :focus-within) .cb-pic::after { opacity: 0; }
 
-.cb-title { margin: 2px 0 0; color: var(--cb-paint); font: 400 clamp(20px, 1.7vw, 24px)/1.3 var(--t-body, sans-serif); text-align: center; overflow-wrap: anywhere; text-shadow: 2px 2px 0 rgba(11, 7, 16, 0.7); }
-.cb-flag.todo .cb-title { color: rgba(244, 236, 216, 0.82); }
+/* заголовки целей — живая комикс-печать на ткани */
+.cb-title {
+  margin: 4px 0 0;
+  color: var(--cb-paint);
+  font: 700 clamp(17px, 1.4vw, 20px)/1.32 var(--cb-comic);
+  text-align: center;
+  overflow-wrap: break-word;
+  text-shadow: 2px 2px 0 rgba(11, 7, 16, 0.78);
+}
+.cb-flag.todo .cb-title { color: rgba(244, 236, 216, 0.9); }
 .cb-note { margin: 0; padding: 8px 12px; border-left: 3px solid var(--cb-red); background: rgba(11, 7, 16, 0.4); font-style: italic; line-height: 1.45; }
 .cb-details { margin: 0; color: rgba(244, 236, 216, 0.85); line-height: 1.5; text-align: center; }
 .cb-list { width: 100%; }
-.cb-list-label { margin: 0 0 6px; color: rgba(244, 236, 216, 0.7); font: 400 13px/1 var(--t-display, sans-serif); letter-spacing: 0.08em; text-align: center; }
+.cb-list-label { margin: 0 0 6px; color: rgba(244, 236, 216, 0.76); font: 400 13px/1 var(--cb-display); letter-spacing: 0.06em; text-align: center; }
 .cb-list-label b { color: var(--cb-gold); font-weight: 400; }
 .cb-list ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0; padding: 0; list-style: none; }
-.cb-list li { padding: 4px 9px; color: rgba(244, 236, 216, 0.7); font-size: 14px; background: rgba(11, 7, 16, 0.55); box-shadow: inset 0 0 0 1px rgba(244, 236, 216, 0.2); }
+.cb-list li { padding: 4px 9px; color: rgba(244, 236, 216, 0.78); font-size: 14px; background: rgba(11, 7, 16, 0.55); box-shadow: inset 0 0 0 1px rgba(244, 236, 216, 0.22); }
 .cb-list li.on { color: var(--cb-ink); background: var(--cb-gold); box-shadow: none; }
 .cb-gal { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.cb-gal img { width: 64px; height: 64px; object-fit: cover; box-shadow: 0 0 0 2px var(--cb-ink), 0 0 0 3px rgba(244, 236, 216, 0.25); cursor: zoom-in; transition: transform 0.25s ease; }
+.cb-gal img { width: 56px; height: 56px; object-fit: cover; background: var(--cb-ink); box-shadow: 0 0 0 2px var(--cb-ink), 0 0 0 3px rgba(244, 236, 216, 0.28); cursor: zoom-in; transition: transform 0.25s ease, filter 0.3s ease; }
 .cb-gal img:hover { transform: translateY(-2px) rotate(-3deg) scale(1.06); }
-.cb-flag.todo .cb-gal img { filter: grayscale(0.7) brightness(0.75); }
-.cb-link-out { padding: 6px 14px 5px; color: var(--cb-paint); font: 400 14px/1 var(--t-display, sans-serif); letter-spacing: 0.04em; text-decoration: none; background: var(--cb-red); clip-path: polygon(4% 0, 100% 6%, 96% 100%, 0 92%); transition: transform 0.2s ease, filter 0.2s ease; }
-.cb-flag.todo .cb-link-out { background: #4b4560; }
-.cb-link-out:is(:hover, :focus-visible) { transform: rotate(-2deg) scale(1.06); filter: brightness(1.15); outline: none; }
+.cb-flag.todo .cb-gal img { filter: saturate(0.56) brightness(0.86) contrast(1.06); }
+.cb-flag.todo:is(:hover, :focus-within) .cb-gal img { filter: saturate(0.95) brightness(0.98); }
+
+/* кнопка-нашивка на полотне в единой комикс-туши */
+.cb-link-out {
+  margin-top: 2px;
+  padding: 7px 15px 6px;
+  color: var(--cb-paint);
+  font: 400 13px/1 var(--cb-display);
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: var(--cb-red);
+  clip-path: polygon(3% 0, 100% 5%, 97% 100%, 0 94%);
+  filter: drop-shadow(2px 3px 0 var(--cb-ink));
+  text-shadow: 1px 1px 0 var(--cb-ink);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.cb-flag.todo .cb-link-out {
+  background: linear-gradient(180deg, #4b4168, #362e4e);
+  color: rgba(244, 236, 216, 0.92);
+  box-shadow: inset 0 0 0 1.5px rgba(244, 236, 216, 0.22);
+}
+.cb-link-out:is(:hover, :focus-visible) { transform: rotate(-2deg) scale(1.06); filter: brightness(1.16) drop-shadow(2px 4px 0 var(--cb-ink)); outline: none; }
 .cb-link-out:focus-visible { box-shadow: inset 0 0 0 2px var(--cb-gold); }
 
+/* декоративная цепь-окова внизу незакрытых знамён: выполнена — цепи сброшены */
+.cb-flag.todo .cb-verdict::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  right: -34px;
+  top: 52%;
+  height: 16px;
+  margin-top: -8px;
+  background: var(--cb-chain-h) 50% 50% / 28px 16px repeat-x;
+  opacity: 0.54;
+  filter: grayscale(0.35);
+  z-index: -1;
+}
+
 /* венок толпы внизу полотнища: выполненным — золотой, с большим пальцем вверх */
-.cb-verdict { position: absolute; left: 50%; bottom: 26px; width: 78px; aspect-ratio: 520 / 481; translate: -50% 0; }
+.cb-verdict { position: absolute; left: 50%; bottom: 24px; width: 74px; aspect-ratio: 520 / 481; translate: -50% 0; }
 .cb-verdict img { display: block; width: 100%; height: 100%; filter: drop-shadow(2px 3px 0 rgba(11, 7, 16, 0.6)); }
-.cb-verdict i { position: absolute; left: 50%; top: 40%; width: 30px; height: 30px; translate: -50% -50%; background: var(--cb-paint); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 21h3.5V9.5H2zM7.5 21h9.2a2.2 2.2 0 0 0 2.1-1.6l1.7-6.6A2 2 0 0 0 18.6 10h-5l.9-4.3A2.2 2.2 0 0 0 12.4 3L7.5 9.5z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 21h3.5V9.5H2zM7.5 21h9.2a2.2 2.2 0 0 0 2.1-1.6l1.7-6.6A2 2 0 0 0 18.6 10h-5l.9-4.3A2.2 2.2 0 0 0 12.4 3L7.5 9.5z'/%3E%3C/svg%3E") center / contain no-repeat; filter: drop-shadow(1px 1px 0 var(--cb-ink)); }
-.cb-flag.todo .cb-verdict { opacity: 0.32; filter: grayscale(1); }
+.cb-verdict i { position: absolute; left: 50%; top: 40%; width: 28px; height: 28px; translate: -50% -50%; background: var(--cb-paint); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 21h3.5V9.5H2zM7.5 21h9.2a2.2 2.2 0 0 0 2.1-1.6l1.7-6.6A2 2 0 0 0 18.6 10h-5l.9-4.3A2.2 2.2 0 0 0 12.4 3L7.5 9.5z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 21h3.5V9.5H2zM7.5 21h9.2a2.2 2.2 0 0 0 2.1-1.6l1.7-6.6A2 2 0 0 0 18.6 10h-5l.9-4.3A2.2 2.2 0 0 0 12.4 3L7.5 9.5z'/%3E%3C/svg%3E") center / contain no-repeat; filter: drop-shadow(1px 1px 0 var(--cb-ink)); }
+.cb-flag.todo .cb-verdict { opacity: 0.46; filter: grayscale(0.8); }
 .cb-flag.todo .cb-verdict i { display: none; }
 
-/* знамя игры: малиновое, логотип и лавровый венок прогресса */
-.cb-flag.title .cb-cloth { padding: 40px 30px 70px; background: linear-gradient(180deg, rgba(197, 13, 68, 0.88), rgba(120, 10, 42, 0.92)), url(assets/cloth.webp) 0 0 / 340px, var(--cb-red-deep); }
+/* знамя игры: малиновая тканая фактура (multiply) + деликатная интеграция официального арта Колизея и цепей */
+.cb-flag.title .cb-cloth {
+  padding: 36px 28px 54px;
+  gap: 14px;
+  background-color: #a80d3d;
+  background-image:
+    radial-gradient(ellipse 85% 65% at 50% 34%, rgba(214, 18, 76, 0.55), rgba(74, 6, 28, 0.72) 100%),
+    url(assets/cloth.webp);
+  background-size: 100% 100%, 320px;
+  background-blend-mode: normal, multiply;
+  overflow: hidden;
+}
+/* деликатный виньетированный слой официального арта (арена, штандарты и цепи) на главном багровом знамени */
+.cb-title-art {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 18% 72%;
+  opacity: 0.34;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.45) 55%, #000 100%);
+  mask: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.45) 55%, #000 100%);
+}
+.cb-flag.title .cb-cloth > :not(.cb-title-art) { position: relative; z-index: 1; }
 .cb-logo { margin: 0; line-height: 0; }
-.cb-logo-img { display: block; width: min(460px, 100%); height: auto; filter: drop-shadow(5px 6px 0 rgba(11, 7, 16, 0.55)); }
-.cb-score { position: relative; width: 230px; aspect-ratio: 1; display: grid; place-items: center; }
-.cb-laurel { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(3px 4px 0 rgba(11, 7, 16, 0.55)); }
+.cb-logo-img { display: block; width: min(440px, 100%); height: auto; filter: drop-shadow(5px 6px 0 rgba(11, 7, 16, 0.6)); }
+.cb-score { position: relative; width: 218px; aspect-ratio: 1; display: grid; place-items: center; }
+.cb-laurel { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(3px 4px 0 rgba(11, 7, 16, 0.6)); }
 .cb-laurel .stem { fill: none; stroke: var(--cb-ink); stroke-width: 5; stroke-linecap: round; }
 .cb-laurel path:not(.stem) { fill: #b9b3c8; stroke: var(--cb-ink); stroke-width: 2.2; }
 .cb-laurel path.tip { fill: #8f88a3; }
 .cb-laurel path.on { fill: var(--cb-gold); }
-.cb-score-num { position: relative; color: var(--cb-paint); font-family: var(--t-display, sans-serif); line-height: 1; text-align: center; -webkit-text-stroke: 2px var(--cb-ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--cb-ink); }
-.cb-score-num b { display: block; font-size: 72px; font-weight: 400; }
-.cb-score-num i { display: block; margin-top: 2px; font-size: 26px; font-style: normal; opacity: 0.9; }
-.cb-score-cap { margin: -6px 0 0; color: rgba(244, 236, 216, 0.82); font: 400 15px/1 var(--t-display, sans-serif); letter-spacing: 0.16em; text-transform: uppercase; }
+.cb-score-num {
+  position: relative;
+  color: var(--cb-paint);
+  font-family: var(--cb-display);
+  line-height: 1;
+  text-align: center;
+  -webkit-text-stroke: 4px var(--cb-ink);
+  paint-order: stroke fill;
+  text-shadow: 3px 4px 0 var(--cb-ink);
+}
+.cb-score-num b { display: block; font-size: 68px; font-weight: 400; }
+.cb-score-num i { display: block; margin-top: 2px; font-size: 25px; font-style: normal; -webkit-text-stroke-width: 3px; color: var(--cb-gold-hi); }
+.cb-score-cap {
+  margin: -4px 0 0;
+  color: var(--cb-paint);
+  font: 400 14px/1 var(--cb-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  -webkit-text-stroke: 2px var(--cb-ink);
+  paint-order: stroke fill;
+  text-shadow: 2px 2px 0 var(--cb-ink);
+}
+
+/* на десктопе первый ряд выстроен в гармоничном ритме: квадратное медиа в №2 и компактный отступ в №1 выравнивают край экрана над толпой */
+@media (min-width: 720px) {
+  .cb-row.first .cb-flag.title .cb-cloth { min-height: 492px; padding: 30px 26px 48px; justify-content: center; }
+  .cb-row.first .cb-flag.goal.done .cb-cloth { padding: 28px 16px 96px; gap: 9px; }
+  .cb-row.first .cb-flag.goal.done .cb-gal img { width: 50px; height: 50px; }
+  .cb-row.first .cb-flag.goal.todo .cb-cloth { padding: 32px 16px 104px; gap: 14px; }
+}
 
 .cb-empty { margin: 20px 0 0; font-size: 19px; line-height: 1.45; text-align: center; }
 
@@ -419,30 +762,85 @@ html[data-game="chained-beasts"] body { background: #14060d; }
 .cb-throws { position: fixed; inset: 0; z-index: 60; overflow: hidden; pointer-events: none; }
 .cb-throw { position: absolute; left: -22px; top: -22px; width: 44px; height: auto; }
 
-/* соседние игры — вымпелы под последней балкой */
-.cb-nav { position: relative; padding-top: 22px; }
-.cb-nav-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 26px; padding-top: 6px; }
-.cb-pennant { position: relative; display: block; max-width: 300px; padding: 16px 26px 32px; color: var(--cb-paint); font: 400 16px/1.25 var(--t-display, sans-serif); text-align: center; text-decoration: none; background: url(assets/cloth.webp) 0 0 / 260px, var(--cb-navy); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 16px), 0 100%); filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.5)); transform-origin: 50% -34px; transition: transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
+/* соседние игры — вымпелы под ОДНОЙ общей деревянной балкой и на десктопе, и на 375px */
+.cb-nav { position: relative; padding-top: 28px; }
+.cb-nav-row { display: flex; flex-wrap: nowrap; justify-content: center; gap: 20px 26px; padding-top: 4px; }
+.cb-nav-wrap { position: relative; display: flex; justify-content: center; padding-top: 26px; }
+.cb-pennant-box { position: relative; display: inline-block; }
+.cb-pennant-box::before,
+.cb-pennant-box::after { content: ""; position: absolute; z-index: 1; top: -36px; width: 18px; height: 42px; background: var(--cb-chain) 0 0 / 18px 31px repeat-y; }
+.cb-pennant-box::before { left: 16%; }
+.cb-pennant-box::after { right: 16%; }
+.cb-pennant { position: relative; display: block; max-width: 300px; padding: 16px 26px 32px; color: var(--cb-paint); font: 400 15px/1.25 var(--cb-display); letter-spacing: 0.03em; text-align: center; text-decoration: none; background: url(assets/cloth.webp) 0 0 / 260px, var(--cb-navy); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 16px), 0 100%); filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.5)); transform-origin: 50% -34px; transition: transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
 .cb-pennant::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: linear-gradient(180deg, #a1693c, #5a3418); }
-.cb-nav-wrap { position: relative; display: block; padding-top: 30px; }
-.cb-nav-wrap::before,
-.cb-nav-wrap::after { content: ""; position: absolute; z-index: 1; top: -4px; width: 14px; height: 40px; background: var(--cb-chain) 0 0 / 14px 28px repeat-y; }
-.cb-nav-wrap::before { left: 18%; }
-.cb-nav-wrap::after { right: 18%; }
 .cb-pennant.home { background: linear-gradient(180deg, rgba(197, 13, 68, 0.85), rgba(120, 10, 42, 0.9)), url(assets/cloth.webp) 0 0 / 260px; }
 .cb-pennant:is(:hover, :focus-visible) { transform: rotate(-4deg); outline: none; }
 .cb-pennant:focus-visible span { text-decoration: underline 2px; text-underline-offset: 4px; }
-.cb-pennant.prev span::before { content: "← "; }
-.cb-pennant.next span::after { content: " →"; }
+.cb-pennant.prev span::before { content: "← "; color: var(--cb-gold-hi); }
+.cb-pennant.next span::after { content: " →"; color: var(--cb-gold-hi); }
 
 @media (max-width: 719px) {
-  .cb-page { padding: 74px 16px 18vh; }
-  .cb-hang { gap: 40px; padding: 0; }
-  .cb-beam { left: -16px; right: -16px; height: 34px; }
-  .cb-row { margin-bottom: 46px; }
-  .cb-flag.title .cb-cloth { padding: 36px 20px 66px; }
-  .cb-score { width: 200px; }
-  .cb-score-num b { font-size: 60px; }
+  .cb-page { padding: 54px 24px 12vh; }
+  .cb-back { left: 16px; top: 10px; padding: 8px 22px 8px 14px; font-size: 13px; }
+  .cb-hang { gap: 28px; padding: 0; }
+  .cb-beam { left: -24px; right: -24px; height: 32px; }
+  .cb-row { padding-top: 28px; margin-bottom: 26px; }
+  .cb-row.first { margin-bottom: 24px; }
+  /* на 375px цепи строго ПОД балкой (top: -24px при padding-top: 22px, балка 32px) — ничего не торчит над деревом,
+     гексагон номера не наезжает на балку, золотые навершия с комфортным полем от краёв экрана */
+  .cb-flag,
+  .cb-flag.title { padding-top: 24px; }
+  .cb-flag.title { padding-top: 20px; }
+  .cb-chain { top: -24px; height: 30px; width: 18px; background-size: 18px 30px; }
+  .cb-flag.title .cb-chain { top: -20px; height: 26px; }
+  .cb-rod { left: -6px; right: -6px; }
+  .cb-rod::before,
+  .cb-rod::after { width: 16px; height: 16px; margin-top: -8px; }
+  .cb-rod::before { left: -5px; }
+  .cb-rod::after { right: -5px; }
+  /* компактный главный штандарт на 375px: на первом экране сразу открывается трофейная карточка №1 */
+  .cb-flag.title .cb-cloth { padding: 18px 18px 34px; gap: 6px; }
+  .cb-logo-img { width: min(242px, 84%); }
+  .cb-score { width: 146px; }
+  .cb-score-num b { font-size: 44px; -webkit-text-stroke-width: 3px; }
+  .cb-score-num i { font-size: 17px; -webkit-text-stroke-width: 2px; }
+  .cb-score-cap { font-size: 12px; margin-top: -2px; }
+  .cb-cloth { padding: 30px 14px 96px; }
+  .cb-pic.wide { aspect-ratio: 4 / 3; }
+  /* мобильный футер: два просторных вымпела соседей под ОДНОЙ балкой + широкая алая лента «К списку игр» ниже */
+  .cb-nav { padding-top: 24px; }
+  .cb-nav-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; padding-top: 4px; align-items: stretch; }
+  .cb-nav-wrap { padding-top: 20px; width: 100%; }
+  .cb-nav-wrap.is-home { grid-column: 1 / -1; grid-row: 2; padding-top: 0; }
+  .cb-nav-wrap.is-home .cb-pennant-box::before,
+  .cb-nav-wrap.is-home .cb-pennant-box::after { display: none; }
+  .cb-pennant-box { display: block; width: 100%; height: 100%; }
+  .cb-pennant-box::before,
+  .cb-pennant-box::after { top: -24px; width: 15px; height: 28px; background-size: 15px 26px; }
+  .cb-pennant-box::before { left: 16%; }
+  .cb-pennant-box::after { right: 16%; }
+  .cb-pennant {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-height: 58px;
+    max-width: none;
+    padding: 14px 10px 24px;
+    font-size: 13px;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 12px), 0 100%);
+  }
+  .cb-pennant.home {
+    width: 78%;
+    min-height: 46px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    font-size: 14px;
+    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0 50%);
+  }
+  .cb-pennant.home::before { display: none; }
 }
 @media (max-width: 539px) {
   .cb-hang { max-width: 420px; margin: 0 auto; }
@@ -453,7 +851,8 @@ html[data-game="chained-beasts"] body { background: #14060d; }
   .cb-link,
   .cb-ban-hero,
   .cb-ban-logo,
-  .cb-ban-score { transition: none; }
+  .cb-ban-score,
+  .cb-ban-wrap { transition: none; }
   .gbanner[data-game="chained-beasts"]:is(:hover, :focus-visible, .picked) :is(.cb-ban-crowd, .cb-ban-flash, .cb-ban-rose) { animation: none; }
   .stage-layer[data-game="chained-beasts"].on :is(.cb-st-tier.near, .cb-st-throw, .cb-st-throw > span, .cb-st-throw img) { animation: none; }
   .cb-st-tier,

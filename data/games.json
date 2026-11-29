@@ -1,6 +1,6 @@
 {
   "updated": "2026-10-25",
-  "build": "aa8b8ee382",
+  "build": "cc7eb9c463",
   "games": [
     {
       "id": "shin-megami-tensei-v-vengeance",
@@ -20,7 +20,7 @@
       "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875830/logo.png",
       "goals": {
         "done": 0,
-        "total": 25
+        "total": 10
       },
       "theme": {
         "bg": "#0a0507",
@@ -264,8 +264,8 @@
       "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/0daf3933d392d7bb7c5a890917e20c917fcc458e/library_hero.jpg",
       "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/logo.png",
       "goals": {
-        "done": 15,
-        "total": 18
+        "done": 11,
+        "total": 14
       },
       "theme": {
         "bg": "#060912",
@@ -519,7 +519,7 @@
       "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/f02179e76fc9a2ac7b0b52cd405c127bb775474c/logo_2x.png",
       "goals": {
         "done": 1,
-        "total": 10
+        "total": 5
       },
       "theme": {
         "bg": "#14091a",
