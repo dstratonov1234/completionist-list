@@ -1,32 +1,35 @@
-// Lies of P — «Театр марионеток Крата» на главной и «Улица Звездочётов» на странице.
-// Всё своё, по мотивам Крата Прекрасной эпохи и сказки о Пиноккио:
-//  · баннер на главной — арка кукольного театра: P в арке, по ободу — лампочки-маркиза (горят по числу
-//    выполненных условий), в замковом камне — счёт, логотип — на правом крыле; плашка висит на нитях,
-//    уходящих вверх к невидимому кукловоду; выделение — нити поднимают её, как марионетку, она качается,
-//    лампочки пробегают огнём, из арки вылетает голубая бабочка;
-//  · при наведении на главную — театр: по краям выезжают бархатные кулисы, сверху на баннер сходятся два луча
-//    софитов с пылью в свете, нити тянутся от баннера под самый потолок, внизу теплится рампа;
-//  · страница — улица Звездочётов: у каждой цели стоит Звездочёт (как в игре — кованый треножник с
-//    чашей-лилией), табличка в рамке модерна; выполненные — Звездочёт зажжён голубым столбом света, рамка
-//    в золоте; невыполненные — Звездочёт тёмный, рамка потускнела, картинка в тумане. Таблички — в два ряда
-//    вразбежку; голубая бабочка летит за курсором, а без него — к первому тёмному Звездочёту. Над улицей —
-//    маркиза отеля «Крат» на нитях марионетки: в ней логотип, счёт и лампочки прогресса;
-//  · заставка — кованые ворота Крата смыкаются поверх главной, логотип собирается из двух половин на створках;
-//    на странице ворота распахиваются и уносят половины логотипа с собой.
+// Lies of P — «Театр марионеток Крата» на главной и «Сцена Оперы Эстелла · Механический пульт Органа П» на странице.
+//  · баннер на главной — арочная театральная маркиза на 4 нитях марионетки с 10 латунными патронами-лампочками
+//    (разведёнными мимо овального медальона счёта), коваными угловыми завитками, цельным портретом P (жабо с
+//    рубиновой брошью и рука Легиона) и логотипом; при наведении — алые бархатные кулисы, проступающие 3D-шестерни
+//    Органа П, скрещённые лучи софитов, эрго-вспышка и тройка бабочек Софии;
+//  · заставка — 3D кованые ворота Крата с разъёмным 3D-замком Органа П на стыке створок; логотип проявляется
+//    целиком над сомкнутыми воротами, затем вуаль быстро светлеет, а тяжёлые створки распахиваются в 3D;
+//  · страница — единый компактный диегетический артефакт Lies of P (без длинной карточной bento-ленты):
+//    1) кованая вывеска возврата в стиле указателя Крата с синей искрой Эрго + подвесная маркиза отеля «Крат»
+//       на ало-золотых нитях от деревянно-латунной ваги кукловода;
+//    2) фронтальный портал Кукольного театра Оперы Эстелла: бархатные кулисы по краям сцены, рампа с тёплыми
+//       огнями, 3D-шестерни в своде, живой горящий электрически-синим пламенем Звездочёт на левой кулисе и
+//       4 натянутые красные нити марионетки, держащие декорацию активного условия (в золотой флоральной рамке)
+//       рядом с оперным либретто-программкой (с одной сургучной печатью, вращающейся астролябией Звездочёта,
+//       списками боссов/NPC и грампластинкой Крата);
+//    3) механический 4-фазный пульт Органа П в основании сцены (3D-сердце Органа П с электрически-синей жилой
+//       Эрго и 4 строго согласованные фазы I: 1–2, II: 3–5, III: 6–8, IV: 9–10 с кварцевыми ячейками-переключателями),
+//       вживую опускающий на сцену выбранный акт с клавиатуры или кликом;
+//    4) викторианский кованый указатель Крата на мокрой ночной брусчатке.
 (() => {
   "use strict";
 
-  const HOLD = { direct: 750, repeat: 280, handoff: 280, first: 900 };
+  const HOLD = { direct: 740, repeat: 260, handoff: 200, first: 760 };
   const CLOSE_MS = 680;
 
-  // ---------- арка баннера (viewBox 1000×210, растягивается на всю плашку) ----------
-  // крылья по краям ниже, посередине — высокая арка с волютами у плеч
+  // ---------- арка баннера (viewBox 1000×210) ----------
   const WING = 66;
   const ARCH = [
-    // [x0,y0, c1x,c1y, c2x,c2y, x1,y1] — левая половина арки от плеча к вершине, правая — зеркально
     [176, 52, 232, 16, 362, 0, 500, 0],
     [500, 0, 638, 0, 768, 16, 824, 52],
   ];
+
   function rimPath(dy = 0, closed = true) {
     const y = (v) => (v + dy).toFixed(1);
     const [a, b] = ARCH;
@@ -37,7 +40,7 @@
       `C830,${y(60)} 840,${y(WING)} 860,${y(WING)} L1000,${y(WING)}`;
     return closed ? `${top} L1000,210 L0,210 Z` : top;
   }
-  // точки по дуге арки на равных расстояниях: t — доля длины дуги от левого плеча к правому
+
   const arcPts = (() => {
     const pts = [];
     for (const [x0, y0, c1x, c1y, c2x, c2y, x1, y1] of ARCH) {
@@ -51,7 +54,9 @@
       }
     }
     const len = [0];
-    for (let i = 1; i < pts.length; i++) len.push(len[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    for (let i = 1; i < pts.length; i++) {
+      len.push(len[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    }
     return (f) => {
       const L = f * len[len.length - 1];
       let i = len.findIndex((v) => v >= L);
@@ -60,18 +65,18 @@
       return [pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * k, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * k];
     };
   })();
-  // нити: где они держат плашку (доля длины дуги)
+
   const STRINGS = [0.1, 0.32, 0.68, 0.9];
   const pct = (v, of) => `${((v / of) * 100).toFixed(2)}%`;
 
-  // лампочки прогресса: при большом числе условий — не больше 24, горит доля
   function bulbsLit(done, total, max) {
     const n = Math.min(total, max);
     return { n, lit: total ? Math.round((done / total) * n) : 0 };
   }
 
-  // Картинки декодируются заранее — пока ворота ещё закрывают экран (или пока навели на баннер):
-  // иначе первая отрисовка приходится на начало движения, и оно на миг замирает.
+  const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+  const toRoman = (k) => ROMAN[k - 1] || String(k);
+
   const warmed = new Set();
   function warm(urls) {
     for (const u of urls) {
@@ -94,69 +99,127 @@
     }
   }
 
-  // ворота: на каждой створке — своя половина логотипа, они сходятся при закрытии и расходятся при открытии
+  // Ворота Крата с разъёмным 3D-замком Органа П и цельным логотипом поверх сомкнутых створок
   function gatesHtml(game, esc, assets) {
     const title = game.logo ? `<img src="${esc(game.logo)}" alt="">` : `<span>${esc(game.title)}</span>`;
     const half = (side) => `
       <span class="lp-gate-half ${side}">
-        <i style="background-image:url('${assets}gate-shadow.webp')"></i>
-        <span class="lp-gate-logo" aria-hidden="true"><b>${title}</b></span>
+        <i class="lp-gate-iron" style="background-image:url('${assets}gate-shadow.webp')"></i>
+        <span class="lp-gate-lock" aria-hidden="true">
+          <img src="${assets}p-organ.webp" alt="">
+        </span>
       </span>`;
     return `
       <i class="lp-gate-veil"></i>
       ${half("l")}${half("r")}
+      <i class="lp-gate-flash" aria-hidden="true"></i>
+      <span class="lp-gate-emblem" aria-hidden="true"><b>${title}</b></span>
       <span class="lp-gate-fog"></span>
       <span class="lp-sr">${esc(game.title)}</span>`;
   }
 
+  // Разбор перечисления «Категория: A, B, C, ...» в гравированное оперное либретто
+  function parseRoster(t) {
+    const m = /^([^:]{2,60}):\s+(.+)$/.exec(t ?? "");
+    const names = m ? m[2].split(/[,;]\s+/).filter(Boolean) : [];
+    if (names.length < 4) return null;
+    return { head: m[1], names };
+  }
+
+  // Строгое разбиение на фазы Органа П (для 10 целей: I: 1–2, II: 3–5, III: 6–8, IV: 9–10)
+  function splitPhases(entries) {
+    const n = entries.length;
+    if (n <= 3) return [entries];
+    if (n === 4) return [entries.slice(0, 2), entries.slice(2, 4)];
+    if (n === 10) return [entries.slice(0, 2), entries.slice(2, 5), entries.slice(5, 8), entries.slice(8, 10)];
+    const phases = [];
+    let i = 0;
+    while (n - i > 4) {
+      phases.push(entries.slice(i, i + 3));
+      i += 3;
+    }
+    const rem = n - i;
+    if (rem === 4) phases.push(entries.slice(i, i + 2), entries.slice(i + 2, i + 4));
+    else if (rem > 0) phases.push(entries.slice(i));
+    return phases;
+  }
+
+  // Краткая подпись условия для кварцевой ячейки пульта (полный текст и список — на сцене выше)
+  function shortSlotLabel(title) {
+    const roster = parseRoster(title);
+    if (roster) return roster.head;
+    return title;
+  }
+
   GameThemes.register("lies-of-p", {
-    // ---------- главная: арка кукольного театра на нитях ----------
+    // ---------- главная: арочная маркиза кукольного театра на 4 нитях ----------
     banner(b) {
       const { done, total } = b.progress;
       const logo = b.art.logo('alt=""');
       const { n, lit } = bulbsLit(done, total, 24);
-      // лампочки — по ободу арки, ниже края; у вершины место под замковый камень со счётом
+      // Центральная пара ламп аккуратно разведена (0.04..0.38 и 0.62..0.96), чтобы овал 10/10 не подрезал их свечение
       const bulbs = Array.from({ length: n }, (_, i) => {
-        const f = n === 1 ? 0.25 : i < n / 2 ? 0.03 + (0.41 * i) / Math.max(1, Math.ceil(n / 2) - 1) : 0.56 + (0.41 * (i - Math.ceil(n / 2))) / Math.max(1, n - Math.ceil(n / 2) - 1);
-        const [x, y] = arcPts(Math.min(0.97, f));
+        const half = Math.ceil(n / 2);
+        const f =
+          n === 1
+            ? 0.25
+            : i < half
+              ? 0.04 + (0.34 * i) / Math.max(1, half - 1)
+              : 0.62 + (0.34 * (i - half)) / Math.max(1, n - half - 1);
+        const [x, y] = arcPts(Math.min(0.96, f));
         return `<i class="${i < lit ? "on" : ""}" style="left:${pct(x, 1000)};top:${pct(y + 19, 210)};--i:${i}"></i>`;
       }).join("");
       const strings = STRINGS.map((f) => {
         const [x, y] = arcPts(f);
         return `<i style="left:${pct(x, 1000)};top:${pct(y, 210)}"></i>`;
       }).join("");
+      const cornerScroll = `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4,60 L4,20 C4,10 12,4 24,4 L60,4 M12,56 C12,34 18,18 40,12 M18,22 C24,22 28,26 24,31 C20,35 14,32 14,26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
       b.el.innerHTML = `
         <span class="lp-ban-rig">
           <span class="lp-ban-strings" aria-hidden="true">${strings}</span>
           <span class="lp-ban">
-            <span class="lp-ban-art">${b.art.hero('alt="" loading="lazy"')}</span>
+            <span class="lp-ban-art">
+              <span class="lp-ban-art-bg">${b.art.hero('alt="" loading="eager"')}</span>
+              <span class="lp-ban-art-center" aria-hidden="true">${b.art.hero('alt="" loading="eager"')}</span>
+            </span>
             <span class="lp-ban-shade"></span>
+            <span class="lp-ban-velvet" aria-hidden="true"></span>
+            <span class="lp-ban-ergo" aria-hidden="true"></span>
             <span class="lp-ban-spot"></span>
             <i class="lp-ban-frame"></i>
+            <span class="lp-ban-corner bl" aria-hidden="true">${cornerScroll}</span>
+            <span class="lp-ban-corner br" aria-hidden="true">${cornerScroll}</span>
             <svg class="lp-ban-rim" viewBox="0 0 1000 210" preserveAspectRatio="none" aria-hidden="true">
               <path d="${rimPath(0.6, false)}"/><path class="in" d="${rimPath(8, false)}"/>
             </svg>
             <span class="lp-ban-bulbs" aria-hidden="true">${bulbs}</span>
-            <span class="lp-ban-fly" aria-hidden="true"><img src="${b.assets}butterfly.webp" alt=""></span>
+            <span class="lp-ban-fly lp-ban-fly-a" aria-hidden="true"><img src="${b.assets}butterfly.webp" alt=""></span>
+            <span class="lp-ban-fly lp-ban-fly-b" aria-hidden="true"><img src="${b.assets}butterfly.webp" alt=""></span>
+            <span class="lp-ban-fly lp-ban-fly-c" aria-hidden="true"><img src="${b.assets}butterfly.webp" alt=""></span>
             <span class="lp-ban-logo">${logo || `<span class="lp-ban-name" aria-hidden="true">${b.esc(b.game.title)}</span>`}</span>
             <span class="lp-sr">${b.esc(b.game.title)}. ${total ? `Выполнено ${done} из ${total} условий закрытия` : "Условия ещё не заданы"}</span>
           </span>
           ${total ? `<span class="lp-ban-key" aria-hidden="true"><b>${done}</b><span>/${total}</span></span>` : ""}
         </span>`;
-      b.el.style.setProperty("--lp-mask", `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 210' preserveAspectRatio='none'><path d='${rimPath()}'/></svg>`)}")`);
+      b.el.style.setProperty(
+        "--lp-mask",
+        `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 210' preserveAspectRatio='none'><path d='${rimPath()}'/></svg>`)}")`,
+      );
     },
 
-    // ---------- главная: при наведении — сцена кукольного театра ----------
-    // Кулисы выезжают из-за краёв к баннеру, сверху на него сходятся два луча софитов с пылью в свете,
-    // нити от баннера тянутся под потолок (видны в просветах между баннерами), внизу теплится рампа.
-    // Только CSS: всё выстроено по --bcx/--bcy/--bw/--bh и идёт, пока у слоя класс .on.
+    // ---------- главная: при наведении — масштабная театральная сцена + шестерни Органа П ----------
     stage(s) {
-      // ворота и логотип — заранее, чтобы к клику их не пришлось декодировать
-      warm([s.assets + "gate-shadow.webp", s.safeUrl(s.game.logo)]);
+      warm([
+        s.assets + "gate-shadow.webp",
+        s.assets + "p-organ.webp",
+        s.assets + "p-organ-chassis.webp",
+        s.assets + "stargazer.webp",
+        s.assets + "wax-seal.webp",
+        s.safeUrl(s.game.logo),
+      ]);
       const motes = (side) =>
-        Array.from({ length: 16 }, (_, i) => {
-          const r = (k) => ((Math.sin((i + 1) * (k + (side === "l" ? 3.1 : 7.7))) * 43758.5453) % 1 + 1) % 1;
-          // вдоль луча: v — доля пути от потолка к баннеру, u — поперёк, около диагонали
+        Array.from({ length: 18 }, (_, i) => {
+          const r = (k) => (((Math.sin((i + 1) * (k + (side === "l" ? 3.1 : 7.7))) * 43758.5453) % 1) + 1) % 1;
           const v = 0.06 + r(2) * 0.9;
           const u = Math.max(0.02, Math.min(1, v + (r(1) - 0.5) * 0.45));
           return `<i style="--u:${u.toFixed(3)};--v:${v.toFixed(3)};--d:${(r(3) * -14).toFixed(2)}s;--t:${(9 + r(4) * 8).toFixed(1)}s;--z:${(0.6 + r(5) * 0.9).toFixed(2)}"></i>`;
@@ -164,6 +227,9 @@
       const strings = STRINGS.map((f) => `<i style="--sx:${arcPts(f)[0] / 1000}"></i>`).join("");
       s.el.innerHTML = `
         <div class="lp-th">
+          <i class="lp-th-crimson"></i>
+          <div class="lp-th-gear l"><img src="${s.assets}p-organ-chassis.webp" alt=""></div>
+          <div class="lp-th-gear r"><img src="${s.assets}p-organ-chassis.webp" alt=""></div>
           <div class="lp-th-strings">${strings}</div>
           <div class="lp-th-curtain l"><img src="${s.assets}curtain.webp" alt=""></div>
           <div class="lp-th-curtain r"><img src="${s.assets}curtain.webp" alt=""></div>
@@ -175,39 +241,66 @@
         </div>`;
     },
 
-    // ---------- главная: кованые ворота смыкаются поверх списка ----------
+    // ---------- главная: 3D кованые ворота Крата смыкаются с замком Органа П ----------
     cover(t) {
       const layer = t.layer("lp-gate");
       layer.innerHTML = gatesHtml(t.game, t.esc, t.assets);
-      // пока ворота смыкаются — декодировать то, что откроется под ними
-      warm(["street.webp", "stargazer.webp", "frame.webp", "frame-lit.webp", "frame-dim.webp", "marquee.webp", "cross.webp", "butterfly.webp"].map((f) => t.assets + f));
+      warm(
+        [
+          "street.webp",
+          "krat-alley.webp",
+          "cobbles.webp",
+          "curtain.webp",
+          "stargazer.webp",
+          "p-organ.webp",
+          "p-organ-chassis.webp",
+          "wax-seal.webp",
+          "frame.webp",
+          "frame-lit.webp",
+          "frame-dim.webp",
+          "marquee.webp",
+          "cross.webp",
+          "butterfly.webp",
+        ].map((f) => t.assets + f),
+      );
       fetch("data/conditions/lies-of-p.json")
         .then((r) => (r.ok ? r.json() : null))
-        .then((c) => warm((c?.groups ?? []).flatMap((gr) => gr.goals ?? []).slice(0, 4).map((g) => g.image)))
+        .then((c) => warm((c?.groups ?? []).flatMap((gr) => gr.goals ?? []).flatMap((g) => [g.image, ...(g.gallery ?? [])])))
         .catch(() => {});
       t.data.started = performance.now();
       t.data.seen = seenBefore();
       const imgs = [...layer.querySelectorAll("img")];
-      const ready = Promise.race([Promise.all(imgs.map((im) => im.decode?.().catch(() => {}))), new Promise((r) => setTimeout(r, 120))]);
+      const ready = Promise.race([Promise.all(imgs.map((im) => im.decode?.().catch(() => {}))), new Promise((r) => setTimeout(r, 140))]);
       return new Promise((resolve) => {
         ready.then(() => {
-          void layer.offsetWidth; // начальное положение — до смены класса, чтобы ворота наплывали
+          void layer.offsetWidth;
           layer.classList.add("closing");
-          setTimeout(() => layer.classList.add("titled"), 240);
+          setTimeout(() => layer.classList.add("titled"), 460);
           setTimeout(resolve, CLOSE_MS + 40);
         });
         setTimeout(resolve, CLOSE_MS + 600);
       });
     },
 
-    // ---------- страница игры — улица Звездочётов ----------
+    // ---------- страница игры: Фронтальный портал Театра Эстелла + 4-фазный пульт Органа П ----------
     page(ctx) {
       const { root, esc, assets, game } = ctx;
       const cond = ctx.conditions;
       const groups = (cond?.groups ?? []).filter((gr) => (gr.goals ?? []).length);
-      const items = groups.flatMap((gr) => gr.goals);
-      const done = items.filter((g) => g.done).length;
-      const total = items.length;
+      let seqCounter = 0;
+      const allEntries = groups.flatMap((gr) =>
+        gr.goals.map((g) => ({ g, seq: ++seqCounter, groupTitle: groups.length > 1 ? gr.title : "" })),
+      );
+      const phases = splitPhases(allEntries);
+      // Присвоим каждой записи номер её фазы Органа П (I..IV)
+      phases.forEach((ph, pIdx) => {
+        ph.forEach((entry) => {
+          entry.phaseIdx = pIdx;
+          entry.phaseRoman = toRoman(pIdx + 1);
+        });
+      });
+      const done = allEntries.filter(({ g }) => g.done).length;
+      const total = allEntries.length;
       const motion = !ctx.reducedMotion;
       const timers = new Set();
       const later = (fn, ms) => {
@@ -217,37 +310,53 @@
       };
       ctx.onCleanup(() => timers.forEach(clearTimeout));
 
+      let activeIdx = 0;
+
       root.classList.add("lp");
       root.innerHTML = pageHtml();
-      const stations = [...root.querySelectorAll(".lp-st")];
 
       backdrop();
       if (total) {
-        street();
+        bindTheatreConsole();
         portraits();
-        lighting();
-        butterfly();
       }
       intro();
 
       return () => root.classList.remove("lp");
 
-      // ---------- разметка ----------
+      // ---------- разметка страницы ----------
       function pageHtml() {
         const nb = ctx.neighbors ?? {};
-        let k = 0;
-        const runs = groups
-          .map(
-            (gr) => `
-            ${groups.length > 1 ? `<h2 class="lp-group"><span>${esc(gr.title)}</span></h2>` : ""}
-            <div class="lp-run">${gr.goals.map((g, i) => stationHtml(g, i % 2 ? "r" : "l", k++ < 2)).join("")}</div>`,
-          )
-          .join("");
         return `
           <div class="lp-page ${total ? "" : "lp-page-empty"}">
-            <header class="lp-head">${mastHtml()}</header>
+            <div class="lp-env" aria-hidden="true">
+              <div class="lp-env-top"></div>
+              <div class="lp-env-mid"></div>
+              <div class="lp-env-cobbles"></div>
+              <div class="lp-env-vignette"></div>
+            </div>
+
+            <nav class="lp-top-nav" aria-label="Возврат">
+              <a class="lp-back-sign" href="#/">
+                <i class="lp-back-ergo" aria-hidden="true"></i>
+                <span>К списку игр</span>
+              </a>
+            </nav>
+
+            <header class="lp-head">
+              ${mastHtml()}
+            </header>
+
             <h1 class="lp-sr">${esc(game.title)}</h1>
-            ${total ? `<main class="lp-street" aria-label="Условия закрытия">${runs}</main>` : `<main class="lp-street"><p class="lp-empty">Условия закрытия для этой игры ещё не заданы.</p></main>`}
+
+            <main class="lp-stage-shell" aria-label="Сцена Оперного театра Эстелла и пульт Органа П">
+              ${
+                total
+                  ? `${prosceniumPortalHtml()}${organConsoleHtml()}`
+                  : `<p class="lp-empty">Условия закрытия для этой игры ещё не заданы.</p>`
+              }
+            </main>
+
             <footer class="lp-foot">
               <nav class="lp-post" aria-label="Другие игры">
                 <i class="lp-post-base" aria-hidden="true"></i>
@@ -259,12 +368,10 @@
           </div>`;
       }
 
-      // маркиза отеля «Крат» на нитях марионетки: логотип, счёт, лампочки по краю панели
+      // Маркиза отеля «Крат» на ало-золотых нитях марионетки от деревянно-латунной ваги
       function mastHtml() {
         const logo = ctx.art.logo('alt=""');
         const { n, lit } = bulbsLit(done, total, 24);
-        // лампочки сидят на внутреннем золотом ободе маркизы (в % её коробки), симметрично: поровну сверху
-        // и снизу, по бокам — по n/8; горят по часовой стрелке от левого верхнего угла
         const R = { x0: 14, x1: 86, top: 33.4, bottom: 73.2, left: 8.1, right: 91.9, y0: 45, y1: 61 };
         const side = n >= 6 ? Math.round(n / 8) : 0;
         const top = Math.ceil((n - 2 * side) / 2);
@@ -277,15 +384,18 @@
           ...Array.from({ length: bottom }, (_, i) => [row(bottom, bottom - 1 - i), R.bottom]),
           ...Array.from({ length: side }, (_, i) => [R.left, col(side, side - 1 - i)]),
         ];
-        const bulbs = spots.map(([x, y], i) => `<i class="${i < lit ? "on" : ""}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%"></i>`).join("");
-        // нити от колец крестовины (её ширина — 300 из 640) к верху маркизы
-        const rings = [0.119, 0.335, 0.665, 0.881].map((f) => 170 + 300 * f);
+        const bulbs = spots
+          .map(([x, y], i) => `<i class="${i < lit ? "on" : ""}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%"></i>`)
+          .join("");
+        const rings = [0.119, 0.335, 0.665, 0.881].map((f) => 190 + 260 * f);
         const holds = [0.15, 0.34, 0.66, 0.85].map((f) => 640 * f);
-        const lines = rings.map((x, i) => `<line x1="${x.toFixed(1)}" y1="120" x2="${holds[i].toFixed(1)}" y2="${i % 3 ? 274 : 308}"/>`).join("");
+        const lines = rings
+          .map((x, i) => `<line x1="${x.toFixed(1)}" y1="84" x2="${holds[i].toFixed(1)}" y2="${i % 3 ? 168 : 202}"/>`)
+          .join("");
         return `
           <div class="lp-mast">
             <img class="lp-mast-cross" src="${assets}cross.webp" alt="" aria-hidden="true">
-            <svg class="lp-mast-strings" viewBox="0 0 640 590" aria-hidden="true">${lines}</svg>
+            <svg class="lp-mast-strings" viewBox="0 0 640 516" aria-hidden="true">${lines}</svg>
             <div class="lp-marquee">
               <i class="lp-marquee-panel"></i>
               <img class="lp-marquee-frame" src="${assets}marquee.webp" alt="" aria-hidden="true">
@@ -296,170 +406,281 @@
           </div>`;
       }
 
-      // «Сюжетные боссы: A, B, C, …» → заголовок и таблички с именами; короткие названия — как есть
-      function titleHtml(t) {
-        const m = /^([^:]{2,60}):\s+(.+)$/.exec(t);
-        const names = m ? m[2].split(/[,;]\s+/).filter(Boolean) : [];
-        if (names.length < 4) return esc(t);
-        return `${esc(m[1])}<span class="lp-names">${names.map((x) => `<span>${esc(x)}</span>`).join("")}</span>`;
-      }
-
-      function stationHtml(g, side, first) {
-        const img = ctx.safeUrl(g.image);
-        const fit = g.imageFit === "contain";
-        const checklist = (g.checklist ?? [])
-          .map(
-            (c) => `
-            <div class="lp-list">
-              ${c.label ? `<h4>${esc(c.label)} · ${(c.items ?? []).filter((it) => it.done).length}/${(c.items ?? []).length}</h4>` : ""}
-              <ul>${(c.items ?? []).map((it) => `<li class="${it.done ? "on" : ""}"><i aria-hidden="true"></i><span>${esc(it.title)}</span></li>`).join("")}</ul>
-            </div>`,
-          )
-          .join("");
-        const gallery = (g.gallery ?? []).map(ctx.safeUrl).filter(Boolean);
-        const link = ctx.safeUrl(g.link);
+      // ---------- ФРОНТАЛЬНЫЙ ПОРТАЛ КУКОЛЬНОГО ТЕАТРА ОПЕРЫ ЭСТЕЛЛА ----------
+      function prosceniumPortalHtml() {
+        const footLights = Array.from({ length: 12 }, (_, i) => `<i class="${i < Math.round((done / total) * 12) ? "on" : ""}"></i>`).join("");
         return `
-          <section class="lp-st ${side} ${g.done ? "done" : "todo"}" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}">
-            <div class="lp-sg" aria-hidden="true">
-              <i class="lp-sg-beam"></i><i class="lp-sg-flame"></i>
-              ${g.done ? `<b class="lp-sg-sparks"><i></i><i></i><i></i><i></i></b>` : ""}
-              <img src="${assets}stargazer.webp" alt="">
+          <section class="lp-portal" aria-label="Сцена активного акта">
+            <!-- Верхняя театральная балка-свод с 3D шестернями Органа П и софитами -->
+            <div class="lp-portal-crown" aria-hidden="true">
+              <img class="lp-crown-gear l" src="${assets}p-organ.webp" alt="">
+              <i class="lp-crown-beam"></i>
+              <i class="lp-crown-cord"></i>
+              <img class="lp-crown-gear r" src="${assets}p-organ.webp" alt="">
             </div>
-            <article class="lp-plaque">
-              <span class="lp-plaque-n">№ ${esc(g.n)}</span>
-              <div class="lp-plaque-pic ${fit ? "fig" : ""}">${img ? `<img src="${esc(img)}" alt="" loading="${first ? "eager" : "lazy"}" decoding="async" data-zoom data-caption="${esc(g.title)}">` : ""}</div>
-              <h3 class="lp-plaque-title">${titleHtml(g.title)}</h3>
-              ${checklist}
-              ${g.note ? `<blockquote class="lp-note">«${esc(g.note)}»</blockquote>` : ""}
-              ${g.details ? `<p class="lp-details">${esc(g.details)}</p>` : ""}
-              ${gallery.length ? `<div class="lp-gallery">${gallery.map((u) => `<img src="${esc(u)}" alt="" loading="lazy" data-zoom data-caption="${esc(g.title)}">`).join("")}</div>` : ""}
-              <div class="lp-plaque-foot">
-                <span class="lp-state">${g.done ? "Звездочёт зажжён" : "Ещё не пройдено"}</span>
-                ${link ? `<a class="lp-lore" href="${esc(link)}" target="_blank" rel="noopener">Подробнее&nbsp;↗</a>` : ""}
-              </div>
-            </article>
+
+            <!-- Алые бархатные кулисы с золотой бахромой по краям самой сцены -->
+            <div class="lp-portal-drape l" aria-hidden="true"><img src="${assets}curtain.webp" alt=""></div>
+            <div class="lp-portal-drape r" aria-hidden="true"><img src="${assets}curtain.webp" alt=""></div>
+            <i class="lp-portal-spot l" aria-hidden="true"></i>
+            <i class="lp-portal-spot r" aria-hidden="true"></i>
+
+            <!-- Сценическая площадка: Звездочёт + Декорация и Оперное либретто на 4 алых нитях -->
+            <div class="lp-stage-floor" aria-live="polite">
+              ${activeSceneHtml(allEntries[activeIdx], activeIdx)}
+            </div>
+
+            <!-- Рампа сцены: тёплые огни + латунные рычаги переключения акта -->
+            <div class="lp-apron">
+              <span class="lp-apron-lights" aria-hidden="true">${footLights}</span>
+              ${
+                total > 1
+                  ? `<div class="lp-apron-ctrl">
+                      <button type="button" class="lp-lever" data-dir="-1" aria-label="Предыдущее условие">‹</button>
+                      <span class="lp-apron-readout">
+                        <b class="lp-apron-act">АКТ ${allEntries[activeIdx].phaseRoman}</b>
+                        <i aria-hidden="true">◆</i>
+                        <span class="lp-apron-idx">${activeIdx + 1} / ${total}</span>
+                      </span>
+                      <button type="button" class="lp-lever" data-dir="1" aria-label="Следующее условие">›</button>
+                    </div>`
+                  : ""
+              }
+              <span class="lp-apron-lights" aria-hidden="true">${footLights}</span>
+            </div>
           </section>`;
       }
 
-      // ---------- фон: туманная улица Крата ----------
+      // Содержимое сцены внутри арочного портала Театра Эстелла
+      function activeSceneHtml(entry, idx) {
+        const { g, seq, phaseRoman, groupTitle } = entry;
+        const img = ctx.safeUrl(g.image);
+        const fit = g.imageFit === "contain";
+        const gallery = (g.gallery ?? []).map(ctx.safeUrl).filter(Boolean);
+        const link = ctx.safeUrl(g.link);
+        const roster = parseRoster(g.title);
+        const stateCls = g.done ? "done lit" : "todo";
+        return `
+          <div class="lp-scene ${stateCls}" data-gallery>
+            <!-- Живой Звездочёт на левой кулисе сцены: электрически-синий столб Эрго при выполнении! -->
+            <div class="lp-stage-sg" aria-hidden="true">
+              <i class="lp-sg-beam"></i>
+              <i class="lp-sg-flame"></i>
+              ${g.done ? `<b class="lp-sg-sparks"><i></i><i></i><i></i><i></i></b>` : ""}
+              <img src="${assets}stargazer.webp" alt="" loading="eager" decoding="sync">
+            </div>
+
+            <!-- Декорация (скриншот + галерея) в золотой флоральной рамке модерна, подвешенная на 2 алых нитях -->
+            <div class="lp-scenery-rig">
+              <span class="lp-scene-strings" aria-hidden="true"><i></i><i></i></span>
+              <div class="lp-scenery-frame">
+                ${
+                  img
+                    ? `<div class="lp-scenery-pic ${fit ? "fig" : ""}"><img src="${esc(img)}" alt="" loading="eager" decoding="sync" data-zoom data-caption="${esc(g.title)}"></div>`
+                    : `<div class="lp-scenery-empty" aria-hidden="true"><img src="${assets}p-organ-chassis.webp" alt=""></div>`
+                }
+                ${
+                  gallery.length
+                    ? `<div class="lp-scenery-gal lp-gal-n${Math.min(3, gallery.length)}">${gallery
+                        .map(
+                          (u) =>
+                            `<figure class="lp-gal-slide"><img src="${esc(u)}" alt="" loading="eager" decoding="sync" data-zoom data-caption="${esc(g.title)}"></figure>`,
+                        )
+                        .join("")}</div>`
+                    : ""
+                }
+              </div>
+            </div>
+
+            <!-- Оперное либретто / досье условия справа на 2 алых нитях (с одной сургучной печатью и грампластинкой) -->
+            <div class="lp-libretto-rig">
+              <span class="lp-scene-strings" aria-hidden="true"><i></i><i></i></span>
+              <article class="lp-libretto ${stateCls}">
+                <header class="lp-lib-head">
+                  <div class="lp-lib-meta">
+                    <span class="lp-lib-phase">ФАЗА ${phaseRoman}${groupTitle ? ` · ${esc(groupTitle)}` : ""}</span>
+                    <span class="lp-lib-num">№ ${seq}</span>
+                  </div>
+                  ${
+                    g.done
+                      ? `<img class="lp-wax-seal lp-wax-lib" src="${assets}wax-seal.webp" alt="" aria-hidden="true">`
+                      : `<span class="lp-lib-unsealed" aria-hidden="true">◇</span>`
+                  }
+                </header>
+
+                <div class="lp-lib-body">
+                  ${
+                    roster
+                      ? `
+                        <h2 class="lp-lib-title lp-lib-title-roster">${esc(roster.head)}</h2>
+                        <div class="lp-orn-rule" aria-hidden="true"><i></i><b>❖</b><i></i></div>
+                        <div class="lp-roster ${roster.names.length > 6 ? "lp-roster-2col" : "lp-roster-1col"}">
+                          <ul>${roster.names
+                            .map((x) => `<li><i aria-hidden="true">${g.done ? "◆" : "◇"}</i><span>${esc(x)}</span></li>`)
+                            .join("")}</ul>
+                        </div>`
+                      : `
+                        <div class="lp-vinyl-emblem" aria-hidden="true">
+                          <span class="lp-vinyl-disc"><img src="${assets}p-organ.webp" alt=""></span>
+                        </div>
+                        <div class="lp-orn-rule" aria-hidden="true"><i></i><b>❖</b><i></i></div>
+                        <h2 class="lp-lib-title">${esc(g.title)}</h2>`
+                  }
+                  ${(g.checklist ?? [])
+                    .map(
+                      (c) => `
+                      <div class="lp-list">
+                        ${c.label ? `<h4>${esc(c.label)} · ${(c.items ?? []).filter((it) => it.done).length}/${(c.items ?? []).length}</h4>` : ""}
+                        <ul>${(c.items ?? [])
+                          .map((it) => `<li class="${it.done ? "on" : ""}"><i aria-hidden="true"></i><span>${esc(it.title)}</span></li>`)
+                          .join("")}</ul>
+                      </div>`,
+                    )
+                    .join("")}
+                </div>
+
+                <footer class="lp-lib-foot">
+                  <span class="lp-state">
+                    <span class="lp-astro-spin" aria-hidden="true"><img src="${assets}p-organ.webp" alt=""></span>
+                    <span>${g.done ? "Звездочёт зажжён" : "Ещё не пройдено"}</span>
+                  </span>
+                  ${link ? `<a class="lp-lore" href="${esc(link)}" target="_blank" rel="noopener">Подробнее&nbsp;↗</a>` : ""}
+                </footer>
+              </article>
+            </div>
+          </div>`;
+      }
+
+      // ---------- МЕХАНИЧЕСКИЙ 4-ФАЗНЫЙ ПУЛЬТ ОРГАНА П В ОСНОВАНИИ СЦЕНЫ ----------
+      // Строгое соответствие: ФАЗА I (1–2), ФАЗА II (3–5), ФАЗА III (6–8), ФАЗА IV (9–10)!
+      // Все 10 условий представлены как тактильные кварцевые ячейки-переключатели с миниатюрами и синим Эрго.
+      function organConsoleHtml() {
+        const phaseCols = phases
+          .map((ph, pIdx) => {
+            const phDone = ph.every(({ g }) => g.done);
+            const isPhaseActive = ph.some(({ seq }) => seq - 1 === activeIdx);
+            const slotsHtml = ph
+              .map(({ g, seq }) => {
+                const idx = seq - 1;
+                const isSel = idx === activeIdx;
+                const img = ctx.safeUrl(g.image);
+                return `
+                  <button type="button" role="tab"
+                    class="lp-slot ${g.done ? "lit" : "todo"} ${isSel ? "active" : ""}"
+                    data-idx="${idx}" aria-selected="${isSel ? "true" : "false"}"
+                    aria-label="Фаза ${toRoman(pIdx + 1)}, № ${seq}: ${esc(g.title)}">
+                    <span class="lp-slot-quartz" aria-hidden="true"><b>${seq}</b></span>
+                    ${
+                      img
+                        ? `<span class="lp-slot-thumb" aria-hidden="true"><img src="${esc(img)}" alt="" loading="eager" decoding="sync"></span>`
+                        : ""
+                    }
+                    <span class="lp-slot-label">${esc(shortSlotLabel(g.title))}</span>
+                    <i class="lp-slot-pip" aria-hidden="true"></i>
+                  </button>`;
+              })
+              .join("");
+
+            return `
+              <div class="lp-console-phase ${phDone ? "lit" : ""} ${isPhaseActive ? "is-current" : ""}" data-phase="${pIdx}">
+                <div class="lp-phase-cap">
+                  <i class="lp-phase-rivet" aria-hidden="true"></i>
+                  <span class="lp-phase-name">ФАЗА ${toRoman(pIdx + 1)}</span>
+                  <span class="lp-phase-span" aria-hidden="true">${ph[0].seq}–${ph[ph.length - 1].seq}</span>
+                </div>
+                <div class="lp-phase-list">${slotsHtml}</div>
+              </div>`;
+          })
+          .join("");
+
+        return `
+          <section class="lp-console" aria-label="Пульт управления Органа П">
+            <div class="lp-console-spine" aria-hidden="true">
+              <i class="lp-console-pipe l"></i>
+              <div class="lp-console-heart">
+                <i class="lp-console-heart-glow"></i>
+                <img src="${assets}p-organ-chassis.webp" alt="">
+              </div>
+              <i class="lp-console-pipe r"></i>
+            </div>
+            <div class="lp-console-grid" role="tablist" aria-label="Кварцевые ячейки условий">
+              ${phaseCols}
+            </div>
+          </section>`;
+      }
+
+      // ---------- Живое переключение актов сцены через пульт Органа П, рычаги ‹ › и стрелки клавиатуры ----------
+      function bindTheatreConsole() {
+        const floor = root.querySelector(".lp-stage-floor");
+        const slots = [...root.querySelectorAll(".lp-slot")];
+        const phaseBoxes = [...root.querySelectorAll(".lp-console-phase")];
+        const actReadout = root.querySelector(".lp-apron-act");
+        const idxReadout = root.querySelector(".lp-apron-idx");
+
+        const select = (nextIdx, focusSlot = false) => {
+          activeIdx = ((nextIdx % total) + total) % total;
+          const entry = allEntries[activeIdx];
+          slots.forEach((btn) => {
+            const on = Number(btn.dataset.idx) === activeIdx;
+            btn.classList.toggle("active", on);
+            btn.setAttribute("aria-selected", on ? "true" : "false");
+            if (on && focusSlot) btn.focus();
+          });
+          phaseBoxes.forEach((box, pIdx) => {
+            box.classList.toggle("is-current", pIdx === entry.phaseIdx);
+          });
+          if (actReadout) actReadout.textContent = `АКТ ${entry.phaseRoman}`;
+          if (idxReadout) idxReadout.textContent = `${activeIdx + 1} / ${total}`;
+          if (floor) {
+            floor.innerHTML = activeSceneHtml(entry, activeIdx);
+            floor.classList.remove("lp-scene-drop");
+            void floor.offsetWidth;
+            floor.classList.add("lp-scene-drop");
+            portraits(floor);
+          }
+        };
+
+        slots.forEach((btn) => {
+          const i = Number(btn.dataset.idx);
+          ctx.listen(btn, "click", () => select(i));
+          ctx.listen(btn, "keydown", (e) => {
+            if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+              e.preventDefault();
+              select(i + 1, true);
+            } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+              e.preventDefault();
+              select(i - 1, true);
+            } else if (e.key === "Home") {
+              e.preventDefault();
+              select(0, true);
+            } else if (e.key === "End") {
+              e.preventDefault();
+              select(total - 1, true);
+            }
+          });
+        });
+
+        for (const lev of root.querySelectorAll(".lp-lever")) {
+          ctx.listen(lev, "click", () => select(activeIdx + Number(lev.dataset.dir || 0)));
+        }
+      }
+
+      // ---------- фоновый живой туман ----------
       function backdrop() {
-        const bg = ctx.layer("lp-backdrop");
-        bg.style.backgroundImage = `url("${assets}street.webp")`;
+        if (!motion) return;
         ctx.layer("lp-fog").innerHTML = `<i class="a"></i><i class="b"></i>`;
       }
 
-      // ---------- таблички в два ряда вразбежку: каждая следующая ниже предыдущей, без пустых полос ----------
-      function street() {
-        const wide = window.matchMedia("(min-width: 980px)");
-        const ROW = 4;
-        const GAP = 30;
-        const STEP = 150; // минимум, на сколько следующая табличка ниже предыдущей
-        let queued = false;
-        const layout = () => {
-          queued = false;
-          for (const run of root.querySelectorAll(".lp-run")) {
-            const list = [...run.children];
-            if (!wide.matches) {
-              list.forEach((s) => (s.style.gridRow = ""));
-              continue;
-            }
-            const end = [0, 0];
-            let prev = -Infinity;
-            list.forEach((s, i) => {
-              const c = i % 2;
-              const span = Math.ceil((s.offsetHeight + GAP) / ROW);
-              const start = Math.max(end[c], prev + Math.ceil(STEP / ROW));
-              s.style.gridRow = `${start + 1} / span ${span}`;
-              end[c] = start + span;
-              prev = start;
-            });
-          }
-        };
-        const queue = () => {
-          if (queued) return;
-          queued = true;
-          requestAnimationFrame(layout);
-        };
-        layout();
-        if ("ResizeObserver" in window) {
-          const ro = new ResizeObserver(queue);
-          stations.forEach((s) => ro.observe(s));
-          ctx.onCleanup(() => ro.disconnect());
-        }
-        ctx.listen(wide, "change", queue);
-      }
-
-      // портреты (выше, чем шире) — кадрировать по лицу, а не по середине
-      function portraits() {
-        for (const im of root.querySelectorAll(".lp-plaque-pic:not(.fig) img, .lp-gallery img")) {
+      // Портретные фото кадрируем по верхней части
+      function portraits(scope = root) {
+        for (const im of scope.querySelectorAll(".lp-scenery-pic:not(.fig) img, .lp-gal-slide img, .lp-slot-thumb img")) {
           const mark = () => im.naturalHeight > im.naturalWidth * 1.05 && im.classList.add("tall");
           if (im.complete) mark();
           else ctx.listen(im, "load", mark, { once: true });
         }
       }
 
-      // ---------- Звездочёт зажигается, когда выполненная цель впервые попадает в кадр ----------
-      function lighting() {
-        const lit = stations.filter((s) => s.classList.contains("done"));
-        if (!motion || !("IntersectionObserver" in window)) {
-          lit.forEach((s) => s.classList.add("lit"));
-          return;
-        }
-        const io = new IntersectionObserver(
-          (entries) => {
-            for (const en of entries) {
-              if (!en.isIntersecting) continue;
-              io.unobserve(en.target);
-              en.target.classList.add("lit", "igniting");
-            }
-          },
-          { threshold: 0.3 },
-        );
-        // пока закрыта заставка — не зажигаем: вспышка должна быть видна
-        later(() => lit.forEach((s) => io.observe(s)), ctx.handoff ? 1000 : 800);
-        ctx.onCleanup(() => io.disconnect());
-      }
-
-      // ---------- голубая бабочка: летит за курсором, а без него — к первому тёмному Звездочёту ----------
-      function butterfly() {
-        const fly = ctx.layer("lp-fly");
-        fly.innerHTML = `<img src="${assets}butterfly.webp" alt="">`;
-        if (!motion) {
-          fly.remove();
-          return;
-        }
-        const home = (stations.find((s) => s.classList.contains("todo")) ?? stations[stations.length - 1]).querySelector(".lp-sg img");
-        const pos = { x: window.innerWidth * 0.8, y: window.innerHeight * 0.2, vx: 0, vy: 0 };
-        let pointer = null;
-        let lastMove = 0;
-        if (ctx.finePointer) {
-          ctx.listen(window, "pointermove", (e) => {
-            pointer = { x: e.clientX, y: e.clientY };
-            lastMove = performance.now();
-          }, { passive: true });
-        }
-        ctx.loop((now, dt) => {
-          let tx;
-          let ty;
-          if (pointer && now - lastMove < 2200) {
-            tx = pointer.x + 26;
-            ty = pointer.y - 22;
-          } else {
-            const r = home.getBoundingClientRect();
-            tx = r.left + r.width / 2 + Math.cos(now / 700) * 24;
-            ty = r.top - 34 + Math.sin(now / 520) * 12;
-          }
-          pos.vx = (pos.vx + (tx - pos.x) * 4.2 * dt) * 0.9;
-          pos.vy = (pos.vy + (ty - pos.y) * 4.2 * dt) * 0.9;
-          pos.x += pos.vx * dt * 6;
-          pos.y += pos.vy * dt * 6;
-          const flap = 0.55 + 0.45 * Math.abs(Math.sin(now / 90));
-          const tilt = Math.max(-30, Math.min(30, pos.vx * 0.6));
-          fly.style.transform = `translate3d(${pos.x.toFixed(1)}px, ${pos.y.toFixed(1)}px, 0) rotate(${tilt.toFixed(1)}deg) scaleX(${flap.toFixed(2)})`;
-        });
-      }
-
-      // ---------- вход: ворота распахиваются ----------
+      // ---------- вход: быстрый уход вуали + кинематографичное 3D-распахивание ворот Крата ----------
       function intro() {
         const handed = ctx.handoff?.layers.find((l) => l.classList.contains("lp-gate"));
         if (!motion) return handed?.remove();
@@ -485,7 +706,7 @@
           if (opened || finished) return;
           opened = true;
           gate.classList.add("opening");
-          later(end, 1100);
+          later(end, 1180);
         };
         later(open, hold);
         ctx.onCleanup(end);

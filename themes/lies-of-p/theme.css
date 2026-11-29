@@ -1,23 +1,26 @@
-/* Lies of P — «Театр марионеток Крата» на главной и «Улица Звездочётов» на странице.
-   Баннер — арка кукольного театра на нитях с лампочками-маркизой по ободу (прогресс) и счётом в замковом
-   камне; при наведении — сцена: кулисы, лучи софитов, нити под потолок, рампа; заставка — кованые ворота
-   с логотипом из двух половин; страница — Звездочёты (треножник с чашей-лилией) вдоль улицы, таблички
-   модерна в два ряда вразбежку, над улицей — маркиза отеля «Крат» на нитях марионетки. */
+/* Lies of P — «Театр марионеток Крата» на главной и «Сцена Оперы Эстелла · Механический пульт Органа П» на странице.
+   Фирменная 4-цветная палитра Lies of P:
+     · прохладный туманный сланцево-синий ночной Крат (#0b1019 / #121a28);
+     · глубокий алый бархат и сургуч Оперного театра Эстеллы (#961923 / #cf2a36);
+     · античная полированная латунь и позолота (#c9a35a / #f0d79a);
+     · живое электрически-синее сияние Эрго и кварца Звездочёта (#5fb8ff / #c8eeff). */
 
 .gbanner[data-game="lies-of-p"],
 .stage-layer[data-game="lies-of-p"],
 .lp-gate,
 .lp,
-.lp-backdrop,
-.lp-fog,
-.lp-fly {
-  --lp-ink: #0b0f16;
-  --lp-panel: #121822;
+.lp-fog {
+  --lp-ink: #0b0b10;
+  --lp-night: #0b1019;
+  --lp-slate: #131b29;
+  --lp-crimson: #961923;
+  --lp-crimson-hi: #cf2a36;
+  --lp-crimson-deep: #3d090f;
   --lp-gold: #c9a35a;
   --lp-gold-hi: #f0d79a;
-  --lp-cream: #ece2cc;
+  --lp-cream: #f3e8d2;
   --lp-blue: #5fb8ff;
-  --lp-red: #b3262e;
+  --lp-blue-hi: #c8eeff;
   --lp-lamp: #ffd98a;
 }
 
@@ -30,26 +33,42 @@
   white-space: nowrap;
 }
 
-/* лампочка маркизы: тёмное стекло в латунном цоколе; горящая — тёплый свет (ореол ≤ 10 px) */
+/* Лампочки в выразительных латунных патронах-ячейках */
 .lp-ban-bulbs i,
 .lp-marquee-bulbs i {
   position: absolute;
   border-radius: 50%;
-  background: radial-gradient(circle at 38% 34%, #5a5348, #1d1913 72%);
-  box-shadow: 0 0 0 1.5px #7d6336, 0 1px 2px rgba(0, 0, 0, 0.8);
+  background: radial-gradient(circle at 38% 34%, #5a5348, #1b1712 72%);
+  box-shadow:
+    0 0 0 2px #8f6f36,
+    0 0 0 3.5px rgba(14, 11, 9, 0.92),
+    0 1px 3px rgba(0, 0, 0, 0.85);
   transform: translate(-50%, -50%);
 }
 
 .lp-ban-bulbs i.on,
 .lp-marquee-bulbs i.on {
-  background: radial-gradient(circle at 40% 36%, #fffbf2, #ffe2a2 40%, #e0a24a 78%);
-  box-shadow: 0 0 0 1.5px #b38d4a, 0 0 7px 2px rgba(255, 206, 122, 0.7);
+  background: radial-gradient(circle at 40% 36%, #fffdf6, #ffe3a4 42%, #df9e42 80%);
+  box-shadow:
+    0 0 0 2px #c8a256,
+    0 0 0 3.5px rgba(18, 13, 10, 0.9),
+    0 0 8px 2px rgba(255, 208, 124, 0.76);
 }
 
-@keyframes lp-flap { to { transform: scaleX(0.4); } }
+@keyframes lp-flap {
+  to {
+    transform: scaleX(0.4);
+  }
+}
+
+@keyframes lp-spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
 
 /* ====================================================================================
-   Главная: арка кукольного театра на нитях
+   Главная: арочная маркиза кукольного театра на 4 нитях
    ==================================================================================== */
 
 .gbanner[data-game="lies-of-p"] {
@@ -59,49 +78,204 @@
   border-radius: 0;
   box-shadow: none;
   background: transparent;
-  transition: transform 0.55s cubic-bezier(0.3, 1.35, 0.5, 1);
+  transition: transform 0.5s cubic-bezier(0.3, 1.3, 0.5, 1);
 }
 
-.lp-ban-rig { position: relative; display: block; transform-origin: 50% -90px; filter: drop-shadow(0 14px 14px rgba(0, 0, 0, 0.72)) drop-shadow(0 3px 3px rgba(0, 0, 0, 0.5)); }
-/* тень повторяет силуэт вывески — арку с волютами, лампы, подвесы; вывеска качается — тень с ней */
+.lp-ban-rig {
+  position: relative;
+  display: block;
+  transform-origin: 50% 50%;
+  filter: drop-shadow(0 14px 14px rgba(0, 0, 0, 0.72)) drop-shadow(0 3px 3px rgba(0, 0, 0, 0.5));
+  transition: filter 0.35s ease;
+}
 
-/* силуэт — арка с волютами и низкими крыльями (маска из того же контура, что и золотой обод) */
 .lp-ban {
   position: relative;
   display: block;
-  height: 210px;
+  height: 214px;
   background: var(--lp-ink);
   -webkit-mask: var(--lp-mask) 0 0 / 100% 100% no-repeat;
   mask: var(--lp-mask) 0 0 / 100% 100% no-repeat;
 }
 
-/* рамка по бокам и снизу — поверх арта (сверху её продолжает золотой обод арки) */
-.lp-ban-frame { position: absolute; inset: 0; box-shadow: inset 0 0 0 2px var(--lp-gold), inset 0 0 0 7px rgba(11, 15, 22, 0.82), inset 0 0 0 8px rgba(201, 163, 90, 0.5); pointer-events: none; }
+.lp-ban-frame {
+  position: absolute;
+  inset: 0;
+  box-shadow:
+    inset 0 0 0 2px var(--lp-gold),
+    inset 0 0 0 7px rgba(11, 11, 16, 0.84),
+    inset 0 0 0 8px rgba(201, 163, 90, 0.52);
+  pointer-events: none;
+  transition: box-shadow 0.35s ease;
+}
 
-.lp-ban-art { position: absolute; inset: 0; z-index: -1; }
-.lp-ban-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 18%; transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1); }
+/* Кованые золочёные угловые завитки на левом и правом крыльях баннера */
+.lp-ban-corner {
+  position: absolute;
+  z-index: 2;
+  bottom: 9px;
+  width: 52px;
+  height: 52px;
+  color: rgba(214, 174, 98, 0.72);
+  pointer-events: none;
+  transition: color 0.35s ease;
+}
 
-/* софит на P при выделении */
-.lp-ban-spot { position: absolute; inset: 0; background: radial-gradient(ellipse 22% 85% at 50% 30%, rgba(255, 236, 200, 0.24), rgba(255, 226, 180, 0.08) 55%, rgba(255, 226, 180, 0) 80%); mix-blend-mode: plus-lighter; opacity: 0; transition: opacity 0.5s ease 0.1s; }
+.lp-ban-corner svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
 
-/* полумрак зала по краям; при выделении на P падает свет — полумрак отступает */
+.lp-ban-corner.bl {
+  left: 9px;
+  transform: scaleY(-1);
+}
+
+.lp-ban-corner.br {
+  right: 9px;
+  transform: scale(-1, -1);
+}
+
+/* Двухслойный арт баннера: боковые крылья Крата + цельный портрет P с подбородком, жабо и брошью */
+.lp-ban-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: #0b0e14;
+}
+
+.lp-ban-art-bg {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.lp-ban-art-bg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 34%;
+  filter: brightness(0.68) saturate(0.9) blur(1.2px);
+  transform-origin: 50% 58%;
+  transition: transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+}
+
+.lp-ban-art-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lp-ban-art-center img {
+  display: block;
+  height: 102%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  transform: translateY(3px);
+  transform-origin: 50% 62%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  transition: transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Глубокий винный бархатный акцент при наведении — сохраняет чёрный контраст теней и резкость алой буквы P */
+.lp-ban-velvet {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 22% 95% at 0% 60%, rgba(138, 16, 28, 0.34), transparent 72%),
+    radial-gradient(ellipse 18% 80% at 100% 75%, rgba(112, 14, 24, 0.22), transparent 68%),
+    linear-gradient(0deg, rgba(118, 16, 26, 0.2), transparent 30%);
+  mix-blend-mode: soft-light;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.lp-ban-ergo {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 16% 62% at 58% 90%, rgba(95, 184, 255, 0.68), rgba(95, 184, 255, 0.18) 54%, transparent 82%),
+    radial-gradient(ellipse 32% 70% at 50% 46%, rgba(95, 184, 255, 0.2), transparent 72%);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.lp-ban-spot {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 26% 90% at 50% 24%,
+    rgba(255, 238, 204, 0.32),
+    rgba(255, 226, 180, 0.1) 52%,
+    rgba(255, 226, 180, 0) 80%
+  );
+  mix-blend-mode: plus-lighter;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease 0.06s;
+}
+
+/* Тёмный холодный ореол за правым логотипом сохраняет ювелирную резкость алой буквы P */
 .lp-ban-shade {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 34% 120% at 50% 0, rgba(255, 220, 160, 0.1), transparent 70%),
-    linear-gradient(90deg, rgba(8, 11, 17, 0.62), rgba(8, 11, 17, 0.12) 24%, rgba(8, 11, 17, 0) 40%, rgba(8, 11, 17, 0) 60%, rgba(8, 11, 17, 0.25) 76%, rgba(8, 11, 17, 0.78)),
-    linear-gradient(180deg, rgba(8, 11, 17, 0.2), rgba(8, 11, 17, 0) 40%, rgba(8, 11, 17, 0.45));
-  transition: opacity 0.6s ease;
+    radial-gradient(ellipse 36% 120% at 50% 0, rgba(255, 220, 160, 0.1), transparent 70%),
+    radial-gradient(ellipse 22% 78% at 90% 62%, rgba(7, 9, 15, 0.72), transparent 75%),
+    linear-gradient(
+      90deg,
+      rgba(7, 9, 14, 0.68),
+      rgba(7, 9, 14, 0.16) 24%,
+      rgba(7, 9, 14, 0) 38%,
+      rgba(7, 9, 14, 0) 62%,
+      rgba(7, 9, 14, 0.28) 76%,
+      rgba(7, 9, 14, 0.84)
+    ),
+    linear-gradient(180deg, rgba(7, 9, 14, 0.22), rgba(7, 9, 14, 0) 36%, rgba(7, 9, 14, 0.36));
+  pointer-events: none;
+  transition: opacity 0.5s ease;
 }
 
-.lp-ban-rim { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-.lp-ban-rim path { fill: none; stroke: var(--lp-gold); stroke-width: 3; vector-effect: non-scaling-stroke; transition: stroke 0.4s; }
-.lp-ban-rim path.in { stroke: rgba(201, 163, 90, 0.55); stroke-width: 1; }
+.lp-ban-rim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
 
-.lp-ban-bulbs i { width: 11px; height: 11px; transition: box-shadow 0.35s, background 0.35s; }
+.lp-ban-rim path {
+  fill: none;
+  stroke: var(--lp-gold);
+  stroke-width: 3;
+  vector-effect: non-scaling-stroke;
+  transition: stroke 0.35s ease, stroke-width 0.35s ease;
+}
 
-/* замковый камень со счётом — над вершиной арки */
+.lp-ban-rim path.in {
+  stroke: rgba(201, 163, 90, 0.55);
+  stroke-width: 1;
+}
+
+.lp-ban-bulbs i {
+  width: 11px;
+  height: 11px;
+  transition: box-shadow 0.35s, background 0.35s;
+}
+
 .lp-ban-key {
   position: absolute;
   z-index: 3;
@@ -113,182 +287,679 @@
   font: 400 19px/1 var(--t-display, serif);
   text-align: center;
   white-space: nowrap;
-  background: radial-gradient(ellipse 80% 90% at 50% 30%, #1e2735, #0b0f16);
+  background: radial-gradient(ellipse 80% 90% at 50% 30%, #26161c, #0b0b10);
   border-radius: 46px 46px 12px 12px / 30px 30px 12px 12px;
-  box-shadow: inset 0 0 0 1.5px var(--lp-gold), inset 0 0 0 5px #0b0f16, inset 0 0 0 6px rgba(201, 163, 90, 0.5), 0 5px 10px rgba(0, 0, 0, 0.65);
+  box-shadow:
+    inset 0 0 0 1.5px var(--lp-gold),
+    inset 0 0 0 5px #0b0b10,
+    inset 0 0 0 6px rgba(201, 163, 90, 0.5),
+    0 5px 10px rgba(0, 0, 0, 0.65);
   transform: translateX(-50%);
+  transition: box-shadow 0.35s ease;
 }
 
-.lp-ban-key b { color: var(--lp-lamp); font-size: 31px; font-weight: 400; text-shadow: 0 0 8px rgba(255, 205, 120, 0.45); }
-
-/* нити — от плашки вверх, к невидимому кукловоду; на месте крепления — латунное колечко */
-.lp-ban-strings { position: absolute; z-index: 2; inset: 0; pointer-events: none; }
-.lp-ban-strings i { position: absolute; width: 2px; height: 60px; margin-left: -1px; background: linear-gradient(0deg, rgba(240, 230, 208, 0.95), rgba(240, 230, 208, 0.55) 55%, rgba(240, 230, 208, 0)); transform: translateY(-100%); transition: height 0.55s cubic-bezier(0.3, 1.35, 0.5, 1); }
-.lp-ban-strings i::after { content: ""; position: absolute; left: 50%; bottom: -3px; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px #c9a35a; }
-
-.lp-ban-logo { position: absolute; z-index: 2; right: 2.2%; bottom: 14px; display: block; height: 112px; }
-.lp-ban-logo img { display: block; width: auto; height: 100%; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.8)); }
-.lp-ban-name { color: var(--lp-cream); font: 400 32px/1 var(--t-display, serif); }
-
-/* голубая бабочка — вылетает из арки при выделении */
-.lp-ban-fly { position: absolute; z-index: 3; left: 47%; top: 46px; width: 32px; opacity: 0; pointer-events: none; }
-.lp-ban-fly img { display: block; width: 100%; filter: drop-shadow(0 0 7px rgba(95, 184, 255, 0.9)); animation: lp-flap 0.22s ease-in-out infinite alternate; animation-play-state: paused; }
-
-/* выделение — нити поднимают плашку, как марионетку, она раскачивается и затихает; лампочки пробегают огнём */
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) { transform: translateY(-14px); box-shadow: none; outline: none; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-rig { animation: lp-swing 1.9s cubic-bezier(0.3, 0, 0.3, 1) both; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-strings i { height: 46px; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-shade { opacity: 0.45; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-spot { opacity: 1; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-rim path:not(.in) { stroke: var(--lp-gold-hi); }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-frame { box-shadow: inset 0 0 0 2px var(--lp-gold-hi), inset 0 0 0 7px rgba(11, 15, 22, 0.82), inset 0 0 0 8px rgba(240, 215, 154, 0.6); }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i.on { box-shadow: 0 0 0 1.5px #d8b46a, 0 0 9px 3px rgba(255, 214, 140, 0.85); }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i:not(.on) { background: radial-gradient(circle at 38% 34%, #8a6f45, #3a2c19 72%); }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-art img { transform: scale(1.035); }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i.on { animation: lp-bulb 0.42s ease-in-out calc(var(--i) * 55ms) 2 alternate; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-fly { animation: lp-ban-fly 2.3s cubic-bezier(0.4, 0.1, 0.4, 1) 0.25s 1 both; }
-.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-fly img { animation-play-state: running; }
-.gbanner[data-game="lies-of-p"]:focus-visible .lp-ban-key { box-shadow: inset 0 0 0 1.5px var(--lp-gold-hi), inset 0 0 0 5px #0b0f16, inset 0 0 0 6px var(--lp-gold), 0 0 0 2px var(--lp-gold-hi), 0 5px 10px rgba(0, 0, 0, 0.65); }
-
-@keyframes lp-swing {
-  0% { transform: rotate(0deg); }
-  22% { transform: rotate(-0.85deg); }
-  46% { transform: rotate(0.55deg); }
-  68% { transform: rotate(-0.28deg); }
-  86% { transform: rotate(0.1deg); }
-  100% { transform: rotate(0deg); }
+.lp-ban-key b {
+  color: var(--lp-lamp);
+  font-size: 31px;
+  font-weight: 400;
+  text-shadow: 0 0 8px rgba(255, 205, 120, 0.45);
 }
 
-@keyframes lp-bulb { to { filter: brightness(1.6); transform: translate(-50%, -50%) scale(1.25); } }
+.lp-ban-strings {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+}
 
-@keyframes lp-ban-fly {
-  0% { opacity: 0; transform: translate(0, 0) rotate(-10deg) scale(0.6); }
-  14% { opacity: 1; }
-  45% { transform: translate(14vw, -54px) rotate(14deg) scale(1); }
-  80% { opacity: 1; }
-  100% { opacity: 0; transform: translate(30vw, -20px) rotate(-8deg) scale(0.9); }
+.lp-ban-strings i {
+  position: absolute;
+  width: 2px;
+  height: 58px;
+  margin-left: -1px;
+  background: linear-gradient(0deg, rgba(240, 230, 208, 0.95), rgba(240, 230, 208, 0.55) 55%, rgba(240, 230, 208, 0));
+  transform: translateY(-100%);
+  transition: height 0.5s cubic-bezier(0.3, 1.3, 0.5, 1), background 0.35s ease;
+}
+
+.lp-ban-strings i::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -3px;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px #c9a35a;
+}
+
+.lp-ban-logo {
+  position: absolute;
+  z-index: 2;
+  right: 2.4%;
+  bottom: 14px;
+  display: block;
+  height: 112px;
+}
+
+.lp-ban-logo img {
+  display: block;
+  width: auto;
+  height: 100%;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.92));
+}
+
+.lp-ban-name {
+  color: var(--lp-cream);
+  font: 400 32px/1 var(--t-display, serif);
+}
+
+.lp-ban-fly {
+  position: absolute;
+  z-index: 3;
+  width: 32px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.lp-ban-fly-a {
+  left: 53%;
+  top: 42px;
+}
+
+.lp-ban-fly-b {
+  left: 41%;
+  top: 72px;
+  width: 25px;
+}
+
+.lp-ban-fly-c {
+  left: 60%;
+  top: 96px;
+  width: 22px;
+}
+
+.lp-ban-fly img {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 0 8px rgba(95, 184, 255, 0.95));
+  animation: lp-flap 0.22s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) {
+  transform: translateY(-10px);
+  box-shadow: none;
+  outline: none;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-strings i {
+  height: 48px;
+  background: linear-gradient(0deg, #ffdad2, #e04650 42%, rgba(240, 215, 154, 0.72) 72%, transparent);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-corner {
+  color: var(--lp-gold-hi);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-shade {
+  opacity: 0.72;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-velvet {
+  opacity: 1;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-spot {
+  opacity: 1;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-ergo {
+  opacity: 1;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-rim path:not(.in) {
+  stroke: var(--lp-gold-hi);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-frame {
+  box-shadow:
+    inset 0 0 0 2px var(--lp-gold-hi),
+    inset 0 0 0 7px rgba(42, 10, 15, 0.88),
+    inset 0 0 0 8px rgba(240, 215, 154, 0.68);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i.on {
+  box-shadow:
+    0 0 0 2px #e6c678,
+    0 0 0 3.5px rgba(18, 13, 10, 0.9),
+    0 0 10px 3px rgba(255, 218, 148, 0.94);
+  animation: lp-bulb 0.44s ease-in-out calc(var(--i) * 52ms) 2 alternate;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i:not(.on) {
+  background: radial-gradient(circle at 38% 34%, #8a6f45, #3a2c19 72%);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-art-bg img {
+  transform: scale(1.008);
+  filter: brightness(0.76) saturate(0.98) blur(0.9px);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-art-center img {
+  transform: translateY(3px) scale(1.016);
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-fly-a {
+  animation: lp-ban-fly-a 2.4s cubic-bezier(0.4, 0.1, 0.4, 1) 0.12s 1 both;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-fly-b {
+  animation: lp-ban-fly-b 2.7s cubic-bezier(0.4, 0.1, 0.4, 1) 0.28s 1 both;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-fly-c {
+  animation: lp-ban-fly-c 2.5s cubic-bezier(0.4, 0.1, 0.4, 1) 0.42s 1 both;
+}
+
+.gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-fly img {
+  animation-play-state: running;
+}
+
+.gbanner[data-game="lies-of-p"]:focus-visible .lp-ban-rig {
+  filter:
+    drop-shadow(0 0 4px rgba(240, 215, 154, 0.96))
+    drop-shadow(0 0 9px rgba(95, 184, 255, 0.62))
+    drop-shadow(0 12px 14px rgba(0, 0, 0, 0.72));
+}
+
+.gbanner[data-game="lies-of-p"]:focus-visible .lp-ban-rim path:not(.in) {
+  stroke: #fff3cc;
+  stroke-width: 3.8;
+}
+
+.gbanner[data-game="lies-of-p"]:focus-visible .lp-ban-key {
+  box-shadow:
+    inset 0 0 0 1.5px #fff3cc,
+    inset 0 0 0 5px #0b0b10,
+    inset 0 0 0 6px var(--lp-gold-hi),
+    0 0 0 2.5px var(--lp-gold-hi),
+    0 0 10px rgba(95, 184, 255, 0.65);
+}
+
+@keyframes lp-bulb {
+  to {
+    filter: brightness(1.55);
+    transform: translate(-50%, -50%) scale(1.24);
+  }
+}
+
+@keyframes lp-ban-fly-a {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(-10deg) scale(0.6);
+  }
+  16% {
+    opacity: 1;
+  }
+  48% {
+    transform: translate(10vw, -34px) rotate(14deg) scale(1);
+  }
+  82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(20vw, -16px) rotate(-8deg) scale(0.88);
+  }
+}
+
+@keyframes lp-ban-fly-b {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(12deg) scale(0.55);
+  }
+  18% {
+    opacity: 0.95;
+  }
+  52% {
+    transform: translate(-9vw, -42px) rotate(-14deg) scale(0.95);
+  }
+  84% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-18vw, -20px) rotate(8deg) scale(0.8);
+  }
+}
+
+@keyframes lp-ban-fly-c {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(-8deg) scale(0.5);
+  }
+  20% {
+    opacity: 0.9;
+  }
+  58% {
+    transform: translate(12vw, -52px) rotate(16deg) scale(0.92);
+  }
+  88% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(19vw, -36px) rotate(-6deg) scale(0.76);
+  }
 }
 
 @media (max-width: 600px) {
-  .gbanner[data-game="lies-of-p"] { margin-top: 30px; }
-  .lp-ban { height: 178px; }
-  .lp-ban-bulbs i { width: 7px; height: 7px; }
-  .lp-ban-key { top: -15px; min-width: 66px; padding: 5px 10px 4px; font-size: 14px; border-radius: 34px 34px 9px 9px / 22px 22px 9px 9px; }
-  .lp-ban-key b { font-size: 22px; }
-  .lp-ban-logo { height: 66px; right: 2%; bottom: 10px; }
-  .lp-ban-art img { object-position: 52% 18%; }
-  .lp-ban-strings i { height: 44px; }
-  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-strings i { height: 32px; }
+  .gbanner[data-game="lies-of-p"] {
+    margin-top: 30px;
+  }
+  .lp-ban {
+    height: 178px;
+  }
+  .lp-ban-art-center,
+  .lp-ban-corner {
+    display: none;
+  }
+  .lp-ban-art-bg img {
+    object-position: 52% 18%;
+    filter: none;
+  }
+  .lp-ban-bulbs i {
+    width: 7px;
+    height: 7px;
+  }
+  .lp-ban-key {
+    top: -15px;
+    min-width: 66px;
+    padding: 5px 10px 4px;
+    font-size: 14px;
+    border-radius: 34px 34px 9px 9px / 22px 22px 9px 9px;
+  }
+  .lp-ban-key b {
+    font-size: 22px;
+  }
+  .lp-ban-logo {
+    height: 66px;
+    right: 2%;
+    bottom: 10px;
+  }
+  .lp-ban-strings i {
+    height: 44px;
+  }
+  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-strings i {
+    height: 34px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) { transform: none; }
-  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-rig,
-  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i.on { animation: none; }
-  .gbanner[data-game="lies-of-p"] .lp-ban-fly { display: none; }
-  .lp-ban-art img { transition: none; }
+  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) {
+    transform: none;
+  }
+  .gbanner[data-game="lies-of-p"]:is(:hover, :focus-visible, .picked) .lp-ban-bulbs i.on {
+    animation: none;
+  }
+  .gbanner[data-game="lies-of-p"] .lp-ban-fly {
+    display: none;
+  }
+  .lp-ban-art-bg img,
+  .lp-ban-art-center img {
+    transition: none;
+  }
 }
 
 /* ====================================================================================
-   Главная: при наведении — сцена кукольного театра
+   Главная: при наведении — масштабная сцена Оперного театра Эстеллы и шестерни Органа П
    ==================================================================================== */
 
-.stage-layer[data-game="lies-of-p"] { background: #06080d; }
+.stage-layer[data-game="lies-of-p"] {
+  background: #08060a;
+}
 
-.lp-th { position: absolute; inset: 0; overflow: hidden; }
+.lp-th {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
 
-/* пятно света там, где лучи сходятся, — на арке баннера: видно в просветах над ним и под ним */
-.lp-th::before { content: ""; position: absolute; z-index: 1; left: calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.42); top: calc(var(--bcy, 50vh) - var(--bh, 0px) * 1.05); width: calc(var(--bw, 0px) * 0.84); height: calc(var(--bh, 0px) * 2.1); background: radial-gradient(ellipse 50% 50% at 50% 42%, rgba(255, 236, 200, 0.3), rgba(255, 226, 180, 0.1) 45%, rgba(255, 226, 180, 0) 72%); mix-blend-mode: plus-lighter; opacity: 0; transition: opacity 0.9s ease 0.35s; }
+.lp-th-crimson {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 68% 54% at var(--bcx, 50vw) var(--bcy, 50vh), rgba(154, 24, 34, 0.34), rgba(88, 14, 22, 0.16) 48%, transparent 78%),
+    radial-gradient(ellipse 46% 36% at var(--bcx, 50vw) var(--bcy, 50vh), rgba(95, 184, 255, 0.14), transparent 72%);
+  opacity: 0;
+  transition: opacity 0.65s ease;
+}
 
-/* кулисы выезжают из-за краёв и встают кромкой с бахромой прямо у края баннера */
-.lp-th-curtain { position: absolute; top: 0; height: 100%; transition: transform 1.15s cubic-bezier(0.2, 0.75, 0.2, 1); }
-.lp-th-curtain.l { right: calc(100% - (var(--bcx, 50vw) - var(--bw, 0px) / 2 + 30px)); width: max(37vh, calc(var(--bcx, 50vw) - var(--bw, 0px) / 2 + 30px)); transform: translateX(-105%); }
-.lp-th-curtain.r { left: calc(var(--bcx, 50vw) + var(--bw, 0px) / 2 - 30px); width: max(37vh, calc(100% - var(--bcx, 50vw) - var(--bw, 0px) / 2 + 30px)); transform: translateX(105%); }
-.lp-th-curtain img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right top; transform-origin: 50% 0; animation: lp-drape 7s ease-in-out infinite alternate; animation-play-state: paused; }
-.lp-th-curtain.r img { transform: scaleX(-1); animation-duration: 8s; animation-direction: alternate-reverse; }
+.lp-th-gear {
+  position: absolute;
+  top: calc(var(--bcy, 50vh) - 180px);
+  width: 360px;
+  height: 360px;
+  opacity: 0;
+  transition: opacity 0.75s ease 0.15s, transform 0.9s cubic-bezier(0.2, 0.75, 0.2, 1);
+  pointer-events: none;
+}
 
-@keyframes lp-drape { from { rotate: -0.35deg; } to { rotate: 0.35deg; } }
+.lp-th-gear.l {
+  left: max(-110px, calc(var(--bcx, 50vw) - var(--bw, 0px) / 2 - 220px));
+  transform: translateX(-40px) scale(0.92);
+}
 
-/* два луча софитов из верхних углов сходятся на баннере; в свете кружится пыль. Край луча мягкий:
-   под ядром — ореол пошире и слабее */
+.lp-th-gear.r {
+  right: max(-110px, calc(100% - var(--bcx, 50vw) - var(--bw, 0px) / 2 - 220px));
+  transform: translateX(40px) scale(0.92);
+}
+
+.lp-th-gear img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: lp-spin-slow 46s linear infinite;
+  animation-play-state: paused;
+}
+
+.lp-th-gear.r img {
+  animation-direction: reverse;
+  animation-duration: 54s;
+}
+
+.lp-th::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.45);
+  top: calc(var(--bcy, 50vh) - var(--bh, 0px) * 1.15);
+  width: calc(var(--bw, 0px) * 0.9);
+  height: calc(var(--bh, 0px) * 2.3);
+  background: radial-gradient(
+    ellipse 52% 52% at 50% 42%,
+    rgba(255, 236, 200, 0.36),
+    rgba(255, 224, 176, 0.14) 45%,
+    rgba(255, 224, 176, 0) 74%
+  );
+  mix-blend-mode: plus-lighter;
+  opacity: 0;
+  transition: opacity 0.75s ease 0.2s;
+}
+
+.lp-th-curtain {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  transition: transform 0.95s cubic-bezier(0.2, 0.75, 0.2, 1);
+}
+
+.lp-th-curtain.l {
+  right: calc(100% - (var(--bcx, 50vw) - var(--bw, 0px) / 2 + 64px));
+  width: max(42vh, calc(var(--bcx, 50vw) - var(--bw, 0px) / 2 + 64px));
+  transform: translateX(-105%);
+}
+
+.lp-th-curtain.r {
+  left: calc(var(--bcx, 50vw) + var(--bw, 0px) / 2 - 64px);
+  width: max(42vh, calc(100% - var(--bcx, 50vw) - var(--bw, 0px) / 2 + 64px));
+  transform: translateX(105%);
+}
+
+.lp-th-curtain img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right top;
+  transform-origin: 50% 0;
+  animation: lp-drape 7s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+
+.lp-th-curtain.r img {
+  transform: scaleX(-1);
+  animation-duration: 8s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes lp-drape {
+  from {
+    rotate: -0.35deg;
+  }
+  to {
+    rotate: 0.35deg;
+  }
+}
+
 .lp-th-beam,
-.lp-th-halo { position: absolute; inset: 0; opacity: 0; mix-blend-mode: plus-lighter; transition: opacity 0.9s ease 0.3s; }
-.lp-th-beam.l {
-  clip-path: polygon(0 0, 20vw 0, calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.14) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.5), calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.42) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.5));
-  background: radial-gradient(ellipse 150% 130% at 0 0, rgba(255, 240, 212, 0.26), rgba(255, 232, 196, 0.1) 50%, rgba(255, 232, 196, 0.05) 85%);
-}
-.lp-th-beam.r {
-  clip-path: polygon(100% 0, calc(100% - 20vw) 0, calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.14) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.5), calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.42) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.5));
-  background: radial-gradient(ellipse 150% 130% at 100% 0, rgba(255, 240, 212, 0.26), rgba(255, 232, 196, 0.1) 50%, rgba(255, 232, 196, 0.05) 85%);
-}
-.lp-th-halo.l {
-  clip-path: polygon(0 0, 29vw 0, calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.22) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.6), calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.5) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.62), 0 7vh);
-  background: radial-gradient(ellipse 150% 130% at 0 0, rgba(255, 236, 205, 0.09), rgba(255, 228, 190, 0.04) 55%, rgba(255, 228, 190, 0) 90%);
-}
-.lp-th-halo.r {
-  clip-path: polygon(100% 0, calc(100% - 29vw) 0, calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.22) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.6), calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.5) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.62), 100% 7vh);
-  background: radial-gradient(ellipse 150% 130% at 100% 0, rgba(255, 236, 205, 0.09), rgba(255, 228, 190, 0.04) 55%, rgba(255, 228, 190, 0) 90%);
+.lp-th-halo {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  mix-blend-mode: plus-lighter;
+  transition: opacity 0.75s ease 0.2s;
 }
 
-.lp-th-beam i { position: absolute; top: calc(var(--bcy, 50vh) * var(--v)); width: 3px; height: 3px; border-radius: 50%; background: #fff1d6; box-shadow: 0 0 4px rgba(255, 220, 160, 0.9); opacity: 0; scale: var(--z); animation: lp-mote var(--t) linear var(--d) infinite; animation-play-state: paused; }
-.lp-th-beam.l i { left: calc((var(--bcx, 50vw) - var(--bw, 0px) * 0.3) * var(--u)); }
-.lp-th-beam.r i { left: calc(100% - (100% - var(--bcx, 50vw) - var(--bw, 0px) * 0.3) * var(--u)); }
+.lp-th-beam.l {
+  clip-path: polygon(
+    0 0,
+    22vw 0,
+    calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.16) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.5),
+    calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.44) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.52)
+  );
+  background: radial-gradient(ellipse 150% 130% at 0 0, rgba(255, 240, 212, 0.36), rgba(255, 232, 196, 0.15) 50%, rgba(255, 232, 196, 0.06) 85%);
+}
+
+.lp-th-beam.r {
+  clip-path: polygon(
+    100% 0,
+    calc(100% - 22vw) 0,
+    calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.16) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.5),
+    calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.44) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.52)
+  );
+  background: radial-gradient(ellipse 150% 130% at 100% 0, rgba(255, 240, 212, 0.36), rgba(255, 232, 196, 0.15) 50%, rgba(255, 232, 196, 0.06) 85%);
+}
+
+.lp-th-halo.l {
+  clip-path: polygon(
+    0 0,
+    31vw 0,
+    calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.24) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.6),
+    calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.52) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.64),
+    0 8vh
+  );
+  background: radial-gradient(ellipse 150% 130% at 0 0, rgba(255, 236, 205, 0.12), rgba(255, 228, 190, 0.05) 55%, transparent 90%);
+}
+
+.lp-th-halo.r {
+  clip-path: polygon(
+    100% 0,
+    calc(100% - 31vw) 0,
+    calc(var(--bcx, 50vw) - var(--bw, 0px) * 0.24) calc(var(--bcy, 50vh) - var(--bh, 0px) * 0.6),
+    calc(var(--bcx, 50vw) + var(--bw, 0px) * 0.52) calc(var(--bcy, 50vh) + var(--bh, 0px) * 0.64),
+    100% 8vh
+  );
+  background: radial-gradient(ellipse 150% 130% at 100% 0, rgba(255, 236, 205, 0.12), rgba(255, 228, 190, 0.05) 55%, transparent 90%);
+}
+
+.lp-th-beam i {
+  position: absolute;
+  top: calc(var(--bcy, 50vh) * var(--v));
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff1d6;
+  box-shadow: 0 0 5px rgba(255, 220, 160, 0.95);
+  opacity: 0;
+  scale: var(--z);
+  animation: lp-mote var(--t) linear var(--d) infinite;
+  animation-play-state: paused;
+}
+
+.lp-th-beam.l i {
+  left: calc((var(--bcx, 50vw) - var(--bw, 0px) * 0.3) * var(--u));
+}
+
+.lp-th-beam.r i {
+  left: calc(100% - (100% - var(--bcx, 50vw) - var(--bw, 0px) * 0.3) * var(--u));
+}
 
 @keyframes lp-mote {
-  0% { opacity: 0; transform: translate(0, 0); }
-  15% { opacity: 0.9; }
-  85% { opacity: 0.8; }
-  100% { opacity: 0; transform: translate(26px, -80px); }
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  15% {
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(26px, -80px);
+  }
 }
 
-/* нити от баннера под потолок — в просветах между баннерами */
-.lp-th-strings i { position: absolute; top: 0; left: calc(var(--bcx, 50vw) + (var(--sx) - 0.5) * var(--bw, 0px)); width: 1.5px; height: var(--bcy, 50vh); background: linear-gradient(rgba(240, 230, 208, 0.15), rgba(240, 230, 208, 0.7) 40%, rgba(240, 230, 208, 0.85)); transform: scaleY(0); transform-origin: 50% 100%; transition: transform 1s cubic-bezier(0.3, 0.7, 0.2, 1) 0.15s; }
+.lp-th-strings i {
+  position: absolute;
+  top: 0;
+  left: calc(var(--bcx, 50vw) + (var(--sx) - 0.5) * var(--bw, 0px));
+  width: 1.5px;
+  height: var(--bcy, 50vh);
+  background: linear-gradient(rgba(220, 74, 84, 0.25), rgba(235, 190, 130, 0.8) 45%, rgba(255, 240, 212, 0.92));
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+  transition: transform 0.85s cubic-bezier(0.3, 0.7, 0.2, 1) 0.1s;
+}
 
-/* рампа: тёплый свет снизу */
-.lp-th-foot { position: absolute; left: 0; right: 0; bottom: 0; height: 24vh; background: linear-gradient(0deg, rgba(255, 168, 86, 0.2), rgba(255, 168, 86, 0.06) 45%, rgba(255, 168, 86, 0)); box-shadow: inset 0 -2px 0 rgba(255, 210, 140, 0.35); opacity: 0; transition: opacity 1s ease 0.45s; }
+.lp-th-foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26vh;
+  background: linear-gradient(0deg, rgba(210, 62, 56, 0.26), rgba(255, 174, 92, 0.1) 46%, transparent);
+  box-shadow: inset 0 -2px 0 rgba(255, 210, 140, 0.4);
+  opacity: 0;
+  transition: opacity 0.85s ease 0.3s;
+}
 
-/* голубая бабочка пересекает сцену */
-.lp-th-fly { position: absolute; left: -4vw; top: 78vh; width: 50px; opacity: 0; animation: lp-th-fly 7.5s ease-in-out 1s infinite; animation-play-state: paused; }
-.lp-th-fly img { display: block; width: 100%; filter: drop-shadow(0 0 9px rgba(95, 184, 255, 0.95)); animation: lp-flap 0.24s ease-in-out infinite alternate; animation-play-state: inherit; }
+.lp-th-fly {
+  position: absolute;
+  left: -4vw;
+  top: 78vh;
+  width: 50px;
+  opacity: 0;
+  animation: lp-th-fly 7.5s ease-in-out 0.6s infinite;
+  animation-play-state: paused;
+}
+
+.lp-th-fly img {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 0 9px rgba(95, 184, 255, 0.95));
+  animation: lp-flap 0.24s ease-in-out infinite alternate;
+  animation-play-state: inherit;
+}
 
 @keyframes lp-th-fly {
-  0% { opacity: 0; transform: translate(0, 0) rotate(10deg); }
-  8% { opacity: 1; }
-  30% { transform: translate(30vw, -26vh) rotate(-8deg); }
-  60% { transform: translate(64vw, -50vh) rotate(12deg); }
-  92% { opacity: 1; }
-  100% { opacity: 0; transform: translate(108vw, -66vh) rotate(0); }
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(10deg);
+  }
+  8% {
+    opacity: 1;
+  }
+  30% {
+    transform: translate(30vw, -26vh) rotate(-8deg);
+  }
+  60% {
+    transform: translate(64vw, -50vh) rotate(12deg);
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(108vw, -66vh) rotate(0);
+  }
 }
 
 .stage-layer.on .lp-th::before,
+.stage-layer.on .lp-th-crimson,
 .stage-layer.on .lp-th-beam,
 .stage-layer.on .lp-th-halo,
-.stage-layer.on .lp-th-foot { opacity: 1; }
-.stage-layer.on .lp-th-curtain { transform: none; }
-.stage-layer.on .lp-th-strings i { transform: none; }
+.stage-layer.on .lp-th-foot {
+  opacity: 1;
+}
+
+.stage-layer.on .lp-th-gear {
+  opacity: 0.42;
+  transform: none;
+}
+
+.stage-layer.on .lp-th-curtain {
+  transform: none;
+}
+
+.stage-layer.on .lp-th-strings i {
+  transform: none;
+}
+
 .stage-layer.on .lp-th-curtain img,
+.stage-layer.on .lp-th-gear img,
 .stage-layer.on .lp-th-beam i,
-.stage-layer.on .lp-th-fly { animation-play-state: running; }
+.stage-layer.on .lp-th-fly {
+  animation-play-state: running;
+}
 
 @media (prefers-reduced-motion: reduce) {
-  .lp-th-curtain { transform: none; opacity: 0; transition: opacity 0.3s; }
-  .stage-layer.on .lp-th-curtain { opacity: 1; }
+  .lp-th-curtain {
+    transform: none;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .stage-layer.on .lp-th-curtain {
+    opacity: 1;
+  }
   .lp-th-curtain img,
-  .lp-th-beam i { animation: none; }
-  .lp-th-fly { display: none; }
-  .lp-th-strings i { transition: none; }
+  .lp-th-gear img,
+  .lp-th-beam i {
+    animation: none;
+  }
+  .lp-th-fly {
+    display: none;
+  }
+  .lp-th-strings i {
+    transition: none;
+  }
 }
 
 /* ====================================================================================
-   Заставка: кованые ворота Крата (слой живёт и на главной — без html[data-game])
+   Заставка: 3D кованые ворота Крата + разъёмный 3D-замок Органа П + цельный логотип
    ==================================================================================== */
 
-.lp-gate { position: fixed; inset: 0; z-index: 75; overflow: hidden; pointer-events: none; perspective: 1400px; }
+.lp-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 75;
+  overflow: hidden;
+  pointer-events: none;
+  perspective: 1400px;
+}
 
-/* мгла за воротами густеет, когда створки уже почти сошлись: они закрываются поверх списка, а не пустоты */
-.lp-gate-veil { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #1a2433, #06080d 75%); opacity: 0; transition: opacity 0.4s ease; }
+.lp-gate-veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, #20131a, #07070c 75%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
 
-/* створки: петли у краёв экрана, смыкаются к центру поворотом */
 .lp-gate-half {
   position: absolute;
   top: -2vh;
@@ -298,231 +969,1910 @@
   transition: transform 0.68s cubic-bezier(0.55, 0.05, 0.3, 1);
 }
 
-/* тень створки запечена в картинку (gate-shadow.webp, поле 60 px вокруг) — без фильтра на каждом кадре */
-.lp-gate-half > i { position: absolute; inset: -3.92% -9.245%; background-size: 100% 100%; background-repeat: no-repeat; }
-.lp-gate-half.r > i { transform: scaleX(-1); }
-.lp-gate-half.l { left: 0; transform-origin: 0 50%; transform: rotateY(82deg); }
-.lp-gate-half.r { right: 0; transform-origin: 100% 50%; transform: rotateY(-82deg); }
+.lp-gate-iron {
+  position: absolute;
+  inset: -3.92% -9.245%;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
 
-/* половина логотипа на каждой створке: обрез точно по середине экрана */
-.lp-gate-logo { position: absolute; top: 0; bottom: 0; width: 50vw; overflow: hidden; }
-.lp-gate-half.l .lp-gate-logo { left: 0; }
-.lp-gate-half.r .lp-gate-logo { left: 1vw; }
-.lp-gate-logo b { position: absolute; top: 49vh; display: block; opacity: 0; transform: translate(-50%, -50%) scale(0.94); will-change: transform, opacity; }
-.lp-gate-half.l .lp-gate-logo b { left: 50vw; }
-.lp-gate-half.r .lp-gate-logo b { left: 0; }
-/* тёмный ореол за логотипом: плотный — по самим буквам, мягкий — пятном, чтобы отделить от решётки */
-.lp-gate-logo b::before { content: ""; position: absolute; z-index: -1; inset: -24% -18%; background: radial-gradient(closest-side, rgba(6, 8, 13, 0.62), rgba(6, 8, 13, 0.36) 55%, rgba(6, 8, 13, 0)); }
-.lp-gate-logo img { display: block; width: auto; height: clamp(170px, 36vh, 330px); filter: drop-shadow(0 0 22px rgba(6, 8, 13, 0.95)) drop-shadow(0 0 6px rgba(6, 8, 13, 0.9)); }
-.lp-gate-logo span { display: block; color: var(--lp-cream); font: 400 clamp(40px, 7vw, 96px)/1 var(--t-display, serif); white-space: nowrap; }
+.lp-gate-half.r .lp-gate-iron {
+  transform: scaleX(-1);
+}
 
-.lp-gate-fog { position: absolute; left: -10%; right: -10%; bottom: -5%; height: 60%; background: radial-gradient(ellipse 50% 45% at 50% 80%, rgba(160, 185, 215, 0.22), transparent 70%); opacity: 0; will-change: transform, opacity; transition: opacity 0.8s ease 0.2s; animation: lp-fog 9s ease-in-out infinite alternate; }
+.lp-gate-half.l {
+  left: 0;
+  transform-origin: 0 50%;
+  transform: rotateY(82deg);
+}
 
-.lp-gate.closing .lp-gate-veil { opacity: 1; transition-delay: 0.26s; }
-.lp-gate.closing .lp-gate-half.l { transform: rotateY(0deg); }
-.lp-gate.closing .lp-gate-half.r { transform: rotateY(0deg); }
-.lp-gate.closing .lp-gate-fog { opacity: 1; }
-.lp-gate.titled .lp-gate-logo b { animation: lp-title-in 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) forwards, lp-title-breathe 4s ease-in-out 0.55s infinite alternate; }
+.lp-gate-half.r {
+  right: 0;
+  transform-origin: 100% 50%;
+  transform: rotateY(-82deg);
+}
 
-@keyframes lp-title-in { to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
-@keyframes lp-title-breathe { from { opacity: 1; transform: translate(-50%, -50%) scale(1); } to { opacity: 1; transform: translate(-50%, -50%) scale(1.025); } }
+.lp-gate-lock {
+  --lock-r: clamp(110px, 19vh, 175px);
+  position: absolute;
+  top: 50%;
+  width: var(--lock-r);
+  height: calc(var(--lock-r) * 2);
+  overflow: hidden;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
 
-/* распахиваются наружу и уносят половины логотипа с собой; потом уходит мгла */
-.lp-gate.opening .lp-gate-logo b { animation: lp-title-part 0.85s ease 0.1s both; }
-.lp-gate.opening .lp-gate-half { transition: transform 0.8s cubic-bezier(0.5, 0, 0.3, 1) 0.1s; }
-.lp-gate.opening .lp-gate-half.l { transform: rotateY(-96deg); }
-.lp-gate.opening .lp-gate-half.r { transform: rotateY(96deg); }
-.lp-gate.opening .lp-gate-veil { opacity: 0; transition: opacity 0.6s ease 0.3s; }
-.lp-gate.opening .lp-gate-fog { opacity: 0; transition: opacity 0.5s ease; }
+.lp-gate-half.l .lp-gate-lock {
+  right: 1vw;
+}
 
-@keyframes lp-title-part { from { opacity: 1; transform: translate(-50%, -50%) scale(1.012); } to { opacity: 0; transform: translate(-50%, -50%) scale(1.012); } }
+.lp-gate-half.r .lp-gate-lock {
+  left: 1vw;
+}
 
-/* прямой заход — ворота уже закрыты */
+.lp-gate-lock img {
+  position: absolute;
+  top: 0;
+  width: calc(var(--lock-r) * 2);
+  height: calc(var(--lock-r) * 2);
+  max-width: none;
+  opacity: 0.94;
+  filter: drop-shadow(0 0 18px rgba(6, 6, 10, 0.88));
+}
+
+.lp-gate-half.l .lp-gate-lock img {
+  left: 0;
+}
+
+.lp-gate-half.r .lp-gate-lock img {
+  right: 0;
+}
+
+.lp-gate-flash {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 50%;
+  width: clamp(280px, 48vh, 480px);
+  height: clamp(280px, 48vh, 480px);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(168, 228, 255, 0.62),
+    rgba(95, 184, 255, 0.24) 34%,
+    rgba(186, 36, 46, 0.16) 58%,
+    transparent 78%
+  );
+  transform: translate(-50%, -50%) scale(0.45);
+  opacity: 0;
+  mix-blend-mode: screen;
+  will-change: transform, opacity;
+}
+
+.lp-gate-emblem {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.lp-gate-emblem b {
+  position: relative;
+  display: block;
+  opacity: 0;
+  transform: scale(0.92);
+  will-change: transform, opacity;
+}
+
+.lp-gate-emblem b::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -28% -24%;
+  background: radial-gradient(closest-side, rgba(8, 7, 12, 0.84), rgba(8, 7, 12, 0.52) 55%, rgba(8, 7, 12, 0));
+}
+
+.lp-gate-emblem img {
+  display: block;
+  width: auto;
+  height: clamp(165px, 34vh, 310px);
+  filter: drop-shadow(0 0 24px rgba(6, 6, 10, 0.96)) drop-shadow(0 0 8px rgba(6, 6, 10, 0.92));
+}
+
+.lp-gate-emblem span {
+  display: block;
+  color: var(--lp-cream);
+  font: 400 clamp(40px, 7vw, 96px)/1 var(--t-display, serif);
+  white-space: nowrap;
+}
+
+.lp-gate-fog {
+  position: absolute;
+  z-index: 3;
+  left: -10%;
+  right: -10%;
+  bottom: -5%;
+  height: 60%;
+  background: radial-gradient(ellipse 50% 45% at 50% 80%, rgba(185, 165, 175, 0.18), transparent 70%);
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.8s ease 0.2s;
+  animation: lp-fog 9s ease-in-out infinite alternate;
+}
+
+.lp-gate.closing .lp-gate-veil {
+  opacity: 1;
+  transition-delay: 0.24s;
+}
+
+.lp-gate.closing .lp-gate-half.l {
+  transform: rotateY(0deg);
+}
+
+.lp-gate.closing .lp-gate-half.r {
+  transform: rotateY(0deg);
+}
+
+.lp-gate.closing .lp-gate-fog {
+  opacity: 1;
+}
+
+.lp-gate.titled .lp-gate-flash {
+  animation: lp-gate-flash 0.82s ease-out forwards;
+}
+
+.lp-gate.titled .lp-gate-emblem b {
+  animation:
+    lp-title-in 0.42s cubic-bezier(0.2, 0.7, 0.2, 1) forwards,
+    lp-title-breathe 4s ease-in-out 0.42s infinite alternate;
+}
+
+@keyframes lp-gate-flash {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.45);
+  }
+  28% {
+    opacity: 0.92;
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+  100% {
+    opacity: 0.26;
+    transform: translate(-50%, -50%) scale(1.18);
+  }
+}
+
+@keyframes lp-title-in {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes lp-title-breathe {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.024);
+  }
+}
+
+/* Быстрый уход тёмной вуали + тяжёлое кинематографичное 3D-распахивание створок с замком Органа П на яркую сцену! */
+.lp-gate.opening .lp-gate-emblem b {
+  animation: lp-title-fade 0.24s ease forwards;
+}
+
+.lp-gate.opening .lp-gate-flash {
+  animation: lp-gate-unlock 0.55s ease-out forwards;
+}
+
+.lp-gate.opening .lp-gate-half {
+  transition: transform 0.94s cubic-bezier(0.55, 0.02, 0.25, 1) 0.06s;
+}
+
+.lp-gate.opening .lp-gate-half.l {
+  transform: rotateY(-96deg);
+}
+
+.lp-gate.opening .lp-gate-half.r {
+  transform: rotateY(96deg);
+}
+
+.lp-gate.opening .lp-gate-veil {
+  opacity: 0;
+  transition: opacity 0.34s ease 0.02s;
+}
+
+.lp-gate.opening .lp-gate-fog {
+  opacity: 0;
+  transition: opacity 0.32s ease;
+}
+
+@keyframes lp-gate-unlock {
+  0% {
+    opacity: 0.3;
+    transform: translate(-50%, -50%) scale(0.9);
+  }
+  30% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(1.22);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.4);
+  }
+}
+
+@keyframes lp-title-fade {
+  from {
+    opacity: 1;
+    transform: scale(1.01);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
 .lp-gate.lp-direct .lp-gate-half,
 .lp-gate.lp-direct .lp-gate-veil,
-.lp-gate.lp-direct .lp-gate-fog { transition: none; }
-.lp-gate.lp-direct.opening .lp-gate-half { transition: transform 0.8s cubic-bezier(0.5, 0, 0.3, 1) 0.1s; }
-.lp-gate.lp-direct.opening .lp-gate-veil { transition: opacity 0.6s ease 0.3s; }
+.lp-gate.lp-direct .lp-gate-fog {
+  transition: none;
+}
+
+.lp-gate.lp-direct.opening .lp-gate-half {
+  transition: transform 0.94s cubic-bezier(0.55, 0.02, 0.25, 1) 0.06s;
+}
+
+.lp-gate.lp-direct.opening .lp-gate-veil {
+  transition: opacity 0.34s ease 0.02s;
+}
 
 /* ====================================================================================
-   Страница игры — улица Звездочётов
+   Страница игры: Фронтальный портал Театра Эстелла + 4-фазный пульт Органа П
+   Прохладная ночная улица Крата (#0b1019) + алый бархат сцены + латунь + синее Эрго
    ==================================================================================== */
 
-.lp-backdrop { position: fixed; inset: 0; z-index: -2; background: center 60% / cover no-repeat; }
-.lp-backdrop::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 10, 16, 0.5), rgba(7, 10, 16, 0.78) 60%, rgba(7, 10, 16, 0.9)); }
-
-.lp-fog { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.lp-fog i { position: absolute; left: -25%; right: -25%; height: 55%; background: radial-gradient(ellipse 40% 45% at 30% 50%, rgba(170, 190, 215, 0.12), transparent 70%), radial-gradient(ellipse 35% 40% at 75% 55%, rgba(170, 190, 215, 0.1), transparent 70%); animation: lp-fog 22s linear infinite alternate; }
-.lp-fog i.a { bottom: -5%; }
-.lp-fog i.b { top: 15%; animation-duration: 30s; animation-direction: alternate-reverse; }
-
-@keyframes lp-fog { to { transform: translateX(14%); } }
-
-/* голубая бабочка — за курсором, а без него — над первым тёмным Звездочётом */
-.lp-fly { position: fixed; z-index: 40; left: -27px; top: -23px; width: 54px; pointer-events: none; will-change: transform; }
-.lp-fly img { display: block; width: 100%; filter: drop-shadow(0 0 10px rgba(95, 184, 255, 0.95)); }
-
-.lp-page { position: relative; min-height: 100vh; padding: 0 clamp(16px, 4vw, 60px) 70px; color: var(--lp-cream); font-family: var(--t-body, serif); }
-
-/* ---------- шапка: маркиза отеля «Крат» на нитях марионетки ---------- */
-
-.lp-head { display: flex; justify-content: center; padding: 14px 0 0; }
-.lp-mast { position: relative; width: min(640px, 100%); aspect-ratio: 640 / 590; container-type: inline-size; }
-.lp-mast-cross { position: absolute; left: 26.5625%; top: 0; width: 46.875%; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.6)); }
-.lp-mast-strings { position: absolute; inset: 0; width: 100%; height: 100%; }
-.lp-mast-strings line { stroke: rgba(240, 230, 208, 0.8); stroke-width: 1.5; }
-
-.lp-marquee { position: absolute; left: 0; top: 31.356%; width: 100%; aspect-ratio: 1000 / 632; }
-.lp-marquee-panel { position: absolute; left: 8.3%; right: 8.4%; top: 33.6%; bottom: 27.4%; border-radius: 4.5% / 16%; background: radial-gradient(ellipse 70% 90% at 50% 40%, #182131, #0a0d13 80%); box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.8); }
-.lp-marquee-frame { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.7)); }
-.lp-marquee-bulbs i { width: 2.1cqw; height: 2.1cqw; }
-
-/* в панели: логотип и счёт, между ними — тонкий золотой разделитель */
-.lp-head-logo { position: absolute; z-index: 1; left: 31%; top: 53%; height: 18.5cqw; transform: translate(-50%, -50%); border-radius: 6px; }
-.lp-head-logo img { display: block; width: auto; height: 100%; filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.85)); }
-.lp-head-logo:focus-visible { outline: 2px solid var(--lp-gold-hi); outline-offset: 6px; }
-.lp-head-name { display: block; font: 400 6cqw/1 var(--t-display, serif); white-space: nowrap; }
-.lp-marquee::after { content: ""; position: absolute; left: 50.5%; top: 41%; bottom: 35%; width: 1px; background: linear-gradient(transparent, rgba(201, 163, 90, 0.75), transparent); }
-
-.lp-head-count { position: absolute; z-index: 1; left: 69.5%; top: 53%; display: flex; flex-direction: column; align-items: center; margin: 0; transform: translate(-50%, -50%); font: 400 5cqw/1 var(--t-display, serif); white-space: nowrap; }
-.lp-head-count b { color: var(--lp-lamp); font-size: 10.5cqw; font-weight: 400; text-shadow: 0 0 1.6cqw rgba(255, 206, 122, 0.5); }
-.lp-head-count small { margin-top: 1.2cqw; color: rgba(236, 226, 204, 0.78); font: 400 2.25cqw/1 var(--t-heading, serif); letter-spacing: 0.12em; }
-
-/* ---------- улица: таблички в два ряда вразбежку (раскладку по строкам сетки считает модуль) ---------- */
-
-.lp-street { max-width: 1180px; margin: 10px auto 0; }
-.lp-run { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 4px; column-gap: 46px; align-items: start; }
-
-.lp-group { margin: 40px 0 18px; text-align: center; }
-.lp-group span { display: inline-block; padding: 7px 24px 6px; color: var(--lp-gold-hi); font: 400 20px/1 var(--t-heading, serif); letter-spacing: 0.1em; background: rgba(11, 15, 22, 0.88); box-shadow: inset 0 0 0 1px var(--lp-gold); }
-
-.lp-st { position: relative; display: grid; align-items: end; align-self: start; }
-.lp-st.l { grid-column: 1; grid-template-columns: 96px minmax(0, 1fr); }
-.lp-st.r { grid-column: 2; grid-template-columns: minmax(0, 1fr) 96px; }
-.lp-st.r .lp-sg { order: 2; }
-
-/* Звездочёт — кованый треножник с чашей-лилией; стоит у нижнего угла таблички */
-.lp-sg { position: relative; z-index: 2; height: 300px; margin-bottom: -8px; }
-.lp-st.l .lp-sg { margin-right: -18px; }
-.lp-st.r .lp-sg { margin-left: -18px; }
-.lp-sg img { position: relative; display: block; width: auto; height: 100%; margin: 0 auto; filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.6)); }
-
-/* зажжённый: из чаши бьёт голубой столб света, над ней — огонь и искры */
-.lp-sg-beam { position: absolute; left: 50%; bottom: 96%; width: 76px; height: 250px; margin-left: -38px; background: radial-gradient(ellipse 50% 100% at 50% 100%, rgba(200, 236, 255, 0.95), rgba(120, 198, 255, 0.55) 22%, rgba(95, 184, 255, 0.16) 55%, rgba(95, 184, 255, 0) 75%); opacity: 0; transform-origin: 50% 100%; }
-.lp-sg-flame { position: absolute; z-index: 1; left: 50%; top: 2%; width: 110px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 5%, rgba(170, 225, 255, 0.85) 12%, rgba(95, 184, 255, 0.32) 32%, rgba(95, 184, 255, 0) 64%); opacity: 0; transform: translate(-50%, -50%); }
-.lp-sg-sparks i { position: absolute; z-index: 1; left: 50%; top: 2%; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: #d8f1ff; box-shadow: 0 0 6px 1px rgba(95, 184, 255, 0.9); opacity: 0; }
-
-.lp-st.lit .lp-sg-beam,
-.lp-st.lit .lp-sg-flame { opacity: 1; }
-.lp-st.lit .lp-sg-sparks i { animation: lp-spark 2.8s ease-out infinite; }
-.lp-st.lit .lp-sg-sparks i:nth-child(2) { --x: -14px; animation-delay: 0.7s; animation-duration: 3.2s; }
-.lp-st.lit .lp-sg-sparks i:nth-child(3) { --x: 12px; animation-delay: 1.4s; }
-.lp-st.lit .lp-sg-sparks i:nth-child(4) { --x: -6px; animation-delay: 2.1s; animation-duration: 3.6s; }
-
-@keyframes lp-spark {
-  0% { opacity: 0; transform: translate(0, 0) scale(1); }
-  12% { opacity: 1; }
-  100% { opacity: 0; transform: translate(var(--x, 8px), -150px) scale(0.4); }
+.lp-fog {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
 }
 
-.lp-st.igniting .lp-sg-beam { animation: lp-beam-in 1.1s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
-.lp-st.igniting .lp-sg-flame { animation: lp-ignite 0.9s ease-out both; }
-
-@keyframes lp-beam-in {
-  0% { opacity: 0; transform: scaleY(0.05); }
-  30% { opacity: 1; }
-  60% { transform: scaleY(1.12); }
-  100% { opacity: 1; transform: scaleY(1); }
+.lp-fog i {
+  position: absolute;
+  left: -25%;
+  right: -25%;
+  height: 55%;
+  background:
+    radial-gradient(ellipse 44% 46% at 24% 52%, rgba(95, 184, 255, 0.06), transparent 72%),
+    radial-gradient(ellipse 38% 42% at 76% 56%, rgba(164, 34, 46, 0.055), transparent 70%);
+  animation: lp-fog 24s linear infinite alternate;
 }
 
-@keyframes lp-ignite {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.2); }
-  35% { opacity: 1; transform: translate(-50%, -50%) scale(1.7); }
-  100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.lp-fog i.a {
+  bottom: -5%;
 }
 
-.lp-st.todo .lp-sg img { filter: brightness(0.5) saturate(0.4) drop-shadow(0 6px 6px rgba(0, 0, 0, 0.6)); }
+.lp-fog i.b {
+  top: 14%;
+  animation-duration: 32s;
+  animation-direction: alternate-reverse;
+}
 
-/* ---------- табличка в рамке модерна (рамка — 9 частей, углы не растягиваются) ---------- */
+@keyframes lp-fog {
+  to {
+    transform: translateX(14%);
+  }
+}
 
-.lp-plaque {
+.lp-page {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  padding: 12px clamp(14px, 3vw, 44px) 62px;
+  color: var(--lp-cream);
+  font-family: var(--t-body, serif);
+  background: var(--lp-night);
+  overflow-x: clip;
+}
+
+/* Прохладный дождливый сланцево-синий фон Крата (БЕЗ грязной коричневой сепии!) */
+.lp-env {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lp-env-top {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 820px;
+  background: url(assets/street.webp) center top / cover no-repeat;
+  opacity: 0.44;
+  filter: saturate(0.96) brightness(0.86) contrast(1.06);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 100%);
+}
+
+.lp-env-mid {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 380px;
+  bottom: 220px;
+  background: url(assets/krat-alley.webp) center top / min(1440px, 100%) auto repeat-y;
+  opacity: 0.56;
+  filter: saturate(0.92) brightness(0.84) hue-rotate(-6deg);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 200px, #000 calc(100% - 180px), transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 200px, #000 calc(100% - 180px), transparent 100%);
+}
+
+.lp-env-cobbles {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 460px;
+  background: url(assets/cobbles.webp) center bottom / cover no-repeat;
+  opacity: 0.92;
+  filter: saturate(0.95) brightness(0.94);
+}
+
+.lp-env-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 64% 38% at 50% 42%, rgba(95, 184, 255, 0.08), transparent 72%),
+    radial-gradient(ellipse 56% 32% at 50% 24%, rgba(154, 24, 34, 0.14), transparent 70%),
+    linear-gradient(90deg, rgba(7, 11, 20, 0.62), transparent 16%, transparent 84%, rgba(7, 11, 20, 0.62)),
+    linear-gradient(180deg, rgba(8, 12, 22, 0.16), rgba(9, 14, 24, 0.24) 45%, rgba(8, 12, 20, 0.42));
+}
+
+.lp-top-nav,
+.lp-head,
+.lp-stage-shell,
+.lp-foot {
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------- Верхняя кованая табличка-указатель Крата с синей искрой Эрго ---------- */
+
+.lp-top-nav {
+  position: absolute;
+  top: 22px;
+  left: clamp(16px, 3vw, 40px);
+  z-index: 10;
+}
+
+.lp-back-sign {
+  --shape: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 22px 0 30px;
+  color: var(--lp-gold-hi);
+  font: 400 15.5px/1 var(--t-heading, serif);
+  letter-spacing: 0.07em;
+  text-decoration: none;
+  white-space: nowrap;
+  background: linear-gradient(180deg, var(--lp-gold-hi), var(--lp-gold));
+  clip-path: var(--shape);
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.72));
+  transition: transform 0.25s ease, color 0.25s ease, filter 0.25s ease;
+}
+
+.lp-back-sign::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  background: linear-gradient(180deg, #1b2538, #0c121e 85%);
+  clip-path: var(--shape);
+}
+
+.lp-back-sign span,
+.lp-back-ergo {
+  position: relative;
+  z-index: 1;
+}
+
+.lp-back-ergo {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  background: radial-gradient(circle at 38% 34%, #ffffff, var(--lp-blue) 52%, #1d5d9c);
+  transform: rotate(45deg);
+  box-shadow: 0 0 8px 2px rgba(95, 184, 255, 0.9), 0 0 0 1px rgba(240, 215, 154, 0.72);
+}
+
+.lp-back-sign:hover,
+.lp-back-sign:focus-visible {
+  color: #ffffff;
+  transform: translateX(-4px);
+  filter: drop-shadow(0 0 10px rgba(95, 184, 255, 0.55)) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.78));
+  outline: none;
+}
+
+.lp-back-sign:focus-visible::before {
+  box-shadow: inset 0 0 0 2px var(--lp-blue-hi);
+}
+
+/* ---------- Шапка: маркиза отеля «Крат» на ало-золотых нитях (0 коллизий, компактный верх) ---------- */
+
+.lp-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.lp-mast {
+  position: relative;
+  width: min(332px, 100%);
+  aspect-ratio: 640 / 516;
+  container-type: inline-size;
+}
+
+.lp-mast-cross {
+  position: absolute;
+  left: 29.7%;
+  top: 0;
+  width: 40.6%;
+  filter: drop-shadow(0 4px 7px rgba(0, 0, 0, 0.72));
+}
+
+.lp-mast-strings {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lp-mast-strings line {
+  stroke: rgba(218, 64, 74, 0.92);
+  stroke-width: 1.75;
+  filter: drop-shadow(0 0 3px rgba(240, 215, 154, 0.35));
+}
+
+.lp-marquee {
+  position: absolute;
+  left: 0;
+  top: 20.6%;
+  width: 100%;
+  aspect-ratio: 1000 / 632;
+}
+
+.lp-marquee-panel {
+  position: absolute;
+  left: 8.3%;
+  right: 8.4%;
+  top: 33.6%;
+  bottom: 27.4%;
+  border-radius: 4.5% / 16%;
+  background: radial-gradient(ellipse 75% 95% at 50% 40%, #241624, #0d121d 84%);
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.88);
+}
+
+.lp-marquee-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.78));
+}
+
+.lp-marquee-bulbs i {
+  width: 2.35cqw;
+  height: 2.35cqw;
+}
+
+.lp-head-logo {
+  position: absolute;
+  z-index: 1;
+  left: 31%;
+  top: 53%;
+  height: 18.8cqw;
+  transform: translate(-50%, -50%);
+  border-radius: 6px;
+}
+
+.lp-head-logo img {
+  display: block;
+  width: auto;
+  height: 100%;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.85));
+}
+
+.lp-head-logo:focus-visible {
+  outline: 2px solid var(--lp-blue-hi);
+  outline-offset: 6px;
+}
+
+.lp-head-name {
+  display: block;
+  font: 400 6cqw/1 var(--t-display, serif);
+  white-space: nowrap;
+}
+
+.lp-marquee::after {
+  content: "";
+  position: absolute;
+  left: 50.5%;
+  top: 41%;
+  bottom: 35%;
+  width: 1px;
+  background: linear-gradient(transparent, rgba(201, 163, 90, 0.84), transparent);
+}
+
+.lp-head-count {
+  position: absolute;
+  z-index: 1;
+  left: 69.5%;
+  top: 53%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  font: 400 5.4cqw/1 var(--t-display, serif);
+  white-space: nowrap;
+}
+
+.lp-head-count b {
+  color: var(--lp-lamp);
+  font-size: 11cqw;
+  font-weight: 400;
+  text-shadow: 0 0 1.6cqw rgba(255, 206, 122, 0.58);
+}
+
+.lp-head-count small {
+  margin-top: 1.3cqw;
+  color: rgba(243, 232, 210, 0.94);
+  font: 400 max(10.5px, 2.7cqw)/1 var(--t-heading, serif);
+  letter-spacing: 0.08em;
+}
+
+/* ====================================================================================
+   ЕДИНАЯ КОМПОЗИЦИЯ: Фронтальный портал Театра Эстелла + 4-фазный пульт Органа П
+   ==================================================================================== */
+
+.lp-stage-shell {
+  width: min(1220px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- 1. ФРОНТАЛЬНЫЙ ПОРТАЛ ОПЕРНОГО ТЕАТРА ЭСТЕЛЛА ---------- */
+
+.lp-portal {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px 14px 4px 4px;
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 10%, rgba(140, 22, 34, 0.3), transparent 72%),
+    radial-gradient(ellipse 46% 62% at 14% 72%, rgba(95, 184, 255, 0.16), transparent 68%),
+    linear-gradient(180deg, #111725 0%, #0d1320 58%, #161018 100%);
+  border: 1px solid rgba(201, 163, 90, 0.62);
+  box-shadow:
+    inset 0 0 0 4px rgba(10, 14, 22, 0.92),
+    inset 0 0 0 5px rgba(201, 163, 90, 0.28),
+    inset 0 -36px 46px rgba(6, 8, 14, 0.72),
+    0 24px 52px rgba(0, 0, 0, 0.78);
+}
+
+/* Верхний кованый свод портала с 3D-шестернями Органа П и алым шнуром */
+.lp-portal-crown {
+  position: relative;
+  z-index: 6;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: linear-gradient(180deg, #271319 0%, #161822 72%, #0e121c 100%);
+  border-bottom: 2px solid rgba(201, 163, 90, 0.74);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.72);
+}
+
+.lp-crown-beam {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  top: 50%;
+  height: 10px;
+  margin-top: -5px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #5d5144, #1b1d28 48%, #3c342b 84%, #10141f);
+  box-shadow:
+    inset 0 1px 0 rgba(240, 215, 154, 0.65),
+    inset 0 -1px 0 rgba(201, 163, 90, 0.48);
+}
+
+.lp-crown-cord {
+  position: absolute;
+  left: 68px;
+  right: 68px;
+  bottom: 5px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(168, 28, 38, 0.45),
+    var(--lp-crimson-hi) 22%,
+    var(--lp-gold-hi) 50%,
+    var(--lp-crimson-hi) 78%,
+    rgba(168, 28, 38, 0.45)
+  );
+}
+
+.lp-crown-gear {
+  position: relative;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.85));
+  animation: lp-spin-slow 40s linear infinite;
+}
+
+.lp-crown-gear.r {
+  animation-direction: reverse;
+  animation-duration: 48s;
+}
+
+/* Алые бархатные кулисы Оперы Эстелла по левому и правому краям самой сцены */
+.lp-portal-drape {
+  position: absolute;
+  z-index: 4;
+  top: 42px;
+  bottom: 46px;
+  width: clamp(56px, 6.8vw, 88px);
+  pointer-events: none;
+  opacity: 0.94;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 84%, rgba(0, 0, 0, 0.35) 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 84%, rgba(0, 0, 0, 0.35) 100%);
+}
+
+.lp-portal-drape.l {
+  left: 0;
+}
+
+.lp-portal-drape.r {
+  right: 0;
+}
+
+.lp-portal-drape img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right top;
+  filter: contrast(1.06) drop-shadow(8px 0 14px rgba(0, 0, 0, 0.72));
+}
+
+.lp-portal-drape.r img {
+  transform: scaleX(-1);
+}
+
+/* Театральные скрещённые софиты внутри сцены */
+.lp-portal-spot {
+  position: absolute;
+  z-index: 1;
+  top: 42px;
+  bottom: 46px;
+  width: 58%;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.lp-portal-spot.l {
+  left: 0;
+  clip-path: polygon(6% 0, 26% 0, 82% 100%, 16% 100%);
+  background: linear-gradient(180deg, rgba(255, 232, 186, 0.16), rgba(95, 184, 255, 0.08) 58%, transparent);
+}
+
+.lp-portal-spot.r {
+  right: 0;
+  clip-path: polygon(74% 0, 94% 0, 84% 100%, 18% 100%);
+  background: linear-gradient(180deg, rgba(255, 224, 174, 0.14), rgba(207, 42, 54, 0.07) 58%, transparent);
+}
+
+/* Сценический настил и активный акт */
+.lp-stage-floor {
+  position: relative;
+  z-index: 3;
+  padding: 0 clamp(62px, 7.4vw, 102px) 22px;
+  min-height: 404px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background:
+    radial-gradient(ellipse 84% 38% at 50% 100%, rgba(255, 202, 118, 0.14), transparent 74%),
+    linear-gradient(0deg, rgba(36, 23, 24, 0.88) 0%, rgba(18, 16, 26, 0.35) 14%, transparent 28%);
+}
+
+.lp-stage-floor.lp-scene-drop .lp-scenery-rig,
+.lp-stage-floor.lp-scene-drop .lp-libretto-rig {
+  animation: lp-scene-drop 0.36s cubic-bezier(0.22, 0.85, 0.32, 1) both;
+}
+
+@keyframes lp-scene-drop {
+  from {
+    opacity: 0.35;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.lp-scene {
+  position: relative;
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1.24fr) minmax(0, 0.96fr);
+  align-items: stretch;
+  gap: clamp(14px, 2vw, 24px);
+}
+
+/* Левая кулиса: монументальный живой Звездочёт с электрически-синим столбом Эрго! */
+.lp-stage-sg {
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-top: 28px;
+  pointer-events: none;
+}
+
+.lp-stage-sg img {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 78px;
+  height: auto;
+  max-height: 290px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.85));
+}
+
+.lp-scene.todo .lp-stage-sg img {
+  filter: grayscale(0.75) brightness(0.56) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.8));
+}
+
+.lp-sg-beam {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: 222px;
+  top: 0;
+  width: 52px;
+  margin-left: -26px;
+  opacity: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(136, 218, 255, 0.72),
+    rgba(95, 184, 255, 0.36) 46%,
+    rgba(95, 184, 255, 0.09) 82%,
+    transparent
+  );
+  filter: blur(8px);
+  transition: opacity 0.45s ease;
+}
+
+.lp-sg-flame {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 238px;
+  width: 34px;
+  height: 48px;
+  margin-left: -17px;
+  border-radius: 50% 50% 50% 50% / 68% 68% 32% 32%;
+  opacity: 0;
+  background: radial-gradient(
+    ellipse 56% 62% at 50% 58%,
+    #ffffff 0%,
+    #c8f0ff 30%,
+    var(--lp-blue) 64%,
+    transparent 94%
+  );
+  filter: drop-shadow(0 0 16px rgba(95, 184, 255, 0.96));
+  animation: lp-sg-pulse 2.6s ease-in-out infinite alternate;
+}
+
+.lp-scene.lit .lp-sg-beam,
+.lp-scene.lit .lp-sg-flame {
+  opacity: 1;
+}
+
+@keyframes lp-sg-pulse {
+  from {
+    transform: scale(0.92);
+    filter: drop-shadow(0 0 12px rgba(95, 184, 255, 0.85));
+  }
+  to {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 20px rgba(176, 232, 255, 1));
+  }
+}
+
+.lp-sg-sparks {
+  position: absolute;
+  z-index: 3;
+  inset: 10px 10px 236px;
+  pointer-events: none;
+}
+
+.lp-sg-sparks i {
+  position: absolute;
+  bottom: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #e6f7ff;
+  box-shadow: 0 0 8px 2px rgba(95, 184, 255, 0.95);
+  animation: lp-spark-rise 3.4s ease-in infinite;
+}
+
+.lp-sg-sparks i:nth-child(1) {
+  left: 34%;
+  animation-delay: 0s;
+}
+
+.lp-sg-sparks i:nth-child(2) {
+  left: 56%;
+  animation-delay: -0.9s;
+  animation-duration: 2.9s;
+}
+
+.lp-sg-sparks i:nth-child(3) {
+  left: 44%;
+  animation-delay: -1.7s;
+  animation-duration: 3.8s;
+}
+
+.lp-sg-sparks i:nth-child(4) {
+  left: 62%;
+  animation-delay: -2.4s;
+  animation-duration: 3.1s;
+}
+
+@keyframes lp-spark-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.6);
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-150px) translateX(6px) scale(0.4);
+  }
+}
+
+/* 4 натянутые ало-золотые нити марионетки, держащие декорацию и либретто от свода портала */
+.lp-scenery-rig,
+.lp-libretto-rig {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 40px 40px 42px;
-  background: linear-gradient(180deg, rgba(20, 26, 36, 0.95), rgba(11, 15, 22, 0.97)) center / calc(100% - 18px) calc(100% - 18px) no-repeat;
-  box-shadow: 0 22px 30px -12px rgba(0, 0, 0, 0.6);
+  padding-top: 24px;
 }
 
-.lp-plaque::before { content: ""; position: absolute; z-index: 1; inset: 0; border-style: solid; border-width: 96px 64px; border-image: url(assets/frame-dim.webp) 300 200 stretch; pointer-events: none; }
-.lp-st.done .lp-plaque::before { border-image-source: url(assets/frame.webp); }
-.lp-st.done.lit .lp-plaque::before { border-image-source: url(assets/frame-lit.webp); }
+.lp-scene-strings {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  pointer-events: none;
+}
 
-/* свет Звездочёта ложится на табличку со стороны треножника */
-.lp-plaque::after { content: ""; position: absolute; inset: 9px; pointer-events: none; opacity: 0; transition: opacity 1s ease 0.3s; }
-.lp-st.l .lp-plaque::after { background: radial-gradient(ellipse 65% 80% at 0 100%, rgba(95, 184, 255, 0.2), rgba(95, 184, 255, 0) 70%); }
-.lp-st.r .lp-plaque::after { background: radial-gradient(ellipse 65% 80% at 100% 100%, rgba(95, 184, 255, 0.2), rgba(95, 184, 255, 0) 70%); }
-.lp-st.lit .lp-plaque::after { opacity: 1; }
-.lp-st.lit .lp-plaque { box-shadow: 0 0 34px -8px rgba(95, 184, 255, 0.16), 0 22px 30px -12px rgba(0, 0, 0, 0.6); }
+.lp-scene-strings i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--lp-gold-hi), var(--lp-crimson-hi) 35%, rgba(232, 68, 78, 0.95) 78%, var(--lp-gold-hi));
+  box-shadow: 0 0 6px rgba(207, 42, 54, 0.55);
+}
 
-.lp-plaque > * { position: relative; z-index: 2; }
+.lp-scene-strings i::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2px;
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  border-radius: 50%;
+  background: #141824;
+  box-shadow: inset 0 0 0 1.6px var(--lp-gold-hi);
+}
 
-/* номер — лента на верхнем завитке рамки: у выполненных — золотая */
-.lp-plaque-n { align-self: center; margin-top: -24px; padding: 5px 26px 4px; color: rgba(236, 226, 204, 0.75); font: 400 18px/1 var(--t-heading, serif); letter-spacing: 0.08em; white-space: nowrap; background: linear-gradient(180deg, #8d96a6, #5b6372); clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%, 10px 50%); }
-.lp-plaque-n::before { content: ""; position: absolute; z-index: -1; inset: 1px; background: #121822; clip-path: polygon(0 0, 100% 0, calc(100% - 9.5px) 50%, 100% 100%, 0 100%, 9.5px 50%); }
-.lp-st.done .lp-plaque-n { color: #1b1307; background: linear-gradient(180deg, #fff0c4, #f0d79a); }
-.lp-st.done .lp-plaque-n::before { background: linear-gradient(180deg, #f5e0a6, #cfa95e 55%, #a5803f); }
+.lp-scene-strings i:first-child {
+  left: 16%;
+}
 
-.lp-plaque-pic { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #0a0d13; box-shadow: inset 0 0 0 1px rgba(201, 163, 90, 0.35); }
-.lp-plaque-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; cursor: zoom-in; }
-.lp-plaque-pic img.tall { object-position: center 14%; }
-.lp-plaque-pic.fig img { object-fit: contain; }
-.lp-st.todo .lp-plaque-pic img { filter: grayscale(0.75) brightness(0.7) contrast(1.05); }
-.lp-st.todo .lp-plaque-pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(150, 170, 200, 0.06), rgba(150, 170, 200, 0.22)); pointer-events: none; }
+.lp-scene-strings i:last-child {
+  right: 16%;
+}
 
-.lp-plaque-title { margin: 0; color: var(--lp-cream); font: 500 18px/1.4 var(--t-body, serif); }
-.lp-names { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; font: 400 14.5px/1.2 var(--t-body, serif); }
-.lp-names span { padding: 4px 9px 3px; color: rgba(236, 226, 204, 0.92); background: rgba(201, 163, 90, 0.08); box-shadow: inset 0 0 0 1px rgba(201, 163, 90, 0.38); border-radius: 2px; }
-.lp-st.todo .lp-names span { background: rgba(150, 160, 178, 0.06); box-shadow: inset 0 0 0 1px rgba(150, 160, 178, 0.32); }
-.lp-st.todo .lp-plaque-title { color: rgba(236, 226, 204, 0.82); }
-.lp-details { margin: 0; color: rgba(236, 226, 204, 0.8); font-size: 15px; line-height: 1.5; }
-.lp-note { margin: 0; padding-left: 12px; border-left: 2px solid var(--lp-gold); font-style: italic; }
+/* Декорация сцены: скриншот в подлинной золотой флоральной рамке модерна (0 коллизий с печатью!) */
+.lp-scenery-frame {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 26px 24px;
+  background: radial-gradient(ellipse 80% 80% at 50% 45%, rgba(26, 20, 32, 0.94), rgba(10, 14, 22, 0.98));
+  box-shadow: 0 20px 38px rgba(0, 0, 0, 0.72);
+}
 
-.lp-list h4 { margin: 2px 0 6px; color: var(--lp-gold-hi); font: 400 15px/1 var(--t-heading, serif); letter-spacing: 0.06em; }
-.lp-list ul { display: flex; flex-direction: column; gap: 3px; margin: 0; padding: 0; list-style: none; }
-.lp-list li { display: grid; grid-template-columns: 10px minmax(0, 1fr); align-items: center; gap: 8px; color: rgba(236, 226, 204, 0.75); font-size: 14.5px; }
-.lp-list li i { width: 8px; height: 8px; border: 1px solid var(--lp-gold); transform: rotate(45deg); }
-.lp-list li.on { color: var(--lp-cream); }
-.lp-list li.on i { background: var(--lp-blue); border-color: #bfe4ff; box-shadow: 0 0 6px var(--lp-blue); }
+.lp-scenery-frame::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  inset: -4px;
+  border-style: solid;
+  border-width: 52px 36px;
+  border-image: url(assets/frame-dim.webp) 300 200 stretch;
+  pointer-events: none;
+}
 
-.lp-gallery { display: flex; flex-wrap: wrap; gap: 8px; }
-.lp-gallery img { width: 168px; height: 94px; object-fit: cover; object-position: center 30%; box-shadow: inset 0 0 0 1px rgba(201, 163, 90, 0.4); cursor: zoom-in; }
-.lp-gallery img.tall { object-position: center 14%; }
-.lp-st.todo .lp-gallery img { filter: grayscale(0.6) brightness(0.8); }
+.lp-scene.done .lp-scenery-frame::before {
+  border-image-source: url(assets/frame-lit.webp);
+}
 
-/* низ таблички — внутри рамки, мимо угловых цветов */
-.lp-plaque-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; padding: 0 18px; }
-.lp-state { font: 400 15px/1 var(--t-heading, serif); letter-spacing: 0.08em; white-space: nowrap; }
-.lp-lore { color: var(--lp-gold-hi); font: 400 15px/1 var(--t-heading, serif); letter-spacing: 0.06em; white-space: nowrap; text-decoration: none; border-bottom: 1px solid rgba(201, 163, 90, 0.5); padding-bottom: 2px; }
+.lp-scenery-pic {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #080b12;
+  border: 1px solid rgba(201, 163, 90, 0.6);
+  box-shadow:
+    inset 0 0 0 3px rgba(10, 14, 22, 0.82),
+    0 10px 24px rgba(0, 0, 0, 0.68);
+}
+
+.lp-scenery-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 26%;
+  cursor: zoom-in;
+  transition: transform 0.5s ease;
+}
+
+.lp-scenery-pic img.tall {
+  object-position: center 14%;
+}
+
+.lp-scenery-pic.fig {
+  background: radial-gradient(circle at 50% 42%, #1d2536, #0a0e16 74%);
+}
+
+.lp-scenery-pic.fig img {
+  object-fit: contain;
+  padding: 10px;
+}
+
+.lp-scenery-pic:hover img {
+  transform: scale(1.035);
+}
+
+.lp-scenery-empty {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  background: radial-gradient(circle, rgba(24, 32, 48, 0.8), rgba(10, 14, 22, 0.96));
+  border: 1px solid rgba(201, 163, 90, 0.45);
+}
+
+.lp-scenery-empty img {
+  width: 140px;
+  height: 140px;
+  opacity: 0.78;
+}
+
+.lp-scenery-gal {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 8px;
+}
+
+.lp-gal-n1 {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.lp-gal-n2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lp-gal-n3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.lp-gal-slide {
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #080b12;
+  border: 1px solid rgba(201, 163, 90, 0.5);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.55);
+}
+
+.lp-gal-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  cursor: zoom-in;
+  transition: transform 0.45s ease;
+}
+
+.lp-gal-slide:hover img {
+  transform: scale(1.05);
+}
+
+/* Правая половина сцены: Оперное либретто / досье условия с ОДНОЙ сургучной печатью и грампластинкой Крата */
+.lp-libretto {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(146, 22, 34, 0.24), transparent 72%),
+    linear-gradient(180deg, rgba(21, 22, 34, 0.95), rgba(11, 15, 24, 0.98));
+  border: 1px solid rgba(201, 163, 90, 0.62);
+  box-shadow:
+    inset 0 0 0 4px rgba(10, 14, 22, 0.88),
+    inset 0 0 0 5px rgba(180, 34, 44, 0.34),
+    0 20px 38px rgba(0, 0, 0, 0.7);
+}
+
+.lp-libretto.todo {
+  border-color: rgba(168, 162, 154, 0.34);
+  box-shadow:
+    inset 0 0 0 4px rgba(10, 14, 22, 0.88),
+    inset 0 0 0 5px rgba(145, 145, 160, 0.18),
+    0 18px 34px rgba(0, 0, 0, 0.62);
+}
+
+.lp-lib-head {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 54px;
+  padding: 10px 18px;
+  margin: 5px 5px 0;
+  background: linear-gradient(90deg, rgba(138, 22, 32, 0.82), rgba(74, 15, 24, 0.78) 62%, rgba(20, 26, 40, 0.88));
+  border-bottom: 1px solid rgba(201, 163, 90, 0.56);
+}
+
+.lp-libretto.todo .lp-lib-head {
+  background: linear-gradient(90deg, rgba(34, 40, 56, 0.84), rgba(18, 22, 34, 0.86));
+}
+
+.lp-lib-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lp-lib-phase {
+  color: var(--lp-gold-hi);
+  font: 400 13.5px/1 var(--t-heading, serif);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lp-lib-num {
+  color: #fff7e4;
+  font: 400 22px/1 var(--t-display, serif);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+}
+
+/* Единственная 3D-сургучная печать на сцене — аккуратно посажена в шапке либретто без пересечений */
+.lp-wax-lib {
+  width: 50px;
+  height: 50px;
+  margin: -10px -4px -10px 0;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.78));
+  pointer-events: none;
+}
+
+.lp-lib-unsealed {
+  color: rgba(200, 210, 228, 0.48);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.lp-lib-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px 22px 16px;
+}
+
+/* Грампластинка Крата в досье сольных актов — заполняет сцену фирменным артефактом отеля «Крат» */
+.lp-vinyl-emblem {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+
+.lp-vinyl-disc {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(
+      circle at 50% 50%,
+      rgba(22, 27, 40, 0.98) 0px,
+      rgba(12, 16, 26, 0.98) 2px,
+      rgba(44, 52, 72, 0.52) 3px,
+      rgba(12, 16, 26, 0.98) 5px
+    );
+  box-shadow:
+    inset 0 0 0 1.5px rgba(201, 163, 90, 0.72),
+    inset 0 0 16px rgba(95, 184, 255, 0.16),
+    0 0 22px rgba(95, 184, 255, 0.16),
+    0 10px 22px rgba(0, 0, 0, 0.7);
+}
+
+.lp-vinyl-disc::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 25deg,
+    transparent 0deg,
+    rgba(168, 224, 255, 0.18) 32deg,
+    transparent 68deg,
+    transparent 180deg,
+    rgba(240, 215, 154, 0.16) 216deg,
+    transparent 254deg
+  );
+  pointer-events: none;
+}
+
+.lp-vinyl-disc img {
+  position: relative;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 8px rgba(95, 184, 255, 0.45));
+  animation: lp-spin-slow 24s linear infinite;
+}
+
+.lp-libretto.todo .lp-vinyl-disc img {
+  filter: grayscale(0.85) brightness(0.6);
+  animation: none;
+}
+
+.lp-orn-rule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lp-orn-rule i {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 163, 90, 0.68), rgba(95, 184, 255, 0.5), transparent);
+}
+
+.lp-orn-rule b {
+  color: var(--lp-gold-hi);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1;
+  text-shadow: 0 0 8px rgba(95, 184, 255, 0.55);
+}
+
+.lp-lib-title {
+  margin: 0;
+  text-align: center;
+  color: #f7eedb;
+  font: 500 20.5px/1.38 var(--t-body, serif);
+}
+
+.lp-lib-title-roster {
+  color: var(--lp-gold-hi);
+  font: 400 18.5px/1.2 var(--t-heading, serif);
+  letter-spacing: 0.08em;
+}
+
+/* Гравированный оперный список боссов / NPC */
+.lp-roster {
+  padding: 9px 13px 10px;
+  background: linear-gradient(180deg, rgba(13, 19, 30, 0.9), rgba(9, 13, 21, 0.84));
+  border: 1px solid rgba(201, 163, 90, 0.36);
+  box-shadow: inset 0 0 0 3px rgba(10, 14, 22, 0.78), inset 0 0 0 4px rgba(95, 184, 255, 0.16);
+}
+
+.lp-roster ul {
+  display: grid;
+  gap: 3px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lp-roster-2col ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lp-roster-1col ul {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.lp-roster li {
+  display: grid;
+  grid-template-columns: 11px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 6px;
+  padding: 3px 0 3.5px;
+  color: #f4ead6;
+  font: 400 13.8px/1.3 var(--t-body, serif);
+  border-bottom: 1px dotted rgba(201, 163, 90, 0.25);
+}
+
+.lp-roster li i {
+  font-style: normal;
+  font-size: 8.5px;
+  color: var(--lp-blue-hi);
+  text-shadow: 0 0 7px rgba(95, 184, 255, 0.92);
+  transform: translateY(-1px);
+}
+
+.todo .lp-roster li {
+  color: rgba(235, 226, 210, 0.68);
+}
+
+.todo .lp-roster li i {
+  color: rgba(170, 165, 160, 0.55);
+  text-shadow: none;
+}
+
+.lp-list h4 {
+  margin: 2px 0 6px;
+  color: var(--lp-gold-hi);
+  font: 400 14.5px/1 var(--t-heading, serif);
+  letter-spacing: 0.06em;
+}
+
+.lp-list ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lp-list li {
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  color: rgba(243, 232, 210, 0.8);
+  font-size: 14px;
+}
+
+.lp-list li i {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--lp-gold);
+  transform: rotate(45deg);
+}
+
+.lp-list li.on {
+  color: var(--lp-cream);
+}
+
+.lp-list li.on i {
+  background: var(--lp-blue);
+  border-color: var(--lp-blue-hi);
+  box-shadow: 0 0 6px var(--lp-blue);
+}
+
+/* Подвал либретто: вращающаяся астролябия + «Звездочёт зажжён» + «Подробнее ↗» */
+.lp-lib-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 18px 13px;
+  margin: auto 5px 5px;
+  border-top: 1px solid rgba(201, 163, 90, 0.34);
+  background: linear-gradient(180deg, rgba(16, 22, 34, 0.45), rgba(10, 14, 22, 0.72));
+}
+
+.lp-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 400 14.5px/1 var(--t-heading, serif);
+  letter-spacing: 0.07em;
+  white-space: nowrap;
+}
+
+.done .lp-state {
+  color: #a8e0ff;
+  text-shadow: 0 0 10px rgba(95, 184, 255, 0.35);
+}
+
+.todo .lp-state {
+  color: rgba(185, 192, 206, 0.72);
+}
+
+.lp-astro-spin {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.lp-astro-spin img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.done .lp-astro-spin img {
+  filter: drop-shadow(0 0 7px rgba(95, 184, 255, 0.92));
+  animation: lp-spin-slow 18s linear infinite;
+}
+
+.todo .lp-astro-spin img {
+  filter: grayscale(0.85) brightness(0.55);
+}
+
+.lp-lore {
+  color: var(--lp-gold-hi);
+  font: 400 14.5px/1 var(--t-heading, serif);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201, 163, 90, 0.56);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
 .lp-lore:hover,
-.lp-lore:focus-visible { color: #fff; border-bottom-color: currentColor; outline: none; }
-.lp-st.done .lp-state { color: #9fd6ff; }
-.lp-st.todo .lp-state { color: rgba(170, 186, 208, 0.82); }
+.lp-lore:focus-visible {
+  color: #ffffff;
+  border-bottom-color: var(--lp-blue-hi);
+  outline: none;
+}
 
-/* ---------- низ улицы: кованый указатель Крата ---------- */
+.lp-lore:focus-visible {
+  outline: 2px solid var(--lp-blue-hi);
+  outline-offset: 4px;
+}
 
-.lp-foot { display: flex; justify-content: center; margin: 70px auto 0; }
-.lp-post { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 14px minmax(0, 1fr); grid-auto-rows: auto; gap: 12px 0; align-items: center; padding: 0 0 46px; }
-.lp-post::before { content: ""; position: absolute; z-index: -1; left: 50%; top: -18px; bottom: 0; width: 12px; margin-left: -6px; border-radius: 3px; background: linear-gradient(90deg, #191d24, #4d525b 45%, #15181e); box-shadow: 0 0 0 1px rgba(201, 163, 90, 0.35); }
-.lp-post-base { position: absolute; z-index: -1; left: 50%; bottom: -10px; width: 64px; height: 18px; margin-left: -32px; border-radius: 50% 50% 4px 4px / 100% 100% 4px 4px; background: linear-gradient(180deg, #4d525b, #15181e); box-shadow: 0 0 0 1px rgba(201, 163, 90, 0.4), 0 6px 10px rgba(0, 0, 0, 0.6); }
-.lp-post::after { content: ""; position: absolute; z-index: -1; left: 50%; top: -34px; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: radial-gradient(circle at 38% 34%, #f0d79a, #9c7a3c 70%); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6); }
+/* Рампа сцены с тёплыми огнями и латунными рычагами переключения ‹ АКТ I ◆ 1/10 › */
+.lp-apron {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 48px;
+  padding: 5px 18px;
+  background: linear-gradient(180deg, #2b181d 0%, #191522 52%, #0e1320 100%);
+  border-top: 2px solid rgba(201, 163, 90, 0.74);
+  box-shadow: inset 0 8px 18px rgba(255, 198, 118, 0.09);
+}
+
+.lp-apron-lights {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 6px;
+}
+
+.lp-apron-lights i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #5d5549, #1c1813 75%);
+  box-shadow: 0 0 0 1.5px rgba(154, 122, 62, 0.75);
+}
+
+.lp-apron-lights i.on {
+  background: radial-gradient(circle at 40% 35%, #fffef5, #ffe2a0 45%, #dc983d 85%);
+  box-shadow:
+    0 0 0 1.5px #d4ae60,
+    0 0 8px 2px rgba(255, 210, 126, 0.72);
+}
+
+.lp-apron-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 3px 6px;
+  border-radius: 30px;
+  background: linear-gradient(180deg, rgba(14, 19, 31, 0.94), rgba(9, 12, 20, 0.98));
+  border: 1px solid rgba(201, 163, 90, 0.65);
+  box-shadow: inset 0 0 0 2px rgba(146, 22, 34, 0.25), 0 4px 12px rgba(0, 0, 0, 0.65);
+}
+
+.lp-lever {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 163, 90, 0.76);
+  background: radial-gradient(circle at 38% 30%, #2f202a, #121726 78%);
+  color: var(--lp-gold-hi);
+  font: 400 22px/1 var(--t-display, serif);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lp-lever:hover,
+.lp-lever:focus-visible {
+  color: #ffffff;
+  border-color: var(--lp-blue-hi);
+  background: radial-gradient(circle at 38% 30%, #961923, #24182a 78%);
+  box-shadow: 0 0 12px rgba(95, 184, 255, 0.55);
+  outline: none;
+}
+
+.lp-apron-readout {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.lp-apron-act {
+  color: var(--lp-gold-hi);
+  font: 400 13.5px/1 var(--t-heading, serif);
+  letter-spacing: 0.14em;
+}
+
+.lp-apron-readout i {
+  font-style: normal;
+  font-size: 9px;
+  color: var(--lp-blue-hi);
+  text-shadow: 0 0 7px rgba(95, 184, 255, 0.92);
+}
+
+.lp-apron-idx {
+  color: var(--lp-cream);
+  font: 400 15px/1 var(--t-display, serif);
+  letter-spacing: 0.06em;
+}
+
+/* ---------- 2. МЕХАНИЧЕСКИЙ 4-ФАЗНЫЙ ПУЛЬТ ОРГАНА П В ОСНОВАНИИ СЦЕНЫ ---------- */
+
+.lp-console {
+  position: relative;
+  padding: 0 18px 20px;
+  border-radius: 0 0 14px 14px;
+  background:
+    radial-gradient(ellipse 56% 52% at 50% 0%, rgba(95, 184, 255, 0.16), transparent 68%),
+    linear-gradient(180deg, #131b2b 0%, #0d1320 55%, #090e18 100%);
+  border: 1px solid rgba(201, 163, 90, 0.54);
+  border-top: 0;
+  box-shadow:
+    inset 0 0 0 4px rgba(9, 13, 21, 0.9),
+    inset 0 0 0 5px rgba(95, 184, 255, 0.14),
+    0 24px 48px rgba(0, 0, 0, 0.78);
+}
+
+/* Горизонтальная питающая жила Эрго и центральное 3D-сердце Органа П на стыке сцены и пульта */
+.lp-console-spine {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 92px;
+  padding: 6px 0 4px;
+  margin-bottom: 6px;
+}
+
+.lp-console-pipe {
+  flex: 1;
+  height: 5px;
+  position: relative;
+  background: linear-gradient(90deg, rgba(201, 163, 90, 0.25), var(--lp-blue) 45%, #c8eeff 95%);
+  box-shadow:
+    0 0 12px rgba(95, 184, 255, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  border-radius: 3px;
+}
+
+.lp-console-pipe.r {
+  background: linear-gradient(270deg, rgba(201, 163, 90, 0.25), var(--lp-blue) 45%, #c8eeff 95%);
+}
+
+.lp-console-pipe::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 12px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--lp-gold-hi), #7a5c28);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.lp-console-pipe.l::after {
+  left: 24%;
+}
+
+.lp-console-pipe.r::after {
+  right: 24%;
+}
+
+.lp-console-heart {
+  position: relative;
+  z-index: 7;
+  width: 86px;
+  height: 86px;
+  margin: 0 10px;
+  flex-shrink: 0;
+}
+
+.lp-console-heart-glow {
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(132, 214, 255, 0.52) 0%,
+    rgba(95, 184, 255, 0.22) 38%,
+    rgba(168, 28, 38, 0.16) 62%,
+    transparent 76%
+  );
+  pointer-events: none;
+}
+
+.lp-console-heart img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.88));
+}
+
+/* 4 строго согласованные фазовые секции Органа П: I (1–2), II (3–5), III (6–8), IV (9–10) */
+.lp-console-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.lp-console-phase {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 10px 11px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(18, 26, 42, 0.92), rgba(11, 15, 25, 0.96));
+  border: 1px solid rgba(201, 163, 90, 0.44);
+  box-shadow:
+    inset 0 0 0 2px rgba(9, 13, 22, 0.86),
+    0 8px 18px rgba(0, 0, 0, 0.55);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lp-console-phase.is-current {
+  border-color: rgba(130, 206, 255, 0.78);
+  background:
+    radial-gradient(ellipse 90% 50% at 50% 0%, rgba(146, 22, 34, 0.22), transparent 72%),
+    linear-gradient(180deg, rgba(22, 30, 48, 0.96), rgba(11, 16, 26, 0.98));
+  box-shadow:
+    inset 0 0 0 2px rgba(10, 14, 24, 0.86),
+    inset 0 0 0 3px rgba(201, 163, 90, 0.32),
+    0 0 20px rgba(95, 184, 255, 0.2);
+}
+
+.lp-phase-cap {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-bottom: 8px;
+  margin-bottom: 9px;
+  border-bottom: 1px solid rgba(201, 163, 90, 0.34);
+}
+
+.lp-phase-rivet {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff0c2, #9b7738 72%);
+  box-shadow: 0 0 0 1px rgba(10, 14, 22, 0.9);
+  flex-shrink: 0;
+}
+
+.lp-console-phase.is-current .lp-phase-rivet {
+  background: radial-gradient(circle at 35% 35%, #ffffff, var(--lp-blue) 68%);
+  box-shadow: 0 0 7px rgba(95, 184, 255, 0.95);
+}
+
+.lp-phase-name {
+  color: var(--lp-gold-hi);
+  font: 400 13px/1 var(--t-heading, serif);
+  letter-spacing: 0.13em;
+}
+
+.lp-phase-span {
+  margin-left: auto;
+  color: rgba(186, 220, 246, 0.8);
+  font: 400 12.5px/1 var(--t-display, serif);
+  letter-spacing: 0.05em;
+}
+
+.lp-phase-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Тактильная кварцевая ячейка-переключатель Органа П */
+.lp-slot {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px 54px minmax(0, 1fr) 8px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 54px;
+  padding: 6px 8px 6px 7px;
+  border-radius: 6px;
+  border: 1px solid rgba(201, 163, 90, 0.36);
+  background: linear-gradient(180deg, rgba(20, 28, 44, 0.88), rgba(11, 16, 26, 0.95));
+  color: var(--lp-cream);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lp-slot:hover {
+  transform: translateY(-1px);
+  border-color: rgba(240, 215, 154, 0.82);
+  background: linear-gradient(180deg, rgba(30, 38, 58, 0.94), rgba(14, 20, 32, 0.98));
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.55), 0 0 12px rgba(95, 184, 255, 0.22);
+}
+
+.lp-slot:focus-visible {
+  outline: 2px solid var(--lp-blue-hi);
+  outline-offset: 2px;
+  border-color: var(--lp-gold-hi);
+}
+
+.lp-slot.active {
+  border-color: var(--lp-gold-hi);
+  background:
+    radial-gradient(ellipse 95% 110% at 12% 50%, rgba(162, 24, 36, 0.52), transparent 72%),
+    linear-gradient(180deg, rgba(46, 20, 30, 0.96), rgba(17, 22, 36, 0.98));
+  box-shadow:
+    inset 0 0 0 1px rgba(240, 215, 154, 0.42),
+    0 0 16px rgba(95, 184, 255, 0.34);
+}
+
+/* Гранёный голубой кварц Эрго с номером условия */
+.lp-slot-quartz {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #2c3548, #111622 76%);
+  border: 1.5px solid rgba(170, 174, 186, 0.45);
+  color: rgba(214, 220, 232, 0.72);
+  font: 400 13.5px/1 var(--t-display, serif);
+  flex-shrink: 0;
+}
+
+.lp-slot.lit .lp-slot-quartz {
+  background: radial-gradient(circle at 36% 30%, #dff5ff, var(--lp-blue) 46%, #18518a 88%);
+  border-color: var(--lp-gold-hi);
+  color: #071220;
+  font-weight: 700;
+  box-shadow: 0 0 10px rgba(95, 184, 255, 0.68);
+}
+
+.lp-slot.active .lp-slot-quartz {
+  box-shadow: 0 0 0 2px rgba(240, 215, 154, 0.85), 0 0 14px rgba(140, 216, 255, 0.95);
+}
+
+.lp-slot-quartz b {
+  font-weight: inherit;
+}
+
+/* Миниатюрный кадр условия 16:9 прямо в кварцевой ячейке — все 10 иллюстраций читаются с первого взгляда! */
+.lp-slot-thumb {
+  display: block;
+  overflow: hidden;
+  width: 54px;
+  height: 34px;
+  border-radius: 3px;
+  background: #080b12;
+  border: 1px solid rgba(201, 163, 90, 0.52);
+  flex-shrink: 0;
+}
+
+.lp-slot-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 24%;
+}
+
+.lp-slot-thumb img.tall {
+  object-position: center 14%;
+}
+
+.lp-slot.active .lp-slot-thumb {
+  border-color: var(--lp-gold-hi);
+  box-shadow: 0 0 8px rgba(95, 184, 255, 0.4);
+}
+
+.lp-slot-label {
+  display: block;
+  color: #f3ead7;
+  font: 400 12.6px/1.26 var(--t-body, serif);
+}
+
+.lp-slot.active .lp-slot-label {
+  color: #fffaf0;
+  font-weight: 500;
+}
+
+.lp-slot.todo .lp-slot-label {
+  color: rgba(214, 212, 218, 0.68);
+}
+
+.lp-slot-pip {
+  width: 7px;
+  height: 7px;
+  justify-self: end;
+  transform: rotate(45deg);
+  border: 1px solid rgba(180, 186, 198, 0.48);
+  background: transparent;
+}
+
+.lp-slot.lit .lp-slot-pip {
+  background: var(--lp-blue-hi);
+  border-color: var(--lp-blue);
+  box-shadow: 0 0 7px rgba(95, 184, 255, 0.95);
+}
+
+.lp-slot.active .lp-slot-pip {
+  background: #ffffff;
+  border-color: var(--lp-gold-hi);
+  box-shadow: 0 0 9px rgba(176, 232, 255, 1);
+}
+
+/* ====================================================================================
+   Низ страницы: викторианский кованый указатель Крата на мокрой ночной брусчатке
+   ==================================================================================== */
+
+.lp-foot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px auto 0;
+  padding-top: 14px;
+}
+
+.lp-post {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14px minmax(0, 1fr);
+  grid-auto-rows: auto;
+  gap: 12px 0;
+  align-items: center;
+  padding: 0 0 46px;
+}
+
+.lp-post::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: -18px;
+  bottom: 0;
+  width: 12px;
+  margin-left: -6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #161d2b, #4c5669 45%, #101520);
+  box-shadow: 0 0 0 1px rgba(201, 163, 90, 0.44);
+}
+
+.lp-post-base {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  bottom: -10px;
+  width: 84px;
+  height: 20px;
+  margin-left: -42px;
+  border-radius: 50% 50% 4px 4px / 100% 100% 4px 4px;
+  background: linear-gradient(180deg, #4b5466, #111622);
+  box-shadow:
+    0 0 0 1px rgba(201, 163, 90, 0.5),
+    0 8px 16px rgba(0, 0, 0, 0.85),
+    0 14px 24px rgba(0, 0, 0, 0.6);
+}
+
+.lp-post::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: -34px;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #f0d79a, #9c7a3c 70%);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.72);
+}
 
 .lp-board {
   --shape: inset(0 round 24px);
   position: relative;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-height: 48px;
   padding: 0 28px;
   color: var(--lp-cream);
@@ -535,58 +2885,291 @@
   transition: transform 0.25s ease, color 0.25s ease;
 }
 
-.lp-board::before { content: ""; position: absolute; inset: 1.5px; background: linear-gradient(180deg, #1c2330, #0c1017); clip-path: var(--shape); }
-.lp-board span { position: relative; }
-.lp-board.home { grid-column: 1 / -1; grid-row: 1; justify-self: center; color: var(--lp-gold-hi); }
-.lp-board.l { --shape: polygon(24px 0, 100% 0, 100% 100%, 24px 100%, 0 50%); grid-column: 1; grid-row: 2; justify-self: end; margin-right: -2px; padding-left: 38px; }
-.lp-board.r { --shape: polygon(0 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 0 100%); grid-column: 3; grid-row: 2; justify-self: start; margin-left: -2px; padding-right: 38px; }
-.lp-board:hover,
-.lp-board:focus-visible { color: var(--lp-lamp); background: var(--lp-gold-hi); outline: none; }
-.lp-board.l:hover,
-.lp-board.l:focus-visible { transform: translateX(-4px); }
-.lp-board.r:hover,
-.lp-board.r:focus-visible { transform: translateX(4px); }
-
-.lp-empty { margin: 30px auto 0; max-width: 520px; padding: 20px 28px; text-align: center; background: rgba(11, 15, 22, 0.9); box-shadow: inset 0 0 0 1px var(--lp-gold); }
-
-@media (max-width: 979px) {
-  .lp-run { display: flex; flex-direction: column; gap: 24px; }
-  .lp-st.l,
-  .lp-st.r { grid-template-columns: 70px minmax(0, 1fr); }
-  .lp-st.r .lp-sg { order: 0; }
-  .lp-sg { height: 230px; }
-  .lp-st.l .lp-sg,
-  .lp-st.r .lp-sg { margin: 0 -14px -6px 0; }
-  .lp-st.r .lp-plaque::after { background: radial-gradient(ellipse 65% 80% at 0 100%, rgba(95, 184, 255, 0.2), rgba(95, 184, 255, 0) 70%); }
-  .lp-sg-beam { height: 190px; width: 60px; margin-left: -30px; }
-  .lp-sg-flame { width: 84px; }
+.lp-board::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  background: linear-gradient(180deg, #1d2638, #0d121d);
+  clip-path: var(--shape);
 }
 
-@media (max-width: 560px) {
-  .lp-page { padding-inline: 12px; }
-  .lp-st.l,
-  .lp-st.r { grid-template-columns: 52px minmax(0, 1fr); }
-  .lp-sg { height: 176px; }
-  .lp-st.l .lp-sg,
-  .lp-st.r .lp-sg { margin-right: -12px; }
-  /* низ таблички — выше угловых цветов, тогда ему хватает всей ширины */
-  .lp-plaque { padding: 34px 22px 48px; }
-  .lp-plaque::before { border-width: 78px 52px; }
-  .lp-plaque-foot { gap: 8px; padding: 0; }
-  .lp-gallery img { width: calc(50% - 4px); height: auto; aspect-ratio: 16 / 9; }
+.lp-board span {
+  position: relative;
+}
+
+.lp-board.home {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  justify-self: center;
+  color: var(--lp-gold-hi);
+}
+
+.lp-board.l {
+  --shape: polygon(24px 0, 100% 0, 100% 100%, 24px 100%, 0 50%);
+  grid-column: 1;
+  grid-row: 2;
+  justify-self: end;
+  margin-right: -2px;
+  padding-left: 38px;
+}
+
+.lp-board.r {
+  --shape: polygon(0 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 0 100%);
+  grid-column: 3;
+  grid-row: 2;
+  justify-self: start;
+  margin-left: -2px;
+  padding-right: 38px;
+}
+
+.lp-board:hover,
+.lp-board:focus-visible {
+  color: var(--lp-lamp);
+  background: var(--lp-gold-hi);
+  outline: none;
+}
+
+.lp-board:focus-visible::before {
+  box-shadow: inset 0 0 0 2px var(--lp-blue-hi);
+}
+
+.lp-board.l:hover,
+.lp-board.l:focus-visible {
+  transform: translateX(-4px);
+}
+
+.lp-board.r:hover,
+.lp-board.r:focus-visible {
+  transform: translateX(4px);
+}
+
+.lp-empty {
+  margin: 30px auto 0;
+  max-width: 520px;
+  padding: 22px 28px;
+  text-align: center;
+  background: rgba(14, 19, 30, 0.94);
+  box-shadow: inset 0 0 0 1px var(--lp-gold);
+}
+
+/* ====================================================================================
+   Адаптация под планшеты (<= 1060px) и мобильные 375 px — сцена на первом экране,
+   крупные тактильные ячейки >= 54px, 0 горизонтального скролла!
+   ==================================================================================== */
+
+@media (max-width: 1060px) {
+  .lp-top-nav {
+    position: relative;
+    top: auto;
+    left: auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 6px;
+  }
+  .lp-portal-drape {
+    width: 44px;
+    opacity: 0.72;
+  }
+  .lp-stage-floor {
+    padding: 0 50px 20px;
+    min-height: 0;
+  }
+  .lp-scene {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  }
+  .lp-stage-sg {
+    display: none;
+  }
+  .lp-console-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .lp-page {
+    padding: 10px 12px 54px;
+  }
+  .lp-head {
+    margin-bottom: 8px;
+  }
+  .lp-mast {
+    width: min(286px, 100%);
+  }
+  .lp-head-count small {
+    font-size: max(10.5px, 3cqw);
+    letter-spacing: 0.06em;
+    color: #f4ebd8;
+  }
+  .lp-portal {
+    border-radius: 10px 10px 4px 4px;
+  }
+  .lp-portal-crown {
+    height: 36px;
+    padding: 0 8px;
+  }
+  .lp-crown-gear {
+    width: 30px;
+    height: 30px;
+  }
+  .lp-crown-beam {
+    left: 42px;
+    right: 42px;
+  }
+  .lp-crown-cord {
+    left: 50px;
+    right: 50px;
+  }
+  .lp-portal-drape,
+  .lp-portal-spot {
+    display: none;
+  }
+  .lp-stage-floor {
+    padding: 0 12px 16px;
+  }
+  .lp-scene {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .lp-scenery-rig {
+    padding-top: 16px;
+  }
+  .lp-libretto-rig {
+    padding-top: 0;
+  }
+  .lp-libretto-rig .lp-scene-strings {
+    display: none;
+  }
+  .lp-scene-strings {
+    height: 20px;
+  }
+  .lp-scenery-frame {
+    padding: 18px 16px;
+  }
+  .lp-scenery-frame::before {
+    border-width: 38px 26px;
+  }
+  .lp-lib-head {
+    min-height: 46px;
+    padding: 8px 14px;
+  }
+  .lp-wax-lib {
+    width: 44px;
+    height: 44px;
+  }
+  .lp-lib-body {
+    padding: 14px 14px 12px;
+    gap: 10px;
+  }
+  .lp-vinyl-disc {
+    width: 68px;
+    height: 68px;
+  }
+  .lp-vinyl-disc img {
+    width: 34px;
+    height: 34px;
+  }
+  .lp-lib-title {
+    font-size: 17.5px;
+    line-height: 1.35;
+  }
+  .lp-roster-2col ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lp-lib-foot {
+    padding: 10px 14px;
+  }
   .lp-state,
-  .lp-lore { font-size: 13px; letter-spacing: 0.04em; }
-  .lp-post { grid-template-columns: minmax(0, 1fr) 10px minmax(0, 1fr); width: 100%; }
-  .lp-board { min-height: 42px; padding: 6px 14px; font-size: 14.5px; line-height: 1.15; text-align: center; white-space: normal; }
-  .lp-board.l { padding-left: 26px; }
-  .lp-board.r { padding-right: 26px; }
+  .lp-lore {
+    font-size: 13.5px;
+  }
+  .lp-apron {
+    justify-content: center;
+    padding: 6px 10px;
+  }
+  .lp-apron-lights {
+    display: none;
+  }
+  .lp-lever {
+    width: 44px;
+    height: 44px;
+    font-size: 24px;
+  }
+  .lp-console {
+    padding: 0 10px 16px;
+  }
+  .lp-console-spine {
+    height: 82px;
+    padding: 6px 0 4px;
+    margin-bottom: 4px;
+  }
+  .lp-console-heart {
+    width: 74px;
+    height: 74px;
+    margin: 0 8px;
+  }
+  .lp-console-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .lp-slot {
+    grid-template-columns: 32px 62px minmax(0, 1fr) 8px;
+    min-height: 58px;
+    padding: 7px 10px 7px 8px;
+    gap: 10px;
+  }
+  .lp-slot-quartz {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+  .lp-slot-thumb {
+    width: 62px;
+    height: 38px;
+  }
+  .lp-slot-label {
+    font-size: 14px;
+  }
+  .lp-foot {
+    margin-top: 38px;
+  }
+  .lp-post {
+    grid-template-columns: minmax(0, 1fr) 10px minmax(0, 1fr);
+    width: 100%;
+  }
+  .lp-board {
+    min-height: 46px;
+    padding: 7px 14px;
+    font-size: 15px;
+    line-height: 1.18;
+    text-align: center;
+    white-space: normal;
+  }
+  .lp-board.l {
+    padding-left: 26px;
+  }
+  .lp-board.r {
+    padding-right: 26px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lp-fog i { animation: none; }
-  .lp-fly { display: none; }
-  .lp-st.igniting .lp-sg-beam,
-  .lp-st.igniting .lp-sg-flame,
-  .lp-st.lit .lp-sg-sparks i { animation: none; }
-  .lp-plaque::after { transition: none; }
+  .lp-fog i,
+  .lp-th-gear img,
+  .lp-crown-gear,
+  .lp-vinyl-disc img,
+  .lp-astro-spin img,
+  .lp-sg-flame,
+  .lp-sg-sparks i,
+  .lp-stage-floor.lp-scene-drop .lp-scenery-rig,
+  .lp-stage-floor.lp-scene-drop .lp-libretto-rig {
+    animation: none;
+  }
+  .lp-slot,
+  .lp-lever,
+  .lp-back-sign,
+  .lp-scenery-pic img,
+  .lp-gal-slide img,
+  .lp-board {
+    transition: none;
+  }
 }
