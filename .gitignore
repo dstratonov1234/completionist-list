@@ -8,3 +8,10 @@ Thumbs.db
 *.key
 .env
 .env.*
+
+# локальные отчёты критиков, скриншоты, кэш и виртуальное окружение Python
+out/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
