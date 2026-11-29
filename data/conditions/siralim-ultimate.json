@@ -9,7 +9,7 @@
           "title": "Основной сюжет с эпилогом",
           "done": true,
           "date": "2026-09-20",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289810/ss_64af95db8b98466d79a50232157cdeb03d4f06da.1920x1080.jpg",
+          "image": "https://images.steamusercontent.com/ugc/2455117228791598381/12DC9E548C51CD9DC2892D5900DB8B21C6D98020/",
           "link": "https://siralimultimate.wiki.gg/wiki/Caliban",
           "details": "Обе фазы сюжетного Caliban в Sanctum Umbra на глубине 63 — с третьей попытки: после каждого поражения менялась сборка."
         },
@@ -224,7 +224,7 @@
           "title": "Arena: по одной серии из 5 побед в Standard, Wild и Masters",
           "done": true,
           "date": "2026-10-10",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289810/ss_f30d4154b9054012270bf781ecdf87eb747ad0b1.1920x1080.jpg",
+          "image": "https://images.steamusercontent.com/ugc/2297464623490611583/7864206EC39E39B777AC54908E75DFBDF8B8B419/",
           "link": "https://siralimultimate.wiki.gg/wiki/Arena",
           "details": "Для драфтовых существ без макросов написан отдельный ИИ хода; Fame для Wild и Masters набран сериями Standard.",
           "checklist": [
@@ -251,7 +251,10 @@
           "title": "Победить Rodian Creature Master",
           "done": true,
           "date": "2026-10-11",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289810/ss_3b8c6ef85806c331fdbd26386cae0ae17ac5ab00.1920x1080.jpg",
+          "image": "https://images.steamusercontent.com/ugc/1818867020658822240/441D2B5CA5DCBF31387B0307C7A9D9552F365402/",
+          "gallery": [
+            "https://images.steamusercontent.com/ugc/1818867020658784096/94A45B7ED6BC994CA521A1A3199548EFA36FCE0F/"
+          ],
           "link": "https://siralimultimate.wiki.gg/wiki/Rodian_Creature_Masters",
           "details": "Последним пал мастер Phase Warrior на глубине 445 — Sigil of the Phase Warrior; мастера других рас были побеждены раньше."
         },
@@ -260,7 +263,7 @@
           "title": "Сыграть по одному разу у каждого из четырёх Gambling Dwarves: Slot Machine, Keno, Board Game, Scratch Card",
           "done": true,
           "date": "2026-10-12",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289810/ss_4c8206ecf25d0284a0c452e33097b2b6c10ec378.1920x1080.jpg",
+          "image": "https://images.steamusercontent.com/ugc/2487766423144189934/80A060CEE19998C25C8E2940DD35BF0A588D5226/",
           "link": "https://siralimultimate.wiki.gg/wiki/Gambling_Dwarves",
           "details": "Проект у Everett сдан, четыре гнома поставлены в замке — и за семь минут сыграно по разу во все четыре игры.",
           "checklist": [
