@@ -52,14 +52,44 @@
     `<span class="ta-ag ${cls}" aria-hidden="true">${Array.from({ length: total }, (_, i) => `<i class="${i < done ? "on" : ""}" style="--i:${i}"></i>`).join("")}</span>`;
 
   // линии концентрации: тонкие клинья остриём к центру, от случайного радиуса до края
-  function speedLines(n, seed, r0, r1, R) {
+  function speedLines(n, seed, r0, r1, R, wMin = 0.0025, wSpan = 0.0085) {
     let d = "";
     for (let i = 0; i < n; i++) {
       const a = ((i + rnd(seed + i, 1) * 0.8) / n) * Math.PI * 2;
-      const w = (0.0025 + rnd(seed + i, 2) * 0.0085) * Math.PI;
+      const w = (wMin + rnd(seed + i, 2) * wSpan) * Math.PI;
       const r = r0 + rnd(seed + i, 3) * (r1 - r0);
       const p = (rr, aa) => `${(rr * Math.cos(aa)).toFixed(1)},${(rr * Math.sin(aa)).toFixed(1)}`;
       d += `M${p(r, a)}L${p(R, a - w)}L${p(R, a + w)}Z`;
+    }
+    return d;
+  }
+
+  // линии концентрации строго в границах панели [0..W, 0..H] с эллиптическим окном вокруг фокуса
+  function boundedSpeedLines(n, seed, cx, cy, rx0, rx1, ry0, ry1, W, H) {
+    const rayHit = (ang) => {
+      const dx = Math.cos(ang);
+      const dy = Math.sin(ang);
+      let t = Infinity;
+      if (dx > 1e-6) t = Math.min(t, (W - cx) / dx);
+      else if (dx < -1e-6) t = Math.min(t, -cx / dx);
+      if (dy > 1e-6) t = Math.min(t, (H - cy) / dy);
+      else if (dy < -1e-6) t = Math.min(t, -cy / dy);
+      return Math.max(0, t);
+    };
+    const pt = (t, ang) => `${clamp(cx + t * Math.cos(ang), 0, W).toFixed(1)},${clamp(cy + t * Math.sin(ang), 0, H).toFixed(1)}`;
+    let d = "";
+    for (let i = 0; i < n; i++) {
+      const a = ((i + rnd(seed + i, 1) * 0.78) / n) * Math.PI * 2;
+      const w = (0.0018 + rnd(seed + i, 2) * 0.0052) * Math.PI;
+      const q = rnd(seed + i, 3);
+      const ix = cx + (rx0 + q * (rx1 - rx0)) * Math.cos(a);
+      const iy = cy + (ry0 + q * (ry1 - ry0)) * Math.sin(a);
+      const rIn = Math.hypot(ix - cx, iy - cy);
+      const rEdge = rayHit(a);
+      if (rIn >= rEdge - 6) continue;
+      const t1 = rayHit(a - w);
+      const t2 = rayHit(a + w);
+      d += `M${clamp(ix, 0, W).toFixed(1)},${clamp(iy, 0, H).toFixed(1)}L${pt(t1, a - w)}L${pt(t2, a + w)}Z`;
     }
     return d;
   }
@@ -365,17 +395,19 @@
     banner(b) {
       warm(["heroes.webp", "logo-ink.webp", "paper.webp", "wash.webp", "wash-blue.webp", "hatch.webp"].map((n) => b.assets + n));
       const { done, total } = b.progress;
-      const sparks = Array.from({ length: 14 }, (_, i) => `<i style="--x:${(10 + rnd(i, 1) * 22).toFixed(1)}%;--y:${(30 + rnd(i, 2) * 55).toFixed(1)}%;--d:${(rnd(i, 3) * 1.4).toFixed(2)}s;--t:${(1 + rnd(i, 4) * 0.9).toFixed(2)}s;--dx:${((rnd(i, 5) - 0.5) * 50).toFixed(0)}px"></i>`).join("");
+      const sparks = Array.from({ length: 14 }, (_, i) => `<i style="--x:${(12 + rnd(i, 1) * 20).toFixed(1)}%;--y:${(38 + rnd(i, 2) * 42).toFixed(1)}%;--d:${(rnd(i, 3) * 1.4).toFixed(2)}s;--t:${(1 + rnd(i, 4) * 0.9).toFixed(2)}s;--dx:${((rnd(i, 5) - 0.5) * 38).toFixed(0)}px"></i>`).join("");
       b.el.innerHTML = `
         <span class="ta-ban">
           <span class="ta-ban-sheet" aria-hidden="true"></span>
           <span class="ta-ban-p1" aria-hidden="true">
             <i class="ta-ban-wash"></i>
-            <svg class="ta-ban-p1-lines" viewBox="-700 -700 1400 1400" preserveAspectRatio="xMidYMid slice"><path d="${speedLines(150, 23, 160, 340, 1000)}"/></svg>
+            <svg class="ta-ban-p1-lines" viewBox="0 0 640 186" preserveAspectRatio="none"><path d="${boundedSpeedLines(104, 23, 220, 88, 92, 165, 42, 74, 640, 186)}"/></svg>
           </span>
           <span class="ta-ban-p2" aria-hidden="true">
-            <svg class="ta-ban-lines" viewBox="-700 -700 1400 1400" preserveAspectRatio="xMidYMid slice"><path d="${speedLines(120, 5, 110, 240, 1000)}"/></svg>
-            ${total ? `<span class="ta-ban-hud"><span class="ta-ban-hud-label">AG</span>${agHtml(done, total)}<span class="ta-ban-count"><b>${done}</b><i>/</i>${total}</span></span>` : ""}
+            <i class="ta-ban-wash2"></i>
+            <i class="ta-ban-ember-glow"></i>
+            <svg class="ta-ban-lines" viewBox="0 0 540 186" preserveAspectRatio="none"><path d="${boundedSpeedLines(92, 5, 344, 93, 134, 178, 40, 62, 540, 186)}"/></svg>
+            ${total ? `<span class="ta-ban-hud"><span class="ta-ban-hud-label">AG</span>${agHtml(done, total)}<span class="ta-ban-count"><b>${done}</b><i>/</i><span>${total}</span></span></span>` : ""}
           </span>
           <span class="ta-ban-art" aria-hidden="true">
             <span class="ta-ban-fig"><img class="ta-ban-heroes" src="${b.assets}heroes.webp" alt=""><span class="ta-ban-sparks">${sparks}</span></span>
@@ -387,12 +419,13 @@
 
     // ---------- главная: при наведении — тёмная страница манги, линии концентрации к баннеру ----------
     stage(s) {
-      const embers = Array.from({ length: 26 }, (_, i) => `<i style="--x:${(rnd(i, 6) * 100).toFixed(1)}%;--s:${(2 + rnd(i, 7) * 3).toFixed(1)}px;--t:${(5 + rnd(i, 8) * 6).toFixed(1)}s;--d:${(-rnd(i, 9) * 9).toFixed(1)}s;--dx:${((rnd(i, 10) - 0.5) * 140).toFixed(0)}px"></i>`).join("");
+      const embers = Array.from({ length: 32 }, (_, i) => `<i style="--x:${(rnd(i, 6) * 100).toFixed(1)}%;--s:${(2 + rnd(i, 7) * 3.2).toFixed(1)}px;--t:${(4.6 + rnd(i, 8) * 5.8).toFixed(1)}s;--d:${(-rnd(i, 9) * 9).toFixed(1)}s;--dx:${((rnd(i, 10) - 0.5) * 140).toFixed(0)}px"></i>`).join("");
       s.el.innerHTML = `
         <div class="ta-st">
+          <i class="ta-st-aura"></i>
           <svg class="ta-st-lines" viewBox="-2000 -2000 4000 4000" aria-hidden="true">
-            <path class="a" d="${speedLines(260, 11, 150, 520, 2900)}"/>
-            <path class="b" d="${speedLines(200, 77, 220, 640, 2900)}"/>
+            <path class="a" d="${speedLines(210, 11, 180, 560, 2900, 0.0018, 0.0055)}"/>
+            <path class="b" d="${speedLines(160, 77, 250, 680, 2900, 0.0015, 0.0045)}"/>
           </svg>
           <i class="ta-st-vig"></i>
           <div class="ta-st-embers" aria-hidden="true">${embers}</div>
@@ -449,7 +482,7 @@
 
       if (total) {
         layout();
-        ink();
+        fitInsets();
         meter();
         // картинки декодировать, пока экран закрыт: иначе на прокрутке они проявляются с запозданием
         later(() => root.querySelectorAll(".ta-art, .ta-inset img").forEach((im) => im.decode?.().catch(() => {})), 300);
@@ -478,7 +511,7 @@
                   : ""
               }
             </header>
-            ${total ? `<main class="ta-book" aria-label="Условия закрытия">${items.map((g, i) => panelHtml(g, i)).join("")}</main>` : `<main class="ta-book ta-book-empty"><p class="ta-narr ta-empty">Условия закрытия для этой игры ещё не заданы.</p></main>`}
+            ${total ? `<main class="ta-book" aria-label="Условия закрытия">${(() => { let figIdx = 0; return items.map((g, i) => panelHtml(g, i, g.imageFit === "contain" ? figIdx++ : -1)).join(""); })()}</main>` : `<main class="ta-book ta-book-empty"><p class="ta-narr ta-empty">Условия закрытия для этой игры ещё не заданы.</p></main>`}
             <nav class="ta-nav" aria-label="Другие игры">
               ${nb.prev ? `<a class="prev" href="${esc(nb.prev.href)}"><span>${esc(nb.prev.title)}</span></a>` : ""}
               <a class="home" href="#/"><span>К списку игр</span></a>
@@ -536,7 +569,7 @@
         }
       }
 
-      function panelHtml(g, i) {
+      function panelHtml(g, i, figIdx) {
         const img = ctx.safeUrl(g.image);
         const fit = g.imageFit === "contain";
         const gallery = (g.gallery ?? []).map(ctx.safeUrl).filter(Boolean);
@@ -550,14 +583,15 @@
           .map((c) => `<div class="ta-list">${c.label ? `<b>${esc(c.label)}</b>` : ""}<ul>${c.items.map((it) => `<li class="${it.done ? "on" : ""}">${esc(it.title)}</li>`).join("")}</ul></div>`)
           .join("");
         const size = len > 200 ? "xl" : len > 110 ? "l" : len > 60 ? "m" : "s";
+        const washBlue = figIdx >= 0 && figIdx % 3 === 1;
         return `
-          <section class="ta-panel ${g.done ? "done" : "todo"} ${fit ? "fig" : "scene"}" style="--w:${weight.toFixed(2)};--tl:0;--tr:0;--hue:${(rnd(i, 8) * 40 - 20).toFixed(0)}deg" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}" data-gallery>
+          <section class="ta-panel ${g.done ? "done inked" : "todo"} ${fit ? "fig" : "scene"}" style="--w:${weight.toFixed(2)};--ic:${gallery.length};--tl:0;--tr:0;--hue:${(rnd(i, 8) * 40 - 20).toFixed(0)}deg" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}" data-gallery>
             <div class="ta-frame"><div class="ta-fill">
-              ${fit ? `<i class="ta-wash ${i % 3 === 1 ? "blue" : ""}"></i>` : ""}
+              ${fit ? `<i class="ta-wash ${washBlue ? "blue" : ""}"></i>` : ""}
               ${img ? `<img class="ta-art" src="${esc(img)}" alt="" decoding="async" data-zoom data-caption="${cap}">` : ""}
               <i class="ta-sketch" aria-hidden="true"></i>
             </div></div>
-            <span class="ta-num" aria-hidden="true">${esc(g.n)}</span>
+            <span class="ta-num" aria-hidden="true">${esc(g.n)}${g.done ? `<i class="ta-num-ag"></i>` : ""}</span>
             ${gallery.length ? `<span class="ta-insets" style="--n:${gallery.length}">${gallery.map((u, k) => `<span class="ta-inset" style="--k:${k}"><img src="${esc(u)}" alt="" decoding="async" data-zoom data-caption="${cap}"></span>`).join("")}</span>` : ""}
             <div class="ta-text">
               ${g.note ? `<p class="ta-bubble">${esc(g.note)}</p>` : ""}
@@ -571,25 +605,18 @@
           </section>`;
       }
 
-      // ---------- выполненная панель, впервые попав в кадр, прорисовывается тушью и раскрашивается ----------
-      function ink() {
-        const doneP = panels.filter((p) => p.classList.contains("done"));
-        if (!motion || !("IntersectionObserver" in window)) {
-          doneP.forEach((p) => p.classList.add("inked"));
-          return;
-        }
-        const io = new IntersectionObserver(
-          (entries) => {
-            for (const en of entries) {
-              if (!en.isIntersecting) continue;
-              io.unobserve(en.target);
-              en.target.classList.add("inked");
+      // ---------- портретные и квадратные врезки центрируются целиком, пейзажи заполняют кадр ----------
+      function fitInsets() {
+        root.querySelectorAll(".ta-inset img").forEach((im) => {
+          const box = im.parentElement;
+          const check = () => {
+            if (im.naturalWidth && im.naturalHeight && im.naturalHeight >= im.naturalWidth * 0.88) {
+              box.classList.add("is-portrait");
             }
-          },
-          { threshold: 0.35 },
-        );
-        later(() => doneP.forEach((p) => io.observe(p)), ctx.handoff ? 1500 : 1700);
-        ctx.onCleanup(() => io.disconnect());
+          };
+          if (im.complete) check();
+          else ctx.listen(im, "load", check, { once: true });
+        });
       }
 
       // ---------- шкала AG в шапке: ромбы заряжаются один за другим, когда открылась страница ----------
