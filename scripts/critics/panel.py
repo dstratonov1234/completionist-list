@@ -442,12 +442,19 @@ def _run_theme_critic(
         staged = _stage_theme_files_for_role(role, bundle_dir, wdir)
         file_bullets = "\n".join(f"- `{rel}` — {desc}" for rel, desc in staged)
 
+        no_cond_note = (
+            "- **Примечание (игра без файла условий, `ctx.conditions === null`):** `media/goal_media_sheet.jpg` отсутствует штатно; "
+            "по критерию `goal_media_accuracy` оценивай качество и чистоту официального арта (`hero`/`cover`/`logo`) и отсутствие битых `<img>` в `telemetry.json`.\n"
+            if role == "ux_media" and not (bundle_dir / "media" / "goal_media_sheet.jpg").is_file()
+            else ""
+        )
         prompt = (
             f"{guide}\n\n"
             f"---\n\n"
             f"## Объект визуальной ревизии\n"
             f"- **Игра:** {game['title']} (`{game['id']}`)\n"
             f"- **Прогресс в данных:** {game.get('goals', {}).get('done', 0)} из {game.get('goals', {}).get('total', 0)} условий\n"
+            f"{no_cond_note}"
             f"- **Файлы в твоей песочнице (ОБЯЗАТЕЛЬНО открой КАЖДЫЙ через `read_file` — вызывай 4–6 `read_file` параллельно за ход для скорости!):**\n"
             f"{file_bullets}\n\n"
             f"- {minor_note}\n"

@@ -1,0 +1,154 @@
+{
+  "title": "Окончательное закрытие Grand Theft Auto VI",
+  "groups": [
+    {
+      "title": "Сюжет и финалы",
+      "goals": [
+        {
+          "n": 1,
+          "title": "Основной сюжет: главы 1–5 («Just Like Paradise» → «Top of the World, Ma!»)",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/gtawiki/images/9/99/Artwork-JasonandLuciaTrailer2-GTAVI.jpg/revision/latest/scale-to-width-down/800?cb=20250506171603",
+          "link": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+          "gallery": [
+            "https://static.wikia.nocookie.net/gtawiki/images/c/c9/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS5.jpg/revision/latest/scale-to-width-down/800?cb=20250506161810",
+            "https://static.wikia.nocookie.net/gtawiki/images/f/f3/OfficialScreenshots-GTAVI-PromotionalWebsite-LuciaCaminos-SS1.jpg/revision/latest/scale-to-width-down/800?cb=20250506161813"
+          ],
+          "checklist": [
+            {
+              "label": "Главы кампании",
+              "items": [
+                { "title": "Глава 1: Just Like Paradise (Leonida Keys)", "done": false },
+                { "title": "Глава 2: Paradise Lost (Port Gellhorn)", "done": false },
+                { "title": "Глава 3: Tits, Ass, Drug Money (Vice City)", "done": false },
+                { "title": "Глава 4: Vice City, Baby (Vice City)", "done": false },
+                { "title": "Глава 5: Top of the World, Ma! (финал)", "done": false }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "title": "Обе финальные ветки главы 5 («Protective Custody» — через ручной сейв или автооткат после титров)",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/gtawiki/images/f/fa/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS8.jpg/revision/latest/scale-to-width-down/800?cb=20250506164301",
+          "link": "https://gta.fandom.com/wiki/Vice_City_(HD_Universe)",
+          "gallery": [
+            "https://static.wikia.nocookie.net/gtawiki/images/7/75/Vice_City_01.jpg/revision/latest/scale-to-width-down/800?cb=20261106094049"
+          ],
+          "checklist": [
+            {
+              "label": "Две главные развязки",
+              "items": [
+                { "title": "Принять сделку Méndez (не стрелять сразу, дождаться промпта Take Deal — ветка крыши стройки)", "done": false },
+                { "title": "Застрелить Méndez (ветка побега по мосту — The End of the Road)", "done": false }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Странные и безумные (Strangers & Freaks)",
+      "goals": [
+        {
+          "n": 3,
+          "title": "Загадки и расследования Леониды: Alvan West, Kirk и Dr. Merle",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/OfficialScreenshots-GTAVI-PromotionalWebsite-PortGellhorn-SS1.jpg/revision/latest/scale-to-width-down/800?cb=20250506164248",
+          "link": "https://gta.fandom.com/wiki/Port_Gellhorn",
+          "gallery": [
+            "https://static.wikia.nocookie.net/gtawiki/images/0/02/OfficialScreenshots-GTAVI-PromotionalWebsite-Grassrivers-SS3.jpg/revision/latest/scale-to-width-down/800?cb=20250506164230",
+            "https://static.wikia.nocookie.net/gtawiki/images/e/ed/Mangrove.png/revision/latest?cb=20261127101838"
+          ],
+          "checklist": [
+            {
+              "label": "Цепочки расследований",
+              "items": [
+                { "title": "Alvan West — дело пропавших туристов Port Gellhorn (Gellhorn's Missing Tourists → финал Missing Person / Return to the Trophy Room, заходить в одиночку)", "done": false },
+                { "title": "Kirk — криптид Skunk Ape в Grassrivers (Skunk Apeology 101 → финал Advanced Skunk Apeonomics)", "done": false },
+                { "title": "Dr. Merle — заговор No Flushers (триггер через 1 QR-постер в WAiNK IT, до финала The Final Flush — без сбора 15 коллекционных тегов)", "done": false }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "title": "Чудаки и авантюристы Леониды: Kyle, Freddie, Yago, Papa Audacity и Pilot Pete",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/gtawiki/images/9/9a/OfficialScreenshots-GTAVI-PromotionalWebsite-LeonidaKeys-SS1.jpg/revision/latest/scale-to-width-down/800?cb=20250506164232",
+          "link": "https://gta.fandom.com/wiki/Strangers_and_Freaks",
+          "gallery": [
+            "https://static.wikia.nocookie.net/gtawiki/images/a/a0/Yago.png/revision/latest?cb=20261127090650",
+            "https://static.wikia.nocookie.net/gtawiki/images/4/48/OfficialScreenshots-GTAVI-PromotionalWebsite-Grassrivers-SS1.jpg/revision/latest/scale-to-width-down/800?cb=20250506164227"
+          ],
+          "checklist": [
+            {
+              "label": "Сюжетные ветки чудаков",
+              "items": [
+                { "title": "Kyle McKittrick — ферма McKittrick Farm (до финала Buddy?)", "done": false },
+                { "title": "Freddie — линия выживальщика (Retest Freddie's Defenses)", "done": false },
+                { "title": "Yago — уличные гонки Vice City (до финала Brother to Brother)", "done": false },
+                { "title": "Papa Audacity — каскадёрские шоу и AudaCity Stunts (до финала The Audacity)", "done": false },
+                { "title": "Pilot Pete — сюжетная линия The Last Mile до финала Over and Out (5 разовых миссий: Passing the Torch, Backseat Pilot, засада Hostile Takeover, полёт в шторм Stormy Weather и финал Over and Out)", "done": false }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "title": "Именные сюжетные арки Леониды: Andy, Kenton и Billy",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/gtawiki/images/f/f1/OfficialScreenshots-GTAVI-PromotionalWebsite-Ambrosia-SS3.jpg/revision/latest/scale-to-width-down/800?cb=20250506164221",
+          "link": "https://gta.fandom.com/wiki/Kenton_Rees",
+          "gallery": [
+            "https://static.wikia.nocookie.net/gtawiki/images/9/99/OfficialScreenshots-GTAVI-PromotionalWebsite-LeonidaKeys-SS4.jpg/revision/latest/scale-to-width-down/800?cb=20250506164235",
+            "https://static.wikia.nocookie.net/gtawiki/images/d/d8/Kenton.png/revision/latest?cb=20261123071642"
+          ],
+          "checklist": [
+            {
+              "label": "Арки персонажей",
+              "items": [
+                { "title": "Andy — линия Cellerica до финала Puff Puff Pass", "done": false },
+                { "title": "Kenton — 3 места крушений и финал Maritime Dispute", "done": false },
+                { "title": "Billy — байкеры Thrillbilly Mud Club до финала Hometown Heroes", "done": false }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Мир и активности Леониды",
+      "goals": [
+        {
+          "n": 6,
+          "title": "Все 9 ключевых активностей Леониды по одному разу (включая сюжетные и сайдовые заходы)",
+          "done": false,
+          "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a7/OfficialScreenshots-GTAVI-PromotionalWebsite-MountKalaga-SS3.jpg/revision/latest/scale-to-width-down/800?cb=20250506164241",
+          "link": "https://gta.fandom.com/wiki/Achievements_and_Trophies_in_GTA_VI",
+          "gallery": [
+            "https://static.wikia.nocookie.net/gtawiki/images/7/70/OfficialScreenshots-GTAVI-PromotionalWebsite-MountKalaga-SS5.jpg/revision/latest/scale-to-width-down/800?cb=20250506164243",
+            "https://static.wikia.nocookie.net/gtawiki/images/a/ab/OfficialScreenshots-GTAVI-PromotionalWebsite-LeonidaKeys-SS5.jpg/revision/latest/scale-to-width-down/800?cb=20250506164237"
+          ],
+          "checklist": [
+            {
+              "label": "Активности (Progress > Activities)",
+              "items": [
+                { "title": "Рыбалка (Fishing — поймать рыбу)", "done": false },
+                { "title": "Охота (Hunting — вводная миссия Брета Фогеля «Veteran Hunted» или 1 охота)", "done": false },
+                { "title": "Гольф (Golf — сыграть 9 лунок или раунд мини-гольфа)", "done": false },
+                { "title": "Баскетбол (Basketball — сыграть на площадке)", "done": false },
+                { "title": "Бильярд (Pool — сыграть партию)", "done": false },
+                { "title": "Гонки (Racing — выиграть уличную гонку или пройти трассу дронов Top Fun)", "done": false },
+                { "title": "Тир (Shooting Range — пройти испытание в тире)", "done": false },
+                { "title": "Видеоигры (Video Games — сыграть на аркаде или консоли)", "done": false },
+                { "title": "Бейсджампинг (Stunts > Base Jump — совершить и приземлить 1 прыжок)", "done": false }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "model": "gpt-image-2.5-flare",
+  "assets": [
+    {
+      "name": "vice-skyline",
+      "prompt": "Stylized painted illustration of a wide tropical Miami Ocean Drive twilight skyline reflected in calm bay water, inspired by modern grand open-world crime artwork. Left and right sides feature silhouetted tall swaying palm trees and pastel Art Deco beachfront boutique hotels glowing softly with hot flamingo-pink, sunset-coral, and electric turquoise neon accent strips. Deep twilight indigo-violet sky melting into warm magenta and peach-gold horizon clouds. Clean unobstructed center band so UI overlays read clearly. Strictly NO text, NO letters, NO words, NO logos, NO billboards with writing, NO people, NO vehicles.",
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "max_width": 1024,
+      "format": "webp"
+    },
+    {
+      "name": "palms-flank",
+      "prompt": "Stylized crisp graphic cluster of three tall slender tropical coconut palm trees leaning gracefully inward from the bottom-left corner, dark twilight indigo silhouette with vibrant glowing flamingo-pink, sunset-orange, and cyan rim light tracing the edges of the palm fronds, bold clean illustrated style on a completely transparent background. Strictly NO text, NO logos, NO ground rectangle, NO people, NO buildings.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "medium",
+      "max_width": 640,
+      "format": "webp"
+    },
+    {
+      "name": "leonida-map-bg",
+      "prompt": "Clean top-down AAA open-world video game pause-menu cartographic vector map of a fictional subtropical South Florida coastal state with a major eastern beachfront metropolis peninsula, barrier islands, long turquoise-lit causeway bridges, winding wetland marsh deltas to the west, northern wooded hills, and southern island keys chain. Dark nocturnal twilight indigo ocean with subtle glowing bathymetry contour rings, deep plum-violet landmass with fine muted lavender city street grids, crisp neon magenta coastal highways and electric turquoise bridge arteries. Clean cartographic style designed as a game map backdrop. Strictly NO text, NO city names, NO numbers, NO icons, NO pins, NO compass rose, NO legend boxes, NO UI chrome.",
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "max_width": 1024,
+      "format": "webp"
+    }
+  ]
+}
