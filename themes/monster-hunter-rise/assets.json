@@ -25,6 +25,26 @@
       "name": "wood",
       "prompt": "Seamless texture of dark aged Japanese cedar wood planks with visible grain, deep brown almost black, subtle warm highlights, slightly weathered lacquer, evenly lit, flat front view, no objects, no text, fills the entire frame.",
       "size": "1024x1024", "background": "opaque", "quality": "medium", "max_width": 1024
+    },
+    {
+      "name": "banner-stroke",
+      "prompt": "One thick bold wide horizontal sumi-e black ink brush wash stroke spanning nearly the full canvas height on the left and center, tapering gently with expressive frayed dry-brush bristle streaks on the right end, solid dense jet-black ink interior so it works as a clean bold mask shape, only very slight 6-degree upward slant, isolated on a fully transparent background, no text, no symbols.",
+      "size": "1536x1024", "background": "transparent", "quality": "medium", "max_width": 1200
+    },
+    {
+      "name": "kamura-stage",
+      "prompt": "Atmospheric moody Japanese night landscape painting in dark sumi-e woodblock ink style for a dark website backdrop: deep dark almost-black charcoal night center (#120d0a), framed along the upper right corner by a dramatic glowing crimson-vermilion full blood moon veiled in ink mist, along the far left margin a dark silhouetted hillside Japanese wooden shrine torii gate with gnarled pine branches and drifting dark clouds, along the far right margin layered misty ink mountain peaks and subtle crimson embers. Extremely dark center, rich detail pushed toward outer edges and upper corners. No characters, no creatures, no text, no logos.",
+      "size": "1536x1024", "background": "opaque", "quality": "medium", "max_width": 1400
+    },
+    {
+      "name": "emaki-mist",
+      "prompt": "Delicate traditional Japanese emakimono handscroll landscape ink wash painted in soft warm sepia-charcoal suiboku-ga sumi-e brushstrokes on a fully transparent background: gentle low rolling misty mountain ridges along the bottom half, airy layered drifting kasumi mist clouds and sparse delicate ink pine branch silhouettes, very soft translucent wash fading completely into transparency at the top and edges, no paper background, pure alpha transparency, no characters, no animals, no text, seamless horizontal flow.",
+      "size": "1536x1024", "background": "transparent", "quality": "medium", "max_width": 1200
+    },
+    {
+      "name": "kinpaku",
+      "prompt": "Traditional Japanese emakimono kinpaku antique gold-leaf decorative mist band (suyari-gasumi): horizontal-diagonal drifting band of softly tarnished warm antique brass-gold leaf foil flakes, delicate square gold foil specks, and subtle gilded cloud haze, refined museum-grade Japanese scroll ornament isolated on a fully transparent background, airy negative space, no text, no symbols, no objects.",
+      "size": "1024x1024", "background": "transparent", "quality": "medium", "max_width": 720
     }
   ]
 }
