@@ -80,11 +80,11 @@
           "n": 8,
           "title": "Фейт-эпизоды Seofon и Sandalphon (по 11, включая Epilogue и бои)",
           "done": true,
-          "image": "https://relink.granbluefantasy.jp/assets/images/common/pc/characters/seofon.png",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_49a5d76c8a9da694926477445dac1f30b35281e6.1920x1080.jpg",
           "link": "https://gbf.wiki/Seofon",
           "gallery": [
-            "https://relink.granbluefantasy.jp/assets/images/common/pc/characters/sandalphon.png",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_49a5d76c8a9da694926477445dac1f30b35281e6.1920x1080.jpg"
+            "https://relink.granbluefantasy.jp/assets/images/common/pc/updates/1_2_free_img_1.jpg",
+            "https://relink.granbluefantasy.jp/assets/images/common/pc/updates/1_3_free_img_1.jpg"
           ],
           "checklist": [
             {
@@ -101,18 +101,15 @@
               ]
             }
           ],
-          "date": "2026-10-19",
-          "imageFit": "contain"
+          "date": "2026-10-19"
         },
         {
           "n": 9,
           "title": "Фейт-эпизоды Beatrix, Fraux (+ Addendum «At the End of the World»), Gallanza, Maglielle (по 11); у Fediel — Epilogue с финальным боем",
           "done": true,
-          "image": "https://relink.granbluefantasy.jp/assets/images/common/pc/characters/maglielle.png",
-          "imageFit": "contain",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.1920x1080.jpg",
           "link": "https://gbf.wiki/Fraux",
           "gallery": [
-            "https://relink.granbluefantasy.jp/assets/images/common/pc/characters/gallanza.png",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579010/50cbe61e976df52ae87b48b15ac8ec4d9b42c199/capsule_616x353.jpg",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579020/6c1e935e5583e6867aa3d2c97a00b237df52210b/capsule_616x353.jpg"
           ],

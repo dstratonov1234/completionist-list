@@ -99,6 +99,69 @@
       "quality": "high",
       "max_width": 1600,
       "format": "webp"
+    },
+    {
+      "name": "grandcypher",
+      "prompt": "An original fantasy skyfaring flagship airship in strict side profile facing right, painted in delicate hand-painted Japanese anime RPG watercolor and fine ink linework style (warm painterly brushwork): an elegant pearl-white and royal-sapphire sleek galleon hull adorned with brushed antique-gold filigree rails and a sculpted winged golden prow ornament, tall ivory-cream billowing main sails, graceful sweeping ivory-and-gold arched wing sails projecting from the sides, fine rigging lines, small royal-blue gold-trimmed pennants, subtle luminous azure crystal thrusters at the stern; warm sunlit atmosphere, isolated on a fully transparent background, no sky, no clouds, no people, no text, no logos.",
+      "size": "1536x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 900,
+      "format": "webp"
+    },
+    {
+      "name": "rail-grandcypher",
+      "prompt": "A straight horizontal section of an ornate white-and-gold fantasy skyship deck balustrade seen straight-on from the front at eye level, painted in delicate Japanese anime RPG watercolor and fine ink linework style: pearl-white and warm ivory sculpted arched railing balusters inlaid with royal-sapphire blue enamel diamond accents, a polished brushed antique-gold top handrail with delicate filigree trim, evenly spaced sturdy ivory-and-gold posts capped with graceful golden winged finials (at least four posts evenly across the width so a single bay repeats cleanly); crisp front orthographic view, warm luminous daylight, wide panoramic strip, isolated on a fully transparent background, nothing behind it, no brown wood, no ropes, no sky, no people, no text.",
+      "size": "1536x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 1600,
+      "format": "webp"
+    },
+    {
+      "name": "island-folca",
+      "prompt": "A floating sky island in delicate hand-painted Japanese anime RPG watercolor and fine ink linework style: a picturesque tiny skyfarer hillside town perched on a sunlit meadow cliff, two cozy white-plaster cottages with warm terracotta tiled roofs, a slender stone windmill, cypress trees and warm flowerbeds, the underside an inverted layered warm ochre sandstone rock cone with hanging ivy and tiny glowing azure crystals at the tip; side view from slightly above, soft warm daylight, isolated on a fully transparent background, no sky, no clouds, no people, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 640,
+      "format": "webp"
+    },
+    {
+      "name": "island-snow",
+      "prompt": "A floating sky island in delicate hand-painted Japanese anime RPG watercolor and fine ink linework style: a frosty alpine sky crag topped with snow-blanketed meadows, frosted evergreen pine trees and a pale blue crystalline ice spire, the underside a jagged inverted slate-grey and pale blue rocky cone with shimmering icicles and glowing sapphire crystals; crisp sunlit atmosphere, side view from slightly above, isolated on a fully transparent background, no sky, no clouds, no people, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 640,
+      "format": "webp"
+    },
+    {
+      "name": "island-sanctuary",
+      "prompt": "A floating sky island in delicate hand-painted Japanese anime RPG watercolor and fine ink linework style: ancient weathered white marble Astral sanctuary colonnade and a sculpted celestial arch cradling a tall glowing cerulean aether crystal obelisk amidst sunlit moss and golden flowers, the underside a pale limestone cliff tapering to a spire wrapped in hanging roots and gold-green vines; soft warm daylight, side view from slightly above, isolated on a fully transparent background, no sky, no clouds, no people, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 640,
+      "format": "webp"
+    },
+    {
+      "name": "island-mesa",
+      "prompt": "A floating sky island in delicate hand-painted Japanese anime RPG watercolor and fine ink linework style: a sun-baked golden-ochre sandstone canyon plateau crowned with warm autumn amber and crimson-gold trees and a weathered red-stone arch bridge, the underside layered warm terracotta and ochre cliff strata tapering to an inverted rocky spire with small shimmering blue crystals; warm afternoon daylight, side view from slightly above, isolated on a fully transparent background, no sky, no clouds, no people, no text.",
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 640,
+      "format": "webp"
+    },
+    {
+      "name": "island-wide-c",
+      "prompt": "A wide floating sky island seen from the side, slightly from above, painted in delicate Japanese anime RPG watercolor and fine ink linework style: a broad, flat, even ancient marble and golden-autumn mossy plateau about twice as wide as the island is tall, an ornate weathered white-marble Astral arch pillar and warm amber-leafed trees only at the far left and far right edges while the middle of the plateau is completely flat, open and empty, the underside a shallow layered pale ivory limestone and warm gold sandstone cliff with hanging vines and glowing sapphire aether crystals at the bottom tip; soft warm daylight, isolated on a fully transparent background, no people, no clouds, no text.",
+      "size": "1536x1024",
+      "background": "transparent",
+      "quality": "high",
+      "max_width": 1000,
+      "format": "webp"
     }
   ]
 }

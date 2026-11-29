@@ -1,30 +1,42 @@
-// Granblue Fantasy: Relink — «Небесный путь».
-// Всё своё, по мотивам игры: небо и парящие острова Небесного мира, корабль экипажа, Chain Burst — косые панели
-// с героями, которые врезаются в экран, — и косые бело-золотые панели её интерфейса:
-//  · баннер на главной — полоса неба без рамки: сверху корона облаков, снизу море облаков, по нему тянется курс через
-//    острова — по острову на условие, — корабль стоит у острова, до которого дошёл прогресс, на вымпеле счёт; логотип
-//    парит там, где небо свободно от корабля. Выделение — облака расходятся, за логотипом раскрывается солнце, корабль
-//    идёт по курсу к следующему острову, вымпел бьётся на ветру;
-//  · при наведении на главную — тьма над списком расходится облаками от баннера, открывается вечернее небо;
-//  · заставка — Chain Burst: косые панели с экипажем врезаются в экран сверху и снизу, поверх — название;
-//    на странице панели разлетаются, и под ними открывается небо;
-//  · страница — с палубы корабля: штурвал у руля (спица на условие, выполненные — золотые), логотип в небе; дальше
-//    путь через небо: условия — косые панели на парящих островах по обе стороны курса, на выполненных островах
-//    водружён флаг, невыполненные в облачной дымке; корабль у острова, до которого дошёл прогресс; в конце пути —
-//    звёздный остров. Чек-листы — флажки на леере.
+// Granblue Fantasy: Relink — «Небесный путь Грандсайфера».
+// Всё своё, в акварельно-штриховой эстетике CyDesignation и UI игры (Доска заданий Сьерокарте, Дневник Лирии,
+// шкала Skybound Art и крылатый бело-золотой «Грандсайфер»):
+//  · баннер на главной — облачный силуэт неба без прямоугольной рамки, курс через 6 разных островов архипелага
+//    Зегагранде, бело-золотой крылатый «Грандсайфер», отдельный сапфирово-золотой медальон прогресса и логотип на
+//    глубокой лазури. При наведении маршрут вспыхивает золотом, на пройденных островах зажигаются кристаллы-маяки,
+//    за кораблём тянутся голубые ленты эфира;
+//  · при наведении на главную — вокруг баннера раскрывается золотая небесная карта-астролябия с кольцами курса,
+//    потоки лазурных лент и крыльев света, вечернее небо и летящий вдали «Грандсайфер»;
+//  · заставка — Chain Burst: 5 диагональных панелей экипажа врезаются в экран сверху и снизу, поверх — логотип;
+//    на странице панели разлетаются, открывая небо;
+//  · страница — взгляд с бело-золотой палубы «Грандсайфера» (астролябия-штурвал с кристаллами SBA и счётчиком)
+//    вдоль бесшовного многослойного небесного пути от дневной лазури к тёплому золоту Эсталюсии: задания оформлены
+//    как пергаментные бланки Сьерокарте с сапфировой шапкой и звёздами-трофеями над парящими островами.
 (() => {
   "use strict";
 
   const ID = "granblue-fantasy-relink";
   const CREW_WIDE = ["katalina", "rackam", "gran", "io", "eugen"];
   const CREW_NARROW = ["katalina", "gran", "io"];
-  const SLIDE = 480; // панель врезается в экран
-  const STAGGER = 65; // следующая — следом
+  const SLIDE = 480;
+  const STAGGER = 65;
   const HOLD = { direct: 950, repeat: 480, handoff: 520, first: 880 };
-  // скалы островов: файл, пропорция (высота/ширина), уровень плато (доля высоты), на котором стоит панель
+
+  // 6 разных островов архипелага Зегагранде для баннера (без клонирования подряд)
+  const BAN_ISLES = [
+    "island-folca",
+    "island",
+    "island-sanctuary",
+    "island-mesa",
+    "island-b",
+    "island-snow",
+  ];
+
+  // 3 широких парящих плато для страницы: файл, пропорция (высота/ширина), уровень плато
   const ROCKS = [
-    ["island-wide", 543 / 1000, 0.25],
+    ["island-wide", 543 / 1000, 0.26],
     ["island-wide-b", 657 / 1000, 0.4],
+    ["island-wide-c", 575 / 1000, 0.43],
   ];
 
   const warmed = new Set();
@@ -49,21 +61,29 @@
     }
   }
 
-  // псевдослучайное число от номера — узор один и тот же при каждом заходе
   const rnd = (i, k) => ((Math.sin((i + 1) * 12.9898 + k * 78.233) * 43758.5453) % 1 + 1) % 1;
   const f1 = (v) => Math.round(v * 10) / 10;
 
-  // плавный курс через точки (Catmull-Rom): по отрезку на промежуток, чтобы пройденная часть точно легла на весь путь
-  function curveSegs(pts) {
+  function curveSegs(pts, startDown = false) {
     const segs = [];
     for (let i = 0; i < pts.length - 1; i++) {
       const p0 = pts[i - 1] ?? pts[i];
       const p1 = pts[i];
       const p2 = pts[i + 1];
       const p3 = pts[i + 2] ?? p2;
-      segs.push(
-        ` C${f1(p1[0] + (p2[0] - p0[0]) / 6)} ${f1(p1[1] + (p2[1] - p0[1]) / 6)} ${f1(p2[0] - (p3[0] - p1[0]) / 6)} ${f1(p2[1] - (p3[1] - p1[1]) / 6)} ${f1(p2[0])} ${f1(p2[1])}`,
-      );
+      let c1x = p1[0] + (p2[0] - p0[0]) / 6;
+      let c1y = p1[1] + (p2[1] - p0[1]) / 6;
+      let c2x = p2[0] - (p3[0] - p1[0]) / 6;
+      let c2y = p2[1] - (p3[1] - p1[1]) / 6;
+      if (startDown && i === 0) {
+        // Плавный выход строго вниз из-под астролябии-штурвала без бокового крюка
+        const dy = Math.max(36, (p2[1] - p1[1]) * 0.55);
+        c1x = p1[0];
+        c1y = p1[1] + dy;
+        c2x = p2[0];
+        c2y = p2[1] - Math.min(48, dy * 0.6);
+      }
+      segs.push(` C${f1(c1x)} ${f1(c1y)} ${f1(c2x)} ${f1(c2y)} ${f1(p2[0])} ${f1(p2[1])}`);
     }
     return segs;
   }
@@ -76,23 +96,109 @@
     return Promise.race([Promise.all(imgs.map((im) => im.decode?.().catch(() => {}))), new Promise((r) => setTimeout(r, ms))]);
   }
 
-  // флаг на древке: полотнище с ласточкиным хвостом и золотой каймой
-  const FLAG = `<svg viewBox="0 0 60 40"><path class="cloth" d="M0 2 C14 -2 26 7 40 3 C47 1 53 1 60 3 L52 19 L60 35 C50 33 44 33 38 36 C25 41 13 32 0 36 Z"/><path class="trim" d="M0 6 C14 2 26 11 40 7 C47 5 53 5 58 6"/></svg>`;
+  // Чёткий геральдический вымпел «Грандсайфера» с 8-лучевой звездой и золотой вышивкой
+  const FLAG = `<svg viewBox="0 0 88 58" aria-hidden="true">
+    <defs>
+      <linearGradient id="gf-fl-blue" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#2b64c6"/>
+        <stop offset="55%" stop-color="#173d88"/>
+        <stop offset="100%" stop-color="#0f285e"/>
+      </linearGradient>
+      <linearGradient id="gf-fl-gold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#fff4cc"/>
+        <stop offset="50%" stop-color="#e3b24a"/>
+        <stop offset="100%" stop-color="#9e6d1c"/>
+      </linearGradient>
+    </defs>
+    <path d="M2 5 C22 0 42 9 64 5 C73 3 80 3 86 6 L73 27 L86 49 C74 46 65 46 56 49 C37 54 19 44 2 49 Z" fill="url(#gf-fl-blue)" stroke="url(#gf-fl-gold)" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M5 10 C23 6 42 14 63 10 C71 8 76 8 80 10" fill="none" stroke="#f7dc8d" stroke-width="1.3" opacity="0.9"/>
+    <path d="M5 44 C23 39 41 48 61 44 C69 42 75 42 79 44" fill="none" stroke="#f7dc8d" stroke-width="1.3" opacity="0.85"/>
+    <path d="M35 16 L37.6 24.4 L46 27 L37.6 29.6 L35 38 L32.4 29.6 L24 27 L32.4 24.4 Z" fill="url(#gf-fl-gold)"/>
+    <circle cx="35" cy="27" r="2.2" fill="#8fd8ff"/>
+  </svg>`;
 
-  // ---------- острова на баннере: по одному на условие, волной по морю облаков ----------
+  // Астролябия и небесные крылья света для фоновой сцены при наведении на баннер
+  function stageAstrolabeSvg() {
+    const ticks = Array.from({ length: 72 }, (_, i) => {
+      const a = (i * 5 * Math.PI) / 180;
+      const major = i % 6 === 0;
+      const r1 = major ? 314 : 322;
+      const r2 = 334;
+      return `<line x1="${f1(Math.cos(a) * r1)}" y1="${f1(Math.sin(a) * r1)}" x2="${f1(Math.cos(a) * r2)}" y2="${f1(Math.sin(a) * r2)}" stroke-width="${major ? 1.8 : 0.9}" opacity="${major ? 0.8 : 0.42}"/>`;
+    }).join("");
+    const diamonds = Array.from({ length: 8 }, (_, i) => {
+      const a = i * 45;
+      return `<g transform="rotate(${a}) translate(0 -344)"><path d="M0 -10 L6 0 L0 10 L-6 0 Z" fill="#90dcff" stroke="#ffe599" stroke-width="1.4"/></g>`;
+    }).join("");
+    return `<svg class="gf-st-astro-svg" viewBox="-420 -420 840 840" aria-hidden="true">
+      <defs>
+        <linearGradient id="gf-ast-g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fff8da"/>
+          <stop offset="50%" stop-color="#f0be56"/>
+          <stop offset="100%" stop-color="#88dcff"/>
+        </linearGradient>
+      </defs>
+      <g class="astro-outer" fill="none" stroke="url(#gf-ast-g)">
+        <circle r="404" stroke-width="1.6" stroke-dasharray="10 10" opacity="0.72"/>
+        <circle r="356" stroke-width="2.4" opacity="0.92"/>
+        <circle r="320" stroke-width="1.4" opacity="0.7"/>
+        ${ticks}
+        ${diamonds}
+      </g>
+      <g class="astro-inner" fill="none" stroke="url(#gf-ast-g)">
+        <circle r="264" stroke-width="2" stroke-dasharray="20 8 5 8" opacity="0.82"/>
+        <circle r="208" stroke-width="1.3" opacity="0.62"/>
+        <ellipse rx="360" ry="140" transform="rotate(-16)" stroke-width="1.7" opacity="0.62"/>
+        <ellipse rx="360" ry="140" transform="rotate(16)" stroke-width="1.7" opacity="0.62"/>
+        <path d="M0 -340 L14 -24 L340 0 L14 24 L0 340 L-14 24 L-340 0 L-14 -24 Z" stroke-width="1.6" opacity="0.55"/>
+      </g>
+    </svg>`;
+  }
+
+  function stageRibbonsSvg() {
+    return `<svg class="gf-st-wings-svg" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="gf-rib-l" x1="0" y1="0.5" x2="1" y2="0.5">
+          <stop offset="0%" stop-color="#60c8ff" stop-opacity="0.15"/>
+          <stop offset="28%" stop-color="#8be2ff" stop-opacity="0.82"/>
+          <stop offset="72%" stop-color="#fff4c8" stop-opacity="0.85"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="gf-rib-r" x1="1" y1="0.5" x2="0" y2="0.5">
+          <stop offset="0%" stop-color="#60c8ff" stop-opacity="0.15"/>
+          <stop offset="28%" stop-color="#8be2ff" stop-opacity="0.82"/>
+          <stop offset="72%" stop-color="#fff4c8" stop-opacity="0.85"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke-linecap="round">
+        <path d="M720 320 C540 210 290 80 0 140" stroke="url(#gf-rib-l)" stroke-width="14" opacity="0.78"/>
+        <path d="M720 320 C520 265 260 225 0 305" stroke="url(#gf-rib-l)" stroke-width="7" opacity="0.9"/>
+        <path d="M720 320 C550 375 300 495 10 470" stroke="url(#gf-rib-l)" stroke-width="11" opacity="0.72"/>
+        <path d="M720 320 C590 150 380 40 120 40" stroke="#ffe599" stroke-width="3.5" opacity="0.65"/>
+        <path d="M720 320 C900 210 1150 80 1440 140" stroke="url(#gf-rib-r)" stroke-width="14" opacity="0.78"/>
+        <path d="M720 320 C920 265 1180 225 1440 305" stroke="url(#gf-rib-r)" stroke-width="7" opacity="0.9"/>
+        <path d="M720 320 C890 375 1140 495 1430 470" stroke="url(#gf-rib-r)" stroke-width="11" opacity="0.72"/>
+        <path d="M720 320 C850 150 1060 40 1320 40" stroke="#ffe599" stroke-width="3.5" opacity="0.65"/>
+      </g>
+    </svg>`;
+  }
+
+  // ---------- острова на баннере: 6 разных силуэтов Зегагранде волной по морю облаков ----------
   function banIsles(total) {
     return Array.from({ length: total }, (_, i) => {
       const k = total > 1 ? i / (total - 1) : 0.5;
       return {
-        x: 8 + k * 84,
-        y: 66 + Math.sin(i * 1.7 + 0.6) * 6 + (rnd(i, 1) - 0.5) * 4,
-        s: 0.82 + rnd(i, 2) * 0.34,
-        v: rnd(i, 3) < 0.62 ? "island" : "island-b",
+        x: 9 + k * 82,
+        y: 66 + Math.sin(i * 1.55 + 0.5) * 6.5 + (rnd(i, 1) - 0.5) * 3,
+        s: 0.88 + rnd(i, 2) * 0.24,
+        v: BAN_ISLES[i % BAN_ISLES.length],
+        flip: i >= BAN_ISLES.length && i % 2 === 1,
       };
     });
   }
 
-  // ---------- Chain Burst: косые панели во всю высоту, края параллельны, между ними — белая кромка ----------
+  // ---------- Chain Burst: косые панели во всю высоту (9/10, сохраняем без изменений!) ----------
   function chainScene(layer, assets, vw, vh, veil) {
     const crew = vw < 640 ? CREW_NARROW : CREW_WIDE;
     const n = crew.length;
@@ -103,7 +209,6 @@
       ${veil ? `<i class="gf-chain-veil"></i>` : ""}
       ${crew
         .map((k, i) => {
-          // крайние панели наполовину за краем экрана: лицо сдвинуть к видимой части
           const ix = i === n - 1 ? -0.42 : i === 0 ? 0.12 : 0;
           return `
         <div class="gf-cp ${i % 2 ? "up" : "down"}" style="left:${f1(-slant + i * W)}px;width:${f1(W + slant)}px;--i:${i};--o:${Math.abs(i - (n - 1) / 2)};--h:${Math.round((i - (n - 1) / 2) * 9)}deg;--ix:${ix}">
@@ -115,78 +220,154 @@
     layer.gfCount = n;
     return [...layer.querySelectorAll("img")];
   }
-  // экран закрыт уже на ~60% хода последней панели: дальше она только доводится
   const landMs = (n) => STAGGER * (n - 1) + Math.round(SLIDE * 0.62);
-  // страница игры при первой отрисовке под заставкой декодирует крупные картинки, и кадры на ~0,35 с замирают.
-  // Поэтому лента с названием встаёт раньше, а страница собирается, когда в заставке уже ничего не движется;
-  // блик по панелям пробегает после этой паузы
   const TITLE_LEAD = 120;
   const BUILD_LAG = 300;
   const SHINE_AFTER = 450;
 
   GameThemes.register("granblue-fantasy-relink", {
-    // ---------- главная: полоса неба между облаками ----------
+    // ---------- главная: облачный небесный путь Зегагранде ----------
     banner(b) {
       const A = b.assets;
-      warm(["sky.webp", "cloud-band.webp", "island.webp", "island-b.webp", "airship.webp", ...CREW_WIDE.map((k) => `chain-${k}.webp`)].map((n) => A + n));
+      warm(
+        [
+          "sky.webp",
+          "cloud-band.webp",
+          "cloud-a.webp",
+          "cloud-c.webp",
+          "grandcypher.webp",
+          ...BAN_ISLES.map((v) => `${v}.webp`),
+          ...CREW_WIDE.map((k) => `chain-${k}.webp`),
+        ].map((n) => A + n),
+      );
       warm([b.game.logo]);
       const { done, total } = b.progress;
       const pts = banIsles(total);
+      // На 375px оставляем 5 знаковых островов (первый, последний и равномерно между ними),
+      // чтобы они не слипались в кашу, а все 10 кристаллов-маяков на маршруте остаются видны
+      const keepMobile = new Set();
+      if (total <= 5) {
+        for (let i = 0; i < total; i++) keepMobile.add(i);
+      } else {
+        for (let m = 0; m < 5; m++) keepMobile.add(Math.round((m * (total - 1)) / 4));
+      }
+
       const isles = pts
-        .map(
-          (p, i) =>
-            `<i class="gf-ban-isle ${i < done ? "on" : ""}" style="left:${f1(p.x)}%;top:${f1(p.y)}%;--s:${p.s.toFixed(2)};--d:${(-rnd(i, 4) * 6).toFixed(2)}s"><img src="${A}${p.v}.webp" alt=""></i>`,
-        )
+        .map((p, i) => {
+          const on = i < done;
+          const mCls = keepMobile.has(i) ? "" : " m-hide";
+          return `<i class="gf-ban-isle ${on ? "on" : ""}${mCls}" style="left:${f1(p.x)}%;top:${f1(p.y)}%;--s:${p.s.toFixed(2)};--d:${(-rnd(i, 4) * 6).toFixed(2)}s;--i:${i}">
+            <img class="${p.flip ? "flip" : ""}" src="${A}${p.v}.webp" alt="">
+            ${on ? `<i class="gf-ban-beacon"></i>` : ""}
+          </i>`;
+        })
         .join("");
-      const rp = [[0, pts.length ? pts[0].y + 6 : 70], ...pts.map((p) => [p.x * 10, p.y])];
+
+      const rp = [[3, pts.length ? pts[0].y + 5 : 68], ...pts.map((p) => [p.x * 10, p.y])];
       const segs = curveSegs(rp);
+      const gems = pts
+        .map((p, i) => {
+          const on = i < done;
+          return `<i class="gf-ban-gem ${on ? "on" : ""}" style="left:${f1(p.x)}%;top:${f1(p.y)}%;--i:${i}"></i>`;
+        })
+        .join("");
+
       const k = Math.min(done, pts.length);
-      const isle = k > 0 ? pts[k - 1] : { x: 3, y: pts.length ? pts[0].y + 4 : 64 };
-      // у последнего острова корабль не уходит в затухание у правого края
-      const at = { x: Math.min(isle.x, 86), y: isle.y };
-      // при выделении корабль проходит часть курса к следующему острову, а пройдя весь путь — поднимается в небо
-      const to = pts[k] ?? { x: at.x + 1, y: at.y - 14 };
-      const go = { x: (to.x - at.x) * 0.5, y: (to.y - at.y) * 0.5 };
-      // логотип — там, где небо свободно от корабля
-      const logoX = !total ? 50 : at.x < 46 ? 70 : 30;
+      const isle = k > 0 ? pts[k - 1] : { x: 8, y: pts.length ? pts[0].y + 2 : 64 };
+      // Корабль держим в чистом правом небе с запасом от краёв
+      const at = { x: Math.min(Math.max(isle.x - 5, 10), 82), y: Math.min(isle.y - 12, 49) };
+      const to = pts[k] ?? { x: at.x + 2.5, y: at.y - 10 };
+      const go = { x: (to.x - at.x) * 0.55, y: (to.y - at.y) * 0.55 };
+
+      // Разводим логотип (в глубокой лазури), медальон счётчика и корабль так, чтобы они НИКОГДА не перекрывались
+      const shipRight = at.x >= 46;
+      const logoX = !total ? 50 : shipRight ? 30 : 70;
+      const medCls = !total ? "" : shipRight ? "pos-mid-r" : "pos-mid-l";
+
       b.el.innerHTML = `
         <span class="gf-ban">
           <span class="gf-ban-scene" aria-hidden="true">
-            <span class="gf-ban-air"><i class="gf-ban-sky"></i><i class="gf-ban-sun" style="left:${logoX}%"></i></span>
-            <img class="gf-ban-sea s1" src="${A}cloud-band.webp" alt="">
+            <span class="gf-ban-air">
+              <i class="gf-ban-sky"></i>
+              <i class="gf-ban-logo-halo" style="left:${logoX}%"></i>
+              <i class="gf-ban-ship-halo" style="left:${f1(at.x)}%;top:${f1(at.y)}%"></i>
+              <i class="gf-ban-sun" style="left:${logoX}%"></i>
+            </span>
+            <img class="gf-ban-sea s1" src="${A}cloud-a.webp" alt="">
             <img class="gf-ban-sea s2" src="${A}cloud-band.webp" alt="">
-            <img class="gf-ban-sea s3" src="${A}cloud-band.webp" alt="">
-            ${total ? `<svg class="gf-ban-route" viewBox="0 0 1000 100" preserveAspectRatio="none"><path class="all" d="${pathD(rp, segs)}"/><path class="past" d="${pathD(rp, segs.slice(0, done))}"/></svg>` : ""}
+            <img class="gf-ban-sea s3" src="${A}cloud-a.webp" alt="">
+            ${
+              total
+                ? `<svg class="gf-ban-route" viewBox="0 0 1000 100" preserveAspectRatio="none">
+                    <path class="all" d="${pathD(rp, segs)}"/>
+                    <path class="past-glow" d="${pathD(rp, segs.slice(0, done))}"/>
+                    <path class="past" d="${pathD(rp, segs.slice(0, done))}"/>
+                  </svg>
+                  ${gems}`
+                : ""
+            }
             ${isles}
-            <img class="gf-ban-crown c1" src="${A}cloud-band.webp" alt="">
-            <img class="gf-ban-crown c2" src="${A}cloud-band.webp" alt="">
-            <img class="gf-ban-crown c3" src="${A}cloud-band.webp" alt="">
+            <img class="gf-ban-crown c1" src="${A}cloud-a.webp" alt="">
+            <img class="gf-ban-crown c2" src="${A}cloud-a.webp" alt="">
+            <img class="gf-ban-crown c3" src="${A}cloud-c.webp" alt="">
             <span class="gf-ban-logo" style="left:${logoX}%">${b.art.logo('class="gf-ban-logo-img" alt=""') || `<span class="gf-title-txt">${b.esc(b.game.title)}</span>`}</span>
+            ${
+              total
+                ? `<span class="gf-ban-med ${medCls}">
+                    <i class="gf-ban-med-gem l"></i>
+                    <span class="gf-ban-med-num"><b>${done}</b><i>/</i><span>${total}</span></span>
+                    <i class="gf-ban-med-gem r"></i>
+                  </span>`
+                : ""
+            }
             <span class="gf-ban-ship" style="left:${f1(at.x)}%;top:${f1(at.y)}%;--gx:${f1(go.x)};--gy:${f1(go.y)}">
-              <span class="gf-ban-hull"><i class="gf-ban-wind"></i><img src="${A}airship.webp" alt=""></span>
-              ${total ? `<span class="gf-ban-flag"><b>${done}</b><i>/</i>${total}</span>` : ""}
+              <span class="gf-ban-hull">
+                <svg class="gf-ban-ether" viewBox="0 0 190 74" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="gf-eth" x1="0" y1="0.5" x2="1" y2="0.5">
+                      <stop offset="0%" stop-color="#68d2ff" stop-opacity="0"/>
+                      <stop offset="45%" stop-color="#8ae2ff" stop-opacity="0.92"/>
+                      <stop offset="100%" stop-color="#fff8d6" stop-opacity="1"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M4 28 C58 12 120 44 186 28" stroke="url(#gf-eth)" stroke-width="5.2" fill="none" stroke-linecap="round"/>
+                  <path d="M18 46 C76 58 128 28 186 40" stroke="url(#gf-eth)" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.9"/>
+                  <path d="M34 14 C86 26 132 10 182 20" stroke="#ffe9a6" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.9"/>
+                </svg>
+                <img src="${A}grandcypher.webp" alt="">
+              </span>
             </span>
           </span>
+          <i class="gf-ban-focus" aria-hidden="true"></i>
           <span class="gf-sr">${b.esc(b.game.title)}. ${total ? `Выполнено ${done} из ${total} условий закрытия` : "Условия ещё не заданы"}</span>
         </span>`;
     },
 
-    // ---------- главная: при наведении тьма расходится облаками от баннера, открывается вечернее небо ----------
+    // ---------- главная: событие Skybound Art — золотая астролябия, крылья света и «Грандсайфер» ----------
     stage(s) {
       const A = s.assets;
-      const clouds = Array.from({ length: 10 }, (_, i) => {
-        const ang = (i / 10) * Math.PI * 2 + rnd(i, 1) * 0.5;
-        const R = 38 + rnd(i, 2) * 26;
-        return `<img class="gf-st-cl" src="${A}${i % 3 === 2 ? "cloud-c" : "cloud-a"}.webp" alt="" style="--dx:${f1(Math.cos(ang) * R)}vmax;--dy:${f1(Math.sin(ang) * R * 0.62)}vmax;--s:${(0.7 + rnd(i, 3) * 0.6).toFixed(2)};--f:${rnd(i, 4) < 0.5 ? -1 : 1};--d:${Math.round(rnd(i, 5) * 160)}ms">`;
+      const clouds = Array.from({ length: 6 }, (_, i) => {
+        const ang = (i / 6) * Math.PI * 2 + 0.35;
+        const R = 44 + rnd(i, 2) * 18;
+        return `<img class="gf-st-cl" src="${A}${i % 2 ? "cloud-c" : "cloud-a"}.webp" alt="" style="--dx:${f1(Math.cos(ang) * R)}vmax;--dy:${f1(Math.sin(ang) * R * 0.58)}vmax;--s:${(0.65 + rnd(i, 3) * 0.45).toFixed(2)};--f:${i % 2 ? -1 : 1};--d:${Math.round(rnd(i, 5) * 180)}ms">`;
+      }).join("");
+      // Размещаем яркие звёзды-искры эфира преимущественно в видимых боковых и верхних полях экрана вокруг списка
+      const motes = Array.from({ length: 22 }, (_, i) => {
+        const edge = i % 3 === 0 ? 2 + rnd(i, 1) * 12 : i % 3 === 1 ? 86 + rnd(i, 1) * 12 : 12 + rnd(i, 1) * 76;
+        const top = i % 3 === 2 ? 2 + rnd(i, 2) * 12 : 8 + rnd(i, 2) * 84;
+        return `<i class="gf-st-mote" style="--mx:${f1(edge)}vw;--my:${f1(top)}vh;--ms:${f1(6 + rnd(i, 3) * 10)}px;--md:${f1(2.8 + rnd(i, 4) * 3.4)}s;--ml:${f1(-rnd(i, 5) * 4)}s"></i>`;
       }).join("");
       s.el.innerHTML = `
         <div class="gf-st" aria-hidden="true">
           <i class="gf-st-sky"></i>
           <i class="gf-st-dusk"></i>
           <i class="gf-st-rays"></i>
+          <div class="gf-st-wings">${stageRibbonsSvg()}</div>
+          <div class="gf-st-astro">${stageAstrolabeSvg()}</div>
           <i class="gf-st-glow"></i>
           ${clouds}
-          <span class="gf-st-ship"><img src="${A}airship.webp" alt=""></span>
+          <div class="gf-st-motes">${motes}</div>
+          <span class="gf-st-ship"><img src="${A}grandcypher.webp" alt=""></span>
           <i class="gf-st-vig"></i>
         </div>`;
     },
@@ -199,14 +380,13 @@
       const imgs = chainScene(layer, t.assets, vw, vh, false);
       const title = t.layer("gf-chain-title");
       title.innerHTML = `<i class="gf-chain-band"></i>${titleHtml(t.game, t.esc, "gf-chain-logo")}`;
-      warm(["sky.webp", "rail-tile.webp", "filigree.webp", ...ROCKS.map((r) => `${r[0]}.webp`)].map((n) => t.assets + n));
+      warm(["sky.webp", "rail-gc-tile.webp", "grandcypher.webp", "filigree.webp", "island-sanctuary.webp", ...ROCKS.map((r) => `${r[0]}.webp`)].map((n) => t.assets + n));
       fetch(`data/conditions/${ID}.json`)
         .then((res) => (res.ok ? res.json() : null))
         .then((c) => warm((c?.groups ?? []).flatMap((gr) => gr.goals ?? []).slice(0, 4).map((g) => g.image)))
         .catch(() => {});
       t.data.seen = seenBefore();
       const n = layer.gfCount;
-      // арт прогрет ещё в banner(): ждать декодирования почти не приходится
       return decoded([...imgs, ...title.querySelectorAll("img")], 120).then(
         () =>
           new Promise((resolve) => {
@@ -224,7 +404,7 @@
       );
     },
 
-    // ---------- страница игры — с палубы через небо ----------
+    // ---------- страница игры — с палубы «Грандсайфера» через Небесное царство ----------
     page(ctx) {
       const { root, esc, assets, game } = ctx;
       const groups = (ctx.conditions?.groups ?? []).filter((gr) => (gr.goals ?? []).length);
@@ -247,8 +427,6 @@
 
       if (total) {
         chart();
-        reveal();
-        // картинки декодировать, пока экран закрыт: иначе на прокрутке они проявляются с запозданием
         later(() => root.querySelectorAll(".gf-shot img, .gf-gal img").forEach((im) => im.decode?.().catch(() => {})), 300);
       }
       sky();
@@ -256,15 +434,41 @@
 
       return () => root.classList.remove("gf");
 
-      // ---------- разметка ----------
+      // ---------- разметка страницы ----------
       function pageHtml() {
         const nb = ctx.neighbors ?? {};
-        const clouds = Array.from({ length: 9 }, (_, i) => {
-          const near = i % 3 === 0;
-          return `<img class="gf-cl ${near ? "near" : ""}" src="${assets}${i % 4 === 3 ? "cloud-c" : i % 4 === 1 ? "cloud-band" : "cloud-a"}.webp" alt="" style="--x:${f1(rnd(i, 1) * 100)}%;--w:${Math.round((near ? 420 : 240) + rnd(i, 2) * 260)}px;--o:${(near ? 0.95 : 0.55 + rnd(i, 3) * 0.3).toFixed(2)};--f:${rnd(i, 4) < 0.5 ? -1 : 1}">`;
+        // Распределяем 20 живописных облаков по ВСЕЙ высоте страницы (от 4% до 97%), без обрыва на первом экране
+        const cloudCount = Math.max(12, Math.min(24, total * 2 + 4));
+        const clouds = Array.from({ length: cloudCount }, (_, i) => {
+          const yPct = 4 + (i / Math.max(1, cloudCount - 1)) * 92;
+          const side = i % 2 === 0 ? 4 + rnd(i, 1) * 28 : 68 + rnd(i, 1) * 28;
+          const xPct = i % 5 === 2 ? 36 + rnd(i, 2) * 28 : side;
+          const kind = i % 4 === 1 ? "cloud-band" : i % 3 === 0 ? "cloud-a" : "cloud-c";
+          const wPx = Math.round((kind === "cloud-band" ? 480 : kind === "cloud-a" ? 340 : 250) + rnd(i, 3) * 190);
+          const warmCls = yPct > 68 ? " dusk" : "";
+          const op = (0.48 + rnd(i, 4) * 0.36).toFixed(2);
+          return `<img class="gf-cl${warmCls}" src="${assets}${kind}.webp" alt="" style="left:${f1(xPct)}%;top:${f1(yPct)}%;width:${wPx}px;opacity:${op};--f:${rnd(i, 5) < 0.5 ? -1 : 1};--sp:${(0.4 + rnd(i, 6) * 0.8).toFixed(2)};--ph:${(rnd(i, 7) * 6.28).toFixed(2)}">`;
         }).join("");
+
         return `
-          <div class="gf-sky" aria-hidden="true"><i class="gf-sky-warm"></i>${clouds}</div>
+          <div class="gf-sky" aria-hidden="true">
+            <i class="gf-sky-top"></i>
+            <i class="gf-sky-glow"></i>
+            <svg class="gf-sky-chart" viewBox="0 0 1200 2400" preserveAspectRatio="xMidYMin slice">
+              <g fill="none" stroke="rgba(255, 245, 214, 0.34)" stroke-width="1.2">
+                <circle cx="240" cy="480" r="320" stroke-dasharray="10 12"/>
+                <circle cx="240" cy="480" r="240"/>
+                <circle cx="980" cy="1120" r="360" stroke-dasharray="14 10"/>
+                <circle cx="980" cy="1120" r="270"/>
+                <circle cx="260" cy="1760" r="340" stroke-dasharray="8 12"/>
+                <circle cx="600" cy="2220" r="420" stroke-dasharray="16 10"/>
+                <path d="M0 320 Q600 540 1200 280"/>
+                <path d="M0 980 Q600 760 1200 1040"/>
+                <path d="M0 1580 Q600 1820 1200 1520"/>
+              </g>
+            </svg>
+            ${clouds}
+          </div>
           <div class="gf-page">
             <header class="gf-head">
               <a class="gf-back" href="#/"><span>К списку игр</span></a>
@@ -273,7 +477,10 @@
                 <img class="c2" src="${assets}cloud-band.webp" alt="">
                 <img class="c3" src="${assets}cloud-c.webp" alt="">
               </div>
-              <h1 class="gf-logo">${game.logo ? `<img src="${esc(game.logo)}" alt="${esc(game.title)}">` : `<span class="gf-title-txt">${esc(game.title)}</span>`}</h1>
+              <div class="gf-logo-wrap">
+                <i class="gf-logo-halo" aria-hidden="true"></i>
+                <h1 class="gf-logo">${game.logo ? `<img src="${esc(game.logo)}" alt="${esc(game.title)}">` : `<span class="gf-title-txt">${esc(game.title)}</span>`}</h1>
+              </div>
               <div class="gf-deck">
                 <i class="gf-rail" aria-hidden="true"></i>
                 ${total ? helmHtml() : ""}
@@ -282,15 +489,16 @@
             ${
               total
                 ? `<main class="gf-voyage" aria-label="Условия закрытия">
-                    <svg class="gf-route" aria-hidden="true"><path class="all"/><path class="past"/><g class="dots"></g></svg>
+                    <svg class="gf-route" aria-hidden="true"><path class="all"/><path class="past-glow"/><path class="past"/><g class="dots"></g></svg>
                     ${items.map((g, i) => isleHtml(g, i)).join("")}
                     <div class="gf-dest ${done === total ? "lit" : ""}" aria-hidden="true">
                       <i class="gf-dest-rays"></i>
-                      <img class="gf-dest-isle" src="${assets}island.webp" alt="">
+                      <i class="gf-dest-ring"></i>
+                      <img class="gf-dest-isle" src="${assets}island-sanctuary.webp" alt="">
                       <img class="gf-dest-cloud" src="${assets}cloud-band.webp" alt="">
                       <i class="gf-dest-star"></i>
                     </div>
-                    <div class="gf-ship" aria-hidden="true"><div class="gf-ship-bob"><img src="${assets}airship.webp" alt=""></div></div>
+                    <div class="gf-ship" aria-hidden="true"><div class="gf-ship-bob"><img src="${assets}grandcypher.webp" alt=""></div></div>
                   </main>`
                 : `<main class="gf-voyage gf-empty"><p class="gf-empty-note">Условия закрытия для этой игры ещё не заданы.</p></main>`
             }
@@ -302,36 +510,70 @@
           </div>`;
       }
 
-      // штурвал у руля: спица на условие, выполненные — золотые, остальные — тёмное дерево; в ступице счёт
+      // Небесный компас-астролябия и кольцо кристаллов SBA «Грандсайфера» (удобные поля для 10 / 10 на 1280 и 375px)
       function helmHtml() {
+        const pct = total ? done / total : 0;
+        const arcR = 86;
+        const circ = 2 * Math.PI * arcR;
+        const dash = (circ * pct).toFixed(1);
         const spokes = Array.from({ length: total }, (_, i) => {
           const a = (i / total) * 360;
-          return `<g class="sp ${items[i].done ? "on" : ""}" transform="rotate(${a.toFixed(2)})"><path d="M-3.6 -40 L-2.4 -90 L2.4 -90 L3.6 -40 Z"/><path class="knob" d="M-5 -91 C-7.2 -98 -4.6 -106 0 -115 C4.6 -106 7.2 -98 5 -91 Z"/></g>`;
+          const on = items[i].done;
+          return `<g class="sp ${on ? "on" : ""}" transform="rotate(${a.toFixed(2)})">
+            <path class="arm" d="M-2.8 -52 L-1.8 -86 L1.8 -86 L2.8 -52 Z"/>
+            <path class="fin" d="M-4.6 -92 L0 -122 L4.6 -92 L0 -84 Z"/>
+            <path class="gem" d="M0 -114 L3.4 -101 L0 -91 L-3.4 -101 Z"/>
+          </g>`;
         }).join("");
-        const studs = Array.from({ length: total }, (_, i) => {
-          const a = ((i + 0.5) / total) * Math.PI * 2;
-          return `<circle class="stud" cx="${f1(Math.sin(a) * 74)}" cy="${f1(-Math.cos(a) * 74)}" r="2.6"/>`;
+        const ticks = Array.from({ length: 36 }, (_, i) => {
+          const a = (i * 10 * Math.PI) / 180;
+          const r1 = i % 3 === 0 ? 73 : 76;
+          const r2 = 81;
+          return `<line x1="${f1(Math.sin(a) * r1)}" y1="${f1(-Math.cos(a) * r1)}" x2="${f1(Math.sin(a) * r2)}" y2="${f1(-Math.cos(a) * r2)}" stroke="${i % 3 === 0 ? "#ffe59c" : "rgba(255,235,175,0.55)"}" stroke-width="${i % 3 === 0 ? 1.5 : 0.9}"/>`;
         }).join("");
+
         return `
           <div class="gf-helm" role="img" aria-label="Выполнено ${done} из ${total} условий закрытия">
-            <i class="gf-helm-post" aria-hidden="true"></i>
-            <svg class="gf-helm-wheel" viewBox="-124 -124 248 248" aria-hidden="true">
+            <svg class="gf-helm-wheel" viewBox="-134 -134 268 268" aria-hidden="true">
               <defs>
-                <linearGradient id="gf-gold" x1="0" y1="-1" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="0.45" stop-color="#e6b54a"/><stop offset="1" stop-color="#9a6716"/></linearGradient>
-                <linearGradient id="gf-wood" x1="0" y1="-1" x2="0" y2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#4a2c16"/></linearGradient>
-                <radialGradient id="gf-hub" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1e6cc"/></radialGradient>
+                <linearGradient id="gf-gold" x1="0" y1="-1" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fff7d6"/>
+                  <stop offset="45%" stop-color="#e5b44c"/>
+                  <stop offset="100%" stop-color="#8d5e14"/>
+                </linearGradient>
+                <linearGradient id="gf-ivory" x1="0" y1="-1" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="55%" stop-color="#f2e9d6"/>
+                  <stop offset="100%" stop-color="#cbb894"/>
+                </linearGradient>
+                <linearGradient id="gf-sba" x1="0" y1="-1" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#9fe6ff"/>
+                  <stop offset="50%" stop-color="#3592f0"/>
+                  <stop offset="100%" stop-color="#17449c"/>
+                </linearGradient>
+                <linearGradient id="gf-muted" x1="0" y1="-1" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#b5c2d4"/>
+                  <stop offset="100%" stop-color="#6d7d96"/>
+                </linearGradient>
+                <radialGradient id="gf-dial" cx="0.45" cy="0.35" r="0.72">
+                  <stop offset="0%" stop-color="#1d448e"/>
+                  <stop offset="72%" stop-color="#122b60"/>
+                  <stop offset="100%" stop-color="#0b1c42"/>
+                </radialGradient>
               </defs>
+              <circle class="outer-glow" r="95"/>
               ${spokes}
-              <circle class="rim-w" r="74"/>
-              <circle class="rim" r="74"/>
-              <circle class="rim2" r="64"/>
-              ${studs}
-              <circle class="hub" r="40"/>
-              <circle class="hub2" r="34"/>
+              <circle class="rim-bg" r="86"/>
+              <circle class="rim-sba" r="86" stroke-dasharray="${dash} ${circ.toFixed(1)}" transform="rotate(-90)"/>
+              <circle class="rim-gold" r="91"/>
+              <circle class="rim-inner" r="71"/>
+              ${ticks}
+              <circle class="hub" r="56"/>
+              <circle class="hub-ring" r="50"/>
             </svg>
-            <span class="gf-helm-count" aria-hidden="true"><b>${done}</b><i>/</i>${total}</span>
-          </div>
-          <p class="gf-plate" aria-hidden="true">условий закрытия</p>`;
+            <span class="gf-helm-count" aria-hidden="true"><b>${done}</b><i>/</i><span>${total}</span></span>
+            <p class="gf-plate" aria-hidden="true">условий закрытия</p>
+          </div>`;
       }
 
       function isleHtml(g, i) {
@@ -346,41 +588,59 @@
             const on = c.items.filter((it) => it.done).length;
             return `<div class="gf-bunting">
               <p class="gf-bunting-label">${c.label ? `${esc(c.label)} ` : ""}<b>${on}/${c.items.length}</b></p>
-              <ul>${c.items.map((it, k) => `<li class="${it.done ? "on" : ""}" style="--r:${((rnd(i * 31 + k, 6) - 0.5) * 6).toFixed(1)}deg"><span>${esc(it.title)}</span></li>`).join("")}</ul>
+              <ul>${c.items.map((it, k) => `<li class="${it.done ? "on" : ""}" style="--r:${((rnd(i * 31 + k, 6) - 0.5) * 4).toFixed(1)}deg"><span>${esc(it.title)}</span></li>`).join("")}</ul>
             </div>`;
           })
           .join("");
-        const [rock, ar, pl] = ROCKS[rnd(i, 7) < 0.55 ? 0 : 1];
-        const flip = rnd(i, 9) < 0.5;
+        const [rock, ar, pl] = ROCKS[i % ROCKS.length];
+        const flip = i % 4 === 1 || i % 4 === 2;
         return `
-          <section class="gf-isle ${g.done ? "done" : "todo"} ${i % 2 ? "r" : "l"}" style="--d:${(-rnd(i, 5) * 7).toFixed(2)}s;--k:${(0.9 + rnd(i, 8) * 0.1).toFixed(3)};--off:${Math.round(rnd(i, 10) * 46)}px;--ar:${ar.toFixed(3)};--pl:${pl}" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}" data-gallery>
+          <section class="gf-isle ${g.done ? "done" : "todo"} ${i % 2 ? "r" : "l"}" style="--d:${(-rnd(i, 5) * 7).toFixed(2)}s;--k:${(0.95 + rnd(i, 8) * 0.05).toFixed(3)};--off:${Math.round(rnd(i, 10) * 30)}px;--ar:${ar.toFixed(3)};--pl:${pl}" aria-label="№${esc(g.n)}${g.done ? ", выполнено" : ", не выполнено"}" data-gallery>
             <div class="gf-float">
               <img class="gf-rock ${flip ? "flip" : ""}" src="${assets}${rock}.webp" alt="" aria-hidden="true">
               ${g.done ? `<span class="gf-flag" aria-hidden="true"><i class="pole"></i>${FLAG}</span>` : ""}
               <article class="gf-card">
                 <div class="gf-card-in">
+                  <header class="gf-qbar">
+                    <span class="gf-no"><i class="gf-no-gem" aria-hidden="true"></i>№<b>${esc(g.n)}</b></span>
+                    ${
+                      g.done
+                        ? `<span class="gf-stars" aria-hidden="true"><i class="pip"></i><i class="star"></i><i class="star"></i><i class="star"></i><i class="pip"></i></span>`
+                        : `<span class="gf-stars todo" aria-hidden="true"><i class="pip"></i><i class="pip"></i><i class="pip"></i></span>`
+                    }
+                  </header>
                   ${img ? `<figure class="gf-shot ${fit ? "fit" : ""}"><img src="${esc(img)}" alt="" decoding="async" data-zoom data-caption="${cap}"></figure>` : ""}
                   <div class="gf-text">
-                    <p class="gf-tag"><span class="gf-no">№<b>${esc(g.n)}</b></span>${g.done ? `<span class="gf-stars" aria-hidden="true"><i></i><i></i><i></i></span>` : ""}</p>
                     <h2 class="gf-title">${cap}</h2>
                     ${g.note ? `<blockquote class="gf-note">${esc(g.note)}</blockquote>` : ""}
                     ${g.details ? `<p class="gf-details">${esc(g.details)}</p>` : ""}
                     ${lists}
-                    ${gallery.length ? `<div class="gf-gal">${gallery.map((u) => `<img src="${esc(u)}" alt="" decoding="async" data-zoom data-caption="${cap}">`).join("")}</div>` : ""}
+                    ${
+                      gallery.length
+                        ? `<div class="gf-gal">${gallery
+                            .map((u) => {
+                              const isChar = /\/characters\//i.test(u);
+                              return `<span class="gf-gal-fr${isChar ? " char" : ""}"><img src="${esc(u)}" alt="" decoding="async" data-zoom data-caption="${cap}"></span>`;
+                            })
+                            .join("")}</div>`
+                        : ""
+                    }
                     ${link ? `<a class="gf-link" href="${esc(link)}" target="_blank" rel="noopener"><span>Подробнее&nbsp;↗</span></a>` : ""}
                   </div>
+                  <i class="gf-fil tr" aria-hidden="true"></i><i class="gf-fil bl" aria-hidden="true"></i>
                 </div>
+                <i class="gf-card-anchor" aria-hidden="true"></i>
               </article>
-              <i class="gf-fil tr" aria-hidden="true"></i><i class="gf-fil bl" aria-hidden="true"></i>
               ${g.done ? "" : `<div class="gf-mist" aria-hidden="true"><img class="m1" src="${assets}cloud-c.webp" alt=""><img class="m2" src="${assets}cloud-a.webp" alt=""><img class="m3" src="${assets}cloud-c.webp" alt=""></div>`}
             </div>
           </section>`;
       }
 
-      // ---------- карта: острова по обе стороны курса, курс, корабль и звёздный остров ----------
+      // ---------- карта: 10 островов по обе стороны курса, золотой маршрут, «Грандсайфер» и Эсталюсия ----------
       function chart() {
         const svg = voyage.querySelector(".gf-route");
         const all = svg.querySelector(".all");
+        const pastGlow = svg.querySelector(".past-glow");
         const past = svg.querySelector(".past");
         const dots = svg.querySelector(".dots");
         const ship = voyage.querySelector(".gf-ship");
@@ -394,7 +654,6 @@
           voyage.classList.toggle("wide", wide);
           const top0 = parseFloat(getComputedStyle(voyage).paddingTop) || 0;
           let end;
-          // на широком экране острова — в шахматном порядке: следующий начинается с середины предыдущего
           if (wide) {
             let yL = top0;
             let yR = top0;
@@ -405,20 +664,20 @@
               const h = cards[i].offsetHeight;
               const rock = el.querySelector(".gf-rock");
               const below = Math.max(0, rock.offsetTop + rock.offsetHeight - h);
-              const top = Math.max(right ? yR : yL, prevTop + Math.min(prevH * 0.52, 300));
+              const top = Math.max(right ? yR : yL, prevTop + Math.min(prevH * 0.48, 250));
               el.style.top = `${Math.round(top)}px`;
-              const bottom = top + h + below * 0.72 + 70;
+              const bottom = top + h + below * 0.72 + 54;
               if (right) yR = bottom;
               else yL = bottom;
               prevTop = top;
               prevH = h;
             });
             const lastRight = (isles.length - 1) % 2 === 1;
-            const dTop = Math.max(prevTop + prevH * 0.5, (lastRight ? yL : yR) - 40);
-            const dX = lastRight ? W * 0.26 : W * 0.74;
+            const dTop = Math.max(prevTop + prevH * 0.45, (lastRight ? yL : yR) - 30);
+            const dX = lastRight ? W * 0.27 : W * 0.73;
             dest.style.left = `${Math.round(dX - dest.offsetWidth / 2)}px`;
             dest.style.top = `${Math.round(dTop)}px`;
-            end = Math.max(yL, yR, dTop + dest.offsetHeight + 40);
+            end = Math.max(yL, yR, dTop + dest.offsetHeight + 36);
             voyage.style.height = `${Math.round(end)}px`;
           } else {
             isles.forEach((el) => (el.style.top = ""));
@@ -426,57 +685,57 @@
             dest.style.left = "";
             voyage.style.height = "";
           }
-          // флаг ставится с внешней стороны острова, а если там край окна — с внутренней
           isles.forEach((el) => {
             if (!el.classList.contains("done")) return;
             let inner = false;
             if (wide) {
               const r = el.getBoundingClientRect();
               const room = el.classList.contains("r") ? window.innerWidth - r.right : r.left;
-              inner = room < r.width * 0.045 + 84;
+              inner = room < r.width * 0.045 + 90;
             }
             el.classList.toggle("inner", inner);
           });
           const H = voyage.offsetHeight;
           const tops = [];
-          // на телефоне курс петляет в просветах между островами, за панелями
           const helm = root.querySelector(".gf-helm");
           const hr = helm?.getBoundingClientRect();
           const vr = voyage.getBoundingClientRect();
-          const pts = [[hr ? hr.left + hr.width / 2 - vr.left : W * 0.5, 0]];
+          const startX = hr ? hr.left + hr.width / 2 - vr.left : W * 0.5;
+          const pts = [[Math.max(40, Math.min(W - 40, startX)), 0]];
           cards.forEach((c, i) => {
             const x = isles[i].offsetLeft + c.offsetLeft;
             const y = isles[i].offsetTop + c.offsetTop;
             tops.push(y);
-            if (wide) pts.push([i % 2 ? x - 40 : x + c.offsetWidth + 40, y + Math.min(c.offsetHeight * 0.36, 170)]);
-            else pts.push([i % 2 ? W * 0.74 : W * 0.26, y - 46]);
+            if (wide) pts.push([i % 2 ? x - 38 : x + c.offsetWidth + 38, y + Math.min(c.offsetHeight * 0.34, 155)]);
+            else pts.push([i === 0 ? startX : i % 2 ? W * 0.78 : W * 0.22, y - 34]);
           });
-          const destPt = [dest.offsetLeft + dest.offsetWidth / 2, dest.offsetTop + dest.offsetHeight * 0.2];
+          const destPt = [dest.offsetLeft + dest.offsetWidth / 2, dest.offsetTop + dest.offsetHeight * 0.22];
           pts.push(destPt);
           svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
           svg.setAttribute("width", W);
           svg.setAttribute("height", H);
-          const segs = curveSegs(pts);
-          all.setAttribute("d", pathD(pts, segs));
-          past.setAttribute("d", pathD(pts, segs.slice(0, done === total ? segs.length : done)));
+          const segs = curveSegs(pts, true);
+          const dAll = pathD(pts, segs);
+          const dPast = pathD(pts, segs.slice(0, done === total ? segs.length : done));
+          all.setAttribute("d", dAll);
+          pastGlow.setAttribute("d", dPast);
+          past.setAttribute("d", dPast);
           dots.innerHTML = pts
             .slice(1, -1)
-            .map((p, i) => `<g class="${items[i].done ? "on" : ""}" transform="translate(${f1(p[0])} ${f1(p[1])})"><path d="M0 -9 L2.4 -2.4 L9 0 L2.4 2.4 L0 9 L-2.4 2.4 L-9 0 L-2.4 -2.4 Z"/></g>`)
+            .map((p, i) => `<g class="${items[i].done ? "on" : ""}" transform="translate(${f1(p[0])} ${f1(p[1])})"><path d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3 Z"/><circle r="2.2"/></g>`)
             .join("");
-          // корабль — у острова, до которого дошёл прогресс: в просвете между островами, носом к другому борту;
-          // на телефоне — в просвете над панелью острова
+
           const k = Math.min(done, total);
           const here = pts[k];
           let sx = here[0];
           let sy = here[1];
           let flip = false;
           if (wide) {
-            // в середине просвета между колоннами, на высоте своего острова, носом к следующему
             const next = pts[k + 1] ?? destPt;
             if (k > 0) sx = W / 2;
             flip = next[0] < sx;
           } else {
-            sy = k === 0 ? here[1] : tops[k - 1] - 10;
+            sy = k === 0 ? here[1] + 20 : tops[k - 1] - 18;
             sx = k === 0 ? here[0] : here[0];
             flip = k > 0 && (k - 1) % 2 === 1;
           }
@@ -498,68 +757,28 @@
         document.fonts?.ready.then(() => root.isConnected && ask());
       }
 
-      // ---------- острова всплывают из облаков, когда попадают в кадр; на выполненных разворачивается флаг ----------
-      function reveal() {
-        if (!motion || !("IntersectionObserver" in window)) {
-          isles.forEach((el) => el.classList.add("seen"));
-          return;
-        }
-        isles.forEach((el) => el.getBoundingClientRect().top < window.innerHeight && el.classList.add("seen"));
-        root.classList.add("gf-rise");
-        const io = new IntersectionObserver(
-          (entries) => {
-            for (const e of entries) {
-              if (!e.isIntersecting) continue;
-              e.target.classList.add("seen");
-              io.unobserve(e.target);
-            }
-          },
-          { rootMargin: "0px 0px -6% 0px", threshold: 0.02 },
-        );
-        later(() => isles.forEach((el) => io.observe(el)), ctx.handoff ? 900 : 1100);
-        ctx.onCleanup(() => io.disconnect());
-      }
-
-      // ---------- небо: облака плывут на разной глубине, штурвал крутится, к концу пути небо уходит в закат ----------
+      // ---------- живое небо: мягкий горизонтальный дрейф облаков и поворот астролябии-штурвала ----------
       function sky() {
         const layer = root.querySelector(".gf-sky");
-        const warmEl = layer.querySelector(".gf-sky-warm");
-        const clouds = [...layer.querySelectorAll(".gf-cl")].map((el, i) => ({
+        const clouds = [...layer.querySelectorAll(".gf-cl")].map((el) => ({
           el,
-          base: rnd(i, 9),
-          depth: el.classList.contains("near") ? 0.55 : 0.12 + rnd(i, 10) * 0.25,
-          sp: 0.4 + rnd(i, 11) * 0.8,
-          ph: rnd(i, 12) * 6.28,
+          sp: parseFloat(el.style.getPropertyValue("--sp")) || 0.6,
+          ph: parseFloat(el.style.getPropertyValue("--ph")) || 0,
         }));
         const wheel = root.querySelector(".gf-helm-wheel");
+        if (!motion) return;
         const apply = (now, y) => {
-          const vh = window.innerHeight;
-          const max = Math.max(1, document.documentElement.scrollHeight - vh);
-          warmEl.style.opacity = Math.min(1, y / max).toFixed(3);
-          const span = vh + 520;
           for (const c of clouds) {
-            const yy = ((((c.base * span - y * c.depth) % span) + span) % span) - 260;
-            const xx = Math.sin(now * 0.00007 * c.sp + c.ph) * 34;
-            c.el.style.transform = `translate3d(${xx.toFixed(1)}px, ${yy.toFixed(1)}px, 0) scaleX(var(--f))`;
+            const xx = Math.sin(now * 0.00009 * c.sp + c.ph) * 24;
+            c.el.style.transform = `translate3d(${xx.toFixed(1)}px, 0, 0) scaleX(var(--f))`;
           }
-          if (wheel) wheel.style.transform = `rotate(${(y * 0.09).toFixed(2)}deg)`;
+          if (wheel) wheel.style.transform = `rotate(${(y * 0.07).toFixed(2)}deg)`;
         };
-        // без анимации облака и штурвал стоят на месте, к закату небо всё равно теплеет
-        if (!motion) {
-          apply(0, 0);
-          const tint = () => {
-            const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-            warmEl.style.opacity = Math.min(1, window.scrollY / max).toFixed(3);
-          };
-          tint();
-          ctx.listen(window, "scroll", tint, { passive: true });
-          return;
-        }
         apply(performance.now(), window.scrollY);
         ctx.loop((now) => apply(now, window.scrollY));
       }
 
-      // ---------- вход: панели Chain Burst разлетаются, и под ними открывается небо ----------
+      // ---------- вход: панели Chain Burst разлетаются, и под ними открывается небо (9/10, сохраняем!) ----------
       function intro() {
         const handed = ctx.handoff?.layers.find((l) => l.classList.contains("gf-chain"));
         const handedTitle = ctx.handoff?.layers.find((l) => l.classList.contains("gf-chain-title"));
@@ -578,7 +797,6 @@
           const H = layer;
           later(() => H.classList.add("shine"), SHINE_AFTER);
         } else {
-          // прямой заход: экран в белой вспышке, панели врезаются в неё, поверх — название
           layer?.remove();
           title?.remove();
           layer = ctx.layer("gf-chain");
