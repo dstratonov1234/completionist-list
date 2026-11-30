@@ -203,7 +203,7 @@
     return { layers: handoff.layers, data: handoff.data };
   }
 
-  function makeCtx(g, cond) {
+  function makeCtx(g, cond, guide = null) {
     const root = els.gameView;
     const cleanups = modules.cleanups;
     const handoff = takeHandoff(g, cleanups);
@@ -211,6 +211,7 @@
       // { layers, data } — если вход был с главной и тема сыграла начало заставки в cover(); иначе null
       handoff,
       game: g,
+      guide,
       root,
       html: document.documentElement,
       assets: `themes/${encodeURIComponent(g.id)}/assets/`,
@@ -265,22 +266,26 @@
     };
   }
 
-  async function mountModule(g, cond) {
-    if (g.theme?.js !== true) return;
+  async function mountModule(g, cond, guide = null) {
     const token = ++modules.token;
-    els.gameView.classList.add("module-pending");
-    const reveal = setTimeout(() => els.gameView.classList.remove("module-pending"), 2500);
-    const mod = await loadModule(g.id);
-    clearTimeout(reveal);
-    if (token !== modules.token) return;
-    els.gameView.classList.remove("module-pending");
-    if (!mod?.page) return;
-    try {
-      const cleanup = mod.page(makeCtx(g, cond));
-      if (typeof cleanup === "function") modules.cleanups.push(cleanup);
-    } catch (e) {
-      console.error(`theme ${g.id}:`, e);
+    if (g.theme?.js === true) {
+      els.gameView.classList.add("module-pending");
+      const reveal = setTimeout(() => els.gameView.classList.remove("module-pending"), 2500);
+      const mod = await loadModule(g.id);
+      clearTimeout(reveal);
+      if (token !== modules.token) return;
+      els.gameView.classList.remove("module-pending");
+      if (mod?.page) {
+        try {
+          const cleanup = mod.page(makeCtx(g, cond, guide));
+          if (typeof cleanup === "function") modules.cleanups.push(cleanup);
+        } catch (e) {
+          console.error(`theme ${g.id}:`, e);
+        }
+      }
     }
+    if (token !== modules.token) return;
+    if (guide) window.GameGuide?.mount({ root: els.gameView, game: g, conditions: cond, guide });
   }
 
   // cover(tctx): начало заставки игры, которое играет ещё на главной сразу после клика по баннеру.
@@ -316,10 +321,12 @@
   }
 
   function clearPageTheme() {
+    window.GameGuide?.unmount();
     unmountModule();
     const root = document.documentElement;
     root.classList.remove("themed");
     delete root.dataset.game;
+    delete root.dataset.scheme;
     for (const k of fx.vars) root.style.removeProperty(k);
     fx.vars = [];
     fx.front?.remove();
@@ -346,6 +353,7 @@
     const vars = themeVars(g.theme);
     if (!vars) return;
     root.classList.add("themed");
+    root.dataset.scheme = vars["--t-scheme"];
     for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
     fx.vars = Object.keys(vars);
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", g.theme.bg);
@@ -967,11 +975,14 @@
     els.gameView.classList.toggle("arriving", arriving && !(state.handoff?.id === g.id && state.handoff.layers.length));
     document.title = `${g.title} — ${SITE_TITLE}`;
     applyPageTheme(g);
-    const cond = await loadConditions(g);
+    const [cond, guide] = await Promise.all([
+      loadConditions(g),
+      window.GameGuide ? window.GameGuide.loadGuide(g.id, state.version) : Promise.resolve(null),
+    ]);
     if (token !== state.pageToken) return;
     renderGame(g, cond);
     window.scrollTo(0, 0);
-    mountModule(g, cond);
+    mountModule(g, cond, guide);
     // Страница игры проявилась поверх того же кадра — сцену убираем без анимации
     // (на странице игры фон — её собственный, сцена бы его закрыла).
     setTimeout(() => {

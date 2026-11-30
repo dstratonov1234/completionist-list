@@ -202,6 +202,61 @@ function checkConditions(where, g) {
   }
   if (g.status === "completed" && done < total) warnings.push(`${where}: статус «пройдено», но выполнено ${done} из ${total} условий`);
   if (g.status !== "completed" && total && done === total) warnings.push(`${where}: все условия выполнены — пора ставить status: completed`);
+  return nums;
+}
+
+function checkGuide(where, g, condNums) {
+  const file = path.join(root, "data", "guides", `${g.id}.json`);
+  if (!fs.existsSync(file)) return;
+  const gw = `guides/${g.id}.json`;
+  let gd;
+  try {
+    gd = JSON.parse(fs.readFileSync(file, "utf8"));
+  } catch (e) {
+    return errors.push(`${gw}: не читается: ${e.message}`);
+  }
+  if (!gd?.title || typeof gd.title !== "string") errors.push(`${gw}: нужен title`);
+  if (!gd?.summary || typeof gd.summary !== "string") errors.push(`${gw}: нужен summary`);
+  if (!Array.isArray(gd?.missables)) errors.push(`${gw}: missables должен быть массивом`);
+  if (!Array.isArray(gd?.roadmap) || !gd.roadmap.length) errors.push(`${gw}: нужен непустой roadmap`);
+  if (!Array.isArray(gd?.goals) || !gd.goals.length) errors.push(`${gw}: нужен непустой goals`);
+
+  for (const [mi, m] of (gd?.missables ?? []).entries()) {
+    const mw = `${gw} missables[${mi}]`;
+    if (!["critical", "warning", "info"].includes(m?.severity)) errors.push(`${mw}: severity — critical | warning | info`);
+    if (!m?.title || !m?.detail) errors.push(`${mw}: нужны title и detail`);
+    for (const n of m?.goals ?? []) {
+      if (condNums && !condNums.has(n)) errors.push(`${mw}: цель #${n} отсутствует в conditions/${g.id}.json`);
+    }
+  }
+  for (const [si, st] of (gd?.roadmap ?? []).entries()) {
+    const sw = `${gw} roadmap[${si}]`;
+    if (!st?.stage) errors.push(`${sw}: нужен stage`);
+    if (!Array.isArray(st?.points) || !st.points.length) errors.push(`${sw}: нужен непустой points`);
+    for (const n of st?.goals ?? []) {
+      if (condNums && !condNums.has(n)) errors.push(`${sw}: цель #${n} отсутствует в conditions/${g.id}.json`);
+    }
+  }
+  const seenN = new Set();
+  for (const [gi, entry] of (gd?.goals ?? []).entries()) {
+    const ew = `${gw} goals[${gi}] (#${entry?.n ?? "?"})`;
+    if (!Number.isInteger(entry?.n)) errors.push(`${ew}: n — целый номер цели`);
+    else {
+      if (seenN.has(entry.n)) errors.push(`${ew}: повторяющийся номер цели`);
+      seenN.add(entry.n);
+      if (condNums && !condNums.has(entry.n)) errors.push(`${ew}: цель #${entry.n} отсутствует в conditions/${g.id}.json`);
+    }
+    if (!entry?.how) errors.push(`${ew}: нужно поле how`);
+    for (const [li, lk] of (entry?.links ?? []).entries()) {
+      if (!lk?.label) errors.push(`${ew} links[${li}]: нужен label`);
+      checkUrl(`${ew} links[${li}]`, "url", lk?.url, false);
+    }
+  }
+  if (condNums) {
+    for (const n of condNums) {
+      if (!seenN.has(n)) warnings.push(`${gw}: нет разбора для цели #${n} из conditions/${g.id}.json`);
+    }
+  }
 }
 
 const ids = new Set();
@@ -222,7 +277,8 @@ for (const [i, g] of (data.games ?? []).entries()) {
   if (obsolete.length) warnings.push(`${where}: поля ${obsolete.join(", ")} на сайте не показываются — убрать`);
 
   for (const k of ["cover", "hero", "logo"]) checkUrl(where, k, g[k], true);
-  checkConditions(where, g);
+  const condNums = checkConditions(where, g);
+  checkGuide(where, g, condNums);
 
   if (g.status === "completed" && !g.finished) warnings.push(`${where}: пройдена, но нет даты finished`);
   if (g.status === "in_progress" && !g.started) warnings.push(`${where}: в процессе, но нет даты started`);
@@ -235,11 +291,14 @@ for (const [i, g] of (data.games ?? []).entries()) {
 for (const f of fs.existsSync(path.join(root, "data", "conditions")) ? fs.readdirSync(path.join(root, "data", "conditions")) : []) {
   if (f.endsWith(".json") && !ids.has(f.slice(0, -5))) warnings.push(`data/conditions/${f}: нет игры с таким id`);
 }
+for (const f of fs.existsSync(path.join(root, "data", "guides")) ? fs.readdirSync(path.join(root, "data", "guides")) : []) {
+  if (f.endsWith(".json") && !ids.has(f.slice(0, -5))) warnings.push(`data/guides/${f}: нет игры с таким id`);
+}
 
 // Версия кода сайта — хэш движка и тем. Ею помечены ссылки в index.html (?v=) и файлы тем (games.json "build"),
 // чтобы после публикации браузер сразу брал новые файлы, а не старые из кэша (GitHub Pages кэширует их на 10 минут).
 function siteBuild() {
-  const files = ["assets/app.js", "assets/style.css", "assets/fx.js"];
+  const files = ["assets/app.js", "assets/style.css", "assets/fx.js", "assets/guide.js"];
   for (const id of fs.readdirSync(path.join(root, "themes"))) {
     for (const f of ["theme.js", "theme.css"]) if (fs.existsSync(path.join(root, "themes", id, f))) files.push(`themes/${id}/${f}`);
   }
@@ -250,7 +309,7 @@ function siteBuild() {
 const build = siteBuild();
 const indexPath = path.join(root, "index.html");
 const indexHtml = fs.readFileSync(indexPath, "utf8");
-const indexBuilt = indexHtml.replace(/(href|src)="(assets\/(?:app\.js|style\.css|fx\.js))(?:\?v=[\w-]*)?"/g, `$1="$2?v=${build}"`);
+const indexBuilt = indexHtml.replace(/(href|src)="(assets\/(?:app\.js|style\.css|fx\.js|guide\.js))(?:\?v=[\w-]*)?"/g, `$1="$2?v=${build}"`);
 const buildStale = data.build !== build || indexBuilt !== indexHtml;
 if (buildStale && !FIX) errors.push(`версия кода сайта (build) устарела — запусти с --fix`);
 

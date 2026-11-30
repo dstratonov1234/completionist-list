@@ -1,0 +1,183 @@
+{
+  "title": "Путеводитель по Grand Theft Auto VI",
+  "summary": "Полный маршрут без FOMO и душнины на 1 прохождение: как выйти на лучшую истинную концовку, посмотреть обе ветки «Protective Custody» без переигрывания кампании, не пропустить скрытые триггеры Strangers & Freaks (соло-заход к Alvan West, 1 QR-постер Dr. Merle, откат после титров) и спокойно закрыть все 9 активностей Леониды.",
+  "meta": {
+    "playthroughs": "1 прохождение (+ 1 ручной сейв в главе 5 или автооткат)",
+    "difficulty": "Любая",
+    "missables": "4 ключевые точки внимания"
+  },
+  "missables": [
+    {
+      "severity": "critical",
+      "where": "Глава 5 · перед визитом в офис адвоката Abe Gonzalez («Protective Custody»)",
+      "title": "Сделай ручной сейв перед «Protective Custody» и подготовь истинную концовку",
+      "detail": "Вход в офис Abe Gonzalez запускает точку невозврата финала (отдельного выбора миссий из меню паузы нет). До входа проверь три условия лучшей концовки: 1) отношения Джейсона и Люсии на максимуме Tier 4 («Hot Together»); 2) ровно $2,000,000 переведены именно на семейный счёт BuckMe Family Savings через телефон (наличные в кармане НЕ засчитываются!); 3) криминальный профиль у обоих — «Professional» или «Hardened» (не «Psycho/Irredeemable»). После титров игра автоматически откатывает свободный режим перед финалом, но отдельный ручной сейв даст спокойно посмотреть и сделку, и побег без перепрохождения подготовки.",
+      "goals": [1, 2]
+    },
+    {
+      "severity": "critical",
+      "where": "Глава 5 · финал миссии «Protective Custody» (противостояние с капитаном Méndez)",
+      "title": "Скрытый промпт «Take Deal» появляется только если НЕ стрелять ~60 секунд",
+      "detail": "После победы над капитаном Aldo Méndez на броневике на экране сразу горит привычный промпт выстрела (R2 / RT) — он ведёт на ветку побега по мосту «The End of the Road». Чтобы увидеть вторую концовку (сделку с Méndez и мрачную развязку на крыше стройки/пентхауса), НЕ нажимай выстрел и просто стой неподвижно около минуты, пока Méndez договорит — появится скрытый промпт «Take Deal» (X / A). Сначала посмотри сделку на ручном сейве, затем загрузись и застрели Méndez ради истинного финала.",
+      "goals": [2]
+    },
+    {
+      "severity": "warning",
+      "where": "Глава 2+ · Port Gellhorn («Return to the Trophy Room» — Alvan West)",
+      "title": "На склад Alvan West нужно заходить строго В ОДИНОЧКУ",
+      "detail": "После выполнения «Gellhorn's Missing Tourists» и звонка на Kelly County Tip Line подожди пару игровых дней до сообщения о возвращении на заброшенный склад в Port Gellhorn (напротив автомастерской Moses Watkin). Заходи на маркер «Return to the Trophy Room» строго одним персонажем (Джейсоном ИЛИ Люсией, не вдвоём!). Только при соло-заходе сработает полноценная сцена с четвёртым шкафчиком, засадой с хлороформом, похищением и переключением на второго героя для спасения в шахте Lummox County.",
+      "goals": [3]
+    },
+    {
+      "severity": "info",
+      "where": "Глава 1 (Key Lento) · ранний фриром (бонус без FOMO)",
+      "title": "Ранние мелочи Key Lento и временное исчезновение Kenton во 2-й главе",
+      "detail": "Соседские поручения Shirley (Shirley's Odd Jobs) и уникальный револьвер Donnie's H&L .38 в багажнике во время «Don Gone» привязаны к 1-й главе — они НЕ входят в 6 целей закрытия, но если не хочешь жалеть о пропущенных мелочах, забери их до отъезда из Key Lento. По цели #5 не пугайся: Kenton Rees временно пропадает во 2-й главе, а его финал «Maritime Dispute» спокойно открывается в 3-й главе после 3 погружений на места кораблекрушений.",
+      "goals": [5]
+    }
+  ],
+  "roadmap": [
+    {
+      "step": 1,
+      "stage": "Глава 1 · Just Like Paradise (Leonida Keys)",
+      "summary": "Знакомство с Key Lento, старт двух ранних веток чудаков и база отношений/активностей.",
+      "points": [
+        "Проходи сюжетные миссии 1-й главы до выезда в Port Gellhorn; при желании сразу забери револьвер Donnie's H&L .38 в «Don Gone» и поручения соседки Shirley.",
+        "В баре «The Rusty Anchor» (Key Lento) осмотри плакат о розыске Skunk Ape на доске объявлений — так получишь контакт Kirk и запустишь ветку «Skunk Apeology 101».",
+        "Начни дайвинг-ветку Kenton Rees («Island Dreams»), чтобы получить акваланг и металлоискатель — можешь сразу обследовать 3 кораблекрушения (Dive Sites) по пути.",
+        "Попробуй рыбалку с причала Джейсона (Fishing) — засчитается сразу в 1 из 9 активностей цели #6."
+      ],
+      "goals": [1, 3, 5, 6]
+    },
+    {
+      "step": 2,
+      "stage": "Глава 2 · Paradise Lost (Port Gellhorn и Kelly County)",
+      "summary": "Открывается свободное исследование мира вдвоём — идеальный момент закрыть расследования и байкеров.",
+      "points": [
+        "Возьми и пройди «Gellhorn's Missing Tourists» (сфотографируй улики серийного убийцы и передай в Kelly County Tip Line), затем через ~2 игровых дня зайди на склад напротив мастерской Moses Watkin строго В ОДИНОЧКУ, чтобы активировать финал Alvan West («Missing Person / Return to the Trophy Room»).",
+        "В Kelly County загляни в Thrillbilly Mud Club и пройди всю байкерскую арку Billy: «Thrillbillies» → «Twist Wrist, Smash, Grab» → «Mall Rats» → «The Impaler» → финал «Hometown Heroes».",
+        "Закрой ферму Kyle McKittrick (до финала «Buddy?»), линию выживальщика Freddie («Retest Freddie's Defenses») и закрой ветку Skunk Ape с Kirk в Grassrivers до «Advanced Skunk Apeonomics» (встреча с Mr. Mangrove).",
+        "По пути держи криминальный профиль в рамках «Professional» / «Hardened» (без бессмысленной резни мирных) и регулярно проводите с Джейсоном и Люсией совместные активности ради уровня отношений Tier 4 «Hot Together»."
+      ],
+      "goals": [1, 3, 4, 5]
+    },
+    {
+      "step": 3,
+      "stage": "Глава 3 · Tits, Ass, Drug Money (Vice City и возвращение в Keys)",
+      "summary": "Вайс-Сити открывается целиком — запускаются главные городские ветки и финал Kenton.",
+      "points": [
+        "Вернись к Kenton Rees в Mariana County / Key Lento (если 3 места крушений уже обследованы, откроется финальная миссия «Maritime Dispute» со спасением Кентона в грузовом отсеке D в Gambit Bay).",
+        "В Vice Beach / Tequesta найди и отсканируй всего 1 плакат «No Flushers» через приложение WAiNK IT, ответь словом «TRUTH» и встреться с Dr. Merle в Frank's Waffles (Tequesta) — пройди сюжет до «The Final Flush» (15 уличных тегов собирать не нужно!).",
+        "Начни и доведи до конца городские ветки: Yago (уличные гонки до «Brother to Brother»), Papa Audacity в Ocean Beach (каскадёрские шоу до «The Audacity») и Andy из Cellerica («Climbing the Cellerichain» → «Peach!» → «Puff Puff Pass»).",
+        "Откладывай свободные деньги именно на семейный счёт BuckMe Family Savings через телефон, двигаясь к сумме $2,000,000 до финала."
+      ],
+      "goals": [1, 3, 4, 5]
+    },
+    {
+      "step": 4,
+      "stage": "Глава 4 · Vice City, Baby (Вайс-Сити и Mount Kalaga)",
+      "summary": "Финальная зачистка веток чудаков (Pilot Pete) и всех 9 активностей Леониды.",
+      "points": [
+        "Переключись на Джейсона и прилетай/приезжай на Sundown Private Airfield (Leonard County): пройди всю конечную 5-миссионную сюжетную арку Pilot Pete «The Last Mile» — «Passing the Torch» → «Backseat Pilot» → «Hostile Takeover» → «Stormy Weather» → «Over and Out».",
+        "В Mount Kalaga National Park возьми вводную охотничью миссию Bret Vogel «Veteran Hunted» (1 охоты достаточно для цели #6 — 12 колод ради «Fair Game» фармить не нужно!).",
+        "Добей оставшиеся из 9 активностей в Progress > Activities: гольф (Leaf Links, Mount Hailes или мини-гольф Dino Adventure Golf), баскетбол, бильярд, гонку или трассу дронов Top Fun, тир, видеоигру на аркаде/консоли и 1 бейсджамп с приземлением."
+      ],
+      "goals": [1, 4, 6]
+    },
+    {
+      "step": 5,
+      "stage": "Глава 5 · Top of the World, Ma! — точка невозврата и обе концовки",
+      "summary": "Проверка условий истинной концовки, ручной сейв и просмотр обеих развязок «Protective Custody».",
+      "points": [
+        "Перед входом в офис адвоката Abe Gonzalez убедись, что на счёте BuckMe Family Savings лежит $2,000,000, отношения на уровне «Hot Together» (4/4), а профиль — «Professional» или «Hardened».",
+        "Сделай РУЧНОЙ СЕЙВ в отдельный слот перед запуском «Protective Custody».",
+        "Заход 1 (ветка сделки): в финале «Protective Custody» одолей Méndez на броневике и НЕ стреляй ~60 секунд — дождись скрытого промпта «Take Deal» (X / A) и посмотри мрачную развязку на крыше.",
+        "Заход 2 (истинный финал): загрузи ручной сейв (или воспользуйся автооткатом после титров), сразу застрели Méndez (R2 / RT) → перейди в финальную миссию «The End of the Road» на мосту → выбери «Swim For It» и затем «Exit», чтобы Джейсон прикрыл Люсию, выжил в тюрьме и воссоединился с семьёй спустя 2 года за счёт семейного фонда $2M."
+      ],
+      "goals": [1, 2]
+    }
+  ],
+  "goals": [
+    {
+      "n": 1,
+      "missable": false,
+      "where": "Главы 1–5 · весь штат Леонида (91 сюжетная миссия)",
+      "how": "Пройти основную кампанию от «Just Like Paradise» в Key Lento через Port Gellhorn и Vice City до финала 5-й главы «Top of the World, Ma!». Сюжетные миссии линейно ведут по всем пяти главам; побочные ветки лучше подбирать параллельно по главам, но после титров мир откатывается перед финальной точкой невозврата, так что застрять невозможно.",
+      "tactics": "Чтобы финал кампании сразу вышел на лучшую каноничную концовку без лишнего переигрывания: 1) регулярно делай совместные вылазки Джейсоном и Люсией (мини-игры, диалоги, поддержка в миссиях), чтобы шкала отношений достигла Tier 4 («Hot Together»); 2) переводи деньги с ограблений на семейный счёт BuckMe Family Savings в телефоне до $2,000,000 до входа в офис Abe Gonzalez; 3) не скатывайся в бессмысленный геноцид прохожих, чтобы удержать профиль «Professional» или «Hardened».",
+      "checklistNotes": [
+        { "item": "Глава 1: Just Like Paradise", "tip": "Leonida Keys / Key Lento. Открой плакат Skunk Ape в Rusty Anchor и дайвинг у Kenton до выезда." },
+        { "item": "Глава 2: Paradise Lost", "tip": "Port Gellhorn / Kelly County. Открывается свободная смена героев, Alvan West и Thrillbilly Mud Club." },
+        { "item": "Глава 3: Tits, Ass, Drug Money", "tip": "Vice City. Открываются городские чудаки, Dr. Merle и финал Kenton «Maritime Dispute»." },
+        { "item": "Глава 4: Vice City, Baby", "tip": "Vice City / Mount Kalaga. Становится доступна 5-миссионная ветка Pilot Pete за Джейсона." },
+        { "item": "Глава 5: Top of the World, Ma!", "tip": "Перед офисом Abe Gonzalez («Protective Custody») сделай отдельный ручной сейв." }
+      ]
+    },
+    {
+      "n": 2,
+      "missable": true,
+      "where": "Глава 5 · предпоследняя миссия «Protective Custody» (старт у офиса Abe Gonzalez)",
+      "how": "Посмотреть обе главные развязки 5-й главы в рамках одного прохождения: и скрытую сделку с капитаном Aldo Méndez, и стандартную ветку побега по мосту «The End of the Road». Перед запуском миссии у офиса Abe Gonzalez сохранись вручную в отдельный слот — хотя после титров игра и сама откатывает мир к моменту перед финалом, ручной сейв экономит время и сохраняет все параметры финала.",
+      "tactics": "Развязка 1 — «Принять сделку Méndez»: после победы над Méndez на его броневике НЕ нажимай выстрел (R2 / RT)! Просто стой и жди ~60 секунд, пока Méndez выговорится — появится скрытый промпт «Take Deal» (X / A). Выбор сделки сразу обрывает кампанию без миссии на мосту и ведёт к тёмной развязке на крыше стройки/пентхауса.\nРазвязка 2 — «Застрелить Méndez» (истинный финал): нажми выстрел (R2 / RT) сразу → начнётся «The End of the Road» на мосту к югу от Key Lento. Когда полиция прижмёт вас, выбери «Swim For It», а затем «Exit» (Джейсон заставит Люсию прыгнуть в воду, а сам сдастся). При отношениях «Hot Together» + $2,000,000 на BuckMe Family Savings + чистом профиле Джейсона не убьют, а через 2 года Люсия вытащит его из тюрьмы за счёт сбережений и семья воссоединится.",
+      "checklistNotes": [
+        { "item": "Ветка сделки (Take Deal)", "tip": "Стой неподвижно ~1 минуту перед Méndez, не нажимая R2/RT, пока не появится X/A «Take Deal»." },
+        { "item": "Ветка побега (The End of the Road)", "tip": "Стреляй в Méndez сразу → на мосту выбирай «Swim For It» → затем «Exit» для лучшего финала." }
+      ]
+    },
+    {
+      "n": 3,
+      "missable": true,
+      "where": "Главы 1–3 · Port Gellhorn (Kelly County), Grassrivers и Vice Beach / Tequesta",
+      "how": "Закрыть три главные детективно-мистические ветки Леониды: расследование маньяка Alvan West, охоту на болотного криптида Skunk Ape с Kirk и конспирологическую линию Dr. Merle.",
+      "tactics": "Главный подводный камень — Alvan West: на финальный этап «Return to the Trophy Room» нужно идти строго одним героем! У Dr. Merle не трать время на 15 коллекционных уличных меток WAiNK IT по всему Vice Beach — для запуска всей сюжетной ветки достаточно отсканировать ОДИН плакат No Flushers и ответить «TRUTH».",
+      "checklistNotes": [
+        { "item": "Alvan West (Port Gellhorn)", "tip": "Открывается со 2-й главы. Пройди «Gellhorn's Missing Tourists», доложи в Kelly County Tip Line, подожди ~2 дня и зайди на склад напротив Moses Watkin строго В ОДИНОЧКУ → засада с хлороформом и спасение в шахте Lummox County." },
+        { "item": "Kirk — Skunk Ape (Grassrivers)", "tip": "Можно начать с 1-й главы: осмотри плакат Skunk Ape в баре Rusty Anchor (Key Lento) → созвонись с Kirk → «Skunk Apeology 101» → финал «Advanced Skunk Apeonomics» (встреча с Mr. Mangrove)." },
+        { "item": "Dr. Merle — No Flushers (Tequesta)", "tip": "Отсканируй 1 постер No Flushers через WAiNK IT, отправь ответ «TRUTH», встреться с Dr. Merle в Frank's Waffles (Tequesta) и доведи сюжет до «The Final Flush»." }
+      ]
+    },
+    {
+      "n": 4,
+      "missable": false,
+      "where": "Главы 2–4 · фермы Kelly County, Vice City, Ocean Beach и Sundown Private Airfield",
+      "how": "Пройти пять ярких сюжетных веток чудаков (Strangers & Freaks) с полноценными финалами: Kyle McKittrick, Freddie, Yago, Papa Audacity и авиационную арку Pilot Pete.",
+      "tactics": "Ветка Pilot Pete «The Last Mile» часто путается с бесконечными доставками — на самом деле это отличная конечная 5-миссионная арка Джейсона, открывающаяся в 4-й главе на Sundown Private Airfield (Leonard County). В «Stormy Weather» держи высоту выше порывов ветра у воды и не перегревай двигатель при манёврах, а в засаде «Hostile Takeover» запасись бронежилетами и штурмовой винтовкой.",
+      "checklistNotes": [
+        { "item": "Kyle McKittrick", "tip": "McKittrick Farm: цепочка поручений фермера до финала «Buddy?»." },
+        { "item": "Freddie", "tip": "Выживальщик с бункером — прорыв обороны до финала «Retest Freddie's Defenses»." },
+        { "item": "Yago", "tip": "Уличные гонки Vice City («Bumper to Bumper» → «Race Against Yago» → «Brother to Brother»). Возьми быстрый спорткар с прокачанными тормозами." },
+        { "item": "Papa Audacity", "tip": "Старт в Ocean Beach («The Unknown Stuntman», «Trial by Tire», DacityCoin → финал «The Audacity»)." },
+        { "item": "Pilot Pete (The Last Mile)", "tip": "4-я глава, за Джейсона на Sundown Private Airfield: 1) Passing the Torch, 2) Backseat Pilot, 3) Hostile Takeover, 4) Stormy Weather, 5) Over and Out." }
+      ]
+    },
+    {
+      "n": 5,
+      "missable": false,
+      "where": "Главы 1–3 · Leonida Keys (Key Lento), Kelly County (Thrillbilly Mud Club) и Cellerica",
+      "how": "Закрыть три крупные именные сюжетные линии второстепенных персонажей: Andy (Cellerica), Kenton Rees (дайвинг и кораблекрушения) и Billy (байкеры Thrillbilly Mud Club).",
+      "tactics": "У Kenton не переживай из-за его пропажи во 2-й главе — это сюжетная пауза. Просто закрой 3 любых подводных кораблекрушения (Dive Sites) с аквалангом и металлоискателем после «Island Dreams», а в 3-й главе загляни в его магазин в Key Lento: запустится финальная миссия «Maritime Dispute» с предательством Sir Todd Bancroft и штурмом грузового судна (спасение Кентона из Cargo Bay D).",
+      "checklistNotes": [
+        { "item": "Andy (Cellerica)", "tip": "Склад и сеть Cellerica: «Climbing the Cellerichain» → «Peach!» → финал «Puff Puff Pass»." },
+        { "item": "Kenton Rees (Mariana County)", "tip": "Глава 1: «Island Dreams» → обследуй 3 кораблекрушения → Глава 3: «Maritime Dispute» (Cargo Bay D в Gambit Bay)." },
+        { "item": "Billy (Thrillbilly Mud Club)", "tip": "Kelly County: «Thrillbillies» → «Twist Wrist, Smash, Grab» → «Mall Rats» → «The Impaler» → финал «Hometown Heroes»." }
+      ]
+    },
+    {
+      "n": 6,
+      "missable": false,
+      "where": "Весь штат Леонида · трекер Progress > Activities (доступно и после финала)",
+      "how": "Попробовать и закрыть по 1 разу каждую из 9 ключевых активностей Леониды, чтобы полностью прочувствовать песочницу без душного фарма сотен рекордов. Засчитываются как свободные заходы, так и сюжетные/сайдовые миссии с этими активностями.",
+      "tactics": "Ничего не нужно гриндить до 100%: для охоты достаточно пройти вводную миссию Bret Vogel «Veteran Hunted» в Mount Kalaga (не нужно фармить 12 охотничьих колод ради «Fair Game»); для гольфа хватает 9 лунок на Leaf Links / Mount Hailes или раунда мини-гольфа Dino Adventure Golf; для бейсджампинга просто соверши 1 чистый прыжок с приземлением без охоты за Par Time.",
+      "checklistNotes": [
+        { "item": "Рыбалка (Fishing)", "tip": "Купи снасти или выйди на причал Джейсона в Key Lento; используй Focus, чтобы видеть косяки и пузыри, и вытащи 1 рыбу." },
+        { "item": "Охота (Hunting)", "tip": "Mount Kalaga National Park — пройди вводную миссию Bret Vogel «Veteran Hunted» (или 1 выслеженного зверя)." },
+        { "item": "Гольф (Golf)", "tip": "9 лунок на полях Leaf Links / Mount Hailes или 1 быстрый раунд мини-гольфа в Dino Adventure Golf." },
+        { "item": "Баскетбол (Basketball)", "tip": "Любая уличная площадка Vice City / Ocean Beach — доиграй 1 матч." },
+        { "item": "Бильярд (Pool)", "tip": "Любой бар с бильярдным столом — доиграй 1 партию." },
+        { "item": "Гонки (Racing)", "tip": "Выиграй 1 уличную гонку (засчитается и в ветке Yago / на Gellhorn Raceway) либо пройди трассу дронов Top Fun." },
+        { "item": "Тир (Shooting Range)", "tip": "Пройди 1 базовое испытание в оружейном тире." },
+        { "item": "Видеоигры (Video Games)", "tip": "Сыграй 1 раунд на аркадном автомате или домашней консоли в убежище." },
+        { "item": "Бейсджампинг (Base Jump)", "tip": "Поднимись на любую точку прыжка в Vice City или Mount Kalaga, прыгни с парашютом и безопасно приземлись (Par Time не нужен)." }
+      ]
+    }
+  ]
+}
