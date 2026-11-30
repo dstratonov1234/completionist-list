@@ -1,133 +1,133 @@
 {
   "title": "Путеводитель по Granblue Fantasy: Relink",
-  "summary": "Полный маршрут со спойлерами от базового сюжета до расширения Endless Ragnarok и патча 2.0.2: 8 записей Roland's Journal для Chapter Ø, сборка сигилов (Damage Cap V ×4, Potion Hoarder, Guts, Autorevive, Alpha/Beta/Gamma), разбор всех ключевых боссов от Proto Bahamut и Lucilius (The Final Vision / Zero) до 12 Ragnalia, The World, Beelzebub и Omnis Zegalith, прохождение всех 5 циклов The Conflux, скрытые сцены 2.0.2 в Lyria's Journal и оптимальное совмещение фейт-эпизодов всех 28 героев с 19 личными боями.",
+  "summary": "Исчерпывающий пошаговый маршрут со спойлерами от Пролога базовой кампании до расширения Endless Ragnarok и патча 2.0.2: поручения Rolan's Journal для Chapter Ø, полная лестница Proud и 21 источник Crewmate Cards, математика сигилов (Damage Cap Lv65, Catastrophe с порогом 45 000 HP, Potion Hoarder, Guts, Autorevive, Improved Dodge, Opus Alpha/Beta/Gamma), разбор всех боссов от Pyet-A, Proto Bahamut, Behemoth и Lucilius (The Final Vision и 10-минутный Zero) до полной цепочки Fraux, тройных испытаний Fediel, A Prayer for Black Wings' Demise, 4-волнового Mazurka of War, The World, The Eternal Grind, Beelzebub и Omnis Zegalith, все 5 циклов The Conflux с Albacore и 4 видами Dexterity's Way, 7 архивных сцен 2.0.2, фейт-эпизоды всех 28 героев и 19 личных боёв.",
   "meta": {
-    "playthroughs": "1 прохождение (открытый эндгейм + Chapter Select и Lyria's Journal)",
-    "difficulty": "Высокая (Lucilius Zero, Chaos++ / Defy Infinity, Conflux Cycle 5)",
-    "missables": "5 ключевых точек внимания (необратимых пропусков нет)"
+    "playthroughs": "1 прохождение (открытый эндгейм, Chapter Select и Lyria's Journal)",
+    "difficulty": "Высокая (Lucilius Zero с лимитом 10 минут, Chaos++ / Defy Infinity, Conflux Cycle 5)",
+    "missables": "5 важных точек внимания (необратимых пропусков нет)"
   },
   "missables": [
     {
       "severity": "warning",
       "where": "Меню паузы → Lyria's Journal → Main Story (Prologue и Chapter 1)",
-      "title": "7 сцен патча 2.0.2 не запускаются сами на уже начатом сохранении",
-      "detail": "Если ты продолжаешь сохранение, на котором Пролог и Глава 1 были пройдены до выхода обновления 2.0.2, новые вступительные ролики и именные виньетки экипажа НЕ всплывут автоматически. Их нужно вручную открыть в Lyria's Journal → Main Story: в разделе Prologue лежат «A Grand Voyage Begins» и «A Boundless Question», а в разделе Chapter 1 — пять сцен пятёрки стартовых спутников («The Skybound Guardian / Helmsman / Mage / Sniper / Rose»). Просмотри каждую целиком, чтобы не потерять цель #7.",
+      "title": "7 сцен патча 2.0.2 не запускаются автоматически на уже начатом сохранении",
+      "detail": "Если Пролог и Глава 1 были пройдены до выхода обновления 2.0.2, новый опенинг, сцена на палубе и пять именных виньеток стартового экипажа в Folca не включатся сами. Их нужно вручную открыть в меню паузы: Lyria's Journal → Main Story → Prologue («A Grand Voyage Begins» и «A Boundless Question»), затем Lyria's Journal → Main Story → Chapter 1 («The Skybound Guardian», «The Skybound Helmsman», «The Skybound Mage», «The Skybound Sniper», «The Skybound Rose»). Просмотри каждую сцену целиком без пропуска.",
       "goals": [7]
     },
     {
       "severity": "warning",
       "where": "Постгейм базы · Chapter Ø: Skybound Heart (Quest Counter)",
-      "title": "Отслеживай 8 записей Roland's Journal по оранжево-красным меткам, иначе застрянешь до Proud",
-      "detail": "После титров Final Chapter: Id игра просит выполнить 8 поручений Ролана, но они не свалены в одну вкладку: нужные квесты отмечены особой оранжево-красной иконкой и открываются ступенчато по мере роста ранга Skyfarer от Easy до Extreme. Если случайно пропускать квесты с этой меткой или забыть поднять ранг через ключевые испытания, финал Chapter Ø (Bahamut Versa Omega) и переход в Maniac → Proud («The Final Report») будут заблокированы.",
+      "title": "Поручений Rolan's Journal больше 8 — ищи красно-оранжевые ромбы и закрывай Key Quests",
+      "detail": "После титров Final Chapter: Id игра выводит счётчик из 8 поручений Ролана («Finish the Jobs Rolan Started»), но фактических квестов с меткой больше и они открываются ступенчато от Easy до Extreme. Ищи на Quest Counter задания с красно-оранжевым ромбом со скрещёнными мечами. Если новые метки перестали появляться, переключись на Key Quests текущей сложности и пройди испытание повышения ранга Skyfarer (до Veteran Skyfarer, затем «License to Thrill» для Extreme, а после Chapter Ø зачисти все Maniac Key Quests ради «The Final Report» и ранга Zegagrande Legend для доступа к Proud).",
       "goals": [1, 2]
     },
     {
       "severity": "warning",
-      "where": "Siero's Knickknack Shack и фарм Proto Bahamut (до Endless Ragnarok)",
-      "title": "Не разбавляй пул Terminus Weapons лишними Crewmate Cards и береги редкие ресурсы",
-      "detail": "1) В базовом рейде «The Tale of Bahamut's Rage» Terminus-оружие падает с шансом ~5–10% без дубликатов, но ТОЛЬКО для уже нанятых персонажей. Если хочешь быстрее выбить Terminus для своего мейна, не скупай все 12 Crewmate-персонажей заранее (в Endless Ragnarok добавлена альтернативная ковка Terminus у кузнеца за Ultimate Memories, но на базовом этапе это всё равно экономит часы). 2) Не трать Revenant Medallions, Supreme Weapon Essence, Canaan Whitebloom и Tears of the Apocalypse на расходники — они нужны для бесплатного найма Tweyen, Seofon, Sandalphon и крафта сигилов Alpha/Beta/Gamma у Siero. 3) Azurite's Splendor прибереги строго для мгновенной прокачки редких сигилов V+ (Damage Cap V+, Supplementary Damage V+, классовые Awakening+).",
+      "where": "Terminus Weapons, Siero's Knickknack Shack и порог 45 000 HP",
+      "title": "Порог 45 000 HP для Catastrophe, экономия Crewmate Cards, Gold Dalia Badges и валют эндгейма",
+      "detail": "Пять критичных правил экономии времени и ресурсов: 1) Черта Terminus-оружия Catastrophe (Lv25: +50% ATK и +100% Damage Cap) работает ТОЛЬКО при Max HP не выше 45 000 (в Endless Ragnarok продвинутая Weapon Transcendence поднимает этот потолок до 200 000 HP). В базовом Proud держи HP не выше 45 000 с помощью сигила Tyranny. 2) В рейде «The Tale of Bahamut's Rage» Terminus-оружие падает с базовым шансом около 20% без дубликатов, но ТОЛЬКО на уже нанятых героев: до выбивания Terminus на мейна не скупай лишних Crewmate-персонажей (в Endless Ragnarok добавлена прямая ковка Terminus у кузнеца за Ultimate Memories и Mythic Artifacts). 3) НЕ трать по 2 обычные Crewmate Cards на ранний найм Fraux и Fediel — обе присоединяются бесплатно по сюжету DLC («Hidden Gems of Aquila» для Fraux ещё в Chaos+ и «Trial of White and Black» для Fediel в Chaos++), а карты прибереги на 12 базовых героев, Eustace и Beatrix. 4) НЕ сливай Gold Dalia Badges на расходники, пока не выкупишь Crewmate Card у Siero за 7 Gold Dalia Badges. 5) Береги Revenant Medallions, Supreme Weapon Essence, Canaan Whitebloom, Tears of the Apocalypse и Dark Residue для Tweyen, Seofon, Sandalphon и Opus-сигилов; Azurite's Splendor трать только на редкие V+ сигилы.",
       "goals": [2, 3, 8, 9]
     },
     {
       "severity": "warning",
-      "where": "Endless Ragnarok · Chaos++ (Folca Church, Fraux и Fediel)",
-      "title": "Не пропусти диалог с Fediel у церкви в Folca и условия Addendum Fraux",
-      "detail": "В эндгейме Endless Ragnarok два неочевидных стоп-фактора: 1) После прохождения ключевых квестов Chaos++ (включая «Mazurka of War» и «Lightning Strikes Twice») финальный сюжетный квест «The Not Forgotten Sky» (Omnis Zegalith) не появится на доске сам — нужно лично прийти к церкви в Folca и поговорить с Fediel снаружи. 2) Дополнительный эпизод Fraux — Addendum «At the End of the World» — требует сразу три условия: 100-й уровень Fraux, пройденный Epilogue «Encore» и победу над The World в квесте «New World Order».",
+      "where": "Endless Ragnarok · Seedhollow (Zathba's Bar, Tredame) и Folca (возле церкви)",
+      "title": "Точный порядок веток Fraux и Fediel, «A Prayer for Black Wings' Demise» и 3 условия Addendum Fraux",
+      "detail": "Цепочки Endless Ragnarok завязаны на городских диалогах, которых нет на Quest Counter: 1) Ветка Fraux в Zathba's Bar (Seedhollow) идёт строго в 5 шагов: после Chaos+ «Bestial Earth» возьми «Gods of a World Beyond» → 3× «Shadows of the Past» → «A Glint of Things to Come» («Bring Light to the World») → после Chaos+ Key Quests («Revenge of the Ooze», «Abandon Hope», «Wildfire», «Permafrost») возьми «Hidden Gems of Aquila» («Sephira's Sanguine Glimmer» — даёт Crewmate Card: Fraux!) → на Chaos++ после найма Fraux и «Supernatural Appetite for Meat» возьми «Reviving The Devil» (трансценденция её Defender-оружия Mephisto's Waltz у кузнеца) → после «Roar from the Heavens» и «Terror from the Moon» возьми «Into the Sephira Abyss» (открывает «New World Order» против The World и «The Eternal Grind»). 2) Ветка Fediel возле церкви в Folca: после Chaos++ «Lightning Strikes Twice» и «March of Lost Souls» пройди 3 испытания стихий («Trial of Vermillion and Emerald» → «Trial of Azure and Gold» → «Trial of White and Black» — даёт Crewmate Card: Fediel). 3) Для открытия «Mazurka of War» ОБЯЗАТЕЛЬНО пройди Chaos++-бой «A Prayer for Black Wings' Demise» (усиленный Lucilius) и поговори с Fediel возле церкви в Folca! 4) После «Mazurka of War» СНОВА поговори с Fediel снаружи церкви в Folca — откроется «The Not Forgotten Sky». 5) Addendum Fraux «At the End of the World» требует сразу три условия: Lv100 Fraux, пройденный Epilogue «Encore» и победу в «New World Order».",
       "goals": [4, 5, 9]
     },
     {
       "severity": "info",
-      "where": "Фейт-эпизоды всех 28 героев и режим The Conflux",
-      "title": "Необратимых пропусков нет, но цель #10 экономнее совмещать прямо с фейт-эпизодами",
-      "detail": "В Granblue Fantasy: Relink нельзя навсегда потерять ни одного босса, квест, героя или сцену. Чтобы не тратить лишние часы на отдельные вылазки ради цели #10, совмещай её с прохождением фейт-эпизодов (цели #3, #8, #9): в боевых эпизодах (значок скрещённых мечей, обычно Episode 4 и Episode 8) игра сама отдаёт выбранного героя под твоё управление в полноценном бою. Собери 1 универсальный пресет (Loadout) сигилов и просто перекидывай его перед каждым таким боем. А в The Conflux с первых же забегов на Cycle 3+ чаще выбирай жёлтые порталы Dexterity's Way и комнаты Strife's Way: Bizarre — так ты попутно соберёшь все 4 типа мини-игр и поймаешь Albacore без нудного дофарма.",
+      "where": "Фейт-эпизоды 28 героев и сохранения в Limbo's Way (The Conflux)",
+      "title": "Необратимых пропусков нет, но учитывай совмещение #10 и правила вайпа в Conflux",
+      "detail": "Ни одного босса, квеста, героя или ролика в игре нельзя потерять навсегда — всё доступно через Quest Counter, Chapter Select и Lyria's Journal. Чтобы не делать двойную работу, сохрани 1 универсальный Loadout сигилов и лично проходи боевые фейт-эпизоды (Episode 4 и Episode 8) всех 19 героев цели #10 прямо при выполнении целей #3, #8 и #9. В The Conflux учитывай механику Limbo's Way: сохранение там работает лишь как временная пауза между заходами — при гибели (вайпе) или досрочном выходе ВСЕ собранные в забеге Auras и непотраченные CP сгорают (при досрочном выходе сохраняется лишь урезанная доля постоянных материалов, а Resonance Points сохраняются навсегда), поэтому не копи CP впрок, а трать их на усиление Auras перед Warlord's Way.",
       "goals": [3, 6, 8, 9, 10]
     }
   ],
   "roadmap": [
     {
       "step": 1,
-      "stage": "Этап 1 · Базовая кампания (Prologue → Final Chapter: Id) и старт The Conflux",
-      "summary": "Прохождение основной истории Зегагранде, разблокировка Id и ранний доступ к соло-рогалику The Conflux.",
+      "stage": "Этап 1 · Базовая кампания (Prologue — Final Chapter: Id) и старт The Conflux",
+      "summary": "Прохождение истории Зегагранде, разблокировка Id и ранний запуск соло-рогалика The Conflux в Seedhollow.",
       "points": [
-        "Пройди сюжетные главы от Prologue до Final Chapter: Id (победа над Angra Mainyu и финальная схватка с Id / Bahamut Versa) — сразу после титров к отряду бесплатно присоединится Id.",
-        "По пути автоматически забирай сюжетные Crewmate Cards (главы 3, 6 и 8), но держи в уме совет про пул Terminus Weapons: на старте найми 1–3 любимых бойцов для основного отряда, а остальных добери позже.",
-        "Начиная с 6-й главы в Seedhollow возьми побочный квест, открывающий The Conflux, и пройди вводный Cycle 1: Inundation — это быстрый источник материалов для ковки и прокачки раннего оружия.",
-        "Сразу начинай прокачивать ветки Offense/Defense Mastery и Overmastery основного отряда и собирай Gold Dalia Badges в Quick Quests на дополнительную Crewmate Card у Siero."
+        "Пройди главы от Prologue до Chapter 9, тратя MSP в ветках Offense и Defense Mastery активной четвёрки и собирая сюжетные Crewmate Cards в главах 3 (Io в Folca), 6 (Siero в Seedhollow) и 8 (Siero перед замком). Не выкупай сразу всех 12 Crewmate-героев, если хочешь сузить пул Terminus Weapons у Proto Bahamut.",
+        "В 6-й главе до отлёта на остров Dahli найди у причала Seedhollow Zathba's Henchman (Rilla) и пройди побочку «Back Alley Mystery» в переулке: откроется The Conflux (Cycle 1: Inundation), а заодно получишь MSP и дополнительную Crewmate Card.",
+        "Заверши Final Chapter: Id на Pillar of Vayoi (Angra Mainyu и финальная битва с Id / Bahamut Versa) — сразу после титров Id бесплатно присоединится к экипажу.",
+        "Выполни квесты серии Saga Grande («Saga Grande: The Beginning» после 3-й главы, «The Saga Continues: Ice» и «The Saga Continues: Fire» после 8-й главы) ради трёх ранних Crewmate Cards и начинай копить Gold Dalia Badges (7 штук на карту у Siero)."
       ],
       "goals": [1, 3, 6]
     },
     {
       "step": 2,
-      "stage": "Этап 2 · Постгейм базы: Chapter Ø: Skybound Heart, 4 «Wings of…» и выход в Proud",
-      "summary": "Сбор 8 записей Roland's Journal, первые стихийные драконы, Conflux Cycles 2–3, Gallanza с Maglielle и квест The Final Report.",
+      "stage": "Этап 2 · Постгейм базы: Chapter Ø, Rolan's Journal, 4 «Wings of…» и выход в Proud",
+      "summary": "Сбор записей Rolan's Journal, разблокировка Gallanza и Maglielle, четвёрка Extreme-виверн, Conflux Cycles 2–3, побочки Tredame и «The Final Report» (11 000 PWR).",
       "points": [
-        "На Quest Counter последовательно выполни все квесты с оранжево-красной меткой Roland's Journal через сложности Easy → Normal → Hard → Very Hard → Extreme.",
-        "Во время прохождения Hard-квестов Chapter Ø доведи сюжетную цепочку до особой сцены, открывающей уникальные билеты найма Gallanza и Maglielle у Siero (без траты обычных Crewmate Cards).",
-        "На сложности Extreme пройди четвёрку стихийных виверн «Wings of…»: Wings of Conflagration (Vrazarek), Wings of Upheaval (Corvell), Wings of the Storm (Elusious) и Wings of Rime (Wilinus).",
-        "Параллельно выполни Conflux Cycle 2: Desolation (открывается через Hard) и Cycle 3: Procession (открывается через Maniac) — прохождение Cycle 3 станет обязательным ключом к старту DLC Endless Ragnarok.",
-        "Собрав все записи журнала Ролана, вернись на палубу Grandcypher, победи Bahamut Versa Omega ради истинного финала Chapter Ø, подними ранг через Maniac и пройди ранговый бой «The Final Report» (Bahamut Versa), открывающий сложность Proud."
+        "В Chapter Ø: Skybound Heart закрывай на Quest Counter задания с красно-оранжевым ромбом со скрещёнными мечами (Rolan's Journal) от Easy к Normal, Hard, Very Hard и Extreme. Когда новые метки не появляются, закрывай Key Quests текущей сложности и ранговые испытания — Veteran Skyfarer и открытие Extreme («License to Thrill» против Furycane) дают Crewmate Cards.",
+        "В ходе Hard-квестов Chapter Ø посмотри сюжетную сцену с бывшими генералами Avia — она выдаст Special Crewmate Cards для найма Gallanza и Maglielle у Siero. Параллельно забери Crewmate Cards за «Hide and Chic» (Hard), «Wings of Antiquity» и «No One Likes Leftovers» (Very Hard).",
+        "На сложности Extreme (7 000 PWR) победи все четыре виверны серии «Wings of…»: «Wings of Conflagration» (Vrazarek Firewyrm, слаб к Воде), «Wings of Upheaval» (Corvell Earthwyrm, слаб к Ветру), «Wings of the Storm» (Elusious Windwyrm, слаб к Огню) и «Wings of Rime» (Wilinus Icewyrm, слаб к Земле).",
+        "Завершив все поручения Rolan's Journal, вернись на палубу Grandcypher и одолей Bahamut Versa Omega (с фрагментом управления Proto Bahamut) — откроется сложность Maniac (включая главный фарм-квест MSP и книг опыта «Slimepede»).",
+        "Разблокировав Conflux Cycle 2 (через Hard-квесты), сразу возьми в переулке Seedhollow «More Strangeness Afoot» (Dagger — пройти Cycle 2) и «Chasing Rumors: The Silver Grail» (Alleyway Bonebroth — убить King Silverslime в Strife's Way). Прохождение Cycle 2 откроет доступ в Tredame (через NPC у Quest Counter в Seedhollow) и ветку Cycle 3: Procession (через Maniac, вместе с побочками «The Golden Grail» и «Red Tri-Stars» — ещё 4 Crewmate Cards!). Затем закрой Maniac Key Quests и «The Final Report» (11 000 PWR) ради ранга Zegagrande Legend и Proud."
       ],
-      "goals": [1, 2, 6, 9]
+      "goals": [1, 2, 4, 6, 9]
     },
     {
       "step": 3,
-      "stage": "Этап 3 · Базовый Proud-эндгейм: Nihilla, Pyet-A, Proto Bahamut и фундамент сигилов",
-      "summary": "Последовательная зачистка Proud-лестницы, сбор Terminus-оружия и доведение билда до 65 уровня Damage Cap.",
+      "stage": "Этап 3 · Базовый Proud-эндгейм: лестница до Proto Bahamut, Terminus Weapons и билд Lv65",
+      "summary": "Полная зачистка волн Proud (включая небоссовые квесты), Nihilla, Pyet-A, Proto Bahamut и сборка базового капа.",
       "points": [
-        "Пройди стихийные и парные Proud-испытания (Blazing/Grounded/Stormy/Frigid Trial, парных драконов, The Wolf and the Veil), чтобы открыть верхний эшелон Proud.",
-        "Уничтожь три усиленных Nihilla-праймала: Furycane Nihilla («Calamity Incarnate»), Managarmr Nihilla («As Fierce as the Silver Wolf») и Vulkan Bolla Nihilla («Memories of Fire»).",
-        "Победи виверн Света и Тьмы — Radis Whitewyrm («Thunderbolts and Lightning») и Evyl Blackwyrm («Into the Abyss»), затем одолей меха-босса Pyet-A («The Automagod Strikes Back», стараясь ломать хвост ради Lunary Cells).",
-        "Выйди на Proto Bahamut («The Tale of Bahamut's Rage»): выбей и полностью пробуди Terminus Weapon для своего мейна (и по возможности для ИИ-отряда).",
-        "Собери боевой фундамент сигилов на мейна и ИИ: Damage Cap V ×4 (уровень 65), War Elemental (из Curio), Supplementary Damage, 100% крита (Critical Hit Rate + Overmastery + Wrightstone), классовый Awakening+, а на выживание — Potion Hoarder (ур. 15), Guts, Autorevive, Improved Dodge / Nimble Onslaught и Uplift."
+        "Пройди начальную волну Proud: одиночные испытания виверн (Blazing/Grounded/Stormy/Frigid Trial), небоссовые квесты (например, Worst Vacation Ever, Trade Barriers — без них следующая волна не откроется!), парных виверн (A Quest of Fire and Earth, A Quest of Frost and Storm) и «The Wolf and the Veil».",
+        "Победи троих усиленных Nihilla-праймалов (17 000 PWR): Furycane Nihilla («Calamity Incarnate»), Managarmr Nihilla («As Fierce as the Silver Wolf») и Vulkan Bolla Nihilla («Memories of Fire»), а затем Radis Whitewyrm («Thunderbolts and Lightning», 17 000 PWR, слаб к Тьме) и Evyl Blackwyrm («Into the Abyss», 17 000 PWR, слаб к Свету).",
+        "Одолей меха-босса Pyet-A («The Automagod Strikes Back», 18 000 PWR), оставляя живым красный генератор (Red Signal) и отрубая хвост ради Lunary Cells.",
+        "Выйди на рейд «The Tale of Bahamut's Rage» против Proto Bahamut (19 000 PWR): выбей (шанс около 20% за прохождение без дубликатов, либо позже выкуй у кузнеца за Ultimate Memories) и полностью пробуди Terminus Weapon.",
+        "Собери фундамент билда для всей четвёрки: Damage Cap Lv65 (4× Damage Cap V до Lv15 = 60 + 5 от пробуждённого Terminus и бонус Sigil Booster +1 ко всем чертам сигилов), удерживай Max HP не выше 45 000 ради Catastrophe (+50% ATK, +100% Damage Cap) через Tyranny, добавь War Elemental, Supplementary Damage, 100% крита, Awakening+ и обязательную выживаемость — Potion Hoarder Lv15, Guts, Autorevive, Improved Dodge, Nimble Onslaught и Uplift."
       ],
       "goals": [2, 3]
     },
     {
       "step": 4,
-      "stage": "Этап 4 · Вершины базы: Behemoth, Lucilius (The Final Vision и Zero), гаунтлеты и найм 1.2–1.3 героев",
-      "summary": "Фарм материалов на Tweyen, Seofon и Sandalphon, сигилы Alpha/Beta/Gamma и покорение самых тяжёлых боёв базы.",
+      "stage": "Этап 4 · Вершины базы: Behemoth, Lucilius (The Final Vision и Zero), гаунтлеты и 1.2–1.3 герои",
+      "summary": "Фарм на Tweyen, Seofon и Sandalphon, сбор Opus-сигилов Alpha/Beta/Gamma и победа над 10-минутным Zero.",
       "points": [
-        "Освой «Lock Horns» (Behemoth): бери Light-урон или War Elemental, не бегай за боссом впустую, фарми Revenant Medallions и Supreme Weapon Essence (3× Essence = 90 Medallions за карту) и найми Tweyen и Seofon у Siero.",
-        "Переключи SBA союзников в режим Hold и пройди «The Final Vision» (Lucilius ур. 200): сбивай 12 Labors и гаси Paradise Lost синхронным 4× Full Chain Burst (либо куполом Vane). Нафарми 3× Canaan Whitebloom для найма Sandalphon и Tears of the Apocalypse + Dark Residue на крафт Opus-сигилов Alpha, Beta и Gamma.",
-        "Пройди парный хаос «Dark Swordsman's Nightmare» (Bahamut Versa + Shadow Id), а также два босс-гаунтлета: «Pageant of Might and Magic» (5 последовательных встреч, отличный источник Berserker Echo+) и 9-волновой марафон «Zathba's 'Volunteers'».",
-        "Собрав Opus-сигилы (Alpha/Beta/Gamma), Potion Hoarder, Guts, Autorevive и Improved Dodge + Nimble Onslaught на всю четвёрку, победи супербосса «Zero» (Lucilius ур. 250 со стартом сразу в 2-й фазе и всеми 12 подвигами)."
+        "Освой «Lock Horns» против Behemoth (19 500 PWR, слаб к Свету): фарми Revenant Medallions и Supreme Weapon Essence (3× Essence = 90 Medallions за карту; быстрый фарм медалей также идёт в Extreme «Gulp... So These Are the Rumored Monsters») и найми Tweyen и Seofon у Siero.",
+        "После Proto Bahamut поговори с Sandalphon возле Quest Counter в Seedhollow ради «The Final Vision» (Lucilius, 21 000 PWR). Переведи Crew SBA Mode в Hold (Options → Game Options → Gameplay, оставив Override Hold SBA for Chain Bursting включённым), пройди «Seven Trumpets» / Twelve Labors (~85%–80% HP), переживи «Final Rebellion» (~60% HP) и срывай Paradise Lost 4× Full Burst. Скрафти у Siero Opus-сигилы Alpha, Beta и Gamma (идут с встроенным Damage Cap).",
+        "Сразу после первой победы в «The Final Vision» одновременно откроются 4 топ-квеста Proud: «Dark Swordsman's Nightmare» (22 500 PWR, Bahamut Versa + Shadow Id), гаунтлеты «Pageant of Might and Magic» (22 000 PWR, 6 боссов в 5 волнах, дроп Spartan Echo+) и «Zathba's 'Volunteers'» (22 000 PWR, 9 боссов в 5 волнах, дроп Berserker Echo+), а также супербосс «Zero» (30 000 PWR).",
+        "Поставив всем четверым Stun Power V (~250 Stun ради заморозки таймера через Link Time), Opus-сигилы, Improved Dodge и Nimble Onslaught (при HP до 40–45 тыс.), пройди 10-минутный «Zero» (сохраняя Link Time, диспел и Full Burst на финальный DPS-чек ~10% HP с 30%+ щитом и регеном) — первая победа сразу выдаст 3× Canaan Whitebloom для найма Sandalphon."
       ],
       "goals": [2, 3, 8]
     },
     {
       "step": 5,
-      "stage": "Этап 5 · Endless Ragnarok: Fatebreaker, 12 Ragnalia, Fraux/Fediel, Beelzebub и Omnis Zegalith",
-      "summary": "Прохождение всего сюжета DLC до «The Not Forgotten Sky», освоение Summons, Master Traits и Weapon Transcendence.",
+      "stage": "Этап 5 · Endless Ragnarok: Fatebreaker, Chaos → Chaos+ → Chaos++, полные ветки Fraux и Fediel, Beelzebub и Omnis Zegalith",
+      "summary": "Строгий порядок сюжета, побочек и боссов DLC до «The Not Forgotten Sky» с освоением Summons, Master Traits и Transcendence.",
       "points": [
-        "Выполнив условия входа (Proto Bahamut + Conflux Cycle 3), запусти сюжетную арку Endless Ragnarok и одолей Seofon и Tweyen в ранговом испытании «A Trial of Two Eternities», получив ранг Fatebreaker Skyfarer и доступ к тирам Chaos / Chaos+ / Chaos++.",
-        "Сразу освой новые системы усиления: экипируй Summons (копи шкалу на Primal Burst ради +35%+ к Damage Cap и взрывного урона), вкладывай MSP в 3 ветки Master Traits (Insight / Essence / Crux до 50 уровня) и запускай Weapon Transcendence (до 7-го ранга с переносимыми чертами на оружии).",
-        "Проходи сюжетные и побочные квесты Chaos / Chaos+ / Chaos++: победи «Jumbo Crab's Title Fight» (Fan-Fave Sumo Pincer) и последовательно одолей все 12 Ragnalia (Smiley, Earthchurner, Moonfall, Blacksteel, Blightbone, Cloudripper, Crimsoncrag, Endbringer, Flamegorger, Frosthelm, Gorefiend, Slaughter-Helm / Soulrot).",
-        "Заверши сюжетную линию Fraux (цепочка Shadows of the Past → Chaos++ бой «New World Order» против The World; Fraux и Fediel присоединятся бесплатно по сюжету, либо их можно нанять заранее за 2 Crewmate Cards каждую).",
-        "После ключевых Chaos++ квестов («Mazurka of War», «Lightning Strikes Twice») обязательно поговори с Fediel снаружи церкви в Folca — откроется финал «The Not Forgotten Sky» против Omnis Zegalith (открывает Defy Infinity). Параллельно одолей Chaos++ версию Beelzebub в «Let Chaos Reign»."
+        "Выполнив входные условия (Proto Bahamut и Conflux Cycle 3), вернись в Folca для стартовой сцены, затем поговори с Zathba's Henchman у доков/переулка Seedhollow — запустится «Epilogue: Endless Ragnarok» с вводным боем против Earthchurner Ragnalia (обучение Summons/Primal Burst), а затем «A Trial of Two Eternities» (Seofon и Tweyen → ранг Fatebreaker и тир Chaos). Сразу освой Summons (до 4 на команду + Primal Burst), Master Traits (Mastery на Lv100: Insight / Essence / Crux) и Weapon Transcendence у кузнеца.",
+        "Зачисти линейку Chaos (Smiley, Blacksteel + Slaughter-Helm, Cloudripper, «Jumbo Crab's Title Fight», до «One-Woman Army») и сдай ранговый квест на Chaos+ — «Bestial Earth» (Earthchurner Ragnalia, 26 000 PWR, Harvestglow Thicket).",
+        "На тире Chaos+ пройди 1-ю половину ветки Fraux и ключевые охоты: 1) поговори с Fraux в Zathba's Bar (Seedhollow) → «Gods of a World Beyond» → 3× «Shadows of the Past» (Vitality / Sequestration / Dread) → «A Glint of Things to Come» (3-минутный сбор Sephira Lusters в «Bring Light to the World»); 2) зачисти Chaos+ Key Quests («Bestial Frost», «Bestial Blaze», «Revenge of the Ooze», «Abandon Hope» — авто-катсцена с Роланом одновременно откроет «Wildfire» и «Permafrost» на Phondam Isles и Conflux Cycle 5); 3) после «Wildfire» и «Permafrost» вернись к Fraux за «Hidden Gems of Aquila» → победи Aquila Ruby Golem в «Sephira's Sanguine Glimmer» (собирай откалывающиеся Blood Rubies) → забери Crewmate Card: Fraux и найми её у Siero!",
+        "Закрыв Chaos+ Key Quests, пройди ранговый квест на Chaos++ — «Lightning Strikes Twice» (Dawncrasher Whitewyrm, Hushed Pulpit). Затем зачищай волну Chaos++ Key Quests («All-Consuming Darkness», «March of Lost Souls», «Supernatural Appetite for Meat», «Roar from the Heavens», «Terror from the Moon» — Pyet-A, Blood Moon) и пройди возле церкви в Folca тройную цепочку бесплатного найма Fediel («Trial of Vermillion and Emerald» → «Trial of Azure and Gold» → «Trial of White and Black» → Crewmate Card: Fediel).",
+        "Заверши 2-ю половину ветки Fraux и финал Fediel на Chaos++: 1) с нанятой Fraux после «Supernatural Appetite for Meat» возьми в Zathba's Bar «Reviving The Devil» (трансценденция её Defender-оружия Mephisto's Waltz у кузнеца → отчёт Fraux), а после «Roar from the Heavens» и «Terror from the Moon» возьми «Into the Sephira Abyss» → победи The World в «New World Order» и сдай квест Fraux (откроется и «The Eternal Grind»); 2) пройди открывшийся по прогрессии Chaos++ бой «A Prayer for Black Wings' Demise» (усиленный Lucilius в Zero Meridian) → поговори с Fediel возле церкви в Folca → победи 4 волны «Mazurka of War» (Crimsoncrag → Gorefiend → Moonfall → Endbringer) → СНОВА поговори с Fediel снаружи церкви в Folca → победи Omnis Zegalith в «The Not Forgotten Sky» (35 000 PWR, открывает Defy Infinity и Master Level 50). Параллельно закрой «Let Chaos Reign» (Beelzebub в Throne Room)."
       ],
       "goals": [4, 5, 9]
     },
     {
       "step": 6,
       "stage": "Этап 6 · Полное покорение The Conflux (Cycles 1–5, Beelzebub, Albacore и 4 типа Dexterity's Way)",
-      "summary": "Прохождение высших циклов соло-рогалика, победа над Cycle 5 Beelzebub и сбор редких комнат.",
+      "summary": "Прохождение всех циклов соло-рогалика, сбор всех 4 мини-игр и победа над Albacore.",
       "points": [
-        "По ходу и после сюжета Endless Ragnarok пройди Cycle 4: Illusion (боссы уровня Conflux Taurus, прокачка дерева Resonance) и выйди в Cycle 5: Coronation.",
-        "В Cycle 5 грамотно комбинируй Auras в зелёных комнатах Limbo's Way за Conflux Points (CP) и сундуки Fortune's Way, чтобы подойти к финальной фиолетовой комнате Warlord's Way и победить Cycle 5 Beelzebub (ключ к Transcendence Ascension-оружия).",
-        "Во время забегов целенаправленно заходи в комнаты Strife's Way: Bizarre, пока не встретишь и не одолеешь Albacore (награда: Albacore Blade, призыв Albacore для фарма MSP и трофей «Whoa-Whoa Yeaaah!»).",
-        "В развилках Cycle 3–5 выбирай жёлтые порталы Dexterity's Way до тех пор, пока не пройдёшь все 4 типа небоевых испытаний: Slime Chase, Spot the Difference (включая вариант с Red Tri-Stars), Mirage Stone Collection и Platforming Trial."
+        "После выхода в Chaos открой и пройди Cycle 4: Illusion (босс Conflux Taurus, фарм Mythic Artifacts и прокачка дерева Resonance за постоянные RP).",
+        "После победы в Cycle 4 и Chaos+ квесте «Abandon Hope» (Blightbone Ragnalia) открой финальный Cycle 5: Coronation. В Limbo's Way не копи CP (при вайпе или конце забега они сгорают) — трать их на рероллы и стакай одинаковые Auras (Warfare, Destruction, Chaos; Vitality/Fortification на выживание; Calamity → Salvation вроде Hopeless Impasse) и победи Beelzebub в финальной Warlord's Way.",
+        "Во время забегов на Cycles 3–5 целенаправленно выбирай красные порталы с пометкой «Strife's Way: Bizarre» (или «Fiend's Way: Bizarre»), пока не встретишь и не убьёшь Albacore до конца таймера комнаты — получишь трофей «Whoa-Whoa Yeaaah!» и призыв Albacore III.",
+        "На развилках Cycles 3–5 всегда заходи в жёлтые порталы Dexterity's Way до победного закрытия всех 4 видов испытаний: Slime Chase, Spot the Difference, Mirage Stone Collection и «напёрстки» / выбор нужной цели из троих (здесь же ловится редкая троица в красных костюмах для побочки «Chasing Rumors: Red Tri-Stars» у Tense Man в Tredame) — трофей «Ganbare Ganbare Danchou!»."
       ],
-      "goals": [6]
+      "goals": [4, 6]
     },
     {
       "step": 7,
-      "stage": "Этап 7 · Сцены 2.0.2 в Lyria's Journal, фейт-эпизоды всех 28 героев и 19 личных боёв",
-      "summary": "Финальная зачистка архивных сцен, найм оставшихся Crewmate-героев, прокачка до 100 уровня и единый проход по фейтам.",
+      "stage": "Этап 7 · Архив 2.0.2 в Lyria's Journal, фейт-эпизоды всех 28 героев и 19 личных боёв",
+      "summary": "Просмотр 7 сцен патча 2.0.2, добор оставшихся карт, прокачка уровней через Slimepede и единый проход по фейтам.",
       "points": [
-        "Открой Lyria's Journal → Main Story → Prologue и посмотри «A Grand Voyage Begins» и «A Boundless Question», затем в Main Story → Chapter 1 посмотри все пять сцен экипажа: «The Skybound Guardian», «Helmsman», «Mage», «Sniper» и «Rose».",
-        "Найми оставшихся героев за Crewmate Cards (включая Beatrix и Eustace из Endless Ragnarok), подними уровень героев (Fraux и Fediel строго до 100 уровня!) и сохрани один универсальный пресет сигилов (Damage Cap V ×4, Crit, Stamina/Tyranny, Potion Hoarder, Guts, Autorevive, Improved Dodge).",
-        "По очереди пройди фейт-эпизоды всех 28 героев: 19 базовых + Tweyen и Eustace (#3); Seofon и Sandalphon по 11 записей (#8); Beatrix, Gallanza, Maglielle и Fraux по 11 записей + Addendum Fraux «At the End of the World» (после New World Order и 100 ур.) + Epilogue Fediel «Inherit the Past» с финальным боем (#9).",
-        "Во время прохождения фейт-эпизодов лично отыграй боевые эпизоды (Episode 4 / Episode 8, перекидывая универсальный пресет сигилов) за каждого из 19 персонажей списка цели #10 — так цели #3, #8, #9 и #10 сойдутся одновременно без лишнего гринда."
+        "Открой меню паузы → Lyria's Journal → Main Story → Prologue («A Grand Voyage Begins», «A Boundless Question»), а затем Chapter 1 («The Skybound Guardian», «The Skybound Helmsman», «The Skybound Mage», «The Skybound Sniper», «The Skybound Rose») и досмотри каждую сцену целиком.",
+        "Добери недостающие Crewmate Cards (из 21 доступной в игре, включая 5 карт за побочки Seedhollow/Tredame и 4 синих маркера подбора в Chapter Select в главах 5, 6, 8 и 9 с безопасным выходом через Hallowed Ground / Return to Town) и найми всех недостающих героев, включая Eustace и Beatrix. Докачай Fraux и Fediel до 100-го уровня (книгами из Fortune's Way или в Maniac «Slimepede»).",
+        "Сохрани один универсальный Loadout сигилов (Party / Gear → Loadouts) и перекидывай его на каждого героя перед боевыми эпизодами (для командных эпизодов вручную ставь нужного героя в Slot 1 через Edit Party!).",
+        "Закрой фейт-эпизоды всех 28 героев (#3, #8, #9), включая сюжетный Addendum Fraux «At the End of the World» и сольный финальный бой Epilogue Fediel «Inherit the Past», лично проведя боевые эпизоды всех 19 героев цели #10."
       ],
       "goals": [3, 7, 8, 9, 10]
     }
@@ -136,160 +136,715 @@
     {
       "n": 1,
       "missable": false,
-      "where": "Главы Prologue → Final Chapter: Id → постгейм Chapter Ø: Skybound Heart (Folca, Seedhollow и Grandcypher)",
-      "how": "Пройти всю основную кампанию базовой игры от Пролога до победы над Angra Mainyu и финальной дуэли с Id / Bahamut Versa, после чего завершить истинный постгейм-эпилог Chapter Ø: Skybound Heart. После титров Final Chapter: Id в журнале появится задача выполнить 8 поручений Ролана (Roland's Journal): ищи на Quest Counter квесты со специальной оранжево-красной иконкой по цепочке Easy → Normal → Hard → Very Hard → Extreme, собирая фрагменты журнала и повышая ранг Skyfarer. После сбора всех записей вернись на палубу Grandcypher и одолей Bahamut Versa Omega.",
-      "tactics": "Кампанию комфортно проходить на любом уровне сложности, держа в отряде 1 стабильного хилера/саппорта (например, Katalina или Cagliostro) и не забывая тратить MSP в ветках Mastery. В бою с Angra Mainyu всегда фокусируй ядро и сбивай сферы на фазах перегруза. В Chapter Ø главная ловушка — нехватка ранга: если очередная запись Roland's Journal не появилась, проверь вкладку Key Quests и пройди квест повышения ранга сложности. Перед Bahamut Versa Omega на палубе вкачай основное оружие до 100+ уровня и поставь минимум Guts + Potion Hoarder, чтобы пережить его широкие лучи и AoE-взрывы.",
-      "checklistNotes": [
-        { "item": "Prologue → Chapter 9", "tip": "Линейная кампания по островам Зегагранде. Забирай сюжетные Crewmate Cards в главах 3, 6 и 8 и открой The Conflux в Seedhollow в 6-й главе." },
-        { "item": "Final Chapter: Id", "tip": "Финальный штурм Pillar of Vayoi, бой с Angra Mainyu и развязка с Id. После титров Id бесплатно присоединяется к экипажу." },
-        { "item": "Roland's Journal (8 записей)", "tip": "Ищи на Quest Counter квесты с оранжево-красной иконкой от Easy до Extreme. Не пропускай ранговые квесты, иначе следующие записи не откроются." },
-        { "item": "Chapter Ø: Skybound Heart", "tip": "Собрав весь журнал Ролана, иди на палубу Grandcypher и победи Bahamut Versa Omega — получишь истинную концовку базы и дорогу к Maniac → Proud." }
+      "where": "Главы Prologue — Final Chapter: Id и постгейм Chapter Ø: Skybound Heart (Folca, Seedhollow и Grandcypher)",
+      "how": "Пройти всю сюжетную кампанию базовой игры от Пролога до победы над Angra Mainyu и финальной дуэли с Id / Bahamut Versa, после чего завершить постгейм-главу Chapter Ø: Skybound Heart, выполнив помеченные задания Rolan's Journal и победив Bahamut Versa Omega на палубе Grandcypher.",
+      "steps": [
+        "Пройди главы Prologue — Chapter 9 на любой комфортной сложности, вкладывая MSP в ветки Offense и Defense Mastery активного отряда.",
+        "Забери сюжетные Crewmate Cards в главах 3 (Io в Folca), 6 и 8 (Siero), а в 6-й главе до отлёта на остров Dahli поговори у доков Seedhollow с Zathba's Henchman (Rilla), чтобы сразу открыть «Back Alley Mystery» (The Conflux Cycle 1 + Crewmate Card).",
+        "Пройди Final Chapter: Id на Pillar of Vayoi (Angra Mainyu и финальное столкновение с Id / Bahamut Versa) — после титров Id бесплатно вступит в экипаж и начнётся Chapter Ø: Skybound Heart.",
+        "На Quest Counter выполняй квесты со специальной красно-оранжевой ромбовидной иконкой со скрещёнными мечами (Rolan's Journal / «Finish the Jobs Rolan Started»), поднимаясь через Easy, Normal, Hard, Very Hard и Extreme.",
+        "Если новые ромбовидные метки перестали появляться, переключись на вкладку Key Quests текущей сложности и пройди квест повышения ранга Skyfarer (до Veteran Skyfarer, а затем «License to Thrill» против Furycane для Extreme).",
+        "В ходе Hard-квестов Chapter Ø посмотри сюжетную сцену, выдающую Special Crewmate Cards для Gallanza и Maglielle у Siero.",
+        "Закрыв все поручения Rolan's Journal, поднимись на палубу Grandcypher и одолей Bahamut Versa Omega (включая эпизод управления Proto Bahamut) — откроется сложность Maniac и дорога к Proud."
+      ],
+      "tactics": "Кампанию легко пройти на любой сложности, держа одного саппорта/хилера (Katalina или Cagliostro) и регулярно качая оружие у кузнеца. Главный подвох Chapter Ø — формулировка про 8 поручений: счётчик отслеживает 8 сюжетных вех, но реальных квестов с красно-оранжевой иконкой больше и они завязаны на рост ранга Skyfarer через Key Quests. Перед битвой с Bahamut Versa Omega прокачай оружие мейна до 100+ уровня и поставь Guts + Potion Hoarder, чтобы не падать от широких лучей по палубе.",
+      "subguides": [
+        {
+          "title": "Основная кампания (Prologue — Chapter 9)",
+          "unlock": "Доступна со старта новой игры",
+          "steps": [
+            "Иди по сюжетным маркерам через Folca, Seedhollow и острова Зегагранде, вкладывая MSP в базовые узлы Mastery всех четырёх активных героев.",
+            "Забери 3 автоматические Crewmate Cards: в 3-й главе (поговори с Io в Folca), в 6-й главе (у Siero перед отбытием из Seedhollow) и в 8-й главе (у Siero перед входом в замок Seedhollow Castle).",
+            "В 6-й главе до вылета на Dahli Island найди у причала Seedhollow Zathba's Henchman (Rilla) и выполни «Back Alley Mystery» в переулке — откроешь Cycle 1 режима The Conflux и заберёшь ещё одну Crewmate Card.",
+            "Попутно на Quest Counter выполни «Saga Grande: The Beginning» (после 3-й главы), «The Saga Continues: Ice» и «The Saga Continues: Fire» (после 8-й главы) — ещё 3 Crewmate Cards."
+          ],
+          "tip": "После титров работает Chapter Select — любые пропущенные сундуки, крабы и 4 синие точки подбора Crewmate Cards из Endless Ragnarok в главах 5, 6, 8 и 9 всегда можно быстро забрать позже."
+        },
+        {
+          "title": "Final Chapter: Id (Angra Mainyu и Bahamut Versa)",
+          "unlock": "Завершение Chapter 9",
+          "steps": [
+            "Поднимись по Pillar of Vayoi до Angra Mainyu: фокусируй центральное ядро и уходи от линейных разломов и лучей по полу.",
+            "На перегрузах Angra Mainyu немедленно переключайся на призванные сферы и уничтожай их до взрыва, оставляя SBA на открытое ядро.",
+            "В финальном бою с Id / Bahamut Versa уклоняйся сквозь широкие тёмные волны и лучи, наказывая босса в окнах Break.",
+            "Досмотри титры — Id бесплатно станет играбельным героем, а игра переведёт тебя в постгейм Chapter Ø: Skybound Heart."
+          ],
+          "tip": "После титров у тебя открывается весь постгейм, Quest Counter высших сложностей и свободный Chapter Select."
+        },
+        {
+          "title": "Chapter Ø: сбор записей Rolan's Journal (Easy — Extreme)",
+          "unlock": "Автоматически после титров Final Chapter: Id",
+          "steps": [
+            "Открой Quest Counter и отбирай задания с красно-оранжевым ромбом со скрещёнными мечами — это поручения Rolan's Journal.",
+            "Последовательно зачищай помеченные квесты на Easy, Normal и Hard; при повышении до Veteran Skyfarer заберёшь ещё одну Crewmate Card.",
+            "Как только на текущем уровне сложности ромбов не осталось, пройди все Key Quests этой сложности и ранговое испытание (в том числе «License to Thrill» против Furycane на Halewind Altar ради Extreme — выдаст 12-ю базовую Crewmate Card!).",
+            "На Hard-этапе Chapter Ø просмотри сюжетную сцену с Gallanza и Maglielle — она выдаст их уникальные Special Crewmate Cards для найма у Siero.",
+            "Зачисти оставшиеся ромбовидные задания на Very Hard и Extreme, пока в журнале не соберётся вся история Ролана и не загорится финальный маркер на корабле."
+          ],
+          "tip": "Не пугайся, если выполнил уже 8 заданий, а сюжет ещё не сдвинулся: всего помеченных заданий больше восьми, просто доведи цепочку до конца Extreme."
+        },
+        {
+          "title": "Финал Chapter Ø: Bahamut Versa Omega на палубе Grandcypher",
+          "unlock": "Сбор всех записей Rolan's Journal",
+          "steps": [
+            "Улучши оружие основного отряда минимум до 100 уровня и экипируй Guts + Potion Hoarder.",
+            "Выйди на палубу Grandcypher и начни бой с Bahamut Versa Omega.",
+            "Пережидай сметающие лучи и круговые залпы перекатом или блоком, срывай фазу зарядки через SBA и бей в Break.",
+            "В кульминационной сцене, получив прямое управление Proto Bahamut, доведи бой до конца и открой сложность Maniac."
+          ],
+          "tip": "Сразу после этого открывается Maniac (включая «Slimepede» для фарма MSP/книг) и остаётся один шаг до Proud — закрыть Maniac Key Quests и «The Final Report»."
+        }
       ]
     },
     {
       "n": 2,
       "missable": false,
-      "where": "Quest Counter · сложности Extreme (4 «Wings of…») и Proud (от The Final Report до Zero и гаунтлетов)",
-      "how": "Последовательно пройти весь ключевой квестовый босс-контент базовой игры: 4 стихийные виверны «Wings of…» на Extreme, ранговый квест на Proud («The Final Report»), трёх усиленных Nihilla-праймалов, виверн Света и Тьмы («Thunderbolts and Lightning», «Into the Abyss»), меха-босса Pyet-A («The Automagod Strikes Back»), Proto Bahamut («The Tale of Bahamut's Rage» — ради Terminus Weapons), Behemoth («Lock Horns»), двойной бой «Dark Swordsman's Nightmare», оба босс-гаунтлета («Pageant of Might and Magic» и «Zathba's 'Volunteers'») и обе версии Lucilius («The Final Vision» и «Zero»).",
-      "tactics": "Базовый эндгейм-билд для Proud/Lucilius/Zero: 1) Урон — полностью пробуждённое Terminus Weapon (с Proto Bahamut, даёт Sigil Booster +1 ко всем чертам), Damage Cap V ×4 (уровень 65), War Elemental (из Curio), 1–3× Supplementary Damage V (или Berserker Echo+ из Pageant), 100% крита (Critical Hit Rate + Overmastery + Wrightstone), Tyranny + Stamina и классовый сигил Awakening+; после первых побед над Lucilius добавляй Opus-сигилы Alpha (обычные атаки), Beta (скиллы) или Gamma (Link Attack / спецатаки и усиление SBA). 2) Выживаемость (ОБЯЗАТЕЛЬНО!) — Potion Hoarder (ур. 15), Guts, Autorevive, Improved Dodge + Nimble Onslaught и Uplift. 3) Для Lucilius ОБЯЗАТЕЛЬНО переведи SBA у ИИ-союзников в режим Hold, чтобы вручную прожимать 4× Full Chain Burst точно под Paradise Lost (или бери Vane с куполом Rampart). В «Zero» бой начинается сразу со 2-й фазы со всеми 12 Labors, провал подвига навсегда режет макс. HP — держи идеальные уклонения и не жалей SBA на срыв смертельных оменов.",
-      "checklistNotes": [
-        { "item": "4 × «Wings of…» (Extreme)", "tip": "Wings of Conflagration (Vrazarek), Wings of Upheaval (Corvell), Wings of the Storm (Elusious), Wings of Rime (Wilinus) — разминка перед их Proud-версиями." },
-        { "item": "The Final Report (Proud Rank-Up)", "tip": "Bahamut Versa (10 000 PWR): береги SBA под DPS-чек фазового перехода, уклоняйся от серийных лучей и волн пламени." },
-        { "item": "Три Nihilla-варианта (Proud)", "tip": "Calamity Incarnate (Furycane Nihilla), As Fierce as the Silver Wolf (Managarmr Nihilla) и Memories of Fire (Vulkan Bolla Nihilla) — 16 000 PWR, агрессивный Bloodthirst." },
-        { "item": "Thunderbolts and Lightning / Into the Abyss", "tip": "Radis Whitewyrm (Свет, паралич и лучи) и Evyl Blackwyrm (Тьма, купола и сферы). Возьми очищение дебаффов или резист к параличу." },
-        { "item": "The Automagod Strikes Back (Pyet-A)", "tip": "Уклонись от стартового рывка и 360°-взмаха. В фазе генераторов ломай все кроме 1 и не давай поглощать одинаковый цвет подряд (Signal+). Жёлтый = гексы, красный = лазеры сверху, синий = вращающиеся лучи. Ломай хвост ради Lunary Cells." },
-        { "item": "The Tale of Bahamut's Rage (Proto Bahamut)", "tip": "В 1-й фазе стреляй из пушек по сферам (главный приоритет — красная сфера, не перегревай орудие), копи SBA на DPS-чек Supernova. Фарми здесь Terminus Weapons." },
-        { "item": "Lock Horns (Behemoth)", "tip": "Уязвим к Свету. Не бегай за его рывками — стой и наказывай на разворотах. Для 10 идеальных блоков удобна Charlotta или Improved Guard. Главный источник Revenant Medallions." },
-        { "item": "The Final Vision и Zero (Lucilius)", "tip": "12 Labors (сбив перьев/мечей, стихийные печати, DPS/стаггер-чеки; провал режет макс. HP) + Paradise Lost (срывай 4× Full Burst с SBA на Hold или переживай Rampart Vane). Zero (ур. 250) стартует сразу во 2-й фазе со всеми 12 подвигами." },
-        { "item": "Dark Swordsman's Nightmare", "tip": "Одновременный бой с Bahamut Versa и Shadow Id. Ручное переключение цели, фокус по одной цели, Improved Dodge / Mirror Image против перекрёстных ваншотов и придержанные SBA под Reason's Transcendence." },
-        { "item": "Pageant of Might and Magic / Zathba's 'Volunteers'", "tip": "Pageant — 5 последовательных боссов (Gerasene → Gallanza → Maglielle → Earthwyrm/Quakadile → Pyet-A, дроп Berserker Echo+). Zathba's 'Volunteers' — марафон из 9 волн до Behemoth: экономь зелья и не сливай Full Burst на добивании." }
+      "where": "Quest Counter · сложности Extreme (4 «Wings of…») и Proud (от The Final Report до Lucilius Zero и гаунтлетов)",
+      "how": "Пройти всю ключевую квестовую босс-линейку базовой игры: 4 виверны «Wings of…» на Extreme, ранговый Proud-бой «The Final Report» (11 000 PWR), всю лестницу Proud до трёх Nihilla-праймалов, Radis Whitewyrm («Thunderbolts and Lightning»), Evyl Blackwyrm («Into the Abyss»), Pyet-A («The Automagod Strikes Back»), Proto Bahamut («The Tale of Bahamut's Rage»), Behemoth («Lock Horns»), Lucilius («The Final Vision» и 10-минутный «Zero»), двойной бой «Dark Swordsman's Nightmare» и оба гаунтлета («Pageant of Might and Magic» и «Zathba's 'Volunteers'»).",
+      "steps": [
+        "На сложности Extreme (7 000 PWR) победи все четыре виверны «Wings of…»: Conflagration (Firewyrm), Upheaval (Earthwyrm), Storm (Windwyrm) и Rime (Icewyrm).",
+        "После Chapter Ø закрой все Maniac Key Quests и пройди ранговый Proud-бой «The Final Report» против Bahamut Versa (11 000 PWR) — получишь ранг Zegagrande Legend и доступ к полной сетке Proud.",
+        "Пройди начальную лестницу Proud (не пропуская небоссовые задания!): одиночные испытания Blazing/Grounded/Stormy/Frigid Trial + небоссовые Proud-квесты (Worst Vacation Ever, Trade Barriers и др.) → парных виверн (A Quest of Fire and Earth, A Quest of Frost and Storm) → «The Wolf and the Veil» (Gallanza и Maglielle) и тройку Nihilla (17 000 PWR).",
+        "Одолей Radis Whitewyrm и Evyl Blackwyrm (17 000 PWR), затем Pyet-A («The Automagod Strikes Back», 18 000 PWR) и выйди на Proto Bahamut («The Tale of Bahamut's Rage», 19 000 PWR) ради Terminus Weapon (держи Max HP не выше 45 000 ради Catastrophe и доведи Damage Cap до 65 уровня).",
+        "Настрой Crew SBA Mode на Hold: в меню паузы зайди в Options → Game Options → Gameplay → Crew SBA Mode → Hold (и оставь «Override Hold SBA for Chain Bursting» включённым, чтобы ИИ сам подхватывал твой Full Burst; во время боя режим быстро проверяется/переключается через верхний слот Communication Wheel — Touchpad на PlayStation или кнопка колеса чата на ПК).",
+        "Победи Behemoth в «Lock Horns» (19 500 PWR), затем поговори с Sandalphon возле Quest Counter в Seedhollow и пройди «The Final Vision» (Lucilius, 21 000 PWR), нафармив материалы на Opus-сигилы Alpha, Beta и Gamma.",
+        "Сразу после первой победы в «The Final Vision» одновременно откроются 4 высших Proud-квеста — зачисти «Dark Swordsman's Nightmare» (22 500 PWR), «Pageant of Might and Magic» (22 000 PWR), «Zathba's 'Volunteers'» (22 000 PWR) и 10-минутного супербосса «Zero» (30 000 PWR)."
+      ],
+      "tactics": "Базовая математика эндгейма Proud/Lucilius/Zero: 1) Damage Cap Lv65 (+250% к базовому потолку) = 4× Damage Cap V на Lv15 (60) + 5 уровней от полностью пробуждённого Terminus Weapon + Sigil Booster (+1 ко всем надетым сигилам). 2) Catastrophe Lv25 (+50% ATK, +100% Damage Cap) работает строго при Max HP не выше 45 000 — удерживай здоровье ниже порога сигилом Tyranny. 3) Opus-сигилы с Lucilius работают как отдельные множители ПОВЕРХ Lv65 и всегда имеют встроенный Damage Cap: Alpha (+40% к капу обычных/уникальных атак; на Lv30 SBA ускоряет набор SBA союзникам), Beta (+50% к капу скиллов; на Lv30 SBA режет откаты), Gamma (+30% к общему капу; на Lv30 SBA даёт щит до 50 000 HP). Две копии дают Lv30 и освобождают слоты старых Damage Cap V под Supplementary Damage, Stun Power и выживание. 4) Обязательная страховка на Lucilius и Zero: Potion Hoarder Lv15, Guts, Autorevive, Improved Dodge, Nimble Onslaught, Uplift и Crew SBA Mode = Hold (Options → Game Options → Gameplay или верхний слот Communication Wheel в бою).",
+      "subguides": [
+        {
+          "title": "4 × «Wings of…» (Extreme, 7 000 PWR)",
+          "unlock": "Ранг Veteran Skyfarer и прогрессия Extreme-квестов после кампании",
+          "steps": [
+            "«Wings of Conflagration» (The Phondam Isles): Vrazarek Firewyrm (Огонь, уязвим к ВОДЕ). Уходи от огненных дорожек и круговых выдохов, наказывай посадку после пикирования.",
+            "«Wings of Upheaval» (Sheerstone Altar, Dahli Island): Corvell Earthwyrm (Земля, уязвим к ВЕТРУ). Перепрыгивай ударные волны и шипы от ударов лапами, бей в хвост и лапы на Break.",
+            "«Wings of the Storm» (Halewind Altar, Ainsteddo Archipelago East): Elusious Windwyrm (Ветер, уязвим к ОГНЮ). Проходи серии вихрей и рывков идеальными перекатами.",
+            "«Wings of Rime» (Felfrost Altar): Wilinus Icewyrm (Лёд, уязвим к ЗЕМЛЕ). Избегай замораживающих луж и ледяных кристаллов, при необходимости бери резист к Glaciate или очищение."
+          ],
+          "tip": "Эти бои заранее знакомят с базовыми паттернами стихийных виверн перед их усиленными Proud-версиями (Blazing/Grounded/Stormy/Frigid Trial)."
+        },
+        {
+          "title": "The Final Report (ранговый Proud-бой, Bahamut Versa, 11 000 PWR)",
+          "unlock": "Завершение всех Maniac Key Quests (отмечены иконкой мечей/ключа)",
+          "steps": [
+            "Подними мощь отряда к 11 000+ PWR, поставь Guts, Autorevive и Potion Hoarder и переведи Crew SBA Mode в Hold.",
+            "Держись сбоку от корпуса Bahamut Versa во время серийных рывков и уклоняйся сквозь огненные волны точно по вспышке.",
+            "Береги 4× Full Burst строго под фазовый перегруз и DPS-чек арены — синхронная ульта срывает каст и переводит босса в долгий Break.",
+            "После победы ты получишь ранг Zegagrande Legend и откроешь Proud-лестницу (если следующие Proud-боссы перестали открываться, проверь, что закрыл ВСЕ небоссовые Proud-квесты текущей волны — вроде Worst Vacation Ever и Trade Barriers, а также парных драконов и The Wolf and the Veil)."
+          ],
+          "tip": "В Endless Ragnarok «The Final Report» дополнительно приносит Ultimate Memories для прямой ковки Terminus Weapons у кузнеца."
+        },
+        {
+          "title": "Три Nihilla-праймала (Proud, 17 000 PWR)",
+          "unlock": "Зачистка начальных испытаний Proud (одиночных и парных виверн, небоссовых квестов и «The Wolf and the Veil»)",
+          "steps": [
+            "«Calamity Incarnate» (Pillar of Vayoi): Furycane Nihilla — в Bloodthirst ставит вихревые клетки и ураганные барьеры; немедленно ломай вихри/тотемы, держи блок или идеальные перекаты и заливай урон после срыва щита (первая победа даёт Enmity V+).",
+            "«As Fierce as the Silver Wolf» (Pillar of Vayoi): Managarmr Nihilla — сверхбыстрые ледяные телепорты и падающие ледяные кристаллы; ломай кристаллы, блокируй ледяной град и придерживай SBA на срыв Bloodthirst (первая победа даёт Break Assassin V+).",
+            "«Memories of Fire» (17 000 PWR): Vulkan Bolla Nihilla — уходи от концентрических лавовых волн по краю арены, пережидай извержения в блоке и бей открывающееся ядро после обвала."
+          ],
+          "tip": "Не пытайся размениваться с Nihilla-праймалами во время активного Bloodthirst — сначала сними опасные кристаллы/вихри и дождись окна после фазовой атаки."
+        },
+        {
+          "title": "Thunderbolts and Lightning и Into the Abyss (Proud, 17 000 PWR)",
+          "unlock": "Зачистка волны Nihilla-праймалов и сопутствующих Proud-квестов",
+          "steps": [
+            "«Thunderbolts and Lightning» (Radis Whitewyrm, Свет, уязвим к ТЬМЕ, 17 000 PWR): возьми резист к параличу или саппорта с очищением. Приоритетно сбивай призванные световые сферы до их детонации, уклоняйся от перекрёстных лучей и наказывай посадку.",
+            "«Into the Abyss» (Evyl Blackwyrm, Тьма, уязвим к СВЕТУ, 17 000 PWR): быстро уничтожай тёмные сферы, пока они не накрыли арену взрывами, выходи из куполов тьмы в Overdrive и сбивай стаггер после приземления."
+          ],
+          "tip": "На обоих драконах быстрый фокус по сферам предотвращает цепной вайп ИИ-союзников."
+        },
+        {
+          "title": "The Automagod Strikes Back (Pyet-A, Proud, 18 000 PWR)",
+          "unlock": "Победа над Radis Whitewyrm и Evyl Blackwyrm",
+          "steps": [
+            "На первой секунде боя сделай уклонение вбок от стартового рывка и 360-градусного разворота хвостом.",
+            "Прицельно атакуй и отруби хвост Pyet-A — это главный источник редких Lunary Cells для пробуждения эндгейм-оружия.",
+            "В фазе стихийных генераторов (красные, синие и жёлтые тетраэдры) первым делом уничтожай ЖЁЛТЫЕ (паралич, гексы на полу и рывки) и СИНИЕ (заморозка Glaciate и вращающиеся лучи), а живым оставляй КРАСНЫЙ генератор — Pyet-A поглотит наименее опасный Red Signal (лёгкий ожог).",
+            "В фазе лазерной сетки и Signal+ не стой в центре пересечения лучей, перепрыгивай или идеально перекатывайся сквозь вращающиеся полосы и держи Full Burst на добивание последних 15–20% HP."
+          ],
+          "tip": "Правило «оставляем только красный генератор» радикально упрощает бой как в соло с ИИ, так и в коопе."
+        },
+        {
+          "title": "The Tale of Bahamut's Rage (Proto Bahamut, Proud, 19 000 PWR)",
+          "unlock": "Победа над Pyet-A («The Automagod Strikes Back»)",
+          "steps": [
+            "В фазе на палубе Grandcypher сразу садись за бортовые турели и расстреливай сферы: главный приоритет — КРАСНЫЕ/оранжевые сферы (вызывают цепной взрыв и срывают сокрушительный удар по кораблю) и жёлтые/оранжевые сферы, держащие щит на кристаллах. Стреляй очередями, чтобы орудие не перегревалось.",
+            "Когда Proto Bahamut падает лапами на палубу, слезай с пушки и фокусируй кристаллы и рог максимальным уроном.",
+            "На касте Skyfall немедленно уходи в безопасный край/укрытие палубы; на Supernova пережидай трекинговые глифы и взрывы, держа 4× Full Burst (Crew SBA Mode = Hold) строго на финальный DPS-чек у последних ~15% HP.",
+            "Фарми этот квест ради Terminus Weapons (базовый шанс дропа ~20% за прохождение без дубликатов среди нанятых героев; в Endless Ragnarok альтернативно куются у кузнеца за Ultimate Memories)."
+          ],
+          "tip": "Первая победа над Proto Bahamut открывает сразу два ключевых пути: появление Sandalphon в Seedhollow («The Final Vision») и доступ к сюжету Endless Ragnarok (в связке с Conflux Cycle 3)."
+        },
+        {
+          "title": "Lock Horns (Behemoth, Proud, 19 500 PWR)",
+          "unlock": "Доступен в Proud после Proto Bahamut (контент обновления 1.2)",
+          "steps": [
+            "Возьми Light-урон или сигил War Elemental — Behemoth уязвим к Свету.",
+            "Не бегай за его бешеными рывками по кругу: держись ближе к центру, читай разворот и наказывай в коротких паузах после прыжка и размашистых свайпов лапами.",
+            "Для побочки на 10 идеальных блоков возьми Improved Guard или Charlotta (Noble Strategy / Rising Cut).",
+            "Фарми здесь прямые дропы Supreme Weapon Essence и Revenant Medallions (30 Medallions = 1 Essence; 3 Essence = найм Tweyen или Seofon у Siero)."
+          ],
+          "tip": "Если Proud-версия идёт медленно, Revenant Medallions легко дофармить в Extreme-квесте «Gulp... So These Are the Rumored Monsters»."
+        },
+        {
+          "title": "The Final Vision (Lucilius, Proud, 21 000 PWR, 60 минут)",
+          "unlock": "Победить Proto Bahamut («The Tale of Bahamut's Rage»), затем поговорить с Sandalphon возле Quest Counter в Seedhollow",
+          "steps": [
+            "Включи Crew SBA Mode = Hold (Options → Game Options → Gameplay, оставив «Override Hold SBA for Chain Bursting» включённым) и надень Improved Dodge + Nimble Onslaught + Potion Hoarder + Guts + Autorevive. На 0-й секунде (Фаза 0) сразу переживай стартовый Paradise Lost перекатами сквозь веерные лазеры и расширяющиеся кольца (или в куполе Rampart у Vane).",
+            "На первом Overdrive (примерно на ~85%–80% HP) запускается фаза «Seven Trumpets» — три последовательных испытания Twelve Labors. За КАЖДЫЙ проваленный труд Lucilius вешает на команду постоянный стакающийся дебафф Max HP Down!",
+            "Труд 1 (Круги/печати): сразу беги сам по ВНЕШНЕМУ кольцу арены и наступай на круги активного цвета, СТРОГО обходя фиолетовые — внутренние круги обычно закрывает ИИ.",
+            "Труд 2 (Сферы / Ruin): ударь центральное стихийное ядро, чтобы перекрасить фиолетовые сферы и сделать их уязвимыми, затем сразу беги ломать самую ДАЛЬНЮЮ от союзников сферу.",
+            "Труд 3 (Три апокалиптических меча / Halphas): жёсткий DPS-чек — фокусируй тот же меч, что и ИИ; сломанный меч можно ПОДНЯТЬ и швырнуть в оставшиеся мечи ради быстрого сбития.",
+            "На ~60% HP начинается переход во 2-ю фазу с кастом «Final Rebellion» (замедляющие фиолетовые лужи и самонаводящиеся лучи — уходи к краю и перекатывайся по ритму вспышек). На кастах Paradise Lost и Gopherwood Ark немедленно жми 4× Full Burst — в бой ворвётся Sandalphon с Overburst, сорвёт экранный ваншот и даст гигантское окно урона.",
+            "Фарми «The Final Vision» (побочка <10 минут даёт дополнительный Dark Residue) ради Tears of the Apocalypse и Dark Residue на крафт Opus-сигилов Alpha, Beta и Gamma у Siero."
+          ],
+          "tip": "Первая победа в «The Final Vision» одновременно открывает на доске Proud все четыре финальных испытания базы: «Dark Swordsman's Nightmare», «Pageant of Might and Magic», «Zathba's 'Volunteers'» и «Zero»."
+        },
+        {
+          "title": "Zero (Lucilius v1.3.1, Proud, 30 000 PWR, строгий лимит 10 минут)",
+          "unlock": "Открывается в Proud сразу после первой победы в «The Final Vision»",
+          "steps": [
+            "Ключевые отличия Zero от «The Final Vision»: 1) жёсткий лимит 10 минут вместо 60; 2) ускоренный и более плотный стартовый Paradise Lost и дополнительные перекрывающие атаки прямо поверх Twelve Labors; 3) частые телепорты Люцилия, ломающие длинные станы, и ещё более суровые штрафы Max HP Down; 4) финальный DPS-чек на ~10% HP («The End»), где босс вешает на себя 30%+ Damage Cut / DEF-бафф и постоянную регенерацию HP!",
+            "Подготовь билд строго под DPS-гонку: Terminus Weapon (держи Max HP не выше 40–45 тыс. ради Catastrophe и защиты от пороговых атак), Opus Alpha/Beta/Gamma, Supplementary Damage, War Elemental, Improved Dodge, Nimble Onslaught, Potion Hoarder, Guts и Autorevive. Не бери Flight over Fight без полной компенсации урона — упрёшься в таймер.",
+            "Обязательно поставь ВСЕМ ЧЕТЫРЁМ героям Stun Power V (цель ~250 Stun): быстрый пробив стаггера включает Link Time, который буквально ЗАМОРАЖИВАЕТ 10-минутный таймер и даёт бесплатный бурст.",
+            "Для соло с ИИ отлично работает тройка Sandalphon + Cagliostro + Eugen (хил, диспел защитных баффов, стабильный урон с дистанции; каждому надень Improved Dodge и Nimble Onslaught). На Twelve Labors строго бери внешние круги и дальние сферы на себя.",
+            "На ~10% HP («The End») обязательно сохрани полный Link Time, заряженный 4× Full Burst и диспел (Cagliostro / Captain / Sandalphon), чтобы снять его 30%+ щит и прожечь регенерацию до истечения 10 минут (уложишься в 8 минут — получишь дополнительный Canaan Whitebloom ×1). Первая победа сразу выдаст 3× Canaan Whitebloom для найма Sandalphon."
+          ],
+          "tip": "Если не хватает 30–40 секунд до победы, почти всегда виноват недостаток Stun Power у ИИ или потраченный раньше 10% HP Link Time."
+        },
+        {
+          "title": "Dark Swordsman's Nightmare (Bahamut Versa + Shadow Id, Proud, 22 500 PWR)",
+          "unlock": "Открывается в Proud одновременно с «Zero» сразу после первой победы в «The Final Vision»",
+          "steps": [
+            "Переведи фиксацию цели на ручное управление и фокусируй одного босса за раз (обычно выгоднее первым выбить более подвижного Shadow Id, удерживая Bahamut Versa в поле зрения камеры).",
+            "Надень Improved Dodge (или используй Mirror Image у Yodarha / неумираемость Vaseraga), чтобы переживать перекрёстные лучи и AoE-наложения обоих боссов.",
+            "Держи Crew SBA Mode = Hold и отдавай 4× Full Burst строго на момент входа одного из боссов в Reason's Transcendence / Overdrive, срывая экранный взрыв.",
+            "После падения первого босса оставшийся добивается по стандартным окнам Break."
+          ],
+          "tip": "Всегда смещайся так, чтобы оба босса находились перед тобой — слепой луч Versa из-за спины снимает Guts и Autorevive мгновенно."
+        },
+        {
+          "title": "Гаунтлеты: Pageant of Might and Magic и Zathba's 'Volunteers' (Proud, 22 000 PWR)",
+          "unlock": "Оба открываются в Proud одновременно сразу после первой победы в «The Final Vision»",
+          "steps": [
+            "«Pageant of Might and Magic» (22 000 PWR, 6 боссов в 5 волнах, отличный фарм Spartan Echo+ и редких сигилов): 1) Gerasene → 2) Gallanza → 3) Maglielle → 4) парная волна Corvell Earthwyrm и Quakadile → 5) финальный Pyet-A (оставляй красный генератор!).",
+            "«Zathba's 'Volunteers'» (22 000 PWR, 9 боссов в 5 волнах, главный фарм Berserker Echo+): 1) Ancient Dragon и Goblin Warrior → 2) Rock Golem ×2 → 3) Tayu'itar и Tayu'itar MKII → 4) Vrazarek Firewyrm и Infernadile → 5) финальный Behemoth.",
+            "В обоих гаунтлетах НЕ сливай 4× Full Burst на добивании последних 5–10% HP босса — переноси полную шкалу SBA в следующую парную волну, чтобы мгновенно выключить одного из двух боссов на старте.",
+            "Potion Hoarder Lv15, Guts и Autorevive обязательны на всех четырёх героях ради стабильного прохождения всех пяти волн."
+          ],
+          "tip": "«Pageant of Might and Magic» заметно мягче «Zathba's 'Volunteers'» — начни с него, чтобы разогреться и выбить полезные V+ сигилы."
+        }
       ]
     },
     {
       "n": 3,
       "missable": false,
-      "where": "Quest Counter → Fate Episodes · Siero's Knickknack Shack (найм Crewmate Cards и Special Crewmate Card)",
-      "how": "Разблокировать и пройти все фейт-эпизоды 19 базовых персонажей (6 стартовых: Captain Gran/Djeeta, Katalina, Rackam, Io, Eugen, Rosetta; 12 за Crewmate Cards: Lancelot, Vane, Percival, Siegfried, Charlotta, Yodarha, Narmaya, Zeta, Vaseraga, Ferry, Ghandagoza, Cagliostro; 1 сюжетный: Id), а также Tweyen (v1.2) и Eustace (Endless Ragnarok). У каждого персонажа 11 записей (Prologue + Episodes 1–9 + Epilogue); боевые эпизоды 4 и 8 награждают дополнительными слотами сигилов, а сюжетные — постоянными бонусами HP и ATK.",
-      "tactics": "Где брать Crewmate Cards: сюжетные главы 3, 6 и 8, ранговые вехи Quest Counter, обмен Gold Dalia Badges у Siero и сундуки через Chapter Select (видны на карте). Eustace берётся за обычную Crewmate Card у Siero, а для бесплатного найма Tweyen обменяй у Siero её Special Crewmate Card за 3× Supreme Weapon Essence (= 90× Revenant Medallions из Extreme «Gulp... So These Are the Rumored Monsters» или Proud «Lock Horns»). Если какой-то эпизод серый — прокачай уровень персонажа и продвинь основной сюжет. Помни про совет по Proto Bahamut: до выбивания Terminus для мейна (или до открытия ковки в Endless Ragnarok) не спеши выкупать весь ростер сразу, если хочешь сузить пул дропа.",
-      "checklistNotes": [
-        { "item": "6 стартовых + Id (7 героев)", "tip": "Captain (Gran/Djeeta), Katalina, Rackam, Io, Eugen, Rosetta доступны сразу; Id открывается после Final Chapter: Id." },
-        { "item": "12 Crewmate-героев базы", "tip": "Lancelot, Vane, Percival, Siegfried, Charlotta, Yodarha, Narmaya, Zeta, Vaseraga, Ferry, Ghandagoza, Cagliostro — по 1 Crewmate Card у Siero." },
-        { "item": "Tweyen (v1.2)", "tip": "Бесплатно через Siero Treasure Trade: 1 Special Crewmate Card = 3× Supreme Weapon Essence (либо 90× Revenant Medallions из Бегемота / Rumored Monsters)." },
-        { "item": "Eustace (Endless Ragnarok)", "tip": "Новый стрелок-молниеносец DLC: открывается через стандартную Crewmate Card у Siero's Knickknack Shack." },
-        { "item": "Совмещение с целью #10", "tip": "Проходя боевые Episode 4 и Episode 8 за героев из списка цели #10, держи их под своим управлением — засчитается сразу в обе цели." }
+      "where": "Quest Counter → Fate Episodes · Siero's Knickknack Shack (Crewmate Cards и Special Crewmate Cards)",
+      "how": "Разблокировать и пройти все фейт-эпизоды 21 героя: 19 базовых персонажей (6 стартовых + 12 за Crewmate Cards + сюжетный Id), а также Tweyen (v1.2) и Eustace (Endless Ragnarok). У каждого героя 11 записей (Prologue, Episodes 1–9, Epilogue); боевые эпизоды 4 и 8 открывают дополнительные слоты сигилов, а сюжетные дают постоянные бонусы HP и ATK.",
+      "steps": [
+        "Пройди 11 записей 6 стартовых героев (Captain Gran/Djeeta, Katalina, Rackam, Io, Eugen, Rosetta) и сюжетного Id (присоединяется после Final Chapter: Id).",
+        "Собери минимум 14 обычных Crewmate Cards (из 21 доступной в игре — см. точный список ниже) для найма 12 Crewmate-героев базы, Eustace (#3) и Beatrix (#9). Не трать карты на ранний найм Fraux и Fediel!",
+        "Если ещё не выбил Terminus Weapon на мейна с Proto Bahamut (и не планируешь ковать его у кузнеца в Endless Ragnarok), придержи выкуп лишних Crewmate-героев до получения нужного Terminus.",
+        "Открой Tweyen бесплатно через Siero → Treasure Trade за 3× Supreme Weapon Essence (= 90× Revenant Medallions из «Lock Horns» или Extreme «Gulp... So These Are the Rumored Monsters»; в новых версиях также принимается обычная Crewmate Card).",
+        "Открой Eustace за 1 обычную Crewmate Card у Siero's Knickknack Shack.",
+        "Подними уровни героев книгами опыта из «Slimepede» (Maniac) или Fortune's Way (Conflux) под пороги открытия (Ep. 5 — Lv20+, Ep. 8 — Lv50+, Ep. 9 и Epilogue — Lv60+ и завершённый Chapter Ø) и пройди все 11 записей каждого героя, совмещая боевые эпизоды с целью #10."
+      ],
+      "tactics": "Где быстро качать уровни и MSP всем 28 героям: на Quest Counter открой вкладку Maniac → квест «Slimepede» (3-минутное выживание на арене слаймов). Бери стрелка с быстрым AoE (Rackam, Eugen или Tweyen) и бегай по кругу, особенно проверяя возвышенную заднюю часть арены — там случайно спавнится редкий радужный Prismatic Slime, который сразу сыпет гору MSP, Knickknack Vouchers, Damascus Ingots и Ambrosia! Точная схема сольного фарма Gold Dalia Badges на Crewmate Card (7 штук у Siero): Gold Badge Tickets падают за первые прохождения квестов; чтобы гарантированно получать Gold Dalia Badges соло с ИИ, СНАЧАЛА запусти Quick Quest в режиме Open с включённой тратой Gold Badge Tickets, а затем на экране подтверждения задания (Check Current Quest → Matchmaking Settings) переключи Matchmaking с Open на Closed и нажми Ready (если сразу выбрать Closed, игра не позволит запустить Quick Quest с тикетами!).",
+      "subguides": [
+        {
+          "title": "Точный список всех источников Crewmate Cards (21 карта при нужных 14)",
+          "unlock": "Кампания, Quest Counter, Chapter Select (Endless Ragnarok), побочки Seedhollow/Tredame и Siero's Knickknack Shack",
+          "steps": [
+            "Основной сюжет базы (3 карты): Глава 3 (поговори с Io в Folca), Глава 6 (Siero перед отлётом из Seedhollow), Глава 8 (Siero перед замком Seedhollow Castle).",
+            "Серия Saga Grande на Quest Counter (3 карты): «Saga Grande: The Beginning» (Normal, после 3-й главы), «The Saga Continues: Ice» (Normal, после 8-й главы), «The Saga Continues: Fire» (Normal).",
+            "Эндгейм Quest Counter и звания базы (5 карт): «Hide and Chic» (Hard), «Wings of Antiquity» (Very Hard), «No One Likes Leftovers» (Very Hard, Tayu'itar), автоматическая награда за повышение до Veteran Skyfarer в Chapter Ø, а также 12-я базовая карта за прогрессию Chapter Ø и разблокировку сложности Extreme (после Very Hard Key Quests и рангового квеста «License to Thrill» против Furycane на Halewind Altar). Городские побочки жителей в Folca (52) и Seedhollow (58) НЕ выдают Crewmate Card — гриндить их ради карт не нужно!",
+            "Обмен Gold Dalia Badges у Siero (1 карта): 7× Gold Dalia Badges у Siero's Knickknack Shack (соло с ИИ: запусти Quick Quest в режиме Open с включёнными Gold Badge Tickets → на экране Check Current Quest → Matchmaking Settings переключи с Open на Closed → Ready).",
+            "4 синие точки подбора Endless Ragnarok через Chapter Select (4 карты): загрузи главу через Chapter Select и сразу открой карту — добавленная Crewmate Card отмечена ярким синим/звёздным маркером сокровищ! Подбери карту, дождись уведомления/автосейва у ближайшего Hallowed Ground и безопасно выходи в город через Return to Town (проходить главу до босса НЕ нужно!): 1) Глава 5 («Avia's Trap», Leautagne Island) — разбей ледяной кристалл (ice crystal) на пути ДО главной сюжетной точки; 2) Глава 6 («Relics in the Sand», Dahli Island) — в пустынной зоне рядом с участками перемещения разбей преграждающий объект/глыбу в боковом кармане по маркеру на карте; 3) Глава 8 («Another Round of Duels», Seedhollow Castle) — после того как Ролан откроет путь, в прямом тёмном коридоре с колоннами осмотри боковую платформу и разбей разрушаемый объект; 4) Глава 9 («Tainted Wind», Pillar of Vayoi) — в боковом кармане/руинах вдоль подъёма к переходам по Пиллару (ориентируйся на звёздный маркер карты).",
+            "5 карт за побочные квесты Endless Ragnarok в Seedhollow и Tredame (5 карт): «Back Alley Mystery» (переулок Seedhollow, Rilla с 6-й главы), «More Strangeness Afoot» (переулок Seedhollow, NPC Dagger — пройти Conflux Cycle 2), «Chasing Rumors: The Silver Grail» (переулок Seedhollow, Alleyway Bonebroth — убить King Silverslime в Strife's Way на Cycle 2+), «Chasing Rumors: The Golden Grail» (Tredame, Alleyway Bonebroth — убить King Goldslime в Strife's Way на Cycle 3) и «Chasing Rumors: Red Tri-Stars» (Tredame, Tense Man — встретить красную троицу в Dexterity's Way на Cycle 3+)."
+          ],
+          "tip": "Всего в игре 21 обычная Crewmate Card при потребности ровно в 14 (12 базовых + Eustace + Beatrix), поэтому даже без фарма Gold Dalia Badges ты с огромным запасом наймёшь всех героев (если не тратить карты на бесплатных Fraux и Fediel)."
+        },
+        {
+          "title": "6 стартовых героев, Id и 12 базовых Crewmate-героев (19 персонажей базы)",
+          "unlock": "6 стартовых с Пролога; Id после Final Chapter: Id; 12 Crewmate-героев по 1 карте у Siero",
+          "steps": [
+            "Стартовая шестёрка и Id: Captain (Gran/Djeeta), Katalina, Rackam, Io, Eugen, Rosetta и Id.",
+            "12 Crewmate-героев базы: Lancelot, Vane, Percival, Siegfried, Charlotta, Yodarha, Narmaya, Zeta, Vaseraga, Ferry, Ghandagoza и Cagliostro.",
+            "Пороги открытия поздних фейт-эпизодов: Episode 5 требует Lv20+ и прогресс кампании; Episode 8 (соло-бой, даёт +1 слот сигила) — Lv50+ и позднюю кампанию; Episode 9 — Lv60+ (после 9-й главы); Epilogue — Lv60+ и завершение Chapter Ø.",
+            "Проходя боевые эпизоды 4 и 8 за героев из списка цели #10 (Katalina, Io, Eugen, Rosetta, Lancelot, Vane, Percival, Charlotta, Yodarha, Narmaya, Vaseraga, Ferry, Ghandagoza), лично управляй ими с универсальным пресетом сигилов."
+          ],
+          "tip": "Все новые герои при найме на высоком ранге Skyfarer автоматически получают повышенный стартовый уровень — добивать до Lv60 придётся лишь единицам."
+        },
+        {
+          "title": "Tweyen (v1.2) и Eustace (Endless Ragnarok)",
+          "unlock": "Tweyen — 3× Supreme Weapon Essence (= 90 Revenant Medallions) у Siero; Eustace — 1 обычная Crewmate Card у Siero",
+          "steps": [
+            "Tweyen: нафарми 3× Supreme Weapon Essence прямым дропом из Proud «Lock Horns» (Behemoth) или обменяй 90× Revenant Medallions (30:1 у Siero) из «Lock Horns» / Extreme «Gulp... So These Are the Rumored Monsters» на её Special Crewmate Card (либо используй обычную Crewmate Card в поздних патчах).",
+            "Eustace: обменяй 1 стандартную Crewmate Card у Siero's Knickknack Shack.",
+            "Прокачай обоих до Lv60+ (через Maniac «Slimepede» или книги опыта из Conflux) и пройди все 11 записей (Prologue, Episodes 1–9, Epilogue) каждого."
+          ],
+          "tip": "Ни Tweyen, ни Eustace не входят в список 19 героев цели #10, поэтому их эпизоды проходятся в любом удобном темпе; сама Tweyen вдобавок идеальна для быстрого фарма «Slimepede»."
+        }
       ]
     },
     {
       "n": 4,
       "missable": false,
-      "where": "Кампания расширения Endless Ragnarok · Seedhollow, Folca и Sky's Providence (Chaos → Chaos+ → Chaos++)",
-      "how": "Открыть и полностью пройти сюжетную линию Endless Ragnarok до финальной миссии «The Not Forgotten Sky», включая сюжетные расследования Fraux и Fediel и побочные квесты DLC. Условия входа в кампанию DLC: пройти базовый сюжет (включая Chapter Ø), одолеть Proto Bahamut в «The Tale of Bahamut's Rage» и завершить Cycle 3: Procession в The Conflux. Затем одолеть Seofon и Tweyen в «A Trial of Two Eternities» ради ранга Fatebreaker, пройти ключевые охоты Chaos / Chaos+ / Chaos++ (цепочка Fraux Shadows of the Past → New World Order, затем Mazurka of War и Lightning Strikes Twice), поговорить с Fediel снаружи церкви в Folca и победить Omnis Zegalith в «The Not Forgotten Sky».",
-      "tactics": "Базовый билд из Proud быстро упрётся в потолок на Chaos+ и Chaos++, поэтому сразу используй три новые опоры прогрессии Endless Ragnarok: 1) Summons и Primal Burst — подбирай призывы под стихию/бафф и прожимай Primal Burst на окнах стаггера ради +25% к наносимому урону и +35%+ к Damage Cap; 2) Master Traits — открываются после Fatebreaker и 100 уровня, качаются за MSP до 50 уровня в трёх стилях (Insight, Essence, Crux) и радикально перестраивают ротацию; 3) Weapon Transcendence (до 6-го ранга в Chaos+ и 7-го ранга в Chaos++, включая Terminus) — переносит важные черты прямо в оружие и освобождает слоты сигилов под Raw ATK / Overmastery и комфорт (Guts, Autorevive, Potion Hoarder). Для «The Not Forgotten Sky» (рек. мощь 35 000+, 60 минут, Summons разрешены) при желании забери все 3 доп. награды: до 20 минут (Curio), 2× Full Burst (Azurite Shard) и без Critical Condition (Daybreak Merit).",
-      "checklistNotes": [
-        { "item": "Условия старта Endless Ragnarok", "tip": "Пройти «The Tale of Bahamut's Rage» (Proto Bahamut на Proud) и Cycle 3: Procession в The Conflux." },
-        { "item": "Старт арки и ранг Fatebreaker", "tip": "Пройди вводный бой с Earthchurner Ragnalia (обучение Summons / EX и Primal Burst) и победи Seofon + Tweyen в «A Trial of Two Eternities»." },
-        { "item": "Сюжетная ветка Fraux", "tip": "Запросы Shadows of the Past (Vitality, Sequestration, Dread) и кульминация в Chaos++ квесте «New World Order» (The World). Открывает Fraux бесплатно." },
-        { "item": "Сюжетная ветка Fediel и побочки DLC", "tip": "Пройди ключевые квесты Chaos++ («Mazurka of War», «Lightning Strikes Twice» и побочки Seedhollow/Folca) — затем найди Fediel СНАРУЖИ церкви в Folca." },
-        { "item": "Финал «The Not Forgotten Sky»", "tip": "Sky's Providence, Chaos++, 35 000+ PWR: усмири силы шестерых и победи Omnis Zegalith. Открывает высший тир сложности Defy Infinity." }
+      "where": "Кампания расширения Endless Ragnarok · Folca, Seedhollow (Zathba's Bar, Tredame) и Sky's Providence (Chaos → Chaos+ → Chaos++)",
+      "how": "Полностью пройти сюжет расширения Endless Ragnarok до финала «The Not Forgotten Sky» против Omnis Zegalith, закрыв всю 5-ступенчатую ветку Fraux (от «Gods of a World Beyond» до «Hidden Gems of Aquila», «Reviving The Devil» и «Into the Sephira Abyss» → «New World Order»), всю ветку Fediel (три испытания стихий возле церкви в Folca, «A Prayer for Black Wings' Demise» и «Mazurka of War») и побочные квесты DLC в Folca, Seedhollow и Tredame.",
+      "steps": [
+        "Выполни входные условия DLC: победи Proto Bahamut («The Tale of Bahamut's Rage») и пройди Cycle 3: Procession в The Conflux.",
+        "Вернись в Folca ради вступительной катсцены, затем поговори с Zathba's Henchman у доков/переулка Seedhollow — запустится сюжетная арка «Epilogue: Endless Ragnarok» с вводным боем против Earthchurner Ragnalia (обучение Summons и Primal Burst), а вслед за ним ранговый бой «A Trial of Two Eternities» (Seofon и Tweyen → ранг Fatebreaker и сложность Chaos).",
+        "Пройди ключевую линейку Chaos (до «One-Woman Army») и победи Earthchurner Ragnalia в ранговом квесте «Bestial Earth» (26 000 PWR, Harvestglow Thicket) — откроется сложность Chaos+.",
+        "В начале Chaos+ начни ветку Fraux в Zathba's Bar (Seedhollow): «Gods of a World Beyond» → трио «Shadows of the Past» (Vitality / Sequestration / Dread) → «A Glint of Things to Come» («Bring Light to the World», сбор Sephira Lusters).",
+        "Пройди Chaos+ Key Quests («Bestial Frost», «Bestial Blaze», «Revenge of the Ooze» и «Abandon Hope» — после «Abandon Hope» автоматически запустится катсцена с Роланом о Conflux, которая сразу откроет оба парных Chaos+ квеста на The Phondam Isles: «Wildfire» и «Permafrost», а также Conflux Cycle 5). После «Wildfire» и «Permafrost» вернись к Fraux за «Hidden Gems of Aquila» → пройди «Sephira's Sanguine Glimmer» (Aquila Ruby Golem, собирай Blood Rubies) → получи Crewmate Card: Fraux и найми её у Siero!",
+        "Закрыв все Chaos+ Key Quests, пройди ранговый квест на Chaos++ — «Lightning Strikes Twice» (Dawncrasher Whitewyrm, Hushed Pulpit / Ainsteddo Archipelago East).",
+        "На тире Chaos++ закрывай волну Chaos++ Key Quests («All-Consuming Darkness», «March of Lost Souls», «Supernatural Appetite for Meat», «Roar from the Heavens», «Terror from the Moon» — Pyet-A, Blood Moon) и параллельно закрой обе ветки: у церкви в Folca пройди 3 испытания Fediel («Trial of Vermillion and Emerald» → «Azure and Gold» → «White and Black» → Crewmate Card: Fediel), а в Zathba's Bar у Fraux — «Reviving The Devil» (трансценденция Mephisto's Waltz у кузнеца) и «Into the Sephira Abyss» (победа над The World в «New World Order» → открывает и «The Eternal Grind»).",
+        "Пройди открывшийся по прогрессии Chaos++ обязательный бой «A Prayer for Black Wings' Demise» (усиленный Lucilius в Zero Meridian) → поговори с Fediel возле церкви в Folca (откроется «Mazurka of War») → пройди 4-волновой «Mazurka of War» → СНОВА поговори с Fediel снаружи церкви в Folca (откроется «The Not Forgotten Sky») → закрой побочки Seedhollow/Tredame («More Strangeness Afoot», серия «Chasing Rumors») и победи Omnis Zegalith в «The Not Forgotten Sky» (открывает Defy Infinity и кап Master Level 50)."
+      ],
+      "tactics": "Базовый Proud-билд упирается в потолок уже на Chaos+, поэтому сразу используй три столпа усиления Endless Ragnarok: Summons (до 4 штук в слотах команды + Primal Burst), Master Traits (Mastery на Lv100, три гибко настраиваемых стиля Insight / Essence / Crux за MSP) и Weapon Transcendence у кузнеца (поднимает лимит Damage Cap и расширяет потолок HP для Catastrophe вплоть до 200 000 HP). Подробные боевые разборы боссов Chaos / Chaos+ / Chaos++ (включая Aquila Ruby Golem, Ennugi, Primeval Proto Bahamut, Pyet-A Blood Moon, «A Prayer for Black Wings' Demise», «Mazurka of War», The World, «The Eternal Grind», Beelzebub и Omnis Zegalith) вынесены в цель #5 без дублирования.",
+      "subguides": [
+        {
+          "title": "Новые системы усиления DLC: Summons, Master Traits и Weapon Transcendence",
+          "unlock": "Summons — на старте «Epilogue: Endless Ragnarok»; Master Traits и Transcendence — после Fatebreaker (Lv100)",
+          "steps": [
+            "Summons и Primal Burst: экипируй до 4 Summons в слотах команды (пассивные бонусы вроде War Elemental, Stout Heart и статов работают на ВЕСЬ отряд, даже из запасных слотов!). В бою атаки, Link Attacks и SBA заполняют общую шкалу Summons — активируй призыв и Primal Burst в окна Break/стаггера ради скачка урона и потолка Damage Cap.",
+            "Master Traits: открываются для героев 100-го уровня после ранга Fatebreaker в меню Mastery → Master Traits. Трать MSP на повышение Master Level (после «The Not Forgotten Sky» кап вырастет до 50) и собирай наборы черт в трёх стилях — Insight, Essence и Crux (узлы и стиль можно свободно перенастраивать под нужную ротацию, открывая ранговые перки стиля).",
+            "Weapon Transcendence и ковка Terminus у кузнеца: подойди к Кузнецу (Blacksmith) в Folca или Seedhollow. Там же в Endless Ragnarok можно напрямую выковать Terminus Weapon без RNG за Ultimate Memories (из «The Final Report» и «The Tale of Bahamut's Rage») или за Mythic Artifacts из Conflux Cycle 4+ (для Seofon, Tweyen, Sandalphon, Fraux и Fediel). На полностью пробуждённом оружии запускай Weapon Transcendence за материалы Chaos / Chaos+ / Chaos++ и Conflux Cycle 5 — это резко поднимает потолок урона, расширяет лимит HP для Catastrophe до 200 000 HP и позволяет переносить/свапать нужные черты прямо в оружие."
+          ],
+          "tip": "Первым делом после Fatebreaker подними Master Traits мейна за MSP из «Slimepede» и запусти Weapon Transcendence на его Terminus Weapon — это даст самый быстрый скачок силы перед Chaos+."
+        },
+        {
+          "title": "Старт арки и полная карта прогрессии тиров: Chaos → Chaos+ → Chaos++",
+          "unlock": "Proto Bahamut («The Tale of Bahamut's Rage») + Conflux Cycle 3: Procession",
+          "steps": [
+            "Старт «Epilogue: Endless Ragnarok»: вернись в Folca (авто-катсцена), затем найди Zathba's Henchman у доков/переулка Seedhollow и поговори с ним — сюжетная ветка «Epilogue: Endless Ragnarok» сразу запустит вводный бой против Earthchurner Ragnalia (обучение Summons и Primal Burst), а вслед за ним «A Trial of Two Eternities» (Seofon и Tweyen → ранг Fatebreaker и тир Chaos).",
+            "Chaos → Chaos+: зачищай Chaos Key Quests (оранжевая иконка меча): «You're Being Watched», «In the Depths of Madness», «Sun Blotter», «Pilgrims of Self-Delusion», «Nightmare Valley», «Gray Gear Reverberance», «Spear of the Invincible» и «One-Woman Army». Затем победи Earthchurner Ragnalia в ранговом квесте «Bestial Earth» (26 000 PWR, Harvestglow Thicket) — откроется тир Chaos+.",
+            "Chaos+ → Chaos++: пройди Chaos+ Key Quests («Incoming!», «Bestial Frost», «Bestial Blaze», «Revenge of the Ooze», «Abandon Hope» → авто-катсцена с Роланом одновременно открывает «Wildfire» и «Permafrost» на The Phondam Isles, а также Conflux Cycle 5). Закрыв все Chaos+ Key Quests, победи Dawncrasher Whitewyrm в ранговом квесте «Lightning Strikes Twice» (Hushed Pulpit / Ainsteddo Archipelago East) — откроется доска Chaos++.",
+            "Карта прогрессии Chaos++ (ранг Fatebreaker): сразу за «Lightning Strikes Twice» последовательно открываются волны Chaos++ Key Quests — «All-Consuming Darkness» (Woelord Blackwyrm), «March of Lost Souls» (Soulrot Ragnalia — открывает 3 испытания Fediel в Folca), «Supernatural Appetite for Meat» (Ennugi — открывает «Reviving The Devil» у Fraux), «Roar from the Heavens» (Primeval Proto Bahamut) и «Terror from the Moon» (Pyet-A, Blood Moon — оба открывают «Into the Sephira Abyss» у Fraux).",
+            "Как открываются высшие бои Chaos++: дальнейшая зачистка Chaos++ Key Quests сама открывает на Quest Counter ОБА ключевых сражения — «A Prayer for Black Wings' Demise» (усиленный Lucilius; НЕ требует отдельной победы над базовым Zero или завершения всех 3 испытаний Fediel!) и «Let Chaos Reign» (Beelzebub в Throne Room; открывается глубокой прогрессией Chaos++ и НЕ блокируется прохождением Conflux Cycle 5, хотя Cycle 5 очень полезен ради трансценденции оружия)."
+          ],
+          "tip": "Если нужный квест Chaos++ ещё не виден на доске, просто зачисти все оставшиеся непройденные Chaos++ Key Quests с оранжевой иконкой меча."
+        },
+        {
+          "title": "Полная 5-шаговая сюжетная ветка Fraux (Zathba's Bar, Seedhollow)",
+          "unlock": "Открывается в Chaos+ сразу после победы в «Bestial Earth»",
+          "steps": [
+            "Шаг 1 — «Gods of a World Beyond» (Chaos+): зайди в Zathba's Bar в Seedhollow, поговори с Fraux и прими квест. Пройди на Quest Counter все три задания «Shadows of the Past»: Vitality (Furycane Alterphase, Halewind Altar), Sequestration (Managarmr Alterphase, Felfrost Altar) и Dread (Vulkan Bolla Alterphase, The Phondam Isles), затем вернись к Fraux.",
+            "Шаг 2 — «A Glint of Things to Come» (Chaos+): возьми у Fraux следующий запрос и запусти на Quest Counter 3-минутный квест сбора «Bring Light to the World» (The Hills, Ainsteddo Archipelago East). Задача — бегать по локации и собирать светящиеся Sephira Lusters (вехи доп. целей — 40 / 90 / 105 штук, за 105 даётся Daybreak Merit; бери мобильного героя с рывками и быстро прочищай маршруты), после завершения вернись к Fraux.",
+            "Шаг 3 — «Hidden Gems of Aquila» и БЕСПЛАТНЫЙ НАЙМ FRAUX (Chaos+): зачисти Chaos+ Key Quests («Revenge of the Ooze», «Abandon Hope», «Wildfire» и «Permafrost»), вернись к Fraux за «Hidden Gems of Aquila» и запусти открывшийся Chaos+ бой «Sephira's Sanguine Glimmer» (Aquila Ruby Golem на Sheerstone Altar, Dahli Island). В бою пробивай голема и подбирай откалывающиеся от него красные фрагменты Blood Rubies; после победы сдай квест Fraux в Zathba's Bar и получи Crewmate Card: Fraux — найми её у Siero!",
+            "Шаг 4 — «Reviving The Devil» (Chaos++): когда Fraux уже в отряде, она АВТОМАТИЧЕСКИ приносит с собой своё Defender-оружие Mephisto's Waltz. Пройди Chaos++ Key Quest «Supernatural Appetite for Meat» (Ennugi, 33 000 PWR), затем поговори с Fraux в Zathba's Bar. Подойди к Кузнецу (Blacksmith), проверь требуемые материалы (из Chaos++ / Conflux Cycle 5) и проведи первую Weapon Transcendence для Mephisto's Waltz (откроет трансцендентный тир, узлы в Mastery и черты вроде DMG Cap Ecru). После трансценденции просто вернись в Zathba's Bar и доложи Fraux — отдельного боя в этом шаге нет!",
+            "Шаг 5 — «Into the Sephira Abyss» → «New World Order» (Chaos++): завершив «Reviving The Devil» и пройдя Chaos++ квесты «Roar from the Heavens» (Primeval Proto Bahamut) и «Terror from the Moon» (Pyet-A, Blood Moon), прими у Fraux в Zathba's Bar квест «Into the Sephira Abyss». Он откроет на Quest Counter бой «New World Order» против The World — победи The World, вернись к Fraux и сдай квест ради Azurite's Splendor, Celestial Terra V+ и доступа к Chaos++ реваншу «The Eternal Grind»!"
+          ],
+          "tip": "Crewmate Card: Fraux выдаётся ещё в Chaos+ за «Hidden Gems of Aquila» («Sephira's Sanguine Glimmer») — не трать на неё 2 обычные Crewmate Cards!"
+        },
+        {
+          "title": "Сюжетная ветка Fediel, «A Prayer for Black Wings' Demise» и открытие «The Not Forgotten Sky»",
+          "unlock": "Выход в Chaos++ («Lightning Strikes Twice») и победа в «March of Lost Souls»",
+          "steps": [
+            "Пройди Chaos++ квест «March of Lost Souls» (Soulrot Ragnalia), затем отправляйся в Folca и подойди к Fediel возле церкви — она выдаст 3 последовательных испытания для бесплатного найма.",
+            "Испытание 1 — «Trial of Vermillion and Emerald»: принеси 6× Primordial Fire и 6× Primordial Wind (оба падают в Chaos+ квесте «Wildfire» на The Phondam Isles — Sunburst Firewyrm + Gravestorm Wildwyrm, открывается авто-катсценой с Роланом после «Abandon Hope»).",
+            "Испытание 2 — «Trial of Azure and Gold»: принеси 6× Primordial Water и 6× Primordial Earth (оба падают в парном Chaos+ квесте «Permafrost» на The Phondam Isles, 30 000 PWR — Terracore Earthwyrm [слаб к Ветру] + Glacierborn Icewyrm [слаб к Земле], используй шоковые турели на карте; открывается той же авто-катсценой с Роланом после «Abandon Hope»).",
+            "Испытание 3 — «Trial of White and Black»: принеси 6× Primordial Light (падает в Chaos++ «Lightning Strikes Twice» с Dawncrasher Whitewyrm) и 6× Primordial Darkness (падает в Chaos++ «All-Consuming Darkness» с Woelord Blackwyrm) — в награду получишь Crewmate Card: Fediel!",
+            "ОБЯЗАТЕЛЬНЫЙ МОСТ К ФИНАЛУ: зачисти Chaos++ Key Quests до открытия «A Prayer for Black Wings' Demise» (усиленный Lucilius в Zero Meridian), победи в этом бою и ПОГОВОРИ с Fediel возле церкви в Folca — только после этого «Mazurka of War» появится на Quest Counter!",
+            "Пройди 4-волновой «Mazurka of War» в Celestial's Assembly, затем СНОВА поговори с Fediel снаружи церкви в Folca — откроется финальный квест «The Not Forgotten Sky» (Sky's Providence, 35 000 PWR, 60 минут, Summons разрешены; доп. цели: <20 минут — Curio, 2× Full Burst — Azurite Shard, 0 Critical Conditions — Daybreak Merit). Победа завершает сюжет DLC, открывает тир Defy Infinity и поднимает кап Master Level до 50."
+          ],
+          "tip": "Подробные боевые разборы «A Prayer for Black Wings' Demise», «Mazurka of War» и Omnis Zegalith («The Not Forgotten Sky») смотри в цели #5."
+        },
+        {
+          "title": "Побочные задания Endless Ragnarok (Seedhollow, Tredame и Folca — Кто / Где / Когда / Награда)",
+          "unlock": "Появляются в городах по мере прохождения 6-й главы, циклов Conflux и тиров Chaos / Chaos+ / Chaos++",
+          "steps": [
+            "«Back Alley Mystery» — Кто/Где: Zathba's Henchman (Rilla у доков / переулок Seedhollow) · Когда: с 6-й главы · Задача: осмотреть врата в переулке и пройти вводный забег · Награда: доступ к The Conflux Cycle 1, MSP и 1× Crewmate Card.",
+            "«More Strangeness Afoot» — Кто/Где: NPC Dagger в переулке Seedhollow · Когда: открывается сразу при разблокировке Conflux Cycle 2 (Hard) · Задача: успешно ПРОЙТИ Conflux Cycle 2 целиком (запускает катсцену доступа в зону Tredame и переход к ветке Cycle 3) · Награда: 1× Crewmate Card.",
+            "«Chasing Rumors: The Silver Grail» — Кто/Где: NPC Alleyway Bonebroth в переулке Seedhollow · Когда: сразу при разблокировке Conflux Cycle 2 (одновременно с «More Strangeness Afoot») · Задача: встретить и победить редкого King Silverslime, случайно появляющегося в обычных красных боевых комнатах Strife's Way на Cycle 2+ · Награда: 1× Crewmate Card.",
+            "Как попасть в Tredame: после прохождения Conflux Cycle 2 и сопутствующей катсцены подойди к NPC прямо рядом с Quest Counter в Seedhollow — он перенесёт тебя в локацию Tredame (в дальнейшем перемещение работает через него же).",
+            "«Chasing Rumors: The Golden Grail» — Кто/Где: NPC Alleyway Bonebroth в Tredame · Когда: после прохождения Conflux Cycle 2 и разблокировки Cycle 3 (Maniac) · Задача: встретить и победить редкого King Goldslime, случайно появляющегося в обычных красных боевых комнатах Strife's Way во время забегов Cycle 3 (выбирай Strife's Way на каждой развилке) · Награда: 1× Crewmate Card, 15× Fortitude Crystals (M) и 5× Quality Refinium.",
+            "«Chasing Rumors: Red Tri-Stars» — Кто/Где: NPC Tense Man рядом с Quest Counter в Tredame · Когда: после прохождения Cycle 2 и разблокировки Cycle 3 · Задача: поймать редкий спавн троицы в КРАСНЫХ костюмах (обычная троица в белых костюмах НЕ засчитывается!) в жёлтых комнатах Dexterity's Way («напёрстки» на Cycle 3+; достаточно завершить саму встречу) · Награда: 1× Crewmate Card, 15× Fortitude Crystals (L) и 3× Exceptional Refinium.",
+            "Сюжетные побочки Fraux (Zathba's Bar, Seedhollow: «Gods of a World Beyond», «A Glint of Things to Come», «Hidden Gems of Aquila», «Reviving The Devil», «Into the Sephira Abyss») и Fediel (возле церкви в Folca: «Trial of Vermillion and Emerald», «Trial of Azure and Gold», «Trial of White and Black») подробно расписаны в их отдельных подгайдах выше."
+          ],
+          "tip": "Побочки в Seedhollow и Tredame приносят сразу 5 дополнительных Crewmate Cards — выполняй их параллельно с прохождением Conflux Cycles 2–3."
+        }
       ]
     },
     {
       "n": 5,
       "missable": false,
       "where": "Quest Counter · сложности Chaos, Chaos+, Chaos++ (и Defy Infinity после финала DLC)",
-      "how": "Победить всех ключевых боссов расширения Endless Ragnarok: двойное испытание Вечных «A Trial of Two Eternities» (Seofon и Tweyen), комичный, но плотный бой «Jumbo Crab's Title Fight» (Fan-Fave Sumo Pincer), всех 12 вестников рока Ragnalia на тирах Chaos / Chaos+ / Chaos++, финального босса арки Fraux — The World («New World Order»), эндгейм-версию Beelzebub («Let Chaos Reign») и верховного босса Omnis Zegalith («The Not Forgotten Sky»).",
-      "tactics": "На уровне Chaos++ простая сборка на Damage Cap уже не работает в отрыве от Raw ATK: Weapon Transcendence и Primal Burst задирают потолок урона вплоть до ~500%, поэтому следи, чтобы Overmastery, Stamina/Tyranny и перенесённые черты оружия реально дотягивали удары до нового капа. Обязательная страховка на всех топ-боссах DLC — Guts + Autorevive + Potion Hoarder + Improved Dodge. При игре соло с ИИ держи SBA в режиме Hold и вешай на союзников Uplift, чтобы гарантированно синхронизировать Chain Burst и сбивать смертельные фазы Omnis Zegalith и Beelzebub.",
-      "checklistNotes": [
-        { "item": "A Trial of Two Eternities (Seofon & Tweyen)", "tip": "Двойной бой ради ранга Fatebreaker. Держи Tweyen в поле зрения (паралич и залпы стрел), фокусируй одного босса до сбития, чтобы не попасть в перекрёстный шторм клинков." },
-        { "item": "12 Ragnalia (Вестники Рока)", "tip": "Охоты Chaos / Chaos+ / Chaos++: Smiley (You're Being Watched, уязвим к Земле), Earthchurner (Bestial Earth), Moonfall (Mazurka of War), а также Blacksteel, Blightbone, Cloudripper, Crimsoncrag, Endbringer, Flamegorger, Frosthelm, Gorefiend, Slaughter-Helm и Soulrot. Бурсти через Summons и Primal Burst на стаггере." },
-        { "item": "Jumbo Crab's Title Fight", "tip": "Chaos-квест в Rocky Battle Pit (открывается после A Trial of Two Eternities) против гигантского краба Fan-Fave Sumo Pincer. Не давай выталкивать себя ударами клешней и прыжками." },
-        { "item": "The World («New World Order», Chaos++)", "tip": "Двухфазный бой (жёлтая полоса HP = смена фазы). Резкие комбо Quickening, поля карт Арканов и жёсткие проверки идеального блока/парирования — ошибки почти всегда смертельны, обязательны Guts и Autorevive." },
-        { "item": "Beelzebub («Let Chaos Reign», Chaos++)", "tip": "Красные сферы (хваты, удары, Spirit Bomb) ОБЯЗАТЕЛЬНО БЛОКИРУЙ — блок стаггерит Вельзевула (но отойди от AoE, если он поймал союзника). Жёлтые сферы НЕ блокируются и пробивают даже купол Vane — только уклонение! После Hail to the King края арены рушатся — берегись отбрасывания в пропасть." },
-        { "item": "Omnis Zegalith («The Not Forgotten Sky»)", "tip": "Смена форм, плотный стихийный ад и строгие фазовые испытания. Срывай щиты синхронными Full Burst и Primal Burst, не теряй Critical Gauge в финальной фазе." }
+      "how": "Победить всех ключевых боссов расширения Endless Ragnarok: «A Trial of Two Eternities» (Seofon и Tweyen), «Jumbo Crab's Title Fight» (Fan-Fave Sumo Pincer), всех вестников рока Ragnalia по тирам Chaos / Chaos+ / Chaos++, прогрессионных боссов Chaos+/Chaos++ (Aquila Ruby Golem, Ennugi, Primeval Proto Bahamut, Pyet-A Blood Moon), «A Prayer for Black Wings' Demise» (усиленный Lucilius), The World («New World Order»), реванш «The Eternal Grind» (Seofon и Tweyen), Beelzebub («Let Chaos Reign») и Omnis Zegalith («The Not Forgotten Sky»).",
+      "steps": [
+        "Перестрой билд под Chaos++: сделай Weapon Transcendence (поднимает Damage Cap и потолок HP Catastrophe до 200 000 HP), вкачай Master Traits и экипируй 4 Summons, чтобы Raw ATK реально дотягивал до нового потолка урона.",
+        "На тире Chaos победи Seofon и Tweyen («A Trial of Two Eternities»), Fan-Fave Sumo Pincer («Jumbo Crab's Title Fight») и четвёрку Ragnalia — Smiley, Blacksteel, Slaughter-Helm и Cloudripper.",
+        "На тире Chaos+ победи Earthchurner («Bestial Earth»), Frosthelm («Bestial Frost»), Flamegorger («Bestial Blaze»), Blightbone («Abandon Hope» / «The Myths Are Real»), парных виверн «Wildfire» и «Permafrost» и Aquila Ruby Golem («Sephira's Sanguine Glimmer»).",
+        "На тире Chaos++ зачисти Dawncrasher Whitewyrm («Lightning Strikes Twice»), Woelord Blackwyrm («All-Consuming Darkness»), Ennugi («Supernatural Appetite for Meat»), Primeval Proto Bahamut («Roar from the Heavens»), Pyet-A, Blood Moon («Terror from the Moon»), Soulrot Ragnalia («March of Lost Souls»), усиленного Lucilius («A Prayer for Black Wings' Demise») и 4-волновой «Mazurka of War» (Crimsoncrag → Gorefiend → Moonfall → Endbringer).",
+        "Покори финальную четвёрку Chaos++: The World («New World Order»), «The Eternal Grind» (Seofon и Tweyen), Beelzebub («Let Chaos Reign») и Omnis Zegalith («The Not Forgotten Sky»)."
+      ],
+      "tactics": "В Chaos++ одного Damage Cap недостаточно — переноси атакующие черты через Weapon Transcendence и добирай Raw ATK (Overmastery, Stamina, Tyranny, Master Traits), чтобы пробивать возросшие защиты боссов. Страховочный стандарт на всю четвёрку остаётся железным: Potion Hoarder Lv15, Guts, Autorevive, Improved Dodge, Uplift на ИИ и Crew SBA Mode = Hold для ручного контроля 4× Full Burst и Primal Burst.",
+      "subguides": [
+        {
+          "title": "A Trial of Two Eternities (Seofon и Tweyen) и Jumbo Crab's Title Fight",
+          "unlock": "A Trial of Two Eternities — старт «Epilogue: Endless Ragnarok»; Jumbo Crab's Title Fight — в Chaos сразу после неё",
+          "steps": [
+            "«A Trial of Two Eternities» (Seofon и Tweyen): фокусируй одного Вечного за раз, чтобы быстрее превратить бой в дуэль. Всегда держи Tweyen в кадре — её парализующие стрелы и залпы легко ловят со спины во время дуэли с Seofon. Во время шквала клинков Seofon держи блок/перекаты, а в Break отдавай Summon и Primal Burst.",
+            "«Jumbo Crab's Title Fight» (Fan-Fave Sumo Pincer, Chaos, Rocky Battle Pit): арена тесная — не давай гигантскому крабу вжать тебя в стену сумо-толчками клешней. Уклоняйся в сторону от высоких прыжков и наказывай долгую паузу после приземления через Primal Burst и Link Time."
+          ],
+          "tip": "Если стрелы Tweyen часто парализуют, поставь сигил защиты от паралича или саппорта с очищением."
+        },
+        {
+          "title": "Ragnalia тира Chaos (Smiley, Blacksteel, Slaughter-Helm, Cloudripper)",
+          "unlock": "Последовательно на тире Chaos после ранга Fatebreaker",
+          "steps": [
+            "Smiley Ragnalia («You're Being Watched», Blanketed Serenity, слаб к ЗЕМЛЕ): ледяной глазастый монстр — заходи с фланга от лобовых лучей и выходи из замораживающих зон.",
+            "Blacksteel Ragnalia и Slaughter-Helm Ragnalia («In the Depths of Madness», Grim Bastion; Slaughter-Helm также в «The General Assembly»): ОБА слабы к ВЕТРУ! Slaughter-Helm врывается в середине боя как агрессивный тяжелобронированный ближний боец с широкими круговыми взмахами и сокрушительными рывками. Старайся максимально просадить Blacksteel ещё до выхода Slaughter-Helm, а при парном бое фокусируй одного, уводя широкие удары Slaughter-Helm через Improved Dodge и срывая его Overdrive через 4× Full Burst.",
+            "Cloudripper Ragnalia («Sun Blotter», Sunset Moor; также «The General Assembly»): ветряной грифон с воздушными пикированиями и хаотичными торнадо в Overdrive. Активно используй эфирные турели Ролана на локации, чтобы быстрее сбить его с воздуха."
+          ],
+          "tip": "Всегда приберегай Summon и Primal Burst на окно Break, а не сливай их в активный Overdrive."
+        },
+        {
+          "title": "Ragnalia тира Chaos+ (Earthchurner, Frosthelm, Flamegorger, Blightbone) и Aquila Ruby Golem",
+          "unlock": "Начиная с рангового квеста «Bestial Earth» (26 000 PWR); Aquila Ruby Golem — через «Hidden Gems of Aquila» у Fraux",
+          "steps": [
+            "Earthchurner Ragnalia («Bestial Earth», Harvestglow Thicket, 26 000 PWR): перепрыгивай или идеально перекатывайся сквозь серийные земляные ударные волны и бей в открытое окно после тяжёлых ударов лапами.",
+            "Frosthelm Ragnalia («Bestial Frost», слаб к ЗЕМЛЕ): разрывай дистанцию при ледяной буре и наказывай после окончания зарядки.",
+            "Flamegorger Ragnalia («Bestial Blaze», The Phondam Isles, слаб к ВОДЕ): обходи лавовые следы и топоты, а при вакуумной затяжке немедленно делай рывок назад или идеальный перекат от завершающего укуса/взмаха.",
+            "Blightbone Ragnalia («Abandon Hope» и «The Myths Are Real», A Distant Palace): быстрый некро-зверь с ядовитыми/проклятыми зонами и широкими рывками — не задерживайся в лужах разложения, сбивай его на разгоне через Stun / Link Time и держи очищение. Победа в «Abandon Hope» запускает авто-катсцену с Роланом, открывая Conflux Cycle 5, «Wildfire» и «Permafrost»!",
+            "Aquila Ruby Golem («Sephira's Sanguine Glimmer», Sheerstone Altar, Dahli Island): каменный колосс с мощными круговыми обвалами — уходи от ударных волн прыжком или перекатом, пробивай стаггер и обязательно подбирай откалывающиеся красные фрагменты Blood Rubies ради найма Fraux."
+          ],
+          "tip": "В «Permafrost» (Terracore Earthwyrm [слаб к Ветру] + Glacierborn Icewyrm [слаб к Земле], 30 000 PWR) обязательно используй расставленные на карте шоковые турели для сбития перегруза."
+        },
+        {
+          "title": "Chaos++: ключевые боссы (Ennugi, Primeval Proto Bahamut, Pyet-A Blood Moon, Soulrot) и «A Prayer for Black Wings' Demise»",
+          "unlock": "Ранговый квест «Lightning Strikes Twice» открывает тир Chaos++ и последующие волны Chaos++ Key Quests",
+          "steps": [
+            "Dawncrasher Whitewyrm («Lightning Strikes Twice», Hushed Pulpit — Primordial Light) и Woelord Blackwyrm («All-Consuming Darkness» — Primordial Darkness): быстрые усиленные виверны Света и Тьмы; сбивай их сферы до взрыва и держи резист к параличу/диспел.",
+            "Ennugi («Supernatural Appetite for Meat», Pillar of Vayoi, 33 000 PWR): ОЧЕНЬ слаб к ОГНЮ (идеальны Percival, Zeta, Rackam, Ghandagoza или War Elemental). Уходи вбок от его стремительных прожорливых рывков и срывай Overdrive через Full Burst — победа открывает «Reviving The Devil» у Fraux.",
+            "Primeval Proto Bahamut («Roar from the Heavens», Grandcypher Deck) и Pyet-A, Blood Moon («Terror from the Moon», Lv275, Celestial's Assembly): у Primeval Proto Bahamut сохраняются механики турелей (приоритет красных/жёлтых сфер без перегрева), укрытие от Skyfall и жёсткий DPS-чек на Supernova. Pyet-A, Blood Moon имеет уязвимость к PLAIN-урону (War Elemental не даёт бонуса — жми максимальный Raw ATK и Primal Burst), при этом правило «оставлять красный генератор Red Signal» и рубка хвоста работают так же, но темп лазерных сеток заметно выше! Оба квеста открывают «Into the Sephira Abyss» у Fraux.",
+            "Soulrot Ragnalia («March of Lost Souls», дроп Extinction War Axe): опасен плотными волнами порчи и дебаффами — не стой перед его фронтальным конусом, срывай перегрузы 4× Full Burst и продавливай в Break через Primal Burst. Победа открывает тройную цепочку Fediel возле церкви в Folca.",
+            "«A Prayer for Black Wings' Demise» (усиленный Lucilius, Wings of Revelation в Zero Meridian): открывается прогрессией Chaos++ Key Quests (обязательный мост перед «Mazurka of War»!). Сохраняет дисциплину Люцилия (Crew SBA Mode = Hold, безошибочные Twelve Labors, 4× Full Burst под Paradise Lost, диспел баффов и ~250 Stun ради Link Time), но наносит урон масштаба Chaos++ — бери Guts, Autorevive, Potion Hoarder и трать Primal Burst в окна после срыва Overburst."
+          ],
+          "tip": "После победы в «A Prayer for Black Wings' Demise» обязательно вернись и поговори с Fediel возле церкви в Folca, чтобы на Quest Counter открылся «Mazurka of War»."
+        },
+        {
+          "title": "Mazurka of War (4 последовательные волны Ragnalia, Celestial's Assembly, Chaos++)",
+          "unlock": "Победа в «A Prayer for Black Wings' Demise» + диалог с Fediel возле церкви в Folca",
+          "steps": [
+            "Формат боя — 4 ПОСЛЕДОВАТЕЛЬНЫЕ волны Ragnalia без сброса зелий между волнами (по одному боссу за волну), поэтому строго экономь Potion Hoarder, Guts и Autorevive на первой половине дистанции.",
+            "Волна 1 — Crimsoncrag Ragnalia (слаб к ВЕТРУ): тяжёлые земляно-лавовые удары и обвалы — наказывай с фланга, не тратя лишних зелий и сохраняя SBA к концу волны.",
+            "Волна 2 — Gorefiend Ragnalia (слаб к ОГНЮ): яростные серии ближнего боя и наскоки — лови на идеальные уклонения (Nimble Onslaught) и добивай обычными скиллами, придерживая Full Burst и Summon для 3-й волны.",
+            "Волна 3 — Moonfall Ragnalia (слаб к PLAIN-урону): самая опасная волна с огромным покрытием арены и взрывным уроном. ВАЖНО: сигил War Elemental НЕ даёт Plain-урона — он работает только для стихий! Продавливай Moonfall за счёт максимального Raw ATK, Transcendence-оружия, Link Time, 4× Full Burst и Primal Burst, не скупись на защитные откаты и держи Guts/Autorevive.",
+            "Волна 4 — Endbringer Ragnalia (слаб к СВЕТУ): финальный рывок — держи дистанцию на перегрузах, срывай зарядки Full Burst и добивай на Break."
+          ],
+          "tip": "Сразу после победы в «Mazurka of War» лети в Folca и поговори с Fediel снаружи церкви — откроется финал «The Not Forgotten Sky»."
+        },
+        {
+          "title": "The World («New World Order») и реванш «The Eternal Grind» (Chaos++)",
+          "unlock": "Открываются в ветке Fraux через «Into the Sephira Abyss» (после «Reviving The Devil», «Roar from the Heavens» и «Terror from the Moon»)",
+          "steps": [
+            "The World («New World Order», ~34 500+ PWR): поставь Guts, Autorevive, Potion Hoarder Lv15 и Improved Dodge — почти любая пропущенная серия смертельна; в отряд отлично ложатся Cagliostro, Sandalphon или Fediel ради хила и диспела.",
+            "Переход на жёлтую полосу HP The World запускает 2-ю фазу: отрабатывай резкие комбо Quickening точными блоками и идеальными перекатами, а при раскладке полей карт Арканов мгновенно уходи из подсвеченных секторов. Срывай опасные фазовые переходы через 4× Full Burst (Crew SBA Mode = Hold) и заливай Primal Burst в Break.",
+            "«The Eternal Grind» (Reclusive Battlefield, ~34 500 PWR, Chaos++ реванш против Seofon и Tweyen): у обоих тип уязвимости — Plain (War Elemental не даст бонуса, опора на Raw ATK, Weapon Transcendence и Link Time). Тактика та же, но ставки выше: держи Tweyen в поле зрения от паралича, фокусируй одного Вечного до падения, затем спокойно дожимай второго."
+          ],
+          "tip": "После победы над The World вернись к Fraux в Zathba's Bar, чтобы сдать «Into the Sephira Abyss» — победа также открывает её Addendum «At the End of the World» (при Lv100 и Epilogue «Encore»)."
+        },
+        {
+          "title": "Beelzebub («Let Chaos Reign», Chaos++, Throne Room на Almerain Island)",
+          "unlock": "Открывается в Chaos++ по мере глубокой зачистки Chaos++ Key Quests (ранг Fatebreaker; Conflux Cycle 5 для доступа к самому квесту НЕ обязателен)",
+          "steps": [
+            "Главное цветовое правило — КРАСНЫЕ СФЕРЫ = БЛОК (Guard)! Когда Вельзевул заряжает красный удар, рывок или хват, зажимай блок: успешный блок застаггерит босса и откроет длинное окно контратаки (если он всё-таки схватил союзника — отойди от AoE-взрыва).",
+            "ЖЁЛТЫЕ / ЗОЛОТЫЕ СФЕРЫ = ТОЛЬКО УКЛОНЕНИЕ! Жёлтые атаки нельзя заблокировать, и они пробивают даже неуязвимость (включая купол Rampart у Vane) — уходи строго точным перекатом из хитбокса.",
+            "После каста «Hail to the King» края платформы обрушиваются в пропасть — с этого момента всегда держись ближе к центру арены.",
+            "В поздних фазах читай не наносящие урона ветряные ударные волны: их единственная задача — столкнуть тебя за край обрушенной арены в мгновенную гибель."
+          ],
+          "tip": "Те же правила красных/жёлтых сфер и контроля края арены полностью применимы к Beelzebub в финале Cycle 5 режима The Conflux."
+        },
+        {
+          "title": "Omnis Zegalith («The Not Forgotten Sky», Chaos++, 35 000 PWR, Sky's Providence)",
+          "unlock": "Разговор с Fediel снаружи церкви в Folca после прохождения «Mazurka of War»",
+          "steps": [
+            "Особенности цели: Omnis Zegalith (Hexachromatic Hierarch) НЕ ИМЕЕТ стихийной уязвимости — выбор стихии не даёт бонуса, поэтому ставь максимальный Raw ATK, Weapon Transcendence Damage Cap, Master Traits, Stun Power и полный пакет выживания (Potion Hoarder, Guts, Autorevive, Improved Dodge). Crew SBA Mode строго в Hold.",
+            "Фазы барьеров и стихийных мини-боссов: по ходу схватки Omnis Zegalith переходит в фазы стихий Шести Драконов, вешая на себя непробиваемый барьер и призывая стихийных мини-боссов/триалы. Прямой урон по самому Omnis Zegalith ПОЛНОСТЬЮ ЗАБЛОКИРОВАН, пока не зачистишь мини-боссов и не сломаешь барьеры — переключай фокус всей команды на них в ту же секунду.",
+            "Подвижная «паркур-фаза»: в ходе боя тебя ждёт обязательный атлетический отрезок с перемещением по площадкам до выхода на усиленных мини-боссов. Он неизбежно съедает минуты таймера, поэтому старайся максимально быстро сносить HP босса ДО паркур-фазы (это критично и для побочки <20 минут в «The Not Forgotten Sky», и для жёсткого 15-минутного лимита в последующем тире Defy Infinity!).",
+            "Механика Crisis / Critical Gauge: провал фазовых триалов и частые падения союзников сжигают шкалу Critical Gauge, лишая права на ошибку; миссия проваливается, если герой падает в Critical Condition при пустой (дошедшей до 0) шкале Critical Gauge. Не экономь синие зелья на мгновенный подъём ИИ.",
+            "Управление окнами бурста: НЕ трать SBA на обычные фазы — придерживай 4× Full Burst и Primal Burst строго на быстрое уничтожение барьеров/мини-боссов и на короткие открытые окна уязвимости (Break / Link Time) самого Omnis Zegalith. Победа открывает Defy Infinity (S++) и Master Level 50."
+          ],
+          "tip": "Ради всех 3 доп. наград (<20 минут — Curio, 2× Full Burst — Azurite Shard, 0 Critical Conditions — Daybreak Merit) поставь всей команде Improved Dodge + Autorevive + Guts и сноси каждый триал с первой секунды."
+        }
       ]
     },
     {
       "n": 6,
       "missable": false,
-      "where": "Seedhollow · соло-рогалик The Conflux (доступ открывается побочным квестом с 6-й главы)",
-      "how": "Пройти все 5 циклов The Conflux (от Cycle 1: Inundation до Cycle 5: Coronation) с победой над финальным боссом Cycle 5 Beelzebub в комнате Warlord's Way, найти и одолеть особого босса Albacore в комнатах Strife's Way: Bizarre, а также пройти все 4 типа небоевых испытаний в жёлтых порталах Dexterity's Way.",
-      "tactics": "Conflux — сольный режим с развилками комнат пяти цветов: Strife's Way (красный — бои и редкие Bizarre-события), Dexterity's Way (жёлтый — мини-игры на ловкость), Fortune's Way (золотой — сундуки и колесо баффов/дебаффов), Limbo's Way (зелёный — безопасная передышка, лечение и покупка Auras за Conflux Points) и Warlord's Way (фиолетовый — босс цикла на время). Для Cycle 5: Coronation грамотно собирай синергию Auras в Limbo's Way (упор на урон, заряд SBA/Summon и выживание), не пренебрегай прокачкой дерева Resonance и помни правила Вельзевула (красные атаки — в блок, жёлтые — в уклонение, контроль края арены). Ради Albacore и 4 типов Dexterity's Way всегда ставь приоритет жёлтым порталам и комнатам Strife's Way: Bizarre во время фарма материалов.",
-      "checklistNotes": [
-        { "item": "Cycle 1: Inundation и Cycle 2: Desolation", "tip": "Cycle 1 — вводный (материалы ковки оружия, побочка в Seedhollow с 6-й главы). Cycle 2 — открывается через Hard-квесты (материалы улучшения сигилов)." },
-        { "item": "Cycle 3: Procession", "tip": "Открывается через Maniac-квесты, добавляет развилки порталов и материалы пробуждения оружия. Обязателен для входа в сюжет Endless Ragnarok." },
-        { "item": "Cycle 4: Illusion", "tip": "Открывается по сюжету Endless Ragnarok: длинные маршруты, боссы уровня Conflux Taurus, глубокая прокачка Resonance и топовые наборы наград." },
-        { "item": "Cycle 5: Coronation и финал Beelzebub", "tip": "Вершина Conflux: собирай сильные Auras в Limbo's Way и победи Beelzebub в финальной Warlord's Way (открывает Transcendence для Ascension-оружия)." },
-        { "item": "Albacore (Strife's Way: Bizarre)", "tip": "Редкая встреча в Bizarre-комнатах Strife's Way. Победа даёт Albacore Blade, призыв Albacore (топ для фарма MSP) и трофей «Whoa-Whoa Yeaaah!»." },
-        { "item": "4 типа Dexterity's Way (жёлтые порталы)", "tip": "Нужно пройти все 4 вида (в т.ч. для трофея «Ganbare Ganbare Danchou!»): 1) Slime Chase (погоня за слаймом), 2) Spot the Difference (поиск отличий / выбор нужной цели, здесь же редкие Red Tri-Stars в Cycle 3), 3) Mirage Stone Collection (сбор камней на время), 4) Platforming Trial (паркур-полоса препятствий)." }
+      "where": "Seedhollow (переулок у доков) · соло-рогалик The Conflux (Cycles 1–5)",
+      "how": "Пройти все 5 циклов The Conflux (от Cycle 1: Inundation до Cycle 5: Coronation) с победой над финальным боссом Cycle 5 Beelzebub в комнате Warlord's Way, найти и одолеть редкого босса Albacore в комнатах Bizarre, а также победно пройти все 4 типа небоевых мини-игр в жёлтых порталах Dexterity's Way.",
+      "steps": [
+        "В 6-й главе кампании (или в постгейме) поговори у доков Seedhollow с Zathba's Henchman (Rilla) и пройди побочку «Back Alley Mystery» в переулке — откроется The Conflux и Cycle 1: Inundation.",
+        "Последовательно открой и пройди Cycle 1: Inundation (сразу), Cycle 2: Desolation (открывается при переходе к Hard-квестам; сразу бери в переулке «More Strangeness Afoot» и «The Silver Grail», а прохождение Cycle 2 откроет Tredame!) и Cycle 3: Procession (открывается при переходе к Maniac-квестам — обязательное условие входа в Endless Ragnarok).",
+        "Открыв тир Chaos в Endless Ragnarok, пройди Cycle 4: Illusion (босс Conflux Taurus), вкладывая заработанные постоянные Resonance Points (RP) в дерево улучшений Resonance.",
+        "После победы в Cycle 4 и Chaos+ квесте «Abandon Hope» (Blightbone Ragnalia) запусти финальный Cycle 5: Coronation, стакай синергичные Auras в Limbo's Way за CP и победи Beelzebub в финальной Warlord's Way.",
+        "В забегах на Cycles 3–5 при каждой возможности заходи в красные порталы с пометкой «Strife's Way: Bizarre» (или «Fiend's Way: Bizarre»), чтобы встретить и убить Albacore до конца таймера комнаты (трофей «Whoa-Whoa Yeaaah!» и призыв Albacore III).",
+        "В развилках Cycles 3–5 всегда выбирай жёлтые порталы Dexterity's Way до победного закрытия всех 4 видов испытаний: Slime Chase, Spot the Difference, Mirage Stone Collection и «напёрстки» / слежение за перетасовкой троих (трофей «Ganbare Ganbare Danchou!»)."
+      ],
+      "tactics": "Пять цветов порталов в The Conflux: красный Strife's Way (бои с волнами/элитками, редкие King Silverslime/Goldslime и Bizarre-события — дают Auras и CP), жёлтый Dexterity's Way (быстрые мини-игры без боя ради лёгких CP), золотой Fortune's Way (сундуки с книгами EXP, редкими Auras и колесо фортуны), зелёный Limbo's Way (лагерь: пополнение зелий, смена отряда, временное сохранение, покупка и реролл Auras у Research NPC за CP) и фиолетовый Warlord's Way (босс цикла на время). ВАЖНОЕ ПРАВИЛО СОХРАНЕНИЯ: сейв в Limbo's Way служит только для паузы между сессиями, а НЕ для отката после гибели! При вайпе или досрочном выходе все временные Auras и непотраченные CP сгорают (выход раньше времени отдаёт лишь урезанную часть наград; навсегда сохраняются только Resonance Points — RP). Поэтому в Limbo's Way всегда трать CP полностью на рероллы и усиление Auras.",
+      "subguides": [
+        {
+          "title": "Cycle 1: Inundation и Cycle 2: Desolation",
+          "unlock": "Cycle 1 — «Back Alley Mystery» в Seedhollow (с 6-й главы); Cycle 2 — автоматически при прохождении Cycle 1 и продвижении по Hard-квестам на Quest Counter",
+          "steps": [
+            "Cycle 1: Inundation (обучающий цикл): знакомит с выбором путей, Auras и Reward Sets; финальная Warlord's Way выставляет ранних боссов кампании и выдаёт базовые материалы ковки оружия.",
+            "Как только откроется Cycle 2: Desolation (уровень Hard), СРАЗУ перед заходом прими в переулке Seedhollow обе побочки — «More Strangeness Afoot» (Dagger: пройти Cycle 2 целиком) и «Chasing Rumors: The Silver Grail» (Alleyway Bonebroth: убить редкого King Silverslime в Strife's Way) — каждая награждает Crewmate Card!",
+            "Заверши Cycle 2: Desolation — это закроет «More Strangeness Afoot», запустит катсцену доступа в зону Tredame (через NPC у Quest Counter в Seedhollow) и подготовит почву для Cycle 3."
+          ],
+          "tip": "Выполняй побочные цели в Warlord's Way, чтобы получать дополнительные Boons с бонусным лутом в конце цикла."
+        },
+        {
+          "title": "Cycle 3: Procession и Cycle 4: Illusion (босс Conflux Taurus)",
+          "unlock": "Cycle 3 — завершение Cycle 2 и продвижение по Maniac-квестам на Quest Counter; Cycle 4 — выход в Chaos в сюжете Endless Ragnarok",
+          "steps": [
+            "Cycle 3: Procession (уровень Maniac): добавляет разветвлённые маршруты порталов и выдаёт наборы материалов для раскрытия/пробуждения оружия (Ascension / Terminus) и редкие сигилы. Прохождение Cycle 3 ОБЯЗАТЕЛЬНО для старта кампании Endless Ragnarok! Перед заходами возьми в Tredame «Chasing Rumors: The Golden Grail» (King Goldslime в Strife's Way на Cycle 3) и «Red Tri-Stars» (красная троица в Dexterity's Way на Cycle 3+).",
+            "Cycle 4: Illusion (уровень Chaos): длинный многоэтапный забег с промежуточными и финальной комнатами Warlord's Way (фарм Mythic Artifacts для ковки оружия Seofon, Tweyen, Sandalphon, Fraux и Fediel). Начиная с Cycles 3–4 вкладывай постоянные RP в дерево Resonance (в первую очередь на рост стартового/получаемого CP и урон).",
+            "Босс Cycle 4 — Conflux Taurus: тяжеловес с яростными прямыми таранами, широкими размахами рогами и круговыми ударными волнами по земле. Не стой на его фронтальной дуге — смещайся вбок перекатами/рывками, наказывай долгую паузу после тяжёлых прыжков и ударов по земле, а в Overdrive сбивай шкалу стаггера через Link Time и 4× Full Burst, не давая засыпать арену зонами."
+          ],
+          "tip": "Cycles 3 и 4 — лучшее место для попутного сбора 4 видов Dexterity's Way, событий King Goldslime / Red Tri-Stars и охоты на Bizarre-порталы с Albacore."
+        },
+        {
+          "title": "Cycle 5: Coronation и финал Beelzebub (Warlord's Way)",
+          "unlock": "Завершение Cycle 4: Illusion + победа в Chaos+ квесте «Abandon Hope» (Blightbone Ragnalia)",
+          "steps": [
+            "Подготовка дерева Resonance: вкачай узлы на максимальный приток CP, чтобы в Limbo's Way свободно рероллить витрину у Research NPC и скупать 3-звёздочные Auras.",
+            "Приоритетные Auras для Cycle 5: не распыляйся на десятки одиночных баффов — СТАКАЙ одинаковые ветки ради мультипликативного роста! Для пробития DPS-чека стакай ветки Warfare, Destruction и Chaos; если ИИ проседает по выживаемости на Вельзевуле, добери Vitality и Fortification; обязательно бери высокоуровневые Calamity-ауры (например, Hopeless Impasse), которые после выполнения боевого условия превращаются в мощнейшие Salvation-баффы.",
+            "В последнем Limbo's Way потрать ВСЕ оставшиеся CP (после боя или вайпа они всё равно сгорят), пополни зелья и проверь Guts, Autorevive, Potion Hoarder и Improved Dodge на команде.",
+            "В финальной Warlord's Way против Beelzebub строго соблюдай его правила: красные сферы/удары БЛОКИРУЙ ради стаггера, от жёлтых/золотых сфер ТОЛЬКО УКЛОНЯЙСЯ (пробивают блок и неуязвимость), после «Hail to the King» держи центр арены от ветряных толчков в пропасть. Победа открывает топовые наборы Forger's Bounty и материалы для Weapon Transcendence."
+          ],
+          "tip": "Если билд Auras вышел неудачным до финала и риск вайпа велик, досрочный выход в Limbo's Way сохранит хотя бы часть постоянных материалов и все RP."
+        },
+        {
+          "title": "Albacore (редкая встреча в Bizarre-комнатах)",
+          "unlock": "Случайный спавн в красных порталах с подписью «Strife's Way: Bizarre» (или «Fiend's Way: Bizarre»), быстрее всего ловить на Cycles 3–5 с большим числом развилок",
+          "steps": [
+            "Внимательно читай подпись под красными боевыми порталами на развилках — ищи именно пометку «Bizarre».",
+            "Войдя в Bizarre-комнату и увидев гигантского тунца Albacore, немедленно вливай максимальный урон: комната идёт на таймер, поэтому придерживай SBA и Summon, чтобы успеть добить цель до истечения времени.",
+            "Победа мгновенно откроет серебряный трофей «Whoa-Whoa Yeaaah!» и наградит призывом Albacore (например, Albacore III — топ-призыв для фарма ресурсов и MSP)."
+          ],
+          "tip": "Не путай этот призыв с шуточным мечом Albacore Blade для Капитана — сам меч куётся отдельно у обычного кузнеца."
+        },
+        {
+          "title": "4 типа Dexterity's Way (жёлтые порталы, трофей «Ganbare Ganbare Danchou!»)",
+          "unlock": "Жёлтые порталы Dexterity's Way на развилках The Conflux (удобнее всего на Cycles 3–5)",
+          "steps": [
+            "Для трофея «Ganbare Ganbare Danchou!» (и закрытия условия цели #6) нужно именно ПОБЕДНО пройти все 4 различных типа испытаний в жёлтых порталах (первая победа даст «Ike Ike Danchou!»). На каждой развилке, где есть жёлтый портал, выбирай его первым.",
+            "Тип 1 — Slime Chase (Погоня за слаймом): беги наперерез быстрому слайму с помощью рывков/ускоряющих навыков и добей его до истечения строгого таймера.",
+            "Тип 2 — Spot the Difference (Поиск отличий): внимательно запомни исходную сцену (обычно палубу Grandcypher — бочки, котов, кувшины, фон неба, где иногда внезапно появляется гигантский Excavallion) и быстро укажи/отметь изменившийся объект до конца времени и попыток.",
+            "Тип 3 — Mirage Stone Collection (Сбор Mirage Stones): скоростной паркур-забег по площадке/уступам — собери все требуемые светящиеся Mirage Stones до окончания таймера.",
+            "Тип 4 — слежение за перетасовкой («напёрстки» / выбор нужной цели среди троих): мини-игра на внимательность, где нужно глазами отследить перемещения целевого персонажа среди троих при перестановке и выбрать верного. Именно в этой мини-игре на Cycle 3+ редко спавнится троица в КРАСНЫХ костюмах (вместо обычной троицы в белом), закрывающая побочку «Chasing Rumors: Red Tri-Stars» у Tense Man в Tredame!"
+          ],
+          "tip": "Из-за случайного выпадения комнат 4-й недостающий тип и красная троица иногда требуют нескольких коротких забегов по Cycles 3–5 с приоритетом жёлтых порталов; выпавший трофей «Ganbare Ganbare Danchou!» точно подтвердит 4/4."
+        }
       ]
     },
     {
       "n": 7,
-      "missable": true,
+      "missable": false,
       "where": "Меню паузы → Lyria's Journal → Main Story → Prologue и Chapter 1",
-      "how": "Посмотреть все 7 новых сцен, добавленных в обновлении 2.0.2, через архив Lyria's Journal. Для игроков со старыми сохранениями эти ролики не проигрываются в сюжете автоматически, поэтому их нужно запустить вручную в двух разделах Main Story.",
-      "tactics": "Зайди в Lyria's Journal → Main Story: сначала открой ветку Prologue и посмотри по порядку новый опенинг «A Grand Voyage Begins» и сцену на палубе Grandcypher «A Boundless Question». Затем перейди в ветку Chapter 1 и просмотри все пять сцен знакомства с основным экипажем по прибытии в Folca (по одной на Katalina, Rackam, Io, Eugen и Rosetta). Досматривай ролики без преждевременного пропуска, чтобы все отметки просмотра корректно зафиксировались.",
-      "checklistNotes": [
-        { "item": "Prologue: «A Grand Voyage Begins»", "tip": "Lyria's Journal → Main Story → Prologue. Новый открывающий синематик из патча 2.0.2." },
-        { "item": "Prologue: «A Boundless Question»", "tip": "Lyria's Journal → Main Story → Prologue. Новая сюжетная сцена на палубе Grandcypher сразу после опенинга." },
-        { "item": "Chapter 1: «The Skybound Guardian»", "tip": "Lyria's Journal → Main Story → Chapter 1. Именная сцена Katalina." },
-        { "item": "Chapter 1: «The Skybound Helmsman»", "tip": "Lyria's Journal → Main Story → Chapter 1. Именная сцена Rackam." },
-        { "item": "Chapter 1: «The Skybound Mage»", "tip": "Lyria's Journal → Main Story → Chapter 1. Именная сцена Io." },
-        { "item": "Chapter 1: «The Skybound Sniper»", "tip": "Lyria's Journal → Main Story → Chapter 1. Именная сцена Eugen." },
-        { "item": "Chapter 1: «The Skybound Rose»", "tip": "Lyria's Journal → Main Story → Chapter 1. Именная сцена Rosetta." }
+      "how": "Посмотреть все 7 новых сюжетных сцен, добавленных в обновлении 2.0.2, через архив Lyria's Journal. На уже начатых сохранениях, где Пролог и Глава 1 были пройдены до патча 2.0.2, эти ролики не запускаются автоматически, но всегда доступны для ручного просмотра в журнале Лирии.",
+      "steps": [
+        "В городе (Folca или Seedhollow) нажми паузу и открой раздел Lyria's Journal.",
+        "Перейди в Main Story → Prologue и досмотри целиком обе сцены: «A Grand Voyage Begins» и «A Boundless Question».",
+        "Вернись в Main Story → Chapter 1 и по очереди полностью посмотри все пять именных сцен стартового экипажа: «The Skybound Guardian», «The Skybound Helmsman», «The Skybound Mage», «The Skybound Sniper» и «The Skybound Rose»."
+      ],
+      "tactics": "Досматривай каждую из 7 сцен без преждевременного пропуска, чтобы все отметки просмотра корректно зафиксировались в журнале.",
+      "subguides": [
+        {
+          "title": "Main Story → Prologue (2 сцены патча 2.0.2)",
+          "unlock": "Доступны в Lyria's Journal сразу на версии 2.0.2",
+          "steps": [
+            "«A Grand Voyage Begins» — новый вступительный синематик обновления 2.0.2.",
+            "«A Boundless Question» — новая сюжетная сцена на палубе Grandcypher сразу вслед за опенингом."
+          ],
+          "tip": "При старте полностью новой игры на патче 2.0.2 оба ролика проиграются сами, но на старом сохранении их нужно запустить вручную."
+        },
+        {
+          "title": "Main Story → Chapter 1 (5 сцен стартового экипажа в Folca)",
+          "unlock": "Доступны в Lyria's Journal → Main Story → Chapter 1 на версии 2.0.2",
+          "steps": [
+            "«The Skybound Guardian» — персональная сцена Katalina.",
+            "«The Skybound Helmsman» — персональная сцена Rackam.",
+            "«The Skybound Mage» — персональная сцена Io.",
+            "«The Skybound Sniper» — персональная сцена Eugen.",
+            "«The Skybound Rose» — персональная сцена Rosetta."
+          ],
+          "tip": "Все пять виньеток идут подряд внутри вкладки Chapter 1 и просматриваются за один 10-минутный заход."
+        }
       ]
     },
     {
       "n": 8,
       "missable": false,
       "where": "Siero's Knickknack Shack (Treasure Trade) и Quest Counter → Fate Episodes",
-      "how": "Бесплатно разблокировать Seofon (v1.2) и Sandalphon (v1.3) через обмен у Siero, прокачать обоих и полностью пройти их цепочки фейт-эпизодов — по 11 записей у каждого (Prologue, Episodes 1–9, Epilogue), включая все сольные боевые испытания.",
-      "tactics": "Seofon открывается через Special Crewmate Card за 3× Supreme Weapon Essence (= 90× Revenant Medallions из Extreme «Gulp... So These Are the Rumored Monsters» или Proud «Lock Horns» против Behemoth; сами Essence также падают напрямую с Бегемота). Sandalphon открывается за 3× Canaan Whitebloom из Proud-рейдов на Lucilius («The Final Vision» или «Zero»). Оба героя сразу участвуют в цели #10: перекинь на них универсальный боевой пресет сигилов и лично пройди их боевые эпизоды 4 и 8 (у Seofon держи высокий Swordshine ради Avatar-финишеров, у Sandalphon копи Wings of Light и переходи в усиленный режим Paradise Lost).",
-      "checklistNotes": [
-        { "item": "Seofon (11 фейт-эпизодов)", "tip": "Найм у Siero за 3× Supreme Weapon Essence (фарм Behemoth / Rumored Monsters). Пройди Prologue → Ep. 1–9 → Epilogue (бои 4 и 8 сразу пойдут в цель #10)." },
-        { "item": "Sandalphon (11 фейт-эпизодов)", "tip": "Найм у Siero за 3× Canaan Whitebloom (фарм Lucilius «The Final Vision» / «Zero»). Пройди Prologue → Ep. 1–9 → Epilogue (бои 4 и 8 сразу пойдут в цель #10)." }
+      "how": "Разблокировать Seofon (v1.2) и Sandalphon (v1.3) через Siero's Knickknack Shack и полностью пройти все 11 фейт-эпизодов каждого (Prologue, Episodes 1–9 и Epilogue), включая боевые испытания.",
+      "steps": [
+        "Нафарми 3× Supreme Weapon Essence в Proud «Lock Horns» (или 90× Revenant Medallions в «Lock Horns» / Extreme «Gulp... So These Are the Rumored Monsters», обменяв их 30:1 у Siero) и забери Special Crewmate Card для Seofon.",
+        "Нафарми 3× Canaan Whitebloom в Proud-рейдах на Lucilius («The Final Vision» или «Zero» — первая победа в «Zero» сразу выдаёт ровно 3× Canaan Whitebloom!) и забери Special Crewmate Card для Sandalphon.",
+        "Докачай обоих до Lv60+ (через Maniac «Slimepede» или книги опыта из Conflux) и вложи MSP в базовые узлы Mastery.",
+        "Перекинь универсальный боевой Loadout сигилов (Party / Gear → Loadouts) на Seofon, пройди все 11 его записей и лично отыграй его боевые эпизоды (зачтётся в цель #10).",
+        "Перекинь тот же Loadout на Sandalphon, пройди все 11 его записей и лично отыграй его боевые эпизоды (тоже зачтётся в цель #10)."
+      ],
+      "tactics": "В поздних патчах для Seofon и Sandalphon также добавили опцию найма через обычную Crewmate Card, если у тебя остался их избыток. Для открытия Epilogue обоим требуются Lv60+ и завершённый Chapter Ø. В боевых эпизодах Seofon строй цикл вокруг шкалы Swordshine и Avatar-ударов, а у Sandalphon набивай Archangel Gauge тайминговыми атаками и уклонением Lightstep ради трансформации в Chromatic Wings.",
+      "subguides": [
+        {
+          "title": "Seofon (найм и 11 фейт-эпизодов)",
+          "unlock": "3× Supreme Weapon Essence (= 90× Revenant Medallions) у Siero → Treasure Trade",
+          "steps": [
+            "Обменяй 3× Supreme Weapon Essence на Special Crewmate Card Seofon и прими его в экипаж.",
+            "Открой Quest Counter → Fate Episodes → Seofon и пройди Prologue и Episodes 1–3.",
+            "Надень универсальный Loadout и лично пройди боевой Episode 4 (копи шкалу Swordshine комбо-финишерами для Avatar-ударов, а на полной шкале включай режим Avatar).",
+            "Пройди Episodes 5–7, лично отыграй боевой Episode 8 и заверши Episode 9 и Epilogue."
+          ],
+          "tip": "Личное прохождение боевых эпизодов Seofon автоматически засчитывается в его строку цели #10."
+        },
+        {
+          "title": "Sandalphon (найм и 11 фейт-эпизодов)",
+          "unlock": "3× Canaan Whitebloom у Siero → Treasure Trade",
+          "steps": [
+            "Добудь 3× Canaan Whitebloom (проще всего разовым первым прохождением «Zero» либо повторными заходами в «The Final Vision») и забери Special Crewmate Card Sandalphon.",
+            "Открой Quest Counter → Fate Episodes → Sandalphon и пройди Prologue и Episodes 1–3.",
+            "Перекинь универсальный Loadout и лично пройди боевой Episode 4: копи Archangel Gauge тайминговыми ударами (Square/X), финишерами и уклонением Lightstep, затем активируй Chromatic Wings ради скоростных серий и усиленных эффектов навыков (подхил, диспел, AoE).",
+            "Заверши Episodes 5–7, лично отыграй боевой Episode 8 и доведи линейку до Epilogue."
+          ],
+          "tip": "Личное прохождение боевых эпизодов Sandalphon тоже сразу закрывает его пункт в цели #10."
+        }
       ]
     },
     {
       "n": 9,
       "missable": false,
       "where": "Siero's Knickknack Shack, Chapter Ø, кампания Endless Ragnarok и Quest Counter → Fate Episodes",
-      "how": "Разблокировать и полностью пройти фейт-эпизоды пятёрки героев Endless Ragnarok: Beatrix, Gallanza, Maglielle и Fraux (по 11 записей: Prologue → Ep. 1–9 → Epilogue), плюс специальный Addendum Fraux «At the End of the World» и Epilogue Fediel «Inherit the Past» с финальным боем.",
-      "tactics": "Способы найма: 1) Beatrix берётся за 1 обычную Crewmate Card у Siero; 2) Gallanza и Maglielle открываются без траты обычных карт через Hard-квесты и сюжетную сцену Chapter Ø (после чего их билеты забираются у Siero); 3) Fraux и Fediel присоединяются бесплатно по ходу сюжета Endless Ragnarok (либо досрочно по 2 Crewmate Cards за каждую). Главное ограничение: если эпизоды Fraux и Fediel серые, добей основной сюжет DLC до «The Not Forgotten Sky» и подними обоих до 100 уровня. Addendum Fraux «At the End of the World» открывается СТРОГО после 100 уровня Fraux, завершения Epilogue «Encore» и победы над The World в «New World Order» (+200 HP, +50 ATK). Epilogue Fediel «Inherit the Past» требует 100+ уровень Fediel и завершение Episode 9 (+200 HP, +50 ATK и финальное испытание). Бои эпизодов Beatrix, Fraux, Gallanza и Maglielle сразу закрывают их пункты в цели #10!",
-      "checklistNotes": [
-        { "item": "Beatrix (11 фейт-эпизодов)", "tip": "Найм за обычную Crewmate Card у Siero. Пройди все 11 записей; в боевых эпизодах освой механику Delta Clock для переключения стоек." },
-        { "item": "Fraux (11 + Addendum «At the End of the World»)", "tip": "Присоединяется по сюжету Endless Ragnarok (или 2 Crewmate Cards). После Epilogue «Encore» докачай до Lv. 100 и пройди «New World Order» (The World), чтобы открыть Addendum «At the End of the World»." },
-        { "item": "Gallanza (11 фейт-эпизодов)", "tip": "Открывается через Hard-квесты и сцену Chapter Ø (забрать у Siero). Пройди все 11 записей и личные бои." },
-        { "item": "Maglielle (11 фейт-эпизодов)", "tip": "Открывается вместе с Gallanza через прогрессию Chapter Ø / квесты у Siero. Пройди все 11 записей и личные бои." },
-        { "item": "Fediel — Epilogue «Inherit the Past»", "tip": "Присоединяется по сюжету Endless Ragnarok (или 2 Crewmate Cards). Докачай Fediel до Lv. 100+, заверши Episode 9 и пройди Epilogue «Inherit the Past» с финальным боем." }
+      "how": "Разблокировать пятёрку героев Endless Ragnarok и полностью завершить их фейт-эпизоды: по 11 записей у Beatrix, Fraux, Gallanza и Maglielle (Prologue, Episodes 1–9, Epilogue), плюс особый сюжетный Addendum Fraux «At the End of the World» и Epilogue Fediel «Inherit the Past» с сольным финальным боем.",
+      "steps": [
+        "Найми Beatrix за 1 обычную Crewmate Card у Siero's Knickknack Shack.",
+        "Получи Gallanza и Maglielle через сюжетную сцену Hard-квестов Chapter Ø и их Special Crewmate Cards у Siero (если Chapter Ø уже пройден — вернись в Folca или закрой любой квест для срабатывания сцены).",
+        "Получи Fraux (Crewmate Card: Fraux ещё в Chaos+ за «Hidden Gems of Aquila» / «Sephira's Sanguine Glimmer») и Fediel (Crewmate Card: Fediel в Chaos++ за «Trial of White and Black» возле церкви в Folca) бесплатно по сюжету DLC — не трать на них по 2 обычные Crewmate Cards.",
+        "Прокачай Beatrix, Gallanza и Maglielle до Lv60+, а Fraux и Fediel строго до Lv100+ (книгами из Fortune's Way или через Maniac «Slimepede») и убедись, что пройден «New World Order» (The World).",
+        "Пройди по 11 записей у Beatrix, Gallanza, Maglielle и Fraux (лично ведя их в боевых эпизодах для зачёта цели #10), затем открой и посмотри сюжетный Addendum Fraux «At the End of the World».",
+        "Освой боевой кит Fediel, пройди её фейт-эпизоды до Episode 9 и заверши Epilogue «Inherit the Past» (строго сольный финальный бой без отряда ИИ)."
+      ],
+      "tactics": "Ключевые проверки цели #9: 1) Addendum Fraux «At the End of the World» — это чисто сюжетный эпизод без отдельного сложного боя (награда +200 HP, +50 ATK), но открывается он строго после выполнения всех 3 условий: Lv100+ Fraux, пройденный Epilogue «Encore» и победа над The World в «New World Order». 2) Fediel нет в списке #10, поэтому ниже в её подгайде разобран весь её боевой кит и сольная тактика для Epilogue «Inherit the Past».",
+      "subguides": [
+        {
+          "title": "Beatrix (11 записей + личные бои)",
+          "unlock": "1 обычная Crewmate Card у Siero's Knickknack Shack (Lv60+ и Chapter Ø для Epilogue)",
+          "steps": [
+            "Найми Beatrix у Siero и подними ей уровень до Lv60+ для открытия всей линейки.",
+            "Пройди Prologue — Episodes 1–9 — Epilogue, перекинув универсальный Loadout сигилов на боевые эпизоды (идут в цель #10).",
+            "В боях заполняй шкалу Embrasque комбо-финишерами — при полной шкале активируется состояние Devour Causality / Embrasque Unleashed, дающее стремительное ускорение атак и шквал комбо-финишеров.",
+            "Управляй тремя секторами Delta Clock (удержание кнопки раскручивает стрелку, отпускание фиксирует её в нужном секторе; после патча 2.0.2 одиночное или двойное нажатие сразу сдвигает стрелку на 1 или 2 позиции): Red (атака — отдельный множитель урона поверх обычных капов и +30% SBA DMG Cap с Master Traits, но ПОСТОЯННО расходует HP со временем — DoT!), Yellow (защита — ~25% снижения урона + Stout Heart для непрерывных комбо и +30% Damage Skill DMG Cap с Master Traits; лучший базовый сектор!) и Green (лечение — регенерация HP и вампиризм Drain от атак, +30% Normal Attack DMG Cap с Master Traits)."
+          ],
+          "tip": "Чаще всего выгоднее держать жёлтый сектор (Yellow) ради Stout Heart и переключаться в Green, если DoT от Red просадил HP."
+        },
+        {
+          "title": "Fraux (11 записей + сюжетный Addendum «At the End of the World»)",
+          "unlock": "Бесплатный найм ещё в Chaos+ через «Hidden Gems of Aquila» → «Sephira's Sanguine Glimmer» (Aquila Ruby Golem → Crewmate Card: Fraux у Siero)",
+          "steps": [
+            "Подними Fraux до 100-го уровня и пройди все 11 стандартных записей от Prologue и Episodes 1–9 до Epilogue «Encore».",
+            "В боевых эпизодах (идут в цель #10) чередуй две боевые стойки — Upright и Reversal (обычные удары и навыки заряжают их раздельные шкалы). Когда ОБЕ шкалы заполнятся одновременно, Fraux переходит в усиленный режим Strength (сила The Devil), получая 3 БЕСПЛАТНЫЕ активации навыков подряд — заливай врага связками Crimson Nightmare, Indominus, All Fall Down, Dead Lands, Kick Face, Opportunity Knocks, Power Plant и Splendor!",
+            "Проверь 3 обязательных условия открытия Addendum «At the End of the World»: 1) Fraux Lv100+, 2) завершён Epilogue «Encore», 3) пройдена вся её ветка вплоть до «Into the Sephira Abyss» и победы над The World в Chaos++ квесте «New World Order».",
+            "Открой появившийся Addendum «At the End of the World» и досмотри его до конца: это чисто сюжетно-диалоговая финальная глава без дополнительного босса (даёт +200 HP и +50 ATK)."
+          ],
+          "tip": "Главное боевое испытание для доступа к Addendum — именно The World в «New World Order» (подробная тактика в цели #5)."
+        },
+        {
+          "title": "Gallanza (11 записей + личные бои)",
+          "unlock": "Сюжетная сцена Hard-квестов Chapter Ø → Special Crewmate Card у Siero (Lv60+ и Chapter Ø для всех 11 записей и Epilogue)",
+          "steps": [
+            "Получи Special Crewmate Card Gallanza после сцены Chapter Ø (на старом сейве зайди в Folca или закрой любой квест), найми его у Siero и подними уровень минимум до Lv60+ для открытия Epilogue.",
+            "Пройди все 11 записей (Prologue, Episodes 1–9, Epilogue), перекидывая универсальный Loadout на его боевые эпизоды (зачтутся в цель #10).",
+            "В боях сокращай дистанцию через Dashing Lancer и Impale (до 3 рывков), стягивай врагов и режь защиту через Cyclone Skullsplitter, используй блокирующий размах Eye of the Storm и прыжок Explosive Plunge, а в окнах бурста включай Deathmatch Finale и спамь Martial Spear."
+          ],
+          "tip": "Deathmatch Finale останавливает убывание его шкалы и резко усиливает урон — держи этот бафф на самые плотные волны."
+        },
+        {
+          "title": "Maglielle (11 записей + личные бои)",
+          "unlock": "Та же сюжетная сцена Hard-квестов Chapter Ø → Special Crewmate Card у Siero (Lv60+ и Chapter Ø для всех 11 записей и Epilogue)",
+          "steps": [
+            "Активируй Special Crewmate Card Maglielle у Siero's Knickknack Shack вместе с Gallanza и подними ей уровень минимум до Lv60+ для открытия всех 11 записей и Epilogue.",
+            "Пройди все 11 записей (Prologue, Episodes 1–9, Epilogue), лично управляя ей в боевых эпизодах (зачтутся в цель #10).",
+            "В боях держи активным веер призванных клинков (sword veil), чередуй фехтование с магическими залпами со средней дистанции и прикрывай себя/союзников ключевым навыком Stave of Divinity (призывает Caduceus — ставит лечебный круг и спасает союзника с минимальным HP от смертельного удара)."
+          ],
+          "tip": "Stave of Divinity делает Maglielle одной из самых комфортных героинь для безошибочного прохождения боевых эпизодов."
+        },
+        {
+          "title": "Fediel — боевой кит и Epilogue «Inherit the Past» (сольный финальный бой)",
+          "unlock": "Бесплатно в Chaos++ через 3 испытания у церкви в Folca («Trial of Vermillion and Emerald» → «Azure and Gold» → «White and Black»); для Epilogue нужны Lv100+ и пройденный Episode 9",
+          "steps": [
+            "Прокачай Fediel строго до 100-го уровня (через «Slimepede» или книги опыта) и пройди её линейку фейт-эпизодов вплоть до Episode 9 (история выстроена в обратном хронологическом порядке — от настоящего к древней эпохе Шести Драконов).",
+            "Освой боевой кит Fediel (гибридный тёмный боевой маг ближней и средней дистанции): набивай серию ударов когтями Miasma Hands (стакает Malice, сокращая откаты навыков!), в конце комбо отпрыгивай назад с залпом теневых сфер и ставь под врага зону урона Miasmic Abyss.",
+            "Освой её защитные и бафф-навыки: Voidskip — неуязвимый телепорт-рывок, вплетаемый в ЛЮБОЙ момент комбо (при точном тайминге срабатывает как идеальное уклонение); The Black's Blessing — бафф ATK/DEF с серией добивающих топотов; Cursed Funeral — щит и иммунитет к дебаффам с топотами; Soul Breaker — отскок с взрывающимся кристаллом; Claws of Reversal — стойка парирования и контратаки; ульта SBA — Cursed Stakes.",
+            "Надень на Fediel универсальный Loadout (Damage Cap V ×4, Crit, Stamina/Tyranny, Potion Hoarder, Guts, Autorevive, Improved Dodge) и запускай Epilogue «Inherit the Past». Финальное испытание эпизода — строго СОЛЬНАЯ дуэль за саму Fediel (без ИИ-отряда, поэтому менять Slot 1 не нужно): сразу повесь The Black's Blessing и Cursed Funeral (щит + иммунитет к дебаффам), держи постоянный урон через Miasmic Abyss и залпы теневых сфер на средней дистанции, на тяжёлых телеграфированных атаках и AoE-выпадах мгновенно телепортируйся за спину через неуязвимый Voidskip или отражай встречный удар стойкой Claws of Reversal, сокращай откаты когтями Miasma Hands (Malice) и закрывай бой ультой Cursed Stakes (награда: +200 HP, +50 ATK и запись в Lyria's Journal)."
+          ],
+          "tip": "Сочетание Cursed Funeral (щит + иммунитет к дебаффам), неуязвимого Voidskip и парирования Claws of Reversal делает сольную Fediel исключительно живучей."
+        }
       ]
     },
     {
       "n": 10,
       "missable": false,
-      "where": "Quest Counter → Fate Episodes (боевые эпизоды со значком скрещённых мечей — обычно Ep. 4 и Ep. 8)",
-      "how": "Сыграть лично (в соло или во главе отряда) в настоящем бою за каждого из 19 указанных персонажей: Katalina, Io, Eugen, Rosetta, Ghandagoza, Ferry, Lancelot, Vane, Percival, Charlotta, Yodarha, Narmaya, Vaseraga, Seofon, Sandalphon, Gallanza, Maglielle, Beatrix и Fraux.",
-      "tactics": "Самый чистый и безболезненный способ — полностью совместить эту цель с прохождением фейт-эпизодов (#3, #8, #9). В боевых эпизодах (обычно Episode 4 и Episode 8) игра сама сажает тебя за конкретного героя и подбирает честный сольный/отрядный бой, где отлично раскрывается его кит. Чтобы не собирать 19 отдельных билдов, сохрани ОДИН универсальный Loadout сигилов (Damage Cap V ×4, Critical Hit Rate, Stamina/Tyranny, Potion Hoarder, Guts, Autorevive, Improved Dodge, Quick Cooldown), влей немного MSP из Slimepede/Conflux в базовые ноды Mastery и просто перекидывай этот пресет на следующего героя перед входом в бой. Ниже — краткая шпаргалка по ключевой кнопке/механике каждого из 19 героев, чтобы не путаться в первом же бою.",
-      "checklistNotes": [
-        { "item": "Katalina", "tip": "Набивай шкалу Ares комбо и скиллами, затем призывай Ares — держи его активным через продлевающие финишеры и уклоняйся строго между ударами." },
-        { "item": "Io", "tip": "Копи 3 орба Mystic Vortex скиллами/финишерами и разряжай заряженный Stargaze V — это главный источник урона." },
-        { "item": "Eugen", "tip": "Бросай гранаты Sumrak и подрывай их выстрелами; на средних/дальних окнах переходи в снайперский режим (Sniper Mode)." },
-        { "item": "Rosetta", "tip": "Выставь 3 розы вокруг врагов, раскачай их до 4-го уровня через комбо/Spiral Rose и обновляй баффы перед подрывом." },
-        { "item": "Ghandagoza", "tip": "Набивай Eternal Rage до 10 стаков через идеальные тайминги ударов и разряжай сокрушительный Raging Fist." },
-        { "item": "Ferry", "tip": "Призывай всех 3 питомцев (Gigi, Beppo, Geegee) и заливай врагов атаками питомцев / Jump Slam / Onslaught." },
-        { "item": "Lancelot", "tip": "Спамь скоростной шквал двойных клинков и пользуйся встроенным скользящим уклонением Twin Blade Dance для вечного прессинга." },
-        { "item": "Vane", "tip": "Набивай шкалу Beatdown финишерами, затем прожимай скиллы в окне неуязвимости Rampart и сбрасывай их откат комбо-ударами." },
-        { "item": "Percival", "tip": "Сразу после любого скилла зажимай Schlacht (заряженный удар) — скиллы резко ускоряют заряд до мгновенного крита." },
-        { "item": "Charlotta", "tip": "Разгоняй Noble Stance быстрыми ударами и пользуйся прыжковыми финишерами + встроенным парированием Königsschild." },
-        { "item": "Yodarha", "tip": "Набивай 3 печати Shroud Marks через короткие финишеры и трать их на усиленные скиллы и Mirror Image (Hymn of the Hundreds)." },
-        { "item": "Narmaya", "tip": "Переключайся между синей (Dawnfly, быстрые серии) и розовой (Freeflutter, заряженные рассечения) стойками в конце комбо ради 6 бабочек." },
-        { "item": "Vaseraga", "tip": "Активируй Immortal Pain / Undying (неумираемость и анти-стаггер), впитывай удары лицом и разряжай полностью заряженные удары косы." },
-        { "item": "Seofon", "tip": "Заполняй шкалу Swordshine комбо-финишерами и вызывай Avatar-удары, а при полной шкале уходи в режим Avatar для шквала мечей." },
-        { "item": "Sandalphon", "tip": "Копи крылья (Wings of Light) скиллами и атаками, затем активируй режим Paradise Lost и заливай босса усиленными световыми лучами." },
-        { "item": "Gallanza", "tip": "Играй как тяжёлый брузер с огромным копьём: используй броню в стойках и наказывай врагов мощными заряженными выпадами." },
-        { "item": "Maglielle", "tip": "Чередуй призыв парящих клинков с магическими залпами, поддерживая дистанцию и прикрываясь защитными барьерами и подхилом." },
-        { "item": "Beatrix", "tip": "Следи за индикатором Delta Clock, вовремя переключая фазы атаки, защиты и баффов для поддержания максимального темпа ближнего боя." },
-        { "item": "Fraux", "tip": "Переключай боевые стойки рукопашного боя для продления комбо и вызывай The Devil в окна бурста, чтобы кратно усилить финишеры." }
+      "where": "Quest Counter → Fate Episodes (боевые эпизоды со значком скрещённых мечей — обычно Episode 4 и Episode 8)",
+      "how": "Лично сыграть в настоящем бою (соло или во главе отряда) за каждого из 19 указанных персонажей: Katalina, Io, Eugen, Rosetta, Ghandagoza, Ferry, Lancelot, Vane, Percival, Charlotta, Yodarha, Narmaya, Vaseraga, Seofon, Sandalphon, Gallanza, Maglielle, Beatrix и Fraux.",
+      "steps": [
+        "Собери и сохрани ОДИН универсальный пресет сигилов через меню паузы → Party / Gear → Loadouts: Damage Cap V ×4, Critical Hit Rate, Stamina + Tyranny (следи за Max HP не выше 45 000, если надет непротрансценженный Terminus), Potion Hoarder, Guts, Autorevive, Improved Dodge и Quick Cooldown.",
+        "Влей немного MSP (из Maniac «Slimepede» или The Conflux) в базовые ветки Offense и Defense Mastery очередного героя, чтобы разблокировать ключевые навыки и комбо-финишеры.",
+        "Открой Quest Counter → Fate Episodes, выбери героя из списка 19 персонажей и найди боевой эпизод со значком скрещённых мечей (обычно Episode 4 и Episode 8).",
+        "ВАЖНО про формат боя: в сольных боевых эпизодах игра автоматически сажает тебя за нужного героя, а перед командными боевыми эпизодами ОБЯЗАТЕЛЬНО вручную поставь этого персонажа в Slot 1 (Leader) через меню Edit Party, чтобы именно он был под твоим управлением!",
+        "Примени сохранённый Loadout в два клика, пройди бой и повтори цикл для всех 19 героев — цели #3, #8, #9 и #10 сойдутся одновременно."
+      ],
+      "tactics": "Не трать время на 19 отдельных сборок — один универсальный Loadout из меню Party / Gear → Loadouts с избытком закрывает боевые эпизоды всех 19 персонажей. Ниже собрана проверенная шпаргалка с точными названиями ключевых стоек, парирований и навыков каждого из 19 героев.",
+      "subguides": [
+        {
+          "title": "Стартовая четвёрка экипажа (Katalina, Io, Eugen, Rosetta)",
+          "unlock": "Доступны с самого начала игры (боевые Episode 4 и Episode 8)",
+          "steps": [
+            "Katalina: заполняй шкалу Ares комбо-сериями и навыками, вызывай Ares и продлевай его длительность непрерывными финишерами, вставляя перекаты строго между ударами.",
+            "Io: набивай до 3 орбов Mystic Vortex скиллами и финишерами, после чего разряжай полностью заряженный Stargaze V — это главный источник её урона.",
+            "Eugen: закидывай врага гранатами Sumrak и подрывай их выстрелами; в безопасных окнах включай Sniper Mode для точной стрельбы по уязвимым точкам.",
+            "Rosetta: расставь вокруг врагов 3 розы, раскачай их до 4-го уровня комбо-ударами и Spiral Rose, поддерживай баффы и подрывай бутоны перед их исчезновением."
+          ],
+          "tip": "Для Eugen и Io полезно держать среднюю дистанцию, отдавая ближний контакт ИИ-союзникам в командных боях."
+        },
+        {
+          "title": "Рыцари и тяжёлый ближний бой базы (Lancelot, Vane, Percival, Charlotta, Ghandagoza, Vaseraga)",
+          "unlock": "По 1 Crewmate Card на каждого у Siero's Knickknack Shack",
+          "steps": [
+            "Lancelot: спамь скоростную серию двойных клинков и используй Twin Blade Dance (тяжёлая атака / Triangle) для скользящего уклонения без разрыва комбо, плюс контратакуй идеальным уклонением Wirbelwind.",
+            "Vane: набивай шкалу Beatdown финишерами, прикрывай опасные серии куполом неуязвимости Rampart и ускоряй откат навыков комбо-ударами.",
+            "Percival: сразу после любого атакующего навыка зажимай Schlacht — навык резко ускоряет зарядку до почти мгновенного критического удара.",
+            "Charlotta: разгоняй темп в Noble Stance быстрыми ударами и прыжковыми финишерами. Вражеские атаки отражай встроенным парированием её уникальной атаки Noble Strategy (тяжёлая атака / Triangle) и активным навыком-контратакой Rising Cut (успешное парирование мгновенно активирует Noble Stance!), а активный навык Königsschild используй как командный защитный бафф на 50% Damage Cut.",
+            "Ghandagoza: набирай 10 стаков Eternal Rage ритмичными тайминговыми ударами и разряжай в открывшееся окно сокрушительный Raging Fist.",
+            "Vaseraga: активируй навык Immortal Pain (даёт статус Undying — неумираемость, анти-стаггер и иммунитет к дебаффам) и бей полностью заряженными взмахами косы Grynoth. ВАЖНО: ровно через 33 секунды по истечении Undying здоровье Vaseraga принудительно падает до 1 HP — держи наготове зелье или подхил!"
+          ],
+          "tip": "Для Percival и Vaseraga в универсальный Loadout удобно на пару минут докинуть Quick Charge."
+        },
+        {
+          "title": "Мастера стоек и призыватель базы (Yodarha, Narmaya, Ferry)",
+          "unlock": "По 1 Crewmate Card на каждого у Siero's Knickknack Shack",
+          "steps": [
+            "Yodarha: набивай 3 печати Shroud Marks короткими финишерами и трать их на усиленные навыки и командную защиту Mirror Image (Hymn of the Hundreds).",
+            "Narmaya: переключайся между стойками на вспышке в конце комбо ради накопления до 6 бабочек — СИНЯЯ/фиолетовая Freeflutter даёт быстрые серии в одну цель, а РОЗОВАЯ/красная Dawnfly отвечает за широкие заряженные удары по площади.",
+            "Ferry: призывай духов-питомцев (Geegee, Beppo, Nicola и др.) и держи постоянный прессинг их атаками, вращающейся сферой Umlauf (Beppo), Jump Slam и Onslaught."
+          ],
+          "tip": "У Narmaya всегда стартуй быструю серию в синей Freeflutter, меняй стойку на вспышке и разряжай заряженный удар в розовой Dawnfly."
+        },
+        {
+          "title": "Герои обновлений 1.2–1.3 и Endless Ragnarok (Seofon, Sandalphon, Gallanza, Maglielle, Beatrix, Fraux)",
+          "unlock": "Seofon и Sandalphon — Special Crewmate Cards у Siero; Gallanza и Maglielle — Chapter Ø; Beatrix — 1 карта; Fraux — Chaos+ «Hidden Gems of Aquila»",
+          "steps": [
+            "Seofon: наполняй шкалу Swordshine комбо-финишерами для вызова Avatar-ударов, а при заполненной шкале включай полноценный режим Avatar для шквала мечей.",
+            "Sandalphon: набивай Archangel Gauge тайминговыми обычными ударами (Square/X), финишерами и уклонением Lightstep, затем активируй трансформацию Chromatic Wings ради быстрых серий и усиленных версий навыков.",
+            "Gallanza: врывайся в бой через Dashing Lancer и серию из до 3 рывков Impale, стягивай врагов и режь защиту вихрем Cyclone Skullsplitter, отражай удары размахом Eye of the Storm и прыжком Explosive Plunge, а в бурсте включай Deathmatch Finale (останавливает убывание шкалы и усиливает ATK) и спамь Martial Spear (SBA — Storming Death).",
+            "Maglielle: поддерживай призванный веер клинков (sword veil), комбинируй ближнее фехтование с магическими залпами со средней дистанции и страхуй себя/отряд лечебным щитом Stave of Divinity (призыв Caduceus спасает союзника с минимальным HP от критического состояния).",
+            "Beatrix: заполняй шкалу Embrasque через комбо-финишеры ради состояния Devour Causality / Embrasque Unleashed (ускорение атак и шквал финишеров) и переключай 3 сектора Delta Clock (удержание раскручивает стрелку, отпускание фиксирует; после 2.0.2 одиночное/двойное нажатие сдвигает на 1–2 позиции): Red (отдельный множитель урона поверх капов, но постоянный расход HP — DoT!), Yellow (~25% защиты + Stout Heart, лучший базовый сектор) и Green (регенерация HP + вампиризм Drain).",
+            "Fraux: чередуй две боевые стойки Upright и Reversal (обычные удары и навыки заполняют их шкалы), чтобы при заполнении обеих перейти в состояние Strength (сила The Devil) — оно даёт 3 БЕСПЛАТНЫЕ активации навыков подряд (Crimson Nightmare, Indominus, All Fall Down, Dead Lands, Kick Face, Opportunity Knocks, Power Plant, Splendor) для взрывных комбо."
+          ],
+          "tip": "Отыграв личные боевые эпизоды этой шестёрки прямо при прохождении целей #8 и #9 (проверив Slot 1 в Edit Party перед командными боями), ты автоматически закроешь финальные пункты цели #10."
+        }
       ]
     }
   ]
