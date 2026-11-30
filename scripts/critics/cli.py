@@ -15,9 +15,9 @@ from pathlib import Path
 
 from .agy_cli import DEFAULT_LLM_MODEL
 from .capture import REPO_ROOT, capture_theme_bundle
-from .panel import critique_conditions, critique_theme
+from .panel import critique_conditions, critique_guides, critique_theme
 from .report import write_reports
-from .schemas import CONDITIONS_CRITIC_ROLES, MIN_APPROVAL_SCORE, THEME_CRITIC_ROLES
+from .schemas import CONDITIONS_CRITIC_ROLES, GUIDES_CRITIC_ROLES, MIN_APPROVAL_SCORE, THEME_CRITIC_ROLES
 
 
 def _open_file(path: Path) -> None:
@@ -73,7 +73,18 @@ def main(argv: list[str] | None = None) -> int:
     p_theme.add_argument("--timeout", type=float, default=None)
     p_theme.add_argument("--open", action="store_true", help="Открыть report.html в браузере")
 
-    # 3. capture only
+    # 3. guides
+    p_guides = sub.add_parser("guides", help="Прогнать коллегию путеводителя (полнота без вопросов + фактчек)")
+    p_guides.add_argument("game_id", help="ID игры из data/guides/<id>.json")
+    p_guides.add_argument("--critics", nargs="+", choices=GUIDES_CRITIC_ROLES, default=list(GUIDES_CRITIC_ROLES))
+    p_guides.add_argument("--out", type=Path, help="Папка вывода (по умолчанию out/guides/<id>)")
+    p_guides.add_argument("--model", default=DEFAULT_LLM_MODEL)
+    p_guides.add_argument("--min-score", type=int, default=MIN_APPROVAL_SCORE)
+    p_guides.add_argument("--allow-minor", action=argparse.BooleanOptionalAction, default=True)
+    p_guides.add_argument("--timeout", type=float, default=None)
+    p_guides.add_argument("--open", action="store_true", help="Открыть report.html в браузере")
+
+    # 4. capture only
     p_cap = sub.add_parser("capture", help="Только снять визуальный пакет и контакт-листы для темы (без LLM)")
     p_cap.add_argument("game_id", help="ID игры из data/games.json")
     p_cap.add_argument("--out", type=Path, help="Папка вывода")
@@ -92,6 +103,22 @@ def main(argv: list[str] | None = None) -> int:
         payload = critique_conditions(
             args.target,
             game_title=args.game_title,
+            out_dir=args.out,
+            critics=args.critics,
+            model=args.model,
+            min_score=args.min_score,
+            allow_minor=args.allow_minor,
+            timeout=args.timeout,
+        )
+        html_path, md_path = write_reports(payload)
+        _print_summary(payload, html_path, md_path)
+        if args.open:
+            _open_file(html_path)
+        return 0 if payload["approved"] else 2
+
+    if args.cmd == "guides":
+        payload = critique_guides(
+            args.game_id,
             out_dir=args.out,
             critics=args.critics,
             model=args.model,

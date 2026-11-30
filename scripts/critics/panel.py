@@ -19,6 +19,7 @@ from .capture import REPO_ROOT, capture_theme_bundle, strip_image_metadata
 from .schemas import (
     CONDITIONS_CRITIC_ROLES,
     CRITIC_ROLE_LABELS,
+    GUIDES_CRITIC_ROLES,
     MIN_APPROVAL_SCORE,
     ROLE_CRITIC_SCHEMAS,
     ROLE_SCORE_KEYS,
@@ -40,6 +41,8 @@ _PROMPT_FILES: dict[str, str] = {
     "beauty": "CRITIC_BEAUTY.md",
     "uniqueness": "CRITIC_UNIQUENESS.md",
     "ux_media": "CRITIC_UX_MEDIA.md",
+    "guide_clarity": "CRITIC_GUIDE_CLARITY.md",
+    "guide_factcheck": "CRITIC_GUIDE_FACTCHECK.md",
 }
 
 
@@ -581,6 +584,234 @@ def critique_theme(
         "issue_counts": issue_counts(merged.report),
         "regression": {"detected": regressed, "note": reg_note},
         "telemetry": telemetry,
+        "focus_batch": focus,
+        "critique": merged.report,
+        "duration_seconds": round(merged.duration_seconds, 1),
+        "conversations": merged.critic_conversations,
+        "out_dir": str(base_out),
+        "iter_dir": str(iter_dir),
+    }
+    (iter_dir / "critique.json").write_text(json.dumps(merged.report, ensure_ascii=False, indent=2), encoding="utf-8")
+    (iter_dir / "focus_brief.md").write_text(brief_md, encoding="utf-8")
+    (iter_dir / "result.json").write_text(json.dumps(result_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return result_payload
+
+
+def _format_guide_snapshot(game_id: str) -> tuple[str, str, str, str]:
+    """Load `data/guides/<id>.json` and render a clean readable Markdown snapshot alongside `conditions.md`."""
+    slug, title, cond_md = _format_conditions_snapshot(game_id)
+    guide_path = REPO_ROOT / "data" / "guides" / f"{slug}.json"
+    if not guide_path.is_file():
+        raise FileNotFoundError(f"Не найден путеводитель data/guides/{slug}.json")
+    gd = json.loads(guide_path.read_text(encoding="utf-8"))
+
+    lines: list[str] = [f"# {gd.get('title') or title}"]
+    if gd.get("summary"):
+        lines.append(gd["summary"])
+    meta = gd.get("meta") or {}
+    if meta:
+        lines.append(
+            f"- Прохождения: {meta.get('playthroughs', '—')} | "
+            f"Сложность: {meta.get('difficulty', '—')} | "
+            f"Точки внимания: {meta.get('missables', '—')}"
+        )
+    lines.append("")
+
+    lines.append("## Раздел 1: Не пропустить (missables)")
+    for i, m in enumerate(gd.get("missables") or [], 1):
+        goals_str = ", ".join(f"#{n}" for n in (m.get("goals") or []))
+        lines.append(f"### {i}. [{m.get('severity', 'warning')}] {m.get('title', '')}")
+        if m.get("where"):
+            lines.append(f"- Где и когда: {m['where']}")
+        if goals_str:
+            lines.append(f"- Связанные цели: {goals_str}")
+        lines.append(m.get("detail", ""))
+        lines.append("")
+
+    lines.append("## Раздел 2: Маршрут (roadmap)")
+    for idx, st in enumerate(gd.get("roadmap") or [], 1):
+        goals_str = ", ".join(f"#{n}" for n in (st.get("goals") or []))
+        lines.append(f"### Этап {st.get('step', idx)}: {st.get('stage', '')}" + (f" ({goals_str})" if goals_str else ""))
+        if st.get("summary"):
+            lines.append(st["summary"])
+        for pt in st.get("points") or []:
+            lines.append(f"- {pt}")
+        lines.append("")
+
+    lines.append("## Раздел 3: Разбор по целям (goals)")
+    for g in gd.get("goals") or []:
+        miss_tag = " [MISSABLE]" if g.get("missable") else ""
+        lines.append(f"### Цель #{g.get('n')}{miss_tag}")
+        if g.get("where"):
+            lines.append(f"- Где и когда: {g['where']}")
+        if g.get("how"):
+            lines.append(f"- Как выполнить: {g['how']}")
+        if g.get("steps"):
+            lines.append("- Пошаговый алгоритм:")
+            for si, step in enumerate(g["steps"], 1):
+                lines.append(f"  {si}. {step}")
+        if g.get("tactics"):
+            lines.append(f"- Тактика, концовки и подводные камни: {g['tactics']}")
+        if g.get("subguides"):
+            lines.append("- Подробные пошаговые разборы веток (subguides):")
+            for sg in g["subguides"]:
+                lines.append(f"  #### {sg.get('title', '')}")
+                if sg.get("unlock"):
+                    lines.append(f"  - Старт и условия: {sg['unlock']}")
+                for si, stp in enumerate(sg.get("steps") or [], 1):
+                    lines.append(f"    {si}. {stp}")
+                if sg.get("tip"):
+                    lines.append(f"  - Нюанс / тактика: {sg['tip']}")
+        if g.get("checklistNotes"):
+            lines.append("- Подпункты и триггеры (checklistNotes):")
+            for cn in g["checklistNotes"]:
+                lines.append(f"  - {cn.get('item', '')}: {cn.get('tip', '')}")
+        lines.append("")
+
+    return slug, title, cond_md, "\n".join(lines)
+
+
+def _run_guides_critic(
+    role: str,
+    game_title: str,
+    cond_md: str,
+    guide_md: str,
+    raw_guide_json: str,
+    *,
+    model: str,
+    min_score: int,
+    allow_minor: bool,
+    timeout: float | None,
+    cli_path: str | None,
+) -> CriticTurn:
+    guide_prompt = load_prompt(role)
+    allow_web = role == "guide_factcheck"
+    minor_note = (
+        f"Порог одобрения: `approved: true`, только если ВСЕ 6 оценок >= {min_score}, `0 critical` и `0 major` "
+        "(единичные `minor` не блокируют пропуск)."
+        if allow_minor
+        else f"Порог одобрения: `approved: true`, только если ВСЕ 6 оценок >= {min_score} и `issues` полностью пуст."
+    )
+    extra_json_line = (
+        "- **Исходный JSON путеводителя:** `guide_raw.json` (проверь также чистоту текста — отсутствие дат `YYYY-MM-DD`, слов статуса и сырого markdown `**`/`#`/`` ` ``).\n"
+        if role == "guide_factcheck"
+        else ""
+    )
+    prompt = (
+        f"{guide_prompt}\n\n"
+        f"---\n\n"
+        f"## Объект ревизии\n"
+        f"- **Игра:** {game_title}\n"
+        f"- **Условия закрытия (эталон списка целей):** `conditions.md` (ОБЯЗАТЕЛЬНО открой через `read_file`).\n"
+        f"- **Путеводитель на ревизии:** `guide.md` (ОБЯЗАТЕЛЬНО открой через `read_file` параллельно с `conditions.md`).\n"
+        f"{extra_json_line}"
+        f"- {minor_note}\n"
+        f"- Верни подробный вердикт строго по JSON-схеме на русском языке.\n"
+    )
+
+    with tempfile.TemporaryDirectory(prefix=f"cl_guide_{role}_") as tmp:
+        wdir = Path(tmp).resolve()
+        (wdir / "conditions.md").write_text(cond_md, encoding="utf-8")
+        (wdir / "guide.md").write_text(guide_md, encoding="utf-8")
+        if role == "guide_factcheck":
+            (wdir / "guide_raw.json").write_text(raw_guide_json, encoding="utf-8")
+        print(f"[critics:guides] start {role} ({model})", flush=True)
+        result: AgyResult = ask_json(
+            prompt,
+            schema=ROLE_CRITIC_SCHEMAS[role],
+            workdir=wdir,
+            model=model,
+            allow_web_search=allow_web,
+            timeout=timeout,
+            cli_path=cli_path,
+        )
+
+    rep = dict(result.structured_output)
+    ok = effective_approved_single(
+        rep,
+        score_keys=ROLE_SCORE_KEYS[role],
+        min_score=min_score,
+        allow_minor=allow_minor,
+    )
+    rep["raw_approved"] = bool(rep.get("approved", False))
+    rep["approved"] = ok
+    rep["role"] = role
+    print(
+        f"[critics:guides] done  {role}: {'APPROVED' if ok else 'REJECTED'} "
+        f"({average_score(rep):.2f}/10, {result.duration_seconds:.1f}s)",
+        flush=True,
+    )
+    return CriticTurn(
+        report=rep,
+        approved=ok,
+        conversation_id=result.conversation_id,
+        duration_seconds=result.duration_seconds,
+        usage=result.usage,
+        critic_conversations={role: result.conversation_id},
+    )
+
+
+def critique_guides(
+    game_id: str,
+    *,
+    out_dir: Path | None = None,
+    critics: Sequence[str] = GUIDES_CRITIC_ROLES,
+    model: str = DEFAULT_LLM_MODEL,
+    min_score: int = MIN_APPROVAL_SCORE,
+    allow_minor: bool = True,
+    timeout: float | None = None,
+    cli_path: str | None = None,
+) -> dict[str, Any]:
+    """Run the Blind Guides Critic Panel (`guide_clarity` + `guide_factcheck`) in parallel."""
+    slug, title, cond_md, guide_md = _format_guide_snapshot(game_id)
+    raw_guide_json = (REPO_ROOT / "data" / "guides" / f"{slug}.json").read_text(encoding="utf-8")
+    base_out = (out_dir or (REPO_ROOT / "out" / "guides" / slug)).resolve()
+    iter_idx, iter_dir, best_prev = _next_iter_dir(base_out)
+    (iter_dir / "conditions.md").write_text(cond_md, encoding="utf-8")
+    (iter_dir / "guide.md").write_text(guide_md, encoding="utf-8")
+
+    active = [r for r in critics if r in GUIDES_CRITIC_ROLES] or list(GUIDES_CRITIC_ROLES)
+    role_turns: dict[str, CriticTurn] = {}
+    with ThreadPoolExecutor(max_workers=len(active)) as pool:
+        futs = {
+            role: pool.submit(
+                _run_guides_critic,
+                role,
+                title,
+                cond_md,
+                guide_md,
+                raw_guide_json,
+                model=model,
+                min_score=min_score,
+                allow_minor=allow_minor,
+                timeout=timeout,
+                cli_path=cli_path,
+            )
+            for role in active
+        }
+        for role, fut in futs.items():
+            role_turns[role] = fut.result()
+
+    merged = merge_panel_reports(
+        role_turns,
+        panel_kind="guides",
+        ordered_roles=GUIDES_CRITIC_ROLES,
+        min_score=min_score,
+        allow_minor=allow_minor,
+    )
+    regressed, reg_note = is_regression(merged.report, best_prev)
+    focus = select_focus_batch(merged.report, panel_kind="guides", allow_minor=allow_minor)
+    brief_md = format_focus_batch_markdown(focus, merged.report, regression_note=reg_note if regressed else None)
+
+    result_payload = {
+        "panel_kind": "guides",
+        "slug": slug,
+        "title": title,
+        "iteration": iter_idx,
+        "approved": merged.approved,
+        "average_score": round(average_score(merged.report), 2),
+        "issue_counts": issue_counts(merged.report),
+        "regression": {"detected": regressed, "note": reg_note},
         "focus_batch": focus,
         "critique": merged.report,
         "duration_seconds": round(merged.duration_seconds, 1),

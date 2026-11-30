@@ -5,7 +5,8 @@ from typing import Any
 
 CONDITIONS_CRITIC_ROLES: tuple[str, ...] = ("antigrind", "factcheck")
 THEME_CRITIC_ROLES: tuple[str, ...] = ("beauty", "uniqueness", "ux_media")
-ALL_CRITIC_ROLES: tuple[str, ...] = CONDITIONS_CRITIC_ROLES + THEME_CRITIC_ROLES
+GUIDES_CRITIC_ROLES: tuple[str, ...] = ("guide_clarity", "guide_factcheck")
+ALL_CRITIC_ROLES: tuple[str, ...] = CONDITIONS_CRITIC_ROLES + THEME_CRITIC_ROLES + GUIDES_CRITIC_ROLES
 
 CRITIC_ROLE_LABELS: dict[str, str] = {
     "antigrind": "Критик анти-душнины, темпа и удовольствия",
@@ -13,6 +14,8 @@ CRITIC_ROLE_LABELS: dict[str, str] = {
     "beauty": "Арт-директор красоты, эстетики и вкуса",
     "uniqueness": "Критик уникальности и ДНК игры",
     "ux_media": "Критик UX, переходов, картинок целей и правил сайта",
+    "guide_clarity": "Критик полноты гайда («ноль оставшихся вопросов»)",
+    "guide_factcheck": "Фактчекер гайда (анти-галлюцинации и точность шагов)",
 }
 
 ANTIGRIND_SCORE_KEYS: tuple[str, ...] = (
@@ -60,12 +63,32 @@ UX_MEDIA_SCORE_KEYS: tuple[str, ...] = (
     "console_and_leak_cleanliness",
 )
 
+GUIDE_CLARITY_SCORE_KEYS: tuple[str, ...] = (
+    "zero_open_questions",
+    "exact_triggers_and_locations",
+    "step_by_step_walkthrough_depth",
+    "missables_and_fomo_protection",
+    "tactics_and_boss_actionability",
+    "structure_and_scannability",
+)
+
+GUIDE_FACTCHECK_SCORE_KEYS: tuple[str, ...] = (
+    "factual_accuracy",
+    "trigger_and_sequence_truth",
+    "missables_and_endings_truth",
+    "tactics_and_mechanics_truth",
+    "conditions_alignment",
+    "site_rules_cleanliness",
+)
+
 ROLE_SCORE_KEYS: dict[str, tuple[str, ...]] = {
     "antigrind": ANTIGRIND_SCORE_KEYS,
     "factcheck": FACTCHECK_SCORE_KEYS,
     "beauty": BEAUTY_SCORE_KEYS,
     "uniqueness": UNIQUENESS_SCORE_KEYS,
     "ux_media": UX_MEDIA_SCORE_KEYS,
+    "guide_clarity": GUIDE_CLARITY_SCORE_KEYS,
+    "guide_factcheck": GUIDE_FACTCHECK_SCORE_KEYS,
 }
 
 SCORE_LABELS: dict[str, str] = {
@@ -104,6 +127,19 @@ SCORE_LABELS: dict[str, str] = {
     "site_taboos_compliance": "Отсутствие статусов, дат и запрещённого",
     "layout_and_clipping_integrity": "Нет обрезаний, наложений и скролла",
     "console_and_leak_cleanliness": "Чистая консоль и 0 утечек после выхода",
+    # guide_clarity
+    "zero_open_questions": "Ноль оставшихся вопросов («а что дальше?»)",
+    "exact_triggers_and_locations": "Точные локации, ориентиры, персонажи и триггеры",
+    "step_by_step_walkthrough_depth": "Пошаговая глубина без «телепортов → финал»",
+    "missables_and_fomo_protection": "Точки невозврата, сейвы и защита от FOMO",
+    "tactics_and_boss_actionability": "Прикладные тактики, билды и разбор концовок",
+    "structure_and_scannability": "Удобная структура для чтения с геймпадом",
+    # guide_factcheck
+    "trigger_and_sequence_truth": "Реальность триггеров и порядка шагов",
+    "missables_and_endings_truth": "Точность точек невозврата и условий концовок",
+    "tactics_and_mechanics_truth": "Точность тактик, слабостей и игровых механик",
+    "conditions_alignment": "100% соответствие целям и чек-листам условий",
+    "site_rules_cleanliness": "Нет дат, статус-слов и сырого markdown",
 }
 
 MIN_APPROVAL_SCORE = 8
@@ -272,12 +308,52 @@ UX_MEDIA_CRITIC_SCHEMA = make_critic_schema(
     fix_description="Concrete UX, transition timing, media replacement, or rule-fix instruction in Russian.",
 )
 
+GUIDE_CLARITY_CRITIC_SCHEMA = make_critic_schema(
+    GUIDE_CLARITY_SCORE_KEYS,
+    categories=(
+        "unanswered_next_step",
+        "vague_location_or_trigger",
+        "shallow_walkthrough",
+        "missing_missable_guard",
+        "weak_tactics_or_endings",
+        "poor_scannability",
+    ),
+    approved_description=(
+        "True ONLY if all 6 scores >= 8 and there are ZERO blocking unanswered player questions, "
+        "teleport-arrow summaries, vague locations/triggers, missing missable warnings, or weak tactics "
+        "(0 critical, 0 major)."
+    ),
+    location_description="Exact goal `#N`, sub-quest/NPC name, or section (`missables`, `roadmap`) in Russian.",
+    fix_description="Exact missing questions to answer and concrete step-by-step details to add in Russian.",
+)
+
+GUIDE_FACTCHECK_CRITIC_SCHEMA = make_critic_schema(
+    GUIDE_FACTCHECK_SCORE_KEYS,
+    categories=(
+        "hallucinated_fact_or_location",
+        "wrong_trigger_or_order",
+        "wrong_missable_or_ending",
+        "wrong_tactic_or_mechanic",
+        "conditions_mismatch",
+        "site_rule_or_markdown_leak",
+    ),
+    approved_description=(
+        "True ONLY if all 6 scores >= 8 and there are ZERO blocking factual errors, hallucinated "
+        "locations/steps/triggers, wrong missables/endings, conditions mismatches, or site-rule/markdown leaks "
+        "(0 critical, 0 major), verified via search_web."
+    ),
+    location_description="Exact goal `#N`, sub-quest/NPC name, or section (`missables`, `roadmap`) in Russian.",
+    fix_description="Exact verified factual correction from real game sources in Russian.",
+)
+
 ROLE_CRITIC_SCHEMAS: dict[str, dict[str, Any]] = {
     "antigrind": ANTIGRIND_CRITIC_SCHEMA,
     "factcheck": FACTCHECK_CRITIC_SCHEMA,
     "beauty": BEAUTY_CRITIC_SCHEMA,
     "uniqueness": UNIQUENESS_CRITIC_SCHEMA,
     "ux_media": UX_MEDIA_CRITIC_SCHEMA,
+    "guide_clarity": GUIDE_CLARITY_CRITIC_SCHEMA,
+    "guide_factcheck": GUIDE_FACTCHECK_CRITIC_SCHEMA,
 }
 
 

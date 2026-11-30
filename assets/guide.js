@@ -145,6 +145,8 @@
         const g = goalMap.get(entry.n);
         const done = g?.done === true;
         const title = g?.title ?? entry.title ?? `Цель #${entry.n}`;
+        const steps = Array.isArray(entry.steps) ? entry.steps : [];
+        const subguides = Array.isArray(entry.subguides) ? entry.subguides : [];
         const notes = Array.isArray(entry.checklistNotes) ? entry.checklistNotes : [];
         const links = (entry.links ?? []).filter((l) => l?.label && safeUrl(l.url));
         const wikiLink = safeUrl(g?.link);
@@ -152,6 +154,37 @@
         if (wikiLink && !allLinks.some((l) => l.url === wikiLink)) {
           allLinks.push({ label: "Страница на вики", url: wikiLink });
         }
+
+        const subguidesHtml = subguides.length
+          ? `
+            <div class="gd-sec gd-subguides-wrap">
+              <h4>Пошаговое прохождение веток (${subguides.length})</h4>
+              <div class="gd-subguides">
+                ${subguides
+                  .map(
+                    (sg) => `
+                      <details class="gd-sub" open>
+                        <summary class="gd-sub-head">
+                          <span class="gd-sub-title">${esc(sg.title)}</span>
+                          ${Array.isArray(sg.steps) && sg.steps.length ? `<span class="gd-sub-cnt">${sg.steps.length} шаг.</span>` : ""}
+                        </summary>
+                        <div class="gd-sub-body">
+                          ${sg.unlock ? `<div class="gd-sub-unlock"><b>Старт:</b> ${esc(sg.unlock)}</div>` : ""}
+                          ${
+                            Array.isArray(sg.steps) && sg.steps.length
+                              ? `<ol class="gd-steps">${sg.steps.map((st) => `<li>${esc(st)}</li>`).join("")}</ol>`
+                              : ""
+                          }
+                          ${sg.tip ? `<div class="gd-sub-tip"><b>Важно:</b> ${esc(sg.tip)}</div>` : ""}
+                        </div>
+                      </details>
+                    `,
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+          : "";
 
         return `
           <article class="gd-card gd-goal ${done ? "done" : "todo"} ${entry.missable ? "is-miss" : ""}"
@@ -173,10 +206,16 @@
                 : ""
             }
             ${
+              steps.length
+                ? `<div class="gd-sec"><h4>Пошаговый порядок действий</h4><ol class="gd-steps">${steps.map((st) => `<li>${esc(st)}</li>`).join("")}</ol></div>`
+                : ""
+            }
+            ${
               entry.tactics
                 ? `<div class="gd-sec gd-tactics"><h4>Тактика, концовки и подводные камни</h4><p class="gd-text">${esc(entry.tactics)}</p></div>`
                 : ""
             }
+            ${subguidesHtml}
             ${
               notes.length
                 ? `

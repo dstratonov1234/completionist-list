@@ -247,6 +247,20 @@ function checkGuide(where, g, condNums) {
       if (condNums && !condNums.has(entry.n)) errors.push(`${ew}: цель #${entry.n} отсутствует в conditions/${g.id}.json`);
     }
     if (!entry?.how) errors.push(`${ew}: нужно поле how`);
+    if (entry?.steps != null && (!Array.isArray(entry.steps) || !entry.steps.every((s) => typeof s === "string" && s.trim()))) {
+      errors.push(`${ew}: steps — массив непустых строк`);
+    }
+    if (entry?.subguides != null) {
+      if (!Array.isArray(entry.subguides)) errors.push(`${ew}: subguides — массив`);
+      else {
+        for (const [sgi, sg] of entry.subguides.entries()) {
+          const sgw = `${ew} subguides[${sgi}]`;
+          if (!sg?.title || !Array.isArray(sg?.steps) || !sg.steps.length) {
+            errors.push(`${sgw}: нужны title и непустой массив steps`);
+          }
+        }
+      }
+    }
     for (const [li, lk] of (entry?.links ?? []).entries()) {
       if (!lk?.label) errors.push(`${ew} links[${li}]: нужен label`);
       checkUrl(`${ew} links[${li}]`, "url", lk?.url, false);

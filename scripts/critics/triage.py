@@ -11,6 +11,7 @@ from typing import Any, Sequence
 
 CONDITIONS_TRACKS: tuple[str, ...] = ("facts_rules", "tedium_pacing")
 THEME_TRACKS: tuple[str, ...] = ("banner_stage", "page_visuals", "transition_ux", "goal_media")
+GUIDES_TRACKS: tuple[str, ...] = ("guide_facts", "guide_depth")
 
 TRACK_LABELS: dict[str, str] = {
     # conditions
@@ -21,6 +22,9 @@ TRACK_LABELS: dict[str, str] = {
     "page_visuals": "Страница игры: уникальность, красота, типографика и 375 px",
     "transition_ux": "Заставка, бесшовный переход, доступность и техчистота",
     "goal_media": "Картинки целей (точность, без заглушек и дублей)",
+    # guides
+    "guide_facts": "Фактчекинг гайда, реальность шагов, триггеров и правил",
+    "guide_depth": "Пошаговая глубина гайда (ноль оставшихся вопросов)",
     "final_polish": "Финальная доводка всех оставшихся замечаний",
 }
 
@@ -48,6 +52,14 @@ TRACK_GUIDANCE: dict[str, str] = {
     "goal_media": (
         "Сфокусируйся на замене неподходящих, битых, заглушечных или дублирующихся картинок в `data/conditions/<id>.json` "
         "(через `scripts/wiki.js --images` или Steam) и проверке их контакт-листа."
+    ),
+    "guide_facts": (
+        "Сначала вычисти фактические ошибки, выдуманные ориентиры/шаги, неверные триггеры, концовки и сырой markdown, "
+        "сверяя каждый спорный шаг через веб-поиск."
+    ),
+    "guide_depth": (
+        "Закрой ВСЕ оставшиеся у игрока вопросы («а что делать дальше?»): распиши точные места старта, "
+        "триггеры переходов, пошаговые `steps` и `subguides` для каждого квеста/подцели без телепортов через стрелочку."
     ),
     "final_polish": (
         "Осталось немного замечаний — хирургически закрой все оставшиеся пункты, не сломав сильные стороны."
@@ -85,6 +97,18 @@ def classify_issue_track(issue: dict[str, Any], *, panel_kind: str) -> str:
         }:
             return "facts_rules"
         return "tedium_pacing"
+
+    if panel_kind == "guides":
+        if critic == "guide_factcheck" or category in {
+            "hallucinated_fact_or_location",
+            "wrong_trigger_or_order",
+            "wrong_missable_or_ending",
+            "wrong_tactic_or_mechanic",
+            "conditions_mismatch",
+            "site_rule_or_markdown_leak",
+        }:
+            return "guide_facts"
+        return "guide_depth"
 
     # theme panel
     if category == "goal_image_mismatch":
@@ -202,7 +226,12 @@ def select_focus_batch(
             "is_final_polish": True,
         }
 
-    track_order = CONDITIONS_TRACKS if panel_kind == "conditions" else THEME_TRACKS
+    if panel_kind == "conditions":
+        track_order = CONDITIONS_TRACKS
+    elif panel_kind == "guides":
+        track_order = GUIDES_TRACKS
+    else:
+        track_order = THEME_TRACKS
     by_track: dict[str, list[dict[str, Any]]] = {t: [] for t in track_order}
     for issue in deduped_all:
         tr = classify_issue_track(issue, panel_kind=panel_kind)
@@ -219,7 +248,7 @@ def select_focus_batch(
         maj_n = sum(1 for i in items if i.get("severity") == "major")
         min_n = sum(1 for i in items if i.get("severity") == "minor")
         priority = crit_n * 4.5 + maj_n * 2.0 + min_n * 0.5
-        if track == "facts_rules" and crit_n > 0:
+        if track in ("facts_rules", "guide_facts") and crit_n > 0:
             priority += 2.0  # Factual errors first
         if track == last_track and len(non_empty) > 1:
             priority *= 0.55

@@ -9,6 +9,7 @@ from scripts.critics.agy_cli import _build_settings_payload, _sanitized_env
 from scripts.critics.panel import (
     CriticTurn,
     _format_conditions_snapshot,
+    _format_guide_snapshot,
     _stage_theme_files_for_role,
     load_prompt,
     merge_panel_reports,
@@ -164,3 +165,11 @@ def test_merge_and_write_reports(tmp_path: Path) -> None:
     assert html_path.is_file() and md_path.is_file()
     html_txt = html_path.read_text(encoding="utf-8")
     assert "Demo Game" in html_txt and "REJECTED" in html_txt and "NG+" in html_txt
+
+
+def test_guide_snapshot_renders_all_sections() -> None:
+    slug, title, cond_md, guide_md = _format_guide_snapshot("grand-theft-auto-vi")
+    assert slug == "grand-theft-auto-vi"
+    assert "Grand Theft Auto VI" in title
+    assert "#1" in cond_md
+    assert "Цель #1" in guide_md and "Раздел 1: Не пропустить" in guide_md

@@ -28,7 +28,15 @@ def _good_report(role: str, *, score: int = 9, issues: list | None = None) -> di
 
 
 def test_all_roles_have_schemas_and_6_scores() -> None:
-    assert set(ALL_CRITIC_ROLES) == {"antigrind", "factcheck", "beauty", "uniqueness", "ux_media"}
+    assert set(ALL_CRITIC_ROLES) == {
+        "antigrind",
+        "factcheck",
+        "beauty",
+        "uniqueness",
+        "ux_media",
+        "guide_clarity",
+        "guide_factcheck",
+    }
     for role in ALL_CRITIC_ROLES:
         assert role in ROLE_CRITIC_SCHEMAS
         assert len(ROLE_SCORE_KEYS[role]) == 6
@@ -134,6 +142,8 @@ def test_dedup_and_focus_triage() -> None:
 
     assert classify_issue_track({"critic": "factcheck", "category": "factual_error"}, panel_kind="conditions") == "facts_rules"
     assert classify_issue_track({"critic": "ux_media", "category": "goal_image_mismatch"}, panel_kind="theme") == "goal_media"
+    assert classify_issue_track({"critic": "guide_clarity", "category": "unanswered_next_step"}, panel_kind="guides") == "guide_depth"
+    assert classify_issue_track({"critic": "guide_factcheck", "category": "wrong_trigger_or_order"}, panel_kind="guides") == "guide_facts"
 
     critique = {
         "panel_scores": {"antigrind": 6.5, "factcheck": 8.0},

@@ -90,7 +90,7 @@
 |---|---|
 | `data/games.json` | `updated`, `build` и массив `games` (только то, что нужно баннеру и шапке) |
 | `data/conditions/<id>.json` | Условия закрытия игры: группы, цели, отметки, картинки, допинформация |
-| `data/guides/<id>.json` | Путеводитель по игре (со спойлерами): `missables`, `roadmap`, разбор каждой цели `#1..#N` (`assets/guide.js` открывает шторку в токенах темы по кнопке или клавише `G`) |
+| `data/guides/<id>.json` | Путеводитель по игре (со спойлерами): `missables`, `roadmap`, разбор каждой цели `#1..#N` с пошаговыми `steps` и ветками `subguides` (`assets/guide.js` открывает шторку в токенах темы по кнопке или клавише `G`) |
 | `themes/<id>/` | Оформление игры: `theme.css`, `theme.js`, `assets.json`, `assets/` |
 | `index.html`, `assets/` | Сайт без сборки: список (`#/`) и страница игры (`#/game/<id>`); `assets/app.js` — движок, `assets/fx.js` — частицы |
 | `.claude/skills/game-theme/` | Навык: как делать оформление игры |
@@ -99,7 +99,7 @@
 | `scripts/gen-image.py` | Ассеты темы через OpenAI Images |
 | `scripts/palette.py`, `scripts/fonts.js` | Палитра из арта и контраст; шрифты Google Fonts с кириллицей |
 | `scripts/shots.mjs`, `scripts/check-entrances.py` | Headless Chrome: скриншоты/скринкаст сценариев; сквозная проверка входа во все игры |
-| `scripts/critics/` | Коллегия слепых критиков через `agy`: `conditions` (`antigrind` + `factcheck` с вебом) и `theme` (`beauty` + `uniqueness` + `ux_media`), фокус-триаж, Regression Guard и `out/*/report.html` |
+| `scripts/critics/` | Коллегия слепых критиков через `agy`: `conditions` (`antigrind` + `factcheck` с вебом), `theme` (`beauty` + `uniqueness` + `ux_media`) и `guides` (`guide_clarity` + `guide_factcheck` с вебом), фокус-триаж, Regression Guard и `out/*/report.html` |
 | `scripts/validate.js` | Проверка данных и тем; `--fix` пересчитывает счётчики и `build`, `--check-images` проверяет картинки и шрифты |
 
 ## Данные
@@ -167,11 +167,14 @@
 
 ## Коллегия критиков (`scripts/critics/`)
 
-Две независимые коллегии слепых read-only критиков через headless `agy` (`gemini-4-neon-xhigh`, параллельно, порог допуска: все оценки `>= 8`, `0 critical`, `0 major`; фокус-триаж, Regression Guard и отчёты в `out/*/report.html`, папка `out/` в `.gitignore`):
+Три независимые коллегии слепых read-only критиков через headless `agy` (`gemini-4-neon-xhigh`, параллельно, порог допуска: все оценки `>= 8`, `0 critical`, `0 major`; фокус-триаж, Regression Guard и отчёты в `out/*/report.html`, папка `out/` в `.gitignore`):
 
 - **Условия закрытия (совещательный режим — финальное решение за пользователем):**
   `.venv/bin/python -m scripts.critics conditions <id-или-путь-к-md> [--game-title "..."] [--open]`
   — `antigrind` (убирает душнину, гринд, повторные прохождения и перекос масштаба) + `factcheck` (с `search_web`: проверяет реальность боссов/квестов/DLC, missables/NG+ и правила сайта).
+- **Путеводитель по игре («ноль оставшихся вопросов» + анти-галлюцинации):**
+  `.venv/bin/python -m scripts.critics guides <id> [--open]`
+  — `guide_clarity` (проверяет с «контроллером в руках», остались ли у игрока вопросы «а что дальше? куда ехать? как затриггерить?», запрещает телепорты через стрелочки) + `guide_factcheck` (с `search_web`: проверяет реальность локаций, кодов, триггеров, времени суток, концовок, тактик и чистоту JSON).
 - **Тема, красота и уникальность (обязательный гейт перед публикацией):**
   `.venv/bin/python -m scripts.critics theme <id> [--open]`
   — автоматически снимает скриншоты 1280/375, hover, Tab-фокус, скринкаст заставки, `reduced-motion`, утечки, галерею остальных игр сайта и контакт-лист картинок целей; параллельно запускает `beauty` + `uniqueness` + `ux_media` без доступа к `theme.js`/`theme.css`.
