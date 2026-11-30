@@ -1,0 +1,305 @@
+{
+  "title": "Путеводитель по Shin Megami Tensei III: Nocturne HD Remaster",
+  "summary": "Подробный маршрут на 1 прохождение в режиме Maniax (с DLC Maniax Pack) со спойлерами, жёсткими точками невозврата, билдом Demi-fiend и тактиками на всех боссов. Разбираем, как не потерять стартовую Pixie до Uber Pixie Lv80, не сломать выход на True Demon Ending перед Tower of Kagutsuchi, нанять Dante за 1 Macca с Pierce, выследить всех 9 Fiends, пройти Beelzebub, Metatron, Hell's Maze с Afterlife Bell, завербовать Black Frost, одолеть Puzzle Boy и Bandou Shrine ради Masakados и победить Люцифера.",
+  "meta": {
+    "playthroughs": "1 прохождение (режим New Game: Maniax с DLC Maniax Pack)",
+    "difficulty": "Высокая (Normal / Hard; в HD Remaster доступна также Merciful)",
+    "missables": "7 ключевых точек внимания"
+  },
+  "missables": [
+    {
+      "severity": "critical",
+      "where": "Главное меню · запуск Новой игры (HD Remaster)",
+      "title": "Выбирай именно «New Game: Maniax», иначе Dante не появится",
+      "detail": "В HD Remaster доступно три режима старта: базовый ванильный (без Лабиринта Амалы), Chronicle (Raidou Kuzunoha) и Maniax (Dante, требует установленного DLC Maniax Pack). Для цели #4 нужно запускать строго «New Game: Maniax». Приятный бонус HD Remaster: уникальный пассив Данте «Son's Oath» был усилен и теперь даёт не только +50% к урону, но и эффект Pierce, превращая Данте в идеального союзника против финального босса True Demon Ending.",
+      "goals": [1, 4]
+    },
+    {
+      "severity": "critical",
+      "where": "Yoyogi Park (Восток) и весь путь до Kalpa 5 · стартовая Pixie",
+      "title": "Никогда не отпускай, не увольняй и не приноси в жертву стартовую Pixie",
+      "detail": "В самом начале игры при первом переходе через восточную часть Yoyogi Park стартовая Pixie спросит, стоит ли ей уйти, пообещав взамен Магатаму Ankh. ОБЯЗАТЕЛЬНО откажись и оставь её в отряде — Ankh потом без проблем покупается в Junk Shop в Great Underpass of Ginza (2 000 Macca на Normal / 6 000 на Hard), а отпущенная Pixie навсегда заблокирует цель #8. Дальше её можно эволюционировать (High Pixie → Queen Mab) и использовать в обычных слияниях: игра невидимо отслеживает «потомка» стартовой Pixie. Но СТРОГО ЗАПРЕЩЕНО: 1) увольнять (Dismiss) Pixie или её текущего потомка; 2) ставить потомка в 3-й слот жертвы (Sacrifice) при жертвенном слиянии (в 1–2 базовых слотах можно, но безопаснее держать потомка отдельно); 3) отдавать потомка духу-шахтёру в Yurakucho Tunnel или торговцам.",
+      "goals": [8]
+    },
+    {
+      "severity": "critical",
+      "where": "Diet Building → порог Tower of Kagutsuchi (ГЛАВНАЯ точка невозврата)",
+      "title": "Пройди ВСЕ 5 Калп и прими предложение Люцифера СТРОГО ДО входа в Tower of Kagutsuchi",
+      "detail": "Момент входа в Tower of Kagutsuchi окончательно и бесповоротно фиксирует ветку концовки! До того как переступить порог Башни, ты обязан полностью пройти Kalpa 1–5 в Labyrinth of Amala, победить всех 9 Fiends, одолеть Dante (Kalpa 3), Beelzebub (Kalpa 4) и Metatron (Kalpa 5), посмотреть все 4 сцены Lady in Black в «глазке», спуститься на финальном лифте на дно 5-й Калпы и принять предложение Старика / Люцифера. Только после этого фиксируется True Demon Ending и разблокируется скрытый навык Pierce на стартовой Магатаме Marogareh. Если зайти в Башню раньше — финальный лифт 5-й Калпы, TDE и бой с Люцифером станут навсегда недоступны на этом сохранении.",
+      "goals": [1, 2, 3, 4, 5, 6]
+    },
+    {
+      "severity": "warning",
+      "where": "Tower of Kagutsuchi 3 (Kailash) → Bandou Shrine (Masakados) + Mantra HQ (Gaea)",
+      "title": "Правильный порядок получения Masakados: сперва TDE, потом покупка Kailash в Башне, затем выход в Bandou Shrine",
+      "detail": "Частая ловушка планирования: для допуска в Bandou Shrine нужны все 24 Магатамы, но 24-я Магатама Kailash (учит Freikugel!) продаётся ТОЛЬКО в Junk Shop у 3-го терминала ВНУТРИ Tower of Kagutsuchi (150 000 Macca на Normal / 450 000 на Hard). Поэтому правильная последовательность такова: 1) до входа в Башню заверши Kalpa 1–5 и зафиксируй TDE у Люцифера; 2) забери все остальные 23 Магатамы (включая Geis за Puzzle Boy #9, Gaea за дверью в подвале Mantra HQ B1F — требуется минимум 24 базовой Силы без бонусов Магатам!, Satan с Black Frost, Muspell с Mara, Murakumo после Ongyo-Ki и Gundari с Bishamon); 3) войди в Tower of Kagutsuchi, дойди до 3-го яруса и купи Kailash; 4) телепортируйся НАРУЖУ, забери Lord's Sword в Cathedral of Shadows, пройди Bandou Shrine за Masakados (#7) и только потом возвращайся на вершину Башни.",
+      "goals": [6, 7, 9]
+    },
+    {
+      "severity": "warning",
+      "where": "Labyrinth of Amala · Kalpa 5 (Dante) и Kalpa 3 (Black Frost)",
+      "title": "Выбирай «Орёл» (Heads) на монетке Данте и держи пустой слот для Данте и Black Frost",
+      "detail": "У входа в 5-ю Калпу Dante предложит нанять его по итогам броска монеты. Его монета шулерская — с орлом с обеих сторон! Всегда выбирай «Орёл» (Heads), чтобы нанять его за 1 Macca (выбор решки заставит отдать половину всех денег!). И перед вербовкой Dante в 5-й Калпе (#4), и перед возвращением к Black Frost в комнату переключателей на B2F 3-й Калпы (#12) обязательно оставь минимум 1 свободный слот в отряде демонов.",
+      "goals": [4, 12]
+    },
+    {
+      "severity": "warning",
+      "where": "Labyrinth of Amala · Kalpa 4 (12 Meters of Eternity) и Kalpa 5 (статовые двери)",
+      "title": "Фазы Kagutsuchi в 4-й Калпе и запрет на бонусы Митам в дверях 5-й Калпы",
+      "detail": "Две скрытые механики глубоких Калп: 1) В 4-й Калпе портал «12 Meters of Eternity» ведёт в разные локации в зависимости от фазы Kagutsuchi — New (0/8) отправляет в Hell's Hall к Beelzebub (#5), чётные промежуточные фазы (2/8 или 6/8) ведут в Hell's Maze к душам Futomimi и Sakahagi (#11), а Half/Full — в сокровищницу Hell's Vault; 2) Статовые двери 5-й Калпы (25+ натуральной Силы, Магии и т.д.) полностью игнорируют прибавки от слияния с Mitama! Как только дойдёшь до двери верности в 5-й Калпе, забери Uber Pixie Lv80 (#8) — её натуральные статы по 30 без единой Митамы открывают все остальные статовые двери.",
+      "goals": [2, 5, 8, 11]
+    },
+    {
+      "severity": "info",
+      "where": "Прокачка Demi-fiend и ключевые демоны на всю игру",
+      "title": "Не стирай Focus и Fog Breath — стёртые навыки Demi-fiend вернуть нельзя",
+      "detail": "В SMT III у главного героя всего 8 слотов навыков, и любой удалённый скилл теряется навсегда. Обязательно сохрани Focus (из Kamudo) и Fog Breath (из Wadatsumi) — они доживают до самого финала. Оптимальный билд под TDE и Люцифера: упор в Силу (до 24+ базовой рано ради Gaea, затем к 40) и Выносливость/Ловкость, финальный набор умений — Pierce (из Marogareh после сделки с Люцифером), Focus, Freikugel (из Kailash — Almighty-физурон, скейлится от Силы и усиливается Focus + Pierce!), Deadly Fury / Spiral Viper, Fog Breath / War Cry, Endure и Mediarahan / Debilitate. После победы над Daisoujou в Ikebukuro (#3) сразу слей его себе: благодаря Prayer (полный хил + снятие всех статусов), Meditation (выкачка MP) и иммунитету к Expel/Death/Mind он тащит до самого финала.",
+      "goals": [1, 3, 5, 6, 7]
+    }
+  ],
+  "roadmap": [
+    {
+      "step": 1,
+      "stage": "Этап 1 · Старт Maniax: Shinjuku → Yoyogi Park → Shibuya → Ginza (Pixie, Matador и Kalpa 1)",
+      "summary": "Запуск в режиме Maniax, сохранение стартовой Pixie, первый Fiend и открытие Лабиринта Амалы.",
+      "points": [
+        "Запусти «New Game: Maniax» (DLC Maniax Pack). В Shinjuku Medical Center получи стартовую Pixie.",
+        "При первом переходе через Yoyogi Park East ОТКАЖИСЬ отпускать Pixie (не меняй её на бесплатную Ankh — купишь Ankh позже в Ginza Underpass за 2 000 / 6 000 Macca).",
+        "В подземном торговом центре Shibuya поговори с амбициозным Jack Frost (он мечтает стать королём — это ранний шаг цепочки Black Frost). Пройди Amala Network 1 и забери у Lady in Black начальный Candelabrum of Sovereignty.",
+        "В Great Underpass of Ginza отдай купюру 1000-Yen Bill коллекционеру, пройди дальше и победи 1-го Fiend — Matador (Candelabrum of Foundation). Перед боем обязательно возьми Магатаму Hifumi (Null Force) и слей Ame-no-Uzume + Nozuchi.",
+        "Зайди в Labyrinth of Amala через любой терминал, открой 1-ю Калпу, посмотри 1-ю сцену Lady in Black в «глазке» и проверь духа-подсказчика в восточном крыле."
+      ],
+      "goals": [1, 2, 3, 8]
+    },
+    {
+      "step": 2,
+      "stage": "Этап 2 · Ikebukuro, Mantra HQ, шоссе и Kalpa 2 (Dante #1, Daisoujou, Hell Biker, Четверо Они)",
+      "summary": "Первая схватка с Данте, два новых Fiend, подземелье четырёх Они и активация Всадников Апокалипсиса.",
+      "points": [
+        "У главного входа в Mantra HQ в Ikebukuro победи Dante (1-й бой). Экипируй Kamudo, бери Momunofu (Focus + Lunge), стакай Rakukaja/Sukukaja (у Данте нет Dekaja) и бей в полную силу после его Provoke.",
+        "В восточной части Ikebukuro (у крыла Mantra HQ) победи Daisoujou (Candelabrum of Eternity). Как только достигнешь нужного уровня, обязательно слей Daisoujou в свою команду — лучший саппорт-хилер игры.",
+        "В подвале Mantra HQ (B1F) запомни дверь силы в южном коридоре: она откроется, когда базовая Сила Demi-fiend достигнет 24+ (без бонусов от Магатам), дав Магатаму Gaea.",
+        "На шоссе, ведущем из Ikebukuro к Kabukicho / Asakusa, победи Hell Biker (Candelabrum of Dignity) с защитой от Fire и Force.",
+        "В Ikebukuro Tunnel одолей трёх Они — Fuu-Ki (слаб к Elec), Sui-Ki (слаб к Fire) и Kin-Ki (бей магией/заморозкой), а затем войди к Ongyo-Ki (B2F) строго на фазе Full Kagutsuchi (8/8): бей точечно только того, у кого есть тень под ногами! В следующей комнате забери Магатаму Murakumo.",
+        "Открой 2-ю Калпу (канделябры Daisoujou и Hell Biker), пройди её до конца и посмотри 2-ю сцену Lady in Black в «глазке» — это запустит появление Четырёх Всадников в мире."
+      ],
+      "goals": [1, 2, 3, 4, 7]
+    },
+    {
+      "step": 3,
+      "stage": "Этап 3 · Kabukicho Prison → Asakusa → Obelisk (Puzzle Boy, Black Frost, Mara и Четверо Всадников)",
+      "summary": "Охота на Всадников Апокалипсиса, марафон Puzzle Boy и два скрытых опциональных босса.",
+      "points": [
+        "В Kabukicho Prison по пути к боссу Mizuchi обрати внимание на Jack Frost внутри тюрьмы. Пройди тюрьму, выйди в Asakusa и очисти Obelisk.",
+        "В Asakusa после просмотра сцены 2-й Калпы выйди из терминала и победи White Rider (защита от Expel обязательна!), затем пройди всю цепочку Всадников: Red Rider (выход из терминала Great Underpass of Ginza) → Black Rider (Shinjuku Medical Center, 2F Room 204B — стартовая палата!) → Pale Rider (подземные коридоры Asakusa после расчистки завала).",
+        "В аркаде Asakusa поговори с ребёнком-Манекеном и пройди все 20 уровней Puzzle Boy за один непрерывный заход (сохранений между этапами нет) ради Магатамы Geis.",
+        "После Obelisk зайди в Shibuya строго на Full Kagutsuchi (8/8), найди скрытую дверь за северным зданием стартовой площади, победи недопризванного Mara и получи Магатаму Muspell.",
+        "После сюжетных событий в Yoyogi Park и возвращения в Mantra HQ поговори с демоном у восточного выхода Mantra HQ о странностях в тюрьме → вернись на верхний этаж Kabukicho Prison, победи босса Black Frost и получи Магатаму Satan (Null Death!)."
+      ],
+      "goals": [1, 3, 7, 9]
+    },
+    {
+      "step": 4,
+      "stage": "Этап 4 · Yoyogi Park → Amala Temple → Yurakucho Tunnel (Mother Harlot, Trumpeter, Northern Temple Bishamon)",
+      "summary": "Финальные два Fiend в открытом мире и получение Магатамы Gundari в Северном храме.",
+      "points": [
+        "После завершения событий в Yoyogi Park / Amala Temple войди в West Plaza Yoyogi Park со стороны Shibuya и победи Mother Harlot (Candelabrum of Beauty). Не бей её физикой (она её отражает!) и не бей Электричеством — используй магию + Null Elec/Mind + Dekaja.",
+        "В Yurakucho Tunnel отдай ненужного демона (НИ В КОЕМ СЛУЧАЕ не потомка стартовой Pixie!) духу-шахтёру, прокрути несколько полных циклов Kagutsuchi и забери Kimon Stone.",
+        "С Kimon Stone отправляйся в Northern Temple (северо-западнее западного выхода Asakusa), победи Bishamon (слаб к Ice, бьёт Fire/Phys) и получи Магатаму Gundari (Drain Force).",
+        "После Amala Temple / Mifunashiro / Diet Building войди в Yurakucho Station / начало Yurakucho Tunnel и победи 9-го Fiend — Trumpeter (Candelabrum of Compassion), контролируя его 4-ходовый цикл Holy Melody / Evil Melody."
+      ],
+      "goals": [1, 3, 7]
+    },
+    {
+      "step": 5,
+      "stage": "Этап 5 · Labyrinth of Amala · Kalpa 3 и Kalpa 4 (Dante #2, Black Frost, Beelzebub, Afterlife Bell, Star Key)",
+      "summary": "Победа над Данте, вербовка Black Frost, битва с Повелителем Мух и обряд в Hell's Maze.",
+      "points": [
+        "Открой 3-ю Калпу (канделябры Всадников), пройди игру в прятки с Dante — достаточно активировать только 2 переключателя из 3 (самую неудобную комнату с невидимыми стенами можно пропустить!), а затем победи Dante (2-й бой) и посмотри 3-ю сцену Lady in Black в «глазке».",
+        "Освободи минимум 1 слот в отряде и вернись в комнату с переключателями на B2F 3-й Калпы: там тебя ждёт Black Frost, который сам вступит в команду на Lv66.",
+        "Открой 4-ю Калпу (оставшиеся канделябры Fiends и Данте), посмотри 4-ю сцену Lady in Black в «глазке» и подойди к порталу «12 Meters of Eternity».",
+        "Заход 1 в 4-й Калпе (фаза New Kagutsuchi 0/8): попади в Hell's Hall и победи Beelzebub. У ВСЕЙ партии должен быть Null/Drain/Repel Dark против Death Flies (на Demi-fiend надень Satan!).",
+        "Заход 2 в 4-й Калпе (чётная промежуточная фаза 2/8 или 6/8): попади в Hell's Maze, найди души Futomimi и Sakahagi и поговори с духом у выхода → выберись на поверхность на Zoshigaya Cemetery (выход из Ginza Underpass к Ikebukuro) и подбери Afterlife Bell с сияющего контура → вернись в Hell's Maze (2/8 или 6/8) и проводи обе души.",
+        "Цепочка Star Key после победы над Beelzebub: поговори с Mothman рядом с комнатой Beelzebub → вернись во 2-ю Калпу в снятый от проклятия коридор и поговори с Efreet/демоном в конце → зайди к Loki в Nyx's Lounge (Ginza) → поговори (опция Talk) с Collector Manikin в Asakusa → получи Star Key и открой запечатанный путь дальше."
+      ],
+      "goals": [2, 4, 5, 11, 12]
+    },
+    {
+      "step": 6,
+      "stage": "Этап 6 · Kalpa 5 СТРОГО ДО Tower of Kagutsuchi (вербовка Dante, Uber Pixie, Metatron, сделка с Lucifer)",
+      "summary": "Финальный ярус Лабиринта Амалы, перерождение Pixie, битва с Метатроном и необратимая фиксация True Demon Ending.",
+      "points": [
+        "Не заходи в Tower of Kagutsuchi! Открой 5-ю Калпу стартовым Candelabrum of Sovereignty.",
+        "У входа в 5-ю Калпу (со свободным слотом!) поговори с Dante и на броске монеты выбери «Орёл» (Heads) → Dante вступит в команду за 1 Macca с усиленным в HD Remaster навыком Son's Oath (+50% урона и Pierce).",
+        "Дойди до особой двери верности в 5-й Калпе и предъяви стартовую Pixie (или её потомка) → она переродится в Uber Pixie Lv80 (все 5 статов по 30, Maziodyne / Megidolaon / Mediarahan / Samarecarm / Endure). Используй её натуральные статы по 30, чтобы открыть остальные статовые двери 5-й Калпы.",
+        "Победи босса 5-й Калпы — Metatron (16 000 HP): надень защиту от Expel всей партии, постоянно держи Debilitate (-4) на боссе и Rakukaja (+4) на себе, чтобы переживать Fire of Sinai.",
+        "Спустись на финальном лифте на самое дно 5-й Калпы и прими предложение Старика / Люцифера → True Demon Ending зафиксирован навсегда! Сразу надень стартовую Магатаму Marogareh и подними 1 уровень, чтобы выучить разблокированный навык Pierce."
+      ],
+      "goals": [1, 2, 4, 5, 8]
+    },
+    {
+      "step": 7,
+      "stage": "Этап 7 · Tower of Kagutsuchi → покупка Kailash → Bandou Shrine (Masakados) → финальная эстафета TDE и Lucifer",
+      "summary": "Получение последних двух Магатам (Kailash и Masakados) и разгром всех 6 финальных боссов подряд до эпилога TDE.",
+      "points": [
+        "Теперь смело входи в Tower of Kagutsuchi. Пройди 1-й ярус и победи Ahriman (в 1-й фазе строго соблюдай его Запреты, иначе Hell's Call мгновенно убьёт нарушителя!).",
+        "Пройди 2-й ярус и победи Noah (в режиме Aurora он отражает физику и 3 стихии — бей противоположной стихией в строгом цикле Fire → Ice → Force → Elec).",
+        "Доберись до Junk Shop у 3-го терминала Tower of Kagutsuchi 3 и купи 24-ю Магатаму Kailash (150 000 Macca на Normal / 450 000 на Hard). Выучи с неё Freikugel на Demi-fiend!",
+        "Телепортируйся ИЗ Башни наружу: зайди со всеми 24 Магатамами в любую Cathedral of Shadows → забери Lord's Sword → отправляйся к могиле Masakado на холме северо-восточнее Башни (рядом с выходом Assembly of Nihilo: Marunouchi) → пройди Bandou Shrine, победив всех 4 Небесных Королей (Bishamon, Zouchou, Jikoku, Koumoku) → получи ультимативную Магатаму Masakados (иммунитет ко всему, кроме Almighty).",
+        "Вернись на 3-й ярус Tower of Kagutsuchi, одолей реванш с Thor (Null Elec / Masakados) и Baal Avatar (всей партии обязателен Null/Drain/Repel Curse против Bael's Bane; быстро вырезай призванных Flauros Hallel и Ose Hallel).",
+        "На вершине Башни заранее надень Masakados и поставь финальный состав на Люцифера (Demi-fiend с Pierce + Focus + Freikugel, Dante с Son's Oath, Daisoujou / Uber Pixie / Metatron / Beelzebub с Debilitate, Rakukaja, Mediarahan/Prayer): победи две формы Kagutsuchi → партия бесплатно восстановит HP/MP → одолей Люцифера и посмотри эпилог True Demon Ending."
+      ],
+      "goals": [1, 6, 7]
+    }
+  ],
+  "goals": [
+    {
+      "n": 1,
+      "missable": true,
+      "where": "Весь Vortex World · Diet Building → Kalpa 1–5 (точка невозврата) → Tower of Kagutsuchi",
+      "how": "Пройти основную кампанию в режиме «New Game: Maniax» до самого финала, выйдя на истинную демоническую концовку True Demon Ending (TDE) с уникальным боем против Люцифера и эпилогом. Для TDE ответы в сюжетных диалогах с Исаму, Тиаки, Хикавой и Юко НЕ имеют значения — принятие предложения на дне 5-й Калпы перекрывает абсолютно все стандартные Reason-концовки (Shijima, Musubi, Yosuga) и концовки Freedom / Demon. Единственное жёсткое условие — полностью завершить Labyrinth of Amala и спуститься на финальном лифте ДО первого входа в Tower of Kagutsuchi.",
+      "tactics": "Вся боевая система Nocturne держится на Press Turn и баффах/дебаффах, которые стакаются до ±4 раз (Tarukaja, Rakukaja, Sukukaja, Fog Breath, War Cry, Debilitate). Для комфортного TDE веди Demi-fiend в чистый физ-билд (Сила к 40, Выносливость и Ловкость следом; Магию качать не обязательно — Freikugel скейлится от Силы!): обязательно сохрани Focus (Kamudo) и Fog Breath (Wadatsumi), а к финалу добавь Pierce (Marogareh после сделки с Люцифером), Freikugel (Kailash), Deadly Fury / Spiral Viper, Endure и Debilitate / War Cry. С середины игры держи в отряде Daisoujou (Prayer + Meditation), а в 5-й Калпе добавь Dante (в HD Remaster у него встроенный Pierce через Son's Oath) и Uber Pixie Lv80 / Metatron / Beelzebub.",
+      "checklistNotes": [
+        { "item": "Режим старта", "tip": "Только «New Game: Maniax» (с установленным DLC Maniax Pack)." },
+        { "item": "Точка невозврата", "tip": "Спустись на финальном лифте 5-й Калпы и прими предложение Люцифера СТРОГО ДО входа в Tower of Kagutsuchi." },
+        { "item": "Сюжетные ответы", "tip": "Любые выборы Reason перезаписываются TDE — переживать о диалогах с Исаму/Тиаки/Хикавой не нужно." },
+        { "item": "Финал и эпилог", "tip": "После победы над Kagutsuchi и Lucifer посмотри расширенный финал TDE с походом против Великой Воли." }
+      ]
+    },
+    {
+      "n": 2,
+      "missable": true,
+      "where": "Labyrinth of Amala · вход через любой большой Терминал (Kalpa 1–5)",
+      "how": "Полностью пройти все 5 ярусов (Калп) опционального мега-подземелья Labyrinth of Amala, собрать и расставить на пьедесталы все 11 Канделябров (стартовый Sovereignty + 9 с Fiends + Knowledge с Данте в 3-й Калпе), посмотреть все 4 сюжетные сцены Lady in Black и Старика в «глазке» (в конце каждой из первых четырёх Калп), выполнить цепочку Star Key, одолеть Beelzebub и Metatron и спуститься на финальном лифте в глубине 5-й Калпы к Люциферу ДО входа в Tower of Kagutsuchi.",
+      "tactics": "Каждая Калпа вводит собственную ловушку: в 1-й — тёмные зоны и провалы (используй Lightoma); во 2-й — проклятый коридор с уроном за шаг (снимается после убийства Beelzebub в 4-й Калпе!) и иллюзорные стены; в 3-й — двери мировоззрения (Light/Neutral/Dark меняются сменой экипированной Магатамы!) и прятки с Данте; в 4-й — телепорты «12 Meters of Eternity», зависящие от фазы Kagutsuchi (New 0/8 → Hell's Hall к Beelzebub; 2/8 или 6/8 → Hell's Maze к душам; Half/Full → Hell's Vault); в 5-й — статовые двери, проверяющие ТОЛЬКО натуральные статы демонов (без бонусов Mitama!). Сразу получи Uber Pixie Lv80 (#8) в 5-й Калпе: её статы по 30 откроют все статовые двери разом. Обязательно заглядывай в каждый «глазок» (peephole) после расстановки канделябров — просмотр сцен Lady in Black открывает следующие волны Fiends и лор Зачатия.",
+      "checklistNotes": [
+        { "item": "Kalpa 1 + глазок #1", "tip": "Открывается Candelabrum of Foundation (Matador). Обязательно поговори с духом-подсказчиком у входа и посмотри 1-ю сцену в глазке." },
+        { "item": "Kalpa 2 + глазок #2", "tip": "Открывается канделябрами Daisoujou (Eternity) и Hell Biker (Dignity). Просмотр сцены в конце 2-й Калпы запускает спавн Четырёх Всадников!" },
+        { "item": "Kalpa 3 + глазок #3", "tip": "Открывается канделябрами 3 Всадников (White/Red/Black Rider). Внутри: двери мировоззрения (меняй Магатаму!), прятки и бой с Dante, затем 3-я сцена в глазке." },
+        { "item": "Kalpa 4 + глазок #4 + Star Key", "tip": "Открывается канделябрами Pale Rider, Mother Harlot, Trumpeter и Dante. Внутри: 12 Meters of Eternity (Beelzebub на New, Hell's Maze на 2/8 или 6/8), 4-я сцена в глазке и цепочка Star Key (Mothman → коридор 2-й Калпы → Loki в Ginza Nyx's Lounge → Collector Manikin в Asakusa)." },
+        { "item": "Kalpa 5 + предложение Lucifer", "tip": "Открывается твоим стартовым Candelabrum of Sovereignty. Внутри: вербовка Dante, Uber Pixie Lv80, статовые двери, Metatron и финальный лифт на дно строго ДО Tower of Kagutsuchi (даёт Pierce на Marogareh)." }
+      ]
+    },
+    {
+      "n": 3,
+      "missable": true,
+      "where": "Весь Vortex World · фиксированные триггер-точки по мере открытия Калп (ДО Tower of Kagutsuchi)",
+      "how": "Найти и победить всех 9 Fiends (Всадников и вестников смерти), собрать их Канделябры для Лабиринта Амалы и разблокировать их слияние в Cathedral of Shadows (с использованием Deathstone). Каждый Fiend появляется строго на конкретной клетке после выполнения сюжетного и лабиринтного триггера — при сомнениях всегда можно свериться с духом-подсказчиком в восточном крыле 1-й Калпы.",
+      "tactics": "Общий принцип на всех Fiends: заходи с защитой от их главной стихии или инстакилла (чтобы мгновенно сжигать им Press Turns) и не жалей баффы/дебаффы. Самые коварные трое — Matador (ранняя проверка на Sukukaja/Fog Breath и Null Force), Mother Harlot (отражает физику!) и Trumpeter (строгий 4-ходовый цикл Holy Melody / Evil Melody). Двух Fiends особенно выгодно слить себе сразу после победы: Daisoujou (Prayer + Meditation — имба-хилер до титров) и Red Rider / Black Frost для 4-й Калпы.",
+      "checklistNotes": [
+        { "item": "Matador (Foundation)", "tip": "Great Underpass of Ginza (после 1000-Yen Bill). Red Capote даёт +4 к уклонению + Mazan + Andalucia → надень Hifumi (Null Force), возьми Ame-no-Uzume + Nozuchi + Sukukaja / Fog Breath / Dark Might." },
+        { "item": "Daisoujou (Eternity)", "tip": "Ikebukuro (восточная часть у крыла Mantra HQ, после 1-й Калпы). Mahamaon + Preach + Meditation → Null Expel/Mind, дави физикой и Fog Breath. Сразу слей его себе!" },
+        { "item": "Hell Biker (Dignity)", "tip": "Шоссе из Ikebukuro к Kabukicho / Asakusa (после Daisoujou и Assembly of Nihilo). Hell Burner (Fire) + Hell Exhaust (Force + Dekaja) → бери Null/Drain Fire и Force (Hifumi, Ame-no-Uzume, Matador), стакай дебаффы (Fog Breath/Rakunda)." },
+        { "item": "White Rider (Majesty)", "tip": "Выход из терминала Asakusa (после сцены в конце 2-й Калпы). God's Bow (Expel-инстакилл!) + Prominence + призыв Virtue → Null Expel (Anathema/Tetraja) + защита от Огня, сноси быстро." },
+        { "item": "Red Rider (Insight)", "tip": "Выход из терминала Great Underpass of Ginza (после White Rider). Terrorblade (Panic) + Wind Cutter + призыв Power → Null Force + Daisoujou (Prayer чистит статусы) + Rakukaja." },
+        { "item": "Black Rider (Wisdom)", "tip": "Shinjuku Medical Center 2F, палата Room 204B (где очнулся в начале; после Red Rider и Obelisk). Soul Divide (пол-HP + Mute) + Absolute Zero + призыв Legion → Null Ice + Dekaja + Daisoujou." },
+        { "item": "Pale Rider (Godliness)", "tip": "Подземные коридоры Asakusa (за расчищенным завалом на севере, после Black Rider). Blight (Poison) + Pestilence (убивает отравленных!) + призыв Loa → Daisoujou с Prayer снимает яд каждый ход + Dekunda." },
+        { "item": "Mother Harlot (Beauty)", "tip": "Yoyogi Park West Plaza со стороны Shibuya (после событий Yoyogi Park / Amala Temple). Отражает ФИЗИКУ (Phys Repel!) и поглощает Электричество! Бьёт Death Lust (Mind+Charm) и Maziodyne → бей только магией/Almighty, возьми Null Elec + Null Mind (Daisoujou) + Dekaja." },
+        { "item": "Trumpeter (Compassion)", "tip": "Yurakucho Station / вход в Yurakucho Tunnel (после Amala Temple / Mifunashiro / Diet Building). Цикл каждые 4 хода: ход 1, 9… — Holy Melody (полный хил тому, у кого МЕНЬШИЙ % HP, включая босса!); ход 5, 13… — Evil Melody (100% убийство союзника с наименьшим % HP, пробивает Null Death!). Держи всю команду фуловой перед Holy Melody (иначе босс отхилит 11 000+ HP), подставляй «громоотвод» с малым HP под Evil Melody и стакай Rakunda/Debilitate — у Trumpeter НЕТ Dekunda!" }
+      ]
+    },
+    {
+      "n": 4,
+      "missable": true,
+      "where": "Только режим New Game: Maniax · Ikebukuro (Mantra HQ), Kalpa 3 и Kalpa 5",
+      "how": "Пройти всю трилогию встреч с Dante из Devil May Cry (требуется DLC Maniax Pack и запуск Новой игры именно в режиме Maniax): 1) победить его в первом сюжетном столкновении у входа в Mantra HQ в Ikebukuro; 2) перехитрить в игре в прятки с переключателями и победить во втором бою в 3-й Калпе (забрав Candelabrum of Knowledge); 3) встретить у входа в 5-ю Калпу и завербовать в команду за 1 Macca ДО входа в Tower of Kagutsuchi.",
+      "tactics": "В 1-м бою (Ikebukuro, ~2 400 HP) у Данте нет Dekaja — смело стакай Rakukaja и Sukukaja на максимум, надень на героя Kamudo (сопротивление физике) и возьми Momunofu (Focus + Lunge). Если кинуть в Данте любой дебафф, он тратит ход на Holy Star (самоочищение) вместо атак; а как только он сам скастует Provoke (усилит физ. атаку обоим!) — обрушивай на него Focus-удары и сноси за 1–2 хода. В 3-й Калпе во время догонялок работает крутой лайфхак: из 3 комнат с переключателями нужно нажать только 2 (самую неудобную комнату с невидимыми стенами смело пропускай!), а от погони легко уходить кругами вокруг центральных колонн — не давай ему поймать тебя, иначе получишь Stinger в засаде и сброс переключателей. В 5-й Калпе на броске монеты ВСЕГДА выбирай «Орёл» (Heads — монета двусторонняя!) при наличии 1 пустого слота → Dante вступает за 1 Macca. В HD Remaster его пассив Son's Oath даёт +50% урона И встроенный Pierce, поэтому он великолепно бьёт Люцифера прямо «из коробки»!",
+      "checklistNotes": [
+        { "item": "Бой 1 · Ikebukuro (вход Mantra HQ)", "tip": "Kamudo + Momunofu + +4 Rakukaja/Sukukaja (у Данте нет Dekaja); после его Provoke добивай Focus-атаками." },
+        { "item": "Прятки и Бой 2 · Kalpa 3", "tip": "Достаточно 2 переключателей из 3 (пропусти комнату с невидимыми стенами), води Данте вокруг колонн → после боя забираешь Candelabrum of Knowledge и открываешь возвращение Black Frost (#12)." },
+        { "item": "Вербовка · вход в Kalpa 5", "tip": "Оставь 1 пустой слот в отряде и выбери «Орёл» (Heads) на монетке → наём за 1 Macca (с Pierce в Son's Oath в HD Remaster)." }
+      ]
+    },
+    {
+      "n": 5,
+      "missable": true,
+      "where": "Labyrinth of Amala · Kalpa 4 (Hell's Hall — Beelzebub) и Kalpa 5 (глубина — Metatron)",
+      "how": "Победить двух главных супербоссов Лабиринта Амалы ДО входа в Tower of Kagutsuchi: Повелителя Мух Beelzebub в 4-й Калпе (это снимает проклятие с коридора 2-й Калпы и открывает цепочку Star Key) и Глас Божий Metatron в самом конце 5-й Калпы (открывает финальный лифт к Люциферу). Победа над обоими также разблокирует их мощнейшие версии для слияния в Cathedral of Shadows.",
+      "tactics": "Beelzebub (Kalpa 4): войди в портал «12 Meters of Eternity» строго на фазе New Kagutsuchi (0/8), чтобы попасть в Hell's Hall; после диалога с его человеческой формой (Baal Zebul) начнётся бой с формой Мухи. Его коронный приём Death Flies наносит тяжёлый Almighty-урон и со 100% шансом мгновенно убивает всех, у кого нет ПОЛНОГО иммунитета к Dark (обычный Resist НЕ спасёт!). Поэтому ОБЯЗАТЕЛЬНО дай Null/Drain/Repel Dark каждому члену активной четвёрки (на Demi-fiend — Магатама Satan с Black Frost; в команду — Daisoujou, Black Frost, Red Rider и т.п.), держи +4 Rakukaja и Debilitate и продавливай Focus + физикой/Almighty.\nMetatron (Kalpa 5, 16 000 HP): его главная угроза — Mahamaon (инстакилл Expel) и Fire of Sinai (случайные многократные удары Almighty, которые невозможно заблокировать стихийными щитами). Дай Null/Drain/Repel Expel всей партии (лишает его ходов при попытке кастовать Expel!), постоянно держи -4 Debilitate на Metatron и +4 Rakukaja на группе (если он тратит ход на Dekaja/Dekunda — сразу возвращай баффы, радуясь, что он не кастовал Fire of Sinai), запасись Chakra Pots и стабильно выбивай HP через Focus + тяжёлую физику / Almighty.",
+      "checklistNotes": [
+        { "item": "Beelzebub (Kalpa 4 · Hell's Hall)", "tip": "Вход через «12 Meters of Eternity» на фазе New (0/8). Всей партии СТРОГО обязателен Null/Drain/Repel Dark (Satan на герое!) от Death Flies." },
+        { "item": "Цепочка Star Key после Beelzebub", "tip": "Mothman рядом → снятый от проклятия коридор 2-й Калпы (демон в конце) → Loki в Nyx's Lounge (Ginza) → Collector Manikin в Asakusa (Talk)." },
+        { "item": "Metatron (Kalpa 5 · дно)", "tip": "16 000 HP. Null/Drain/Repel Expel всей группе + постоянные Debilitate (-4) и Rakukaja (+4) против Fire of Sinai + Chakra Pots и Mediarahan." }
+      ]
+    },
+    {
+      "n": 6,
+      "missable": true,
+      "where": "Tower of Kagutsuchi (Ярусы 1–3 и вершина) · исключительно на ветке True Demon Ending",
+      "how": "Пройти полную финальную эстафету из 6 боссов в Tower of Kagutsuchi на ветке True Demon Ending: Ahriman (Shijima), Noah (Musubi), реванш с Thor, Baal Avatar (Yosuga), две формы Kagutsuchi и эксклюзивного финального босса TDE — Lucifer. После 2-го яруса (до боя с Thor/Baal Avatar) обязательно забеги в Junk Shop у терминала Tower of Kagutsuchi 3 за Магатамой Kailash (Freikugel!), выйди из Башни за Masakados (#7) и выучи Pierce на Marogareh!",
+      "tactics": "Сборка мечты на финал: Demi-fiend с экипированной Masakados (иммунитет ко всему, кроме Almighty!) и скиллами Pierce + Focus + Freikugel + Fog Breath/War Cry + Endure; Dante (Son's Oath даёт Pierce и +50% урона в HD Remaster!); два топовых саппорта/дамагера (Daisoujou с Prayer/Meditation, Uber Pixie Lv80, Metatron или Beelzebub с Debilitate, Rakukaja, Tarukaja, Mediarahan, Dekaja, Dekunda).\nВажно для вершины: между Kagutsuchi и Lucifer игра БЕСПЛАТНО и полностью восстанавливает HP и MP всей партии, но сохраниться или поменять Магатаму нельзя — иди на Kagutsuchi сразу в финальном сетапе под Люцифера.\nКлюч к победе над Люцифером: он режет 75% ЛЮБОГО входящего урона (включая обычный Almighty!) — обойти это способен ТОЛЬКО навык Pierce (Demi-fiend через Focus + Freikugel + Pierce, Dante через Son's Oath и союзники с Pierce!). Следи за порогами HP: до 75% — спокойный разгон (+4 Rakukaja, -4 Debilitate); ниже 75% появляется High King (мощный Almighty + высокий шанс Bind — держи Prayer/Mediarahan!); ниже 50% появляется Root of Evil (принудительный Dekaja + случайное срезание HP на 50%/75%/90% и статусы; на Hard добавляется разовый Diarahan!). Не жадничай на порогах: переводи фазы в начале своего раунда, а после каждого Root of Evil первым делом восстанавливай HP и Rakukaja, и только потом снова заряжай Focus → Freikugel.",
+      "checklistNotes": [
+        { "item": "Ahriman (Ярус 1 · Shijima)", "tip": "1-я фаза: диктует Запреты (физика/магия/предметы/призыв) — за нарушение мгновенно убивает Hell's Call! Просто соблюдай правило и бей разрешённым. 2-я фаза: обычный бой под Fog Breath/Debilitate + Rakukaja." },
+        { "item": "Noah (Ярус 2 · Musubi)", "tip": "В режиме Aurora отражает физику и 3 стихии, режет 90% Almighty. Строгий цикл: Fire → Ice → Force → Elec — бей ПРОТИВОПОЛОЖНОЙ стихией к текущей (при Огне — Льдом, при Льде — Огнём, при Ветре — Электричеством, при Электричестве — Ветром)." },
+        { "item": "Реванш с Thor (Ярус 3)", "tip": "Купи Kailash у 3-го терминала и забери Masakados ДО боя! Masakados / Null Elec сжигает Тору ходы, держи Rakukaja + Fog Breath + Dekaja." },
+        { "item": "Baal Avatar (Ярус 3 · Yosuga)", "tip": "Всей партии СТРОГО обязателен Null/Drain/Repel Curse (иначе Bael's Bane превратит бойца в беспомощную Муху!). Быстро уничтожай призванных Flauros Hallel и Ose Hallel, чтобы не лечили босса Diarahan." },
+        { "item": "Kagutsuchi (Вершина · 2 формы)", "tip": "1-я форма бьёт Vast Light, 2-я — мощнейшим Infinite Light (Almighty). Держи +4 Rakukaja и -4 Debilitate. После победы HP/MP полностью восстановятся перед Люцифером." },
+        { "item": "Lucifer (Эксклюзив TDE)", "tip": "Обязателен Pierce (75% резист ко всему без него!): Demi-fiend (Masakados + Pierce + Focus + Freikugel) + Dante (Son's Oath в HD Remaster) + 2 саппорта с Debilitate/Rakukaja/Prayer/Mediarahan. Выживай после High King (<75% HP) и Root of Evil (<50% HP)." }
+      ]
+    },
+    {
+      "n": 7,
+      "missable": true,
+      "where": "Ikebukuro Tunnel, Shibuya, Kabukicho Prison, Northern Temple (Ueno) и Bandou Shrine (Masakado-Zuka)",
+      "how": "Одолеть всех 7 крупных опциональных боссов открытого мира (4 Они в Ikebukuro Tunnel, Mara в Shibuya, Black Frost в Kabukicho Prison, Bishamon в Northern Temple), собрать ВСЕ 24 базовые Магатамы (включая Geis за Puzzle Boy #9, Gaea за 24+ базовой Силы в подвале Mantra HQ B1F и Kailash из Junk Shop на 3-м ярусе Tower of Kagutsuchi), получить Lord's Sword у служителя в Cathedral of Shadows, пройти секретное святилище Bandou Shrine (могила Масакадо на холме северо-восточнее Башни, у выхода Assembly of Nihilo: Marunouchi), победив всех четырёх Небесных Королей, и забрать ультимативную Магатаму Masakados.",
+      "tactics": "Внутри Bandou Shrine можно свободно сражаться полной партией из 4 бойцов (принудительного соло нет, хотя рядовых врагов нельзя вербовать, а от случайных боёв спасает Estoma!). У всех четырёх Небесных Королей по 20 000 HP и Dragon Eye (дополнительные ходы), поэтому против первых трёх (Koumoku, Zouchou, Jikoku) проще всего взять Магатаму/демонов, поглощающих или отражающих их основную стихию, и эксплуатировать их уязвимость. Главная стена Bandou Shrine — Bishamonten: он адаптивен и наказывает за чрезмерный спам Tetrakarn + полной неуязвимости к Огню переходом на Megidolaon; против него держи Dekaja, Debilitate и замораживай через Glacial Blast / Bufudyne, параллельно пробивая Focus + Freikugel.",
+      "checklistNotes": [
+        { "item": "Fuu-Ki, Sui-Ki, Kin-Ki (Ikebukuro Tunnel)", "tip": "Fuu-Ki: слаб к Elec, Drain Force. Sui-Ki: слаб к Fire, Drain Ice. Kin-Ki: без слабостей, Phys Resist — бей магией или морозь льдом ради критов + Tetrakarn + Dekaja." },
+        { "item": "Ongyo-Ki (Ikebukuro Tunnel B2F → Murakumo)", "tip": "Появляется после первых трёх Они. Заходи СТРОГО на Full Kagutsuchi (8/8): при клонировании только НАСТОЯЩИЙ отбрасывает тень на пол (клоны без тени!). Не используй AoE! После боя забери Магатаму Murakumo из куба в следующей комнате." },
+        { "item": "Mara (Shibuya → Muspell)", "tip": "После Obelisk зайди в потайную дверь за северным зданием площади Shibuya строго на Full Kagutsuchi (8/8). Сбивай баффы и бей сильной магией/физикой → Магатама Muspell." },
+        { "item": "Black Frost (Kabukicho Prison → Satan)", "tip": "Поговори с Jack Frost в Shibuya и Kabukicho Prison → после Yoyogi Park и возвращения в Mantra HQ узнай слух у демона у восточного выхода Mantra HQ → вернись на верхний этаж Kabukicho Prison. Защита от Ice/Dark, слаб к Light → награда Магатама Satan (Null Death!)." },
+        { "item": "Bishamon (Northern Temple → Gundari)", "tip": "Отдай демона шахтёру в Yurakucho Tunnel (НЕ потомка Pixie!), прокрути циклы Kagutsuchi за Kimon Stone → зайди в Northern Temple северо-западнее Asakusa. Слаб к Ice, бьёт Fire/Phys → награда Магатама Gundari (Drain Force)." },
+        { "item": "Bandou Shrine · Koumoku, Zouchou, Jikoku", "tip": "Нужны все 24 Магатамы (включая Gaea за 24 базовой Силы, Geis #9 и Kailash из Башни) → Lord's Sword в Cathedral of Shadows. Koumoku (слаб к Elec, Drain Force на герое через Gundari + Tetrakarn!), Zouchou (слаб к Force, Null/Drain Elec), Jikoku (слаб к Fire, Null/Drain Ice от Freeze!)." },
+        { "item": "Bandou Shrine · Bishamon → Masakados", "tip": "20 000 HP, Dragon Eye, слаб к Ice. Не злоупотребляй Tetrakarn (вызовет Megidolaon); держи Dekaja + Debilitate + Glacial Blast + Focus/Freikugel. После всех 4 забери у Masakado ультимативную Магатаму Masakados (иммунитет ко всему, кроме Almighty)." }
+      ]
+    },
+    {
+      "n": 8,
+      "missable": true,
+      "where": "Shinjuku Medical Center (старт) → Yoyogi Park East → Labyrinth of Amala · Kalpa 5",
+      "how": "Сохранить самую первую Pixie (или её прямого потомка по цепочке эволюции/обычного слияния) от начала игры до особой двери верности в 5-й Калпе Labyrinth of Amala. При взаимодействии с этой дверью игра проверит твоего самого первого спутника и переродит его обратно в легендарную Uber Pixie Lv80.",
+      "tactics": "Запомни 4 железных правила, чтобы не сломать цепочку за 50 часов до финала: 1) в Yoyogi Park East откажись отпускать Pixie (Магатаму Ankh спокойно купишь в Ginza Underpass); 2) эволюция (Pixie → High Pixie → Queen Mab) и обычные слияния из 2 демонов сохраняют скрытый тег «первого спутника» (обычно этот демон всегда остаётся на самом верху списка, если не менять порядок); 3) НИКОГДА не увольняй (Dismiss) этого демона, не отдавай его духу-шахтёру в Yurakucho Tunnel и не ставь в 3-й слот жертвы (Sacrifice) при жертвенном слиянии (самый безопасный вариант — просто положить стартовую Pixie или High Pixie в резерв и вообще не трогать её до 5-й Калпы!); 4) в 5-й Калпе сразу беги к двери верности — полученная Uber Pixie Lv80 имеет натуральные статы по 30 во всех 5 характеристиках (и навыки Maziodyne, Megidolaon, Mediarahan, Samarecarm, Endure), благодаря чему она в одиночку открывает все остальные статовые двери 5-й Калпы и остаётся великолепным бойцом вплоть до Люцифера!",
+      "checklistNotes": [
+        { "item": "Yoyogi Park East", "tip": "Откажись расставаться с Pixie (Ankh потом купишь в Junk Shop в Great Underpass of Ginza)." },
+        { "item": "Правила слияния и резерва", "tip": "Не увольняй (Dismiss), не жертвуй в 3-й слот Sacrificial Fusion и не отдавай шахтёру. Проще вообще оставить её в резерве нетронутой." },
+        { "item": "Дверь верности в Kalpa 5", "tip": "Предъяви стартовую Pixie / её потомка → перерождение в Uber Pixie Lv80 (все статы по 30 + Megidolaon, Mediarahan, Maziodyne, Samarecarm, Endure)." }
+      ]
+    },
+    {
+      "n": 9,
+      "missable": false,
+      "where": "Asakusa · зал игровых автоматов (ребёнок-Манекен у автомата Puzzle Boy)",
+      "how": "Пройти все 20 уровней встроенной головоломки Puzzle Boy (классический сокобан с толканием блоков и проваливанием в ямы) за один непрерывный заход. Полная победа награждает Магатамой Geis (учит Diarahan и Mana Refill), которая строго необходима для сбора всех 24 Магатам и открытия Bandou Shrine (#7).",
+      "tactics": "Главное коварство Puzzle Boy — между уровнями НЕЛЬЗЯ сохраняться и нельзя выходить из автомата: выход моментально сбрасывает прогресс обратно на 1-й этап (при этом перезапуск текущего уровня внутри самой мини-игры прогресс НЕ сбрасывает!). Рекомендуется выделить ~30–60 минут без перерыва и спокойно решать этапы, двигаясь мысленно от выхода назад к старту на поздних уровнях (14–20). Особое внимание на уровни с красными/синими блоками и обрушающимся полом: никогда не задвигай блок в глухой угол, если он нужен как мост через провал. В HD Remaster удобно ставить игру на паузу или сверять сложные поздние комнаты (17–20) пошагово, не выходя из автомата.",
+      "checklistNotes": [
+        { "item": "Этапы 1–10 (разминка)", "tip": "Базовые толкания блоков и провалы; освой кнопку быстрого рестарта текущей комнаты (не путай с выходом из игры!)." },
+        { "item": "Этапы 11–20 (сложные схемы)", "tip": "Не выходи из автомата до завершения 20-й комнаты; просчитывай сначала последние 3–4 хода к выходу, затем выстраивай путь блоков." },
+        { "item": "Награда — Магатама Geis", "tip": "Сразу забираешь у Манекена после 20-го этапа; обязательна для допуска в Bandou Shrine (цель #7)." }
+      ]
+    },
+    {
+      "n": 11,
+      "missable": true,
+      "where": "Labyrinth of Amala · Kalpa 4 (Hell's Maze) и Zoshigaya Cemetery (поверхность)",
+      "how": "Добраться до скрытой зоны Hell's Maze в 4-й Калпе, получить наводку на Afterlife Bell, сходить за колокольчиком на Zoshigaya Cemetery и вернуться в Hell's Maze, чтобы позвонить в колокольчик и проводить упокоившиеся души Futomimi и Sakahagi (это также открывает слияние Futomimi как Kishin и Sakahagi как Foul). Обязательно завершить до финального похода на вершину Tower of Kagutsuchi (и удобно сделать сразу во время зачистки 4-й Калпы до 5-й Калпы).",
+      "tactics": "Самая частая проблема — игроки не могут попасть в нужную версию 4-й Калпы из-за фазы Kagutsuchi. Портал «12 Meters of Eternity» в 4-й Калпе работает строго по фазам: New (0/8) ведёт в Hell's Hall к Beelzebub (#5), Half/Full — в Hell's Vault, а в нужный тебе Hell's Maze можно попасть, заходя в портал на чётных промежуточных фазах (2/8 или 6/8)! Внутри лабиринта обойди закоулки, поговори с блуждающими душами Futomimi и Sakahagi и с духом у выхода (он подскажет про колокольчик). Затем выберись на поверхность на Zoshigaya Cemetery (на выходе из Great Underpass of Ginza по дороге к Ikebukuro), найди и осмотри сияющий контур, чтобы забрать Afterlife Bell. После этого вернись в 4-ю Калпу, снова поймай фазу 2/8 или 6/8 у «12 Meters of Eternity», дойди до обеих душ в Hell's Maze и используй колокольчик на каждой из них.",
+      "checklistNotes": [
+        { "item": "Вход в Hell's Maze (Kalpa 4)", "tip": "Заходи в портал «12 Meters of Eternity» на чётной промежуточной фазе Kagutsuchi (2/8 или 6/8 — не New, не Half и не Full)." },
+        { "item": "Наводка и Zoshigaya Cemetery", "tip": "Поговори с душами и духом у выхода в Hell's Maze → выйди на поверхность на Zoshigaya Cemetery (между Ginza Underpass и Ikebukuro) и забери Afterlife Bell с сияющего контура." },
+        { "item": "Проводы Futomimi и Sakahagi", "tip": "Вернись в Hell's Maze на фазе 2/8 или 6/8 и позвони в Afterlife Bell перед душой Futomimi и душой Sakahagi (оба откроются для слияния)." }
+      ]
+    },
+    {
+      "n": 12,
+      "missable": true,
+      "where": "Labyrinth of Amala · Kalpa 3, B2F (комната с переключателями после победы над Dante)",
+      "how": "Встретить Black Frost в 3-й Калпе после того, как ты одолел его в Kabukicho Prison (#7) и победил Dante в 3-й Калпе (#4), чтобы Black Frost самостоятельно вступил в твой отряд (Lv66) и разблокировался в компендиуме.",
+      "tactics": "Не забудь два обязательных предварительных условия: 1) нужно сначала победить босса Black Frost в Kabukicho Prison (получив Магатаму Satan, цель #7); 2) нужно завершить прятки и победить Dante во 2-м бою в 3-й Калпе (#4). После этого освободи минимум 1 слот в команде демонов (иначе Black Frost не сможет присоединиться!) и вернись в ту самую комнату с двумя переключателями на B2F 3-й Калпы, где Данте гонялся за тобой. Подойди к Black Frost — он бесцеремонно присоединится бесплатно сразу на 66-м уровне, даже если твой Demi-fiend ниже уровнем! Благодаря врождённому иммунитету к Dark и Ice он сразу же станет отличным бойцом в 4-й Калпе против Beelzebub (Death Flies) и для двери 25 Силы в 5-й Калпе (у него 24 базовой Силы — достаточно 1 уровня или Strength Incense!).",
+      "checklistNotes": [
+        { "item": "Предпосылки", "tip": "Побеждён босс Black Frost в Kabukicho Prison (#7) и побеждён Dante в 3-й Калпе (#4)." },
+        { "item": "Свободный слот + B2F Kalpa 3", "tip": "Освободи 1 место в отряде и вернись в комнату с переключателями на B2F 3-й Калпы." },
+        { "item": "Бонус от вербовки", "tip": "Black Frost вступает сам на Lv66 (Null Dark/Ice — идеален для Beelzebub в 4-й Калпе!)." }
+      ]
+    }
+  ]
+}

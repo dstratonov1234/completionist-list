@@ -90,6 +90,7 @@
 |---|---|
 | `data/games.json` | `updated`, `build` и массив `games` (только то, что нужно баннеру и шапке) |
 | `data/conditions/<id>.json` | Условия закрытия игры: группы, цели, отметки, картинки, допинформация |
+| `data/guides/<id>.json` | Путеводитель по игре (со спойлерами): `missables`, `roadmap`, разбор каждой цели `#1..#N` (`assets/guide.js` открывает шторку в токенах темы по кнопке или клавише `G`) |
 | `themes/<id>/` | Оформление игры: `theme.css`, `theme.js`, `assets.json`, `assets/` |
 | `index.html`, `assets/` | Сайт без сборки: список (`#/`) и страница игры (`#/game/<id>`); `assets/app.js` — движок, `assets/fx.js` — частицы |
 | `.claude/skills/game-theme/` | Навык: как делать оформление игры |

@@ -1,0 +1,619 @@
+{
+  "title": "Путеводитель по Dark Souls: Remastered",
+  "summary": "Максимально подробный маршрут по Лордрану и Олачилю на 1 прохождение со спойлерами, точками невозврата, секретными входами и тактиками на всех 26 боссов. Разбираем правильный порядок действий до точки невозврата у Gwyn (мгновенный переход в NG+), спасение Solaire и Rhea, вход в Painted World и DLC Artorias of the Abyss, секретную альтернативную кат-сцену с Sif, сбивание Kalameet Гофом, квесты Ciaran и Elizabeth, а также спуск в Great Hollow → Ash Lake ради превращения через Dragon Head Stone.",
+  "meta": {
+    "playthroughs": "1 прохождение (всё строго ДО убийства Gwyn — после титров мгновенный NG+!)",
+    "difficulty": "Высокая (DLC-боссы, Four Kings, Ornstein & Smough)",
+    "missables": "8 критических точек невозврата и ловушек"
+  },
+  "missables": [
+    {
+      "severity": "critical",
+      "where": "Kiln of the First Flame · перед боем с Gwyn, Lord of Cinder",
+      "title": "Победа над Gwyn мгновенно переносит в NG+ — весь опциональный контент строго ДО финала",
+      "detail": "В Dark Souls: Remastered нет свободного исследования после финального босса: как только Gwyn падёт и ты выберешь концовку, игра немедленно начнёт New Game+ со сбросом всех локаций, костров и NPC. Поэтому ДО входа в туман Gwyn нужно полностью завершить DLC Artorias of the Abyss (#6, #7), победить Crossbreed Priscilla, Dark Sun Gwyndolin и всех опциональных боссов (#3, #4, #24), спуститься в Ash Lake ради Path of the Dragon и Dragon Head Stone (#19), а также выполнить арки Rhea (#9) и Solaire (#10). После убийства Gwyn НЕ выходи через входную дверь арены (это даст концовку Dark Lord) — подойди именно к костру в центре и зажги его ради концовки «To Link the Fire» (#1).",
+      "goals": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        19,
+        24
+      ]
+    },
+    {
+      "severity": "critical",
+      "where": "Demon Ruins · запертая каменная дверь шортката справа перед туманом Demon Firesage",
+      "title": "Спасение Solaire: убей красноглазого жука-паразита ДО входа в Lost Izalith",
+      "detail": "Если войти в Lost Izalith обычным путём после Centipede Demon, не убив заранее красноглазого Chaos Bug в тоннеле шортката, паразит присосётся к голове Солера, он сойдёт с ума и нападёт на тебя. Обязательно поговори с Солером на балконе Undead Burg (после Taurus Demon) и у костра в Anor Londo. После установки Lordvessel убей красноглазого жука за дверью справа перед туманом Demon Firesage одним из двух способов: 1) вступи в Chaos Servant у Fair Lady (иллюзорная стена под колоколом Quelaag), сдай ровно 30 Humanity до ранга +2 (не выходи из ковенанта до открытия двери!), спустись по корням справа от тумана Firesage, открой дверь и убей жука с горящими красными глазами (падает шлем Sunlight Maggot); 2) без траты 30 Humanity — встань вплотную к центру запертой двери и скастуй пиромантию Poison Mist или Toxic Mist сквозь стену, пока не увидишь тики урона и не получишь души за смерть жука. После этого поговори с живым Солером у костра за Centipede Demon, а затем — в тоннеле шортката (его знак призыва появится перед Gwyn!).",
+      "goals": [
+        10,
+        1
+      ]
+    },
+    {
+      "severity": "critical",
+      "where": "Firelink Shrine → Tomb of the Giants (яма Patches) → Undead Parish",
+      "title": "Спасение Rhea: НЕ трогай Petrus заранее, но убей его сразу после спасения Rhea",
+      "detail": "У линии Rhea две зеркальные ловушки. Во-первых, НИ В КОЕМ СЛУЧАЕ не убивай Petrus до того, как Rhea, Vince и Nico прибудут в Firelink Shrine (после победы над Capra Demon) и отправятся в Catacombs — иначе вся троица станет перманентно враждебной, и даже отпущение грехов у Oswald of Carim не поможет. Во-вторых, после того как в Tomb of the Giants ты попадёшь в яму Patches (у первого костра), убьёшь полых Vince и Nico и поговоришь с Rhea, она переедет молиться к алтарю Undead Parish — и с этого момента включится таймер: если убить любых двух основных боссов, Petrus тайно убьёт её на алтаре! Решение простое: сразу после спасения Rhea в Tomb of the Giants телепортируйся в Firelink Shrine и убей Petrus (теперь это абсолютно безопасно и не злит Rhea), либо выкупи у неё все чудеса до убийства двух следующих боссов.",
+      "goals": [
+        9
+      ]
+    },
+    {
+      "severity": "critical",
+      "where": "Painted World of Ariamis · кладбище с колами справа от двора с Phalanx",
+      "title": "King Jeremiah вторгается ТОЛЬКО в форме человека и ДО убийства Priscilla",
+      "detail": "Если победить Crossbreed Priscilla раньше времени, все вторжения в Painted World of Ariamis отключаются навсегда до NG+, и Xanthous King Jeremiah больше не появится. Как только попадёшь в картину (с Peculiar Doll из стартовой камеры Undead Asylum), сразу прими форму человека (Reverse Hollowing) у костра, открой ворота во двор с копейщиками Phalanx и зайди на заснеженное кладбище справа — вторгнется King Jeremiah. Победи его (выпадет Notched Whip), и только ПОСЛЕ этого иди к Priscilla. После убийства Джеремайи на деревянном выступе у самого выхода из картины (за ареной Priscilla) появится его комплект брони Xanthous Set.",
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "severity": "critical",
+      "where": "Royal Wood (DLC) · арена Knight Artorias сразу после победы",
+      "title": "Lord's Blade Ciaran: НЕ трать Soul of Artorias и не уходи с отказом",
+      "detail": "Чтобы Ciaran появилась у могилы на арене Knight Artorias, душа Soul of Artorias обязана лежать строго в твоём активном инвентаре (не съедай её, не перековывай в оружие у кузнеца и не убирай в Bottomless Box!). Сразу после победы над Artorias перезагрузи зону (отдохни у костра Oolacile Township или сделай Quit/Reload) и вернись в центр арены — там будет молиться Ciaran. Поговори с ней и выбери «Yes», чтобы передать Soul of Artorias и получить оба её кинжала — Gold Tracer и Dark Silver Tracer. Если ответить «No» и покинуть/перезагрузить локацию, Ciaran исчезнет навсегда до NG+.",
+      "goals": [
+        7
+      ]
+    },
+    {
+      "severity": "warning",
+      "where": "Darkroot Garden (НЕ заходи в туман!) → Chasm of the Abyss (DLC)",
+      "title": "Секретная альтернативная кат-сцена с Sif: спаси щенка в DLC ДО визита к Sif",
+      "detail": "Если хотя бы раз открыть врата и запустить стандартную заставку боя с Great Grey Wolf Sif в Darkroot Garden до спасения щенка в прошлом, альтернативную кат-сцену уже не увидеть до NG+. Правильный порядок: победи Ornstein & Smough → поставь Lordvessel → открой DLC (Hydra → Golden Crystal Golem / Dusk → Broken Pendant с первого синего голема в Duke's Archives → портал за Гидрой) → в Chasm of the Abyss спрыгни через иллюзорный пол, иди за фантомом кошки Alvina к иллюзорной стене, убей всех Humanity Phantoms вокруг щенка Sif и забери Cleansing Greatshield. Только после этого иди в Darkroot Garden: взрослый Sif узнает твой запах и поднимет меч с тяжёлым сердцем (а ещё спасение щенка открывает его знак призыва прямо внутри арены Manus!).",
+      "goals": [
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "severity": "warning",
+      "where": "Royal Wood (ущелье у водопада) → Oolacile Township (Crest Key) → башня Hawkeye Gough",
+      "title": "Black Dragon Kalameet: сначала встреть дракона в ущелье, затем поднимайся к Гофу",
+      "detail": "Попытка зайти к Гофу до личной встречи с драконом не запустит диалог о сбивании, а без стрелы Гофа Kalameet парит в воздухе и заливает ущелье чёрным пламенем. Обязательная последовательность: 1) спустись по лестнице у водопада в Royal Wood (сразу за мостом с псами перед ареной Artorias) в каньон, дождись пролёта Kalameet с огненным дыханием и выберись обратно (триггер засчитается даже при гибели); 2) в Oolacile Township добудь Crest Key из мимика (перекат с верхнего деревянного настила в боковую комнату с камином); 3) открой башню над ареной Artorias, поговори с Hawkeye Gough, ответь «Yes» и досмотри кат-сцену выстрела из великого лука; 4) спускайся в каньон на честный наземный бой, а после победы обязательно вернись к Гофу за его Gough's Greatbow.",
+      "goals": [
+        6,
+        7
+      ]
+    },
+    {
+      "severity": "info",
+      "where": "Painted World · Great Hollow / Ash Lake · Anor Londo (Gwyndolin) · Oolacile Township",
+      "title": "Четыре навигационные ловушки: выход из картины, спуск в Ash Lake, костёр Gwyndolin и Silver Pendant",
+      "detail": "1) Из Painted World of Ariamis нельзя телепортироваться от костра (даже с Lordvessel) — выйти можно только дойдя до конца локации за Priscilla и спрыгнув с доски. 2) Не спускайся в Great Hollow и Ash Lake до получения Lordvessel, иначе придётся мучительно карабкаться вверх по кривым веткам обратно в Blighttown. 3) Вход к Dark Sun Gwyndolin через Darkmoon Seance Ring (из Catacombs) позволяет не убивать Gwynevere и сохранить солнечный Anor Londo, но само пересечение его тумана всё равно делает враждебной Хранительницу огня у первого костра Anor Londo (остальные костры Anor Londo останутся активны). 4) В Oolacile Township стена к Silver Pendant (ключевой предмет против тёмной магии Manus) НЕ пробивается ударом — перед надписью «Let there be light» нужно включить свет (шлем Sunlight Maggot, Skull Lantern или заклинание Cast Light).",
+      "goals": [
+        3,
+        4,
+        6,
+        8,
+        19
+      ]
+    }
+  ],
+  "roadmap": [
+    {
+      "step": 1,
+      "stage": "Этап 1 · Два Колокола Пробуждения, ранние секреты, Dusk и возврат в Undead Asylum",
+      "summary": "Проходим первую половину Лордрана, собираем ключевые кольца и щиты, спасаем Dusk и не трогаем ни Petrus, ни арену Sif.",
+      "points": [
+        "Undead Asylum → Firelink Shrine (поговори с Petrus, но НЕ убивай его!) → Undead Burg: победи Taurus Demon, затем обязательно поговори с Solaire на балконе за мостом и ответь «Yes» ради White Sign Soapstone (#10).",
+        "Undead Parish: победи Bell Gargoyles (1-й колокол) и активируй лифт-шорткат обратно в Firelink Shrine. Сразу загляни в Darkroot Garden (скрытый костёр за иллюзорной стеной слева от запечатанной двери), убей Moonlight Butterfly (#24) и забери на башне Divine Ember + Watchtower Basement Key.",
+        "Спустись в Watchtower Basement (дверь на дне башни перед Taurus Demon или со стороны Darkroot Basin), победи Havel the Rock (#3) и забери Havel's Ring (+50% к максимальной нагрузке). Затем в Darkroot Basin убей Hydra, перезагрузи локацию, пройди вдоль левой скалы в тупик за водопадом, убей Golden Crystal Golem и спаси Dusk of Oolacile, ответив «Yes» (#5). ВАЖНО: на арену Great Grey Wolf Sif в Darkroot Garden пока НЕ ходи!",
+        "Lower Undead Burg: победи Capra Demon (#24 — после этого Rhea, Vince и Nico приедут в Firelink Shrine; Petrus всё ещё не трогаем!) → The Depths: забери Large Ember у мясника, убей Channeler-мага на верхнем балконе и победи Gaping Dragon (#24).",
+        "Blighttown → Quelaag's Domain: спустись в нижнее болото (подбери пиромантию Poison Mist, если захочешь альтернативный способ спасения Солера, но в Great Hollow пока не лезь!), победи Chaos Witch Quelaag (2-й колокол). Разбей иллюзорную стену в зале под колоколом, поговори с Fair Lady и вступи в Chaos Servant.",
+        "Возврат в Undead Asylum (#4, #24): спрыгни на полпути с лифта Firelink Shrine → Parish, забери на крыше Asylum F2 West Key, затем поднимись в гнездо вороны, свернись клубком и дождись перелёта. В Asylum открой Rusted Iron Ring, убей полого Oscar (забери бесценный Crest Shield с 80% блока магии!), забери Peculiar Doll в стартовой камере и обвали пол центрального зала ради боя со Stray Demon (награда — Titanite Slab)."
+      ],
+      "goals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        24
+      ]
+    },
+    {
+      "step": 2,
+      "stage": "Этап 2 · Sen's Fortress, Painted World of Ariamis и Anor Londo (Lordvessel)",
+      "summary": "Покоряем крепость ловушек, полностью проходим картину с вторжением Джеремайи, собираем броню Хавела и получаем быстрый телепорт.",
+      "points": [
+        "Sen's Fortress: найди скрытый костёр за обрывом на крыше (где великан швыряет огненные бомбы), убей великана-бомбардира, победи Iron Golem (#2) и перелети в Anor Londo.",
+        "В соборе с Painting Guardians (вход с Peculiar Doll в инвентаре) войди в Painted World of Ariamis (#4). Помни: телепорта наружу нет! Сразу прими форму человека у костра, открой ворота двора Phalanx и убей вторженца King Jeremiah на кладбище справа строго ДО боя с Priscilla (#3).",
+        "Полностью исследуй Painted World: спустись в колодец (за иллюзорной стеной среди Bonewheel Skeletons забери Annex Key и поверни рычаг-вертушку от ворот под мостом), открой пристройку ради Dark Ember, убей Undead Dragon (или обойди снизу), победи Crossbreed Priscilla (#3), забери Xanthous Set за ареной и спрыгни с доски обратно в Anor Londo.",
+        "Внутри замка Anor Londo обязательно поговори с Solaire у костра (#10), разбей иллюзорную стену в камине (комната с сундуками) и забери полный комплект брони Havel's Set (ключ к лёгкой победе над Four Kings!). Если Lautrec ранее убил Хранительницу огня в Firelink Shrine, вторгнись к нему по Black Eye Orb в зале перед боссом, чтобы вернуть её душу.",
+        "Победи Ornstein & Smough (#2; можно призвать Солера), получи Lordvessel у Gwynevere (НЕ атакуй её!) и установи чашу на Firelink Altar через Frampt в Firelink Shrine — теперь открыт варп между кострами и сняты все золотые барьеры."
+      ],
+      "goals": [
+        1,
+        2,
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "step": 3,
+      "stage": "Этап 3 · Demon Ruins, спасение Solaire, Lost Izalith и Great Hollow → Ash Lake",
+      "summary": "Спасаем Солера и забираем шлем Sunlight Maggot (идеальный свет для гробницы и DLC!), забираем первую великую душу и превращаемся в дракона.",
+      "points": [
+        "Подготовься к спасению Solaire (#10): либо сдай ровно 30 Humanity в Chaos Servant у Fair Lady (ранг +2, не покидай ковенант!), либо возьми пиромантию Poison Mist / Toxic Mist.",
+        "Demon Ruins: победи Ceaseless Discharge (#24, трюк с возвратом к туману) и спустись к Demon Firesage. ПЕРЕД его туманом сверни направо по корням вниз к каменной двери шортката → открой дверь (или протрави сквозь запертую дверь Poison Mist) и УБЕЙ красноглазого жука-паразита! Подбери шлем Sunlight Maggot (освобождает руки от фонаря в Tomb of the Giants и открывает стену к Silver Pendant в DLC!).",
+        "Теперь победи Demon Firesage (#3) и Centipede Demon (#24, падает Orange Charred Ring для ходьбы по лаве). У костра сразу за Centipede Demon поговори с Solaire → пройди в Lost Izalith (#8; скрытый костёр за иллюзорной стеной во 2-й каменной башне в озере лавы), дойди до тоннеля шортката и поговори с живым и вменяемым Солером (#10) → победи Bed of Chaos (#2, 1-я великая душа; пользуйся трюком Quit/Reload после каждой разрушенной сферы).",
+        "С открытым варпом отправляйся в болото Blighttown → дальний гигантский ствол дерева → разбей ДВЕ иллюзорные стены подряд (вторая прямо за сундуком!) → спустись по Great Hollow (#8) на пляж Ash Lake.",
+        "В Ash Lake пробеги мимо озёрной Гидры к Everlasting Dragon: можешь спокойно отрубить ему хвост ради Dragon Greatsword (он не агрится!), затем вступи в Path of the Dragon, получи Dragon Head Stone, СНИМИ ШЛЕМ, используй камень и дыхни огнём (#19). Улетай обратно варпом от костра у дракона!"
+      ],
+      "goals": [
+        1,
+        2,
+        3,
+        8,
+        10,
+        19,
+        24
+      ]
+    },
+    {
+      "step": 4,
+      "stage": "Этап 4 · The Catacombs, Tomb of the Giants (спасение Rhea и Nito) и Dark Sun Gwyndolin",
+      "summary": "Забираем 20 эстусов, спасаем Rhea с моментальной нейтрализацией Petrus, забираем вторую великую душу и побеждаем Gwyndolin.",
+      "points": [
+        "Сделай у кузнеца Andre любое освящённое (Divine) оружие (через Divine Ember после Moonlight Butterfly), чтобы скелеты в Катакомбах и на Nito не воскресали.",
+        "The Catacombs: найди скрытый костёр за иллюзорной стеной, пробей фальшивую стену на спуске за мостом (охраняет гигантский скелет) и забери в гробу Darkmoon Seance Ring, затем победи Pinwheel (#2) ради Rite of Kindling (разжигание костров до 20 фляг Эстуса!).",
+        "Tomb of the Giants (#8): надень шлем Sunlight Maggot (или возьми Skull Lantern). У первого костра позволь Patches столкнуть тебя в яму (либо спрыгни сам), убей полых спутников Rhea — Vince и Nico — и поговори с Rhea (#9, даст чудо Replenishment и уйдёт в Undead Parish).",
+        "КРИТИЧНО сразу после спасения Rhea: вернись к костру, телепортируйся в Firelink Shrine и УБЕЙ Petrus, чтобы он не зарезал Rhea в Undead Parish после двух следующих боссов (при желании можешь сразу проведать её у алтаря Undead Parish и купить чудеса).",
+        "Пройди Tomb of the Giants до конца и победи Gravelord Nito (#2, 2-я великая душа; убивай первых трёх скелетов освящённым оружием и не забегай вглубь зала).",
+        "Телепортируйся в Anor Londo → спустись по вращающейся башне к костру Darkmoon Tomb → надень Darkmoon Seance Ring (статуя Gwyn исчезнет) → зайди в туман и победи Dark Sun Gwyndolin (#3; солнечный Anor Londo и Gwynevere сохранятся, разозлится только Хранительница у 1-го костра)."
+      ],
+      "goals": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ]
+    },
+    {
+      "step": 5,
+      "stage": "Этап 5 · Duke's Archives, Crystal Cave (Seath) и открытие портала в DLC",
+      "summary": "Выбиваем Broken Pendant, забираем третью великую душу в Crystal Cave и отправляемся в прошлое Олачиля.",
+      "points": [
+        "Из Anor Londo поднимись в Duke's Archives. В самом начале архивов (сразу за подъёмником после кабанов, у лестницы в первом зале) убей синего Crystal Golem — он гарантированно уронит Broken Pendant (выпадает только потому, что Dusk уже спасена в этапе 1!).",
+        "Пройди Duke's Archives: переживи обязательную первую встречу с Seath на вершине (надень Ring of Sacrifice, если жаль душ), сбеги из тюрьмы, активируй потайной книжный шкаф и выйди в сад с големами.",
+        "Crystal Cave (#8): пройди по невидимым мостам (ориентируйся по снежинкам, разбивающимся в воздухе, и бросай Prism Stones), на арене Seath разбей Primordial Crystal в глубине пещеры (или дай самому боссу разбить его своим дыханием) и победи Seath the Scaleless (#2, 3-я великая душа).",
+        "Вернись в Darkroot Basin в дальний тупик за озером Гидры (где сидел Golden Crystal Golem) и осмотри чёрный разлом — попадёшь в DLC Artorias of the Abyss."
+      ],
+      "goals": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "step": 6,
+      "stage": "Этап 6 · DLC Artorias of the Abyss целиком (4 босса + Ciaran, Gough, щенок Sif, Elizabeth)",
+      "summary": "Закрываем все 4 сюжетные линии и всех 4 боссов дополнения до визита к взрослому Sif.",
+      "points": [
+        "Sanctuary Garden → Oolacile Sanctuary: победи Sanctuary Guardian (#6) и поговори с грибом Elizabeth (#7).",
+        "Royal Wood: дойди до колизея и победи Knight Artorias (#6). НЕ трать и НЕ убирай из инвентаря Soul of Artorias! Перезайди в зону (костёр Oolacile Township за ареной или Quit/Reload), вернись к могиле на арене Artorias, поговори с Lord's Blade Ciaran и отдай ей Soul of Artorias ради Gold Tracer и Dark Silver Tracer (#7).",
+        "Спустись по лестнице у водопада в Royal Wood (сразу за мостом перед Artorias) в каньон, дождись пролёта и огненного дыхания Black Dragon Kalameet и выберись обратно (засчитывается триггер встречи).",
+        "Oolacile Township (#8): 1) у надписи «Let there be light» надень Sunlight Maggot (или используй Skull Lantern / Cast Light) — откроется стена к Silver Pendant (ключевой предмет против тёмной магии Manus!); 2) в верхнем здании перекатись с деревянного настила в боковую комнату с камином и убей мимика ради Crest Key.",
+        "Открой Crest Key башню над ареной Artorias, поговори с Hawkeye Gough, согласись («Yes») и дождись, пока он собьёт Kalameet стрелой (#6, #7). Спустись в ущелье и победи Kalameet (#6) → обязательно вернись к Гофу и поговори ещё раз за Gough's Greatbow (#7).",
+        "Chasm of the Abyss (#8): спустись через Oolacile Township Dungeon, спрыгни через иллюзорный пол и иди за фантомом кошки Alvina к иллюзорной стене → убей всех Humanity Phantoms внутри комнаты, освободи щенка Sif и подбери Cleansing Greatshield (#7).",
+        "Победи Manus, Father of the Abyss (#6; можешь призвать щенка Sif прямо внутри арены и отражать всю тёмную магию через Silver Pendant). После победы обязательно вернись в Oolacile Sanctuary к Elizabeth за наградой — 3x Elizabeth's Mushroom (#7)."
+      ],
+      "goals": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "step": 7,
+      "stage": "Этап 7 · Секретная кат-сцена с Sif, Valley of Drakes, Four Kings и финал Gwyn",
+      "summary": "Смотрим альтернативную сцену с Sif, забираем четвёртую великую душу в Бездне, сверяем чеклист и зажигаем Первое Пламя.",
+      "points": [
+        "Darkroot Garden: пройди через дверь Crest of Artorias (20 000 душ у Andre) либо по лестнице за Гидрой, войди на арену и посмотри секретную альтернативную кат-сцену с Great Grey Wolf Sif (#7), затем победи его и забери кольцо Covenant of Artorias (#2).",
+        "Valley of Drakes (#8): загляни в долину (через лифт из Darkroot Basin, задний выход Blighttown или решётку из New Londo), забери Dragon Crest Shield у Undead Dragon, Red Tearstone Ring на башне и открой шлюз в New Londo.",
+        "New Londo Ruins → The Abyss (#8): забери Key to the Seal у Ingward на крыше дома с призраками, спусти воду рычагом. Перед прыжком в колодец The Abyss ОБЯЗАТЕЛЬНО надень кольцо Covenant of Artorias, броню Havel's Set (максимум Poise!) и Crest Shield → победи Four Kings в DPS-рейсе (#2, 4-я великая душа).",
+        "ФИНАЛЬНАЯ СВЕРКА ПЕРЕД GWYN: проверь, что выполнены ВСЕ 11 остальных целей (#2–#10, #19, #24) — после Gwyn игра мгновенно перейдёт в NG+!",
+        "Положи 4 великие души в Lordvessel, пройди Kiln of the First Flame (при желании призови спасённого Solaire на лестнице перед туманом!), победи Gwyn, Lord of Cinder (#2) через парирование и обязательно ЗАЖГИ КОСТЁР В ЦЕНТРЕ АРЕНЫ (не уходи в дверь!), чтобы получить концовку To Link the Fire (#1)."
+      ],
+      "goals": [
+        1,
+        2,
+        7,
+        8,
+        10
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "n": 1,
+      "missable": true,
+      "where": "Весь Лордран → Firelink Altar → Kiln of the First Flame (Gwyn, Lord of Cinder)",
+      "how": "Пройти всю основную кампанию — позвонить в оба Колокола Пробуждения, пройти Sen's Fortress и Anor Londo ради Lordvessel, собрать 4 великие души (Bed of Chaos, Gravelord Nito, Seath the Scaleless, Four Kings), победить Gwyn, Lord of Cinder в Kiln of the First Flame и взаимодействовать с костром в центре арены для концовки «To Link the Fire».",
+      "tactics": "Двойная точка невозврата: 1) победа над Gwyn мгновенно переводит сохранение в NG+ после титров — НИКОГДА не заходи к нему, пока не выполнишь все остальные 11 целей (включая DLC, Ash Lake, Priscilla, Gwyndolin и всех опциональных боссов)! 2) После смерти Gwyn НЕ выходи через входную дверь арены (уход запускает концовку «Dark Lord») — подойди именно к костру в центре и разожги его.\nТактика на Gwyn, Lord of Cinder: босс агрессивен и наказывает лечение, но почти все его удары мечом легко парируются! Возьми щит с высоким блоком огня и удобным парированием (Black Knight Shield, Silver Knight Shield, Target Shield или Buckler), надень Hornet Ring (лежит за могилой Арториаса на арене Sif) и прокачанное оружие. Первый прыжковый выпад в начале боя идеально парируется прямо на подлёте; в его двуручной серии проще всего заблокировать первый быстрый взмах и гарантированно спарировать второй (у него всегда чёткий ритм). От захвата (когда он тянет левую руку без меча) кувыркайся назад или вбок. Для безопасного лечения прячься за каменными сталагмитами. Если ты спас Solaire (#10), его золотой знак призыва лежит прямо на лестнице перед туманом — с напарником бой проходит с первой попытки.",
+      "checklistNotes": [
+        {
+          "item": "Два Колокола Пробуждения",
+          "tip": "Bell Gargoyles (Undead Parish) и Chaos Witch Quelaag (Blighttown) — открывают ворота Sen's Fortress."
+        },
+        {
+          "item": "Sen's Fortress и Anor Londo (Lordvessel)",
+          "tip": "Iron Golem → Ornstein & Smough → забери Lordvessel у Gwynevere и поставь на Firelink Altar (снимает золотые барьеры и включает телепорт)."
+        },
+        {
+          "item": "4 великие души",
+          "tip": "Bed of Chaos (Lost Izalith), Gravelord Nito (Tomb of the Giants), Seath the Scaleless (Crystal Cave), Four Kings (The Abyss)."
+        },
+        {
+          "item": "Проверка перед Gwyn",
+          "tip": "Убедись, что DLC (#6–#7), Ash Lake (#19), Painted World (#4), Gwyndolin (#3), Rhea (#9), Solaire (#10) и все 26 боссов завершены — после Gwyn сразу NG+!"
+        },
+        {
+          "item": "Концовка To Link the Fire",
+          "tip": "После победы над Gwyn подойди к костру в центре арены и зажги его (НЕ выходи через дверь!)."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "missable": false,
+      "where": "Лордран · 13 сюжетных боссов (от Undead Asylum до Kiln of the First Flame)",
+      "how": "Победить всех 13 основных боссов сюжетного маршрута: Asylum Demon, Taurus Demon, Bell Gargoyles, Chaos Witch Quelaag, Iron Golem, Ornstein & Smough, Great Grey Wolf Sif, Pinwheel, Gravelord Nito, Four Kings, Seath the Scaleless, Bed of Chaos и Gwyn. (Taurus Demon и Pinwheel теоретически обходятся трюками, но здесь убиваем всех полностью; к Sif лучше идти после спасения щенка в DLC ради секретной кат-сцены!).",
+      "tactics": "Разбор главных «стен» основной кампании:\n• Ornstein & Smough (Anor Londo): держи обоих в кадре и используй колонны (даже обломки!) как преграду от рывка Smough. Легче убить первым Ornstein (слаб к огню; выманивай его быстрые выпады подальше от Smough), чтобы сражаться с Super Smough (держи между вами колонну, наноси 1–2 удара после вертикального удара молотом и сразу откатывайся назад от электрического прыжка-приседания). Призыв Солера на лестнице сильно упрощает первую фазу.\n• Four Kings (The Abyss — DPS-рейс): ОБЯЗАТЕЛЬНО надень кольцо Covenant of Artorias (от Sif) ДО прыжка вниз и не снимай его в бою (иначе мгновенная смерть!). Новые короли спавнятся по таймеру (~45 сек), поэтому нужна максимальная скорость урона. Лучшая рабочая сборка — полная броня Havel's Set (из тайника за камином в Anor Londo: огромный Poise не даёт сбивать твои удары и Эстус!), Crest Shield (80% блок магии), оружие +15 в две руки (с Gold Pine Resin / Charcoal Pine Resin или пиромантией Power Within) и 20 фляг Эстуса. Прижимайся ВПЛОТНУЮ к телу короля (в упор рукоять меча наносит смешной урон!) и безжалостно руби его, блокируя Crest Shield фиолетовый AoE-взрыв (и отбегая от захвата с вращением). Продолжай бить короля даже во время его белой анимации смерти — урон всё ещё снимает общую полоску HP!\n• Gravelord Nito (Tomb of the Giants): убей трёх первых скелетов у входа освящённым (Divine) оружием, чтобы они не воскресали, и НЕ беги вглубь пещеры (там гигантские скелеты!). Жди Nito прямо у старта; услышав его крик с красным свечением — делай перекат через ~0.7 сек, чтобы уйти от меча из-под земли; в упор его взмахи часто пролетают над головой, отходи только на тёмный взрыв AoE.\n• Seath the Scaleless (Crystal Cave): беги в дальний конец арены к светящемуся Primordial Crystal (пока он цел, босс бессмертен!). Дождись, пока Seath подползёт и начнёт заряжать дыхание прямо на кристалл — беги к нему: его собственное дыхание разобьёт кристалл и оглушит его на несколько секунд! Бей в правое боковое щупальце (справа от тебя), отбегая при заряде AoE-кристаллов. Надень экипировку с Curse Resist (Paladin Set / Cursebite Ring).\n• Bed of Chaos (Lost Izalith): разрушение боковых сфер сохраняется навсегда! Схема с нулём нервов: разбей правую сферу → сразу Quit Game в меню → загрузись прямо перед туманом → разбей левую сферу (удобно из лука с безопасного угла!) → снова Quit Game → загрузись, дождись двойного сметающего взмаха рук, прыгай на корень чуть правее центра провала, беги вперёд и добей жука в сердце дерева с 1 удара.",
+      "checklistNotes": [
+        {
+          "item": "Asylum Demon",
+          "tip": "Undead Asylum. При первой встрече убеги в дверь слева за оружием; во второй заход сделай атаку в падении (Plunging Attack) с балкона — снесёт почти половину HP."
+        },
+        {
+          "item": "Taurus Demon",
+          "tip": "Undead Burg. Зачисти двух лучников на башне за спиной сразу после входа; бей атаками в падении с башни (2–3 прыжка или Gold Pine Resin)."
+        },
+        {
+          "item": "Bell Gargoyles",
+          "tip": "Крыша Undead Parish. Убивай первую горгулью как можно быстрее (Gold Pine Resin + оружие +5), пока вторая не приземлилась на 50% HP. Можно призвать Solaire и Lautrec."
+        },
+        {
+          "item": "Chaos Witch Quelaag",
+          "tip": "Blighttown (болото). Вставай строго сбоку от паучьей головы (её мечи там мажут); как только женщина-паук наклоняет тело вперёд на шею паука — мгновенно отбегай от взрыва AoE!"
+        },
+        {
+          "item": "Iron Golem",
+          "tip": "Вершина Sen's Fortress. Заранее убей великана-бомбардира на башне! Бей по ногам, чтобы свалить с моста, либо призови Iron Tarkus в башне справа — он побеждает голема в одиночку."
+        },
+        {
+          "item": "Ornstein & Smough",
+          "tip": "Anor Londo. Используй колонны, убей первым Ornstein, затем аккуратно разбери Super Smough."
+        },
+        {
+          "item": "Great Grey Wolf Sif",
+          "tip": "Darkroot Garden (иди ПОСЛЕ спасения щенка в DLC ради секретной кат-сцены!). Перекатывайся прямо под брюхо и бей по лапам; берегись двойного кругового взмаха."
+        },
+        {
+          "item": "Pinwheel",
+          "tip": "Дно The Catacombs. Самый хрупкий босс игры — сразу врывайся в ближний бой и бей оригинал, не давая размножиться клонам. Даёт Rite of Kindling (20 эстусов)."
+        },
+        {
+          "item": "Gravelord Nito",
+          "tip": "Tomb of the Giants. Освящённое оружие на первых 3 скелетов, не уходи вглубь арены, перекатывайся от меча из земли после крика."
+        },
+        {
+          "item": "Four Kings",
+          "tip": "The Abyss (с кольцом Covenant of Artorias!). Броня Havel's Set + Crest Shield + урон в упор в две руки."
+        },
+        {
+          "item": "Seath the Scaleless",
+          "tip": "Crystal Cave. Сначала разбей Primordial Crystal в конце зала, затем бей в правое щупальце с защитой от Curse."
+        },
+        {
+          "item": "Bed of Chaos",
+          "tip": "Lost Izalith. Трюк с выходом в меню (Quit Game) после каждой из двух сфер, затем прыжок на центральный корень после взмаха рук."
+        },
+        {
+          "item": "Gwyn, Lord of Cinder",
+          "tip": "Kiln of the First Flame. Парирование + Hornet Ring + призыв спасённого Solaire (подробнее в #1)."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "missable": true,
+      "where": "Painted World of Ariamis (Priscilla, King Jeremiah), Anor Londo (Gwyndolin), Demon Ruins (Demon Firesage), Watchtower Basement (Havel)",
+      "how": "Победить трёх опциональных боссов (Crossbreed Priscilla, Dark Sun Gwyndolin, Demon Firesage), легендарного воина в башне (Havel the Rock) и NPC-вторженца в картине (Xanthous King Jeremiah).",
+      "tactics": "Главный missable — King Jeremiah: он вторгается ТОЛЬКО в форме человека и ДО убийства Priscilla! Не начинай бой с Priscilla, пока не разберёшься с ним на кладбище.\n• Crossbreed Priscilla: изначально неагрессивна, поэтому нанеси первый удар сам (отлично подходит мощный удар по хвосту ради Priscilla's Dagger). Когда она станет невидимой, внимательно следи за свежими следами на снегу — бей чуть впереди шагов тяжёлым ударом, атакой в прыжке или пиромантией: сбив ей Poise, ты снова сделаешь её видимой. Возьми Bloodred Moss Clump на случай кровотечения.\n• Dark Sun Gwyndolin: лучший вход — надеть Darkmoon Seance Ring (из гробницы за пробиваемой стеной в The Catacombs) перед статуей Gwyn у костра Darkmoon Tomb в Anor Londo. Так ты откроешь босса БЕЗ убийства Gwynevere и сохранения солнечного Anor Londo (но учти: пересечение тумана сделает враждебной Хранительницу огня у первого костра Anor Londo — просто используй другие костры города). В бесконечном коридоре беги вперёд, прячась за колоннами от мелких самонаводящихся сгустков, перекатываясь вбок от гигантского синего шара (он пробивает колонны!) и зигзагом обходя залп стрел; успевай нанести 2–3 удара до телепорта. Crest Shield страхует от случайных попаданий.\n• Demon Firesage: не забудь сначала открыть шорткат справа от его тумана ради Solaire (#10)! Босс уязвим к кровотечению (Uchigatana, Bandit's Knife) и огню, а его красные взрывы наносят МАГИЧЕСКИЙ урон (блокируются Crest Shield). Старайся постоянно заходить за спину и отбегать назад при ударе посохом о землю.\n• Havel the Rock: сидит на дне сторожевой башни между Undead Burg (перед Taurus Demon) и Darkroot Basin. Дверь открывается через Watchtower Basement Key (с башни после Moonlight Butterfly) либо стартовым Master Key. Его дубина Dragon Tooth убивает с 1–2 ударов, но у неё огромный замах: сними лишний вес для быстрого переката, кружи вокруг него на бэкстабы или парируй его одноручный удар. Награда — Havel's Ring (+50% максимального веса).",
+      "checklistNotes": [
+        {
+          "item": "King Jeremiah (MISSABLE!)",
+          "tip": "Painted World of Ariamis — в форме ЧЕЛОВЕКА и ДО убийства Priscilla выйди на кладбище справа от двора Phalanx. Осторожно с его огненным штормом (Chaos Fire Whip)! После победы забери Xanthous Set за ареной Priscilla."
+        },
+        {
+          "item": "Crossbreed Priscilla",
+          "tip": "Финал Painted World of Ariamis. Ориентируйся по следам на снегу, сбивай невидимость тяжёлым ударом или пиромантией."
+        },
+        {
+          "item": "Dark Sun Gwyndolin",
+          "tip": "Anor Londo (Darkmoon Tomb). Открой статую кольцом Darkmoon Seance Ring из The Catacombs, чтобы не затемнять Anor Londo."
+        },
+        {
+          "item": "Demon Firesage",
+          "tip": "Demon Ruins (сначала шорткат к Солеру справа от тумана!). Держись за спиной, бей кровотечением, от взрывов бери Crest Shield."
+        },
+        {
+          "item": "Havel the Rock",
+          "tip": "Watchtower Basement (ключ после Moonlight Butterfly или Master Key). Бэкстабы или парирование; награда — Havel's Ring."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "missable": true,
+      "where": "Firelink Shrine (гнездо вороны) → Northern Undead Asylum → Anor Londo (зал с картиной)",
+      "how": "Вернуться в Northern Undead Asylum через гнездо вороны над Firelink Shrine, забрать Peculiar Doll из своей стартовой камеры, затем в Anor Londo подойти к гигантской картине в зале с Painting Guardians и полностью пройти Painted World of Ariamis (включая King Jeremiah, колодец с Annex Key, пристройку с Dark Ember, Undead Dragon и Crossbreed Priscilla).",
+      "tactics": "Маршрут возврата в Undead Asylum: активируй лифт из Undead Parish в Firelink Shrine, встань на подъёмник и на полпути спрыгни вперёд на каменный карниз. Пройди по травяному склону направо, перекатись на каменную опору (контрфорс) и поднимись вверх — по пути обязательно спрыгни на крышу здания справа за ключом Asylum F2 West Key (даёт доступ к Rusted Iron Ring!). Вернись и дойди до самого верха к гнезду вороны, нажми «Curl up like a ball» и жди ~25–30 секунд.\nВ Asylum не беги сразу в центр зала (пол обвалится к Stray Demon!): сначала оббеги по периметру, убей полого Oscar ради Crest Shield, открой ключом дверь на втором этаже за Rusted Iron Ring, затем убей двух Чёрных рыцарей и забери Peculiar Doll в своей стартовой камере. После этого можешь провалиться в центр зала и убить Stray Demon (#24) ради Titanite Slab.\nPainted World of Ariamis: войдя в картину, помни — телепортироваться наружу от костра НЕЛЬЗЯ (выход один — прыжок с доски за ареной Priscilla). Сначала прими человеческий облик и убей King Jeremiah на кладбище ДО Priscilla (#3). Затем спустись по колодцу во дворе Phalanx в подземелье с Bonewheel Skeletons (выманивай их строго по одному луком/ножами!): найди иллюзорную стену ради Annex Key и поверни центральный рычаг-вертушку, открывающий массивную дверь под мостом. Ключом открой пристройку на площади (внутри Dark Ember, Velka's Rapier и Vow of Silence). На верхнем мосту убей Undead Dragon (если оставшаяся задняя часть тела блокирует проход на нижний ярус, ударь по ней атакой в прыжке — вперёд + R2 — либо просто пройди по открытым рычагом воротам снизу). Победи Priscilla, забери Xanthous Set на выходе и прыгни в бездну для возврата в Anor Londo.",
+      "checklistNotes": [
+        {
+          "item": "Перелёт в Undead Asylum",
+          "tip": "Спрыгни с лифта Firelink→Parish на карниз → возьми Asylum F2 West Key на крыше → свернись клубком в гнезде вороны на 30 секунд."
+        },
+        {
+          "item": "Трофеи в Undead Asylum",
+          "tip": "Peculiar Doll (стартовая камера за Чёрным рыцарем), Crest Shield (с полого Oscar), Rusted Iron Ring (дверь F2 West) и Stray Demon (#24)."
+        },
+        {
+          "item": "Вход в картину и King Jeremiah",
+          "tip": "Огромная картина на нижнем ярусе собора Painting Guardians в Anor Londo. Внутри стань человеком и убей Jeremiah на кладбище ДО Priscilla."
+        },
+        {
+          "item": "Подземелье, Annex Key и Dark Ember",
+          "tip": "Колодец во дворе Phalanx → иллюзорная стена (Annex Key) + рычаг от ворот к боссу → пристройка с Dark Ember."
+        },
+        {
+          "item": "Undead Dragon, Priscilla и выход",
+          "tip": "Убей дракона на мосту (или иди через нижние ворота), победи Priscilla, забери Xanthous Set и прыгни с балки."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "missable": false,
+      "where": "Darkroot Basin · озеро у водопада и пещерный тупик за ним",
+      "how": "Добраться до озера в Darkroot Basin (от кузнеца Andre через Darkroot Garden и Чёрного рыцаря с алебардой, либо через башню Хавела), убить Hydra, перезагрузить локацию, убить Golden Crystal Golem в дальнем тупике за водопадом и освободить Dusk of Oolacile — это первый обязательный шаг к открытию DLC Artorias of the Abyss.",
+      "tactics": "Бой с Hydra: заранее вымани и перебей всех 4 синих Crystal Golems, прячась за камнями и деревьями от водяных залпов Гидры. Надень Rusted Iron Ring (если уже есть) и беги прямо к кромке воды — но НЕ заходи далеко вглубь, под водой скрыт резкий обрыв, убивающий мгновенно (ориентируйся на линию трупа с Knight Set). Подними щит со 100% физическим блоком: вблизи Гидра перестанет стрелять водой и начнёт бить семью головами в берег. Лови удар на щит, быстро подбегай и отрубай ближайшие шеи — каждая отрубленная голова навсегда отнимает огромный кусок здоровья. Если последняя дальняя голова не дотягивается до твоего берега, просто добей её из лука.\nGolden Crystal Golem и Dusk: сразу после смерти Гидры сделай Quit/Reload (или отдохни у костра в пещере к Valley of Drakes), затем иди вдоль левой скалы мимо длинной лестницы глубоко в водный тупик за водопадом. Внутри ждёт жёлтый Golden Crystal Golem — бей аккуратно и НЕ делай лишних взмахов после его смерти, чтобы случайно не задеть появляющуюся из него Dusk! Поговори с Dusk и обязательно ответь «Yes». Позже у берега появится её знак призыва (можно купить заклинание Cast Light и сет/корону Dusk). А когда ты получишь Lordvessel и выбьешь Broken Pendant с первого синего голема в начале Duke's Archives, на месте жёлтого голема откроется чёрный портал в DLC!",
+      "checklistNotes": [
+        {
+          "item": "Зачистка и Hydra",
+          "tip": "Убей синих големов, подойди к кромке озера (не упади в подводный обрыв!), блокируй удары голов щитом и отрубай их по очереди."
+        },
+        {
+          "item": "Перезагрузка и Golden Crystal Golem",
+          "tip": "Сделай Quit/Reload после Гидры, иди вдоль левой скалы в дальний тупик за водопадом и аккуратно убей жёлтого голема."
+        },
+        {
+          "item": "Спасение Dusk of Oolacile",
+          "tip": "Не ударь её случайно после смерти голема! Поговори и выбери «Yes»."
+        },
+        {
+          "item": "Портал в DLC (после Lordvessel)",
+          "tip": "Выбей Broken Pendant с первого синего голема в Duke's Archives и вернись в этот же тупик к чёрному порталу."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "missable": true,
+      "where": "DLC Artorias of the Abyss (Sanctuary Garden, Royal Wood, Chasm of the Abyss)",
+      "how": "Войти в DLC через портал за Гидрой в Darkroot Basin (после спасения Dusk и получения Broken Pendant в Duke's Archives) и победить всех четырёх боссов дополнения: Sanctuary Guardian, Knight Artorias, Black Dragon Kalameet (обязательно предварительно сбитого стрелой Hawkeye Gough!) и Manus, Father of the Abyss.",
+      "tactics": "DLC — пик сложности Dark Souls: Remastered; приходи с оружием +15 (или уникальным +5), быстрым/средним перекатом и 20 эстусами (после Pinwheel).\n• Sanctuary Guardian: бей только по 1–2 удара в чётких окнах — после его прыжка с громом или горизонтальной волны ветра (перекатывайся сквозь порыв вперёд/вбок). От молний в воде отбегай, ядовитый хвост легко читается сзади.\n• Knight Artorias: лучшая дуэль игры. Перекатывайся вправо от его выпадов и вертикального прыжка; серию сальто (до 3 подряд!) пережидай до конца. КЛЮЧЕВАЯ МЕХАНИКА: потеряв ~25% HP, Artorias дважды отпрыгнет и начнёт накапливать фиолетово-тёмный бафф (увеличивает урон и Poise). Мгновенно беги к нему и сбивай анимацию тяжёлыми ударами в две руки (или стрелой/метательным ножом прямо в голову!) — если сбить бафф, бой становится вдвое проще.\n• Black Dragon Kalameet (сбивание Гофом): сначала спустись в ущелье у водопада в Royal Wood (за мостом перед Artorias) и дождись, пока дракон пролетит и дыхнёт чёрным огнём → добудь Crest Key в мимике в Oolacile Township → открой башню над ареной Artorias, поговори с Hawkeye Gough («Yes») и досмотри кат-сцену выстрела → спускайся в бой. В бою помни, что чёрное пламя бьёт физ+магией: держись на средней дистанции, перекатывайся вбок от двойного взмаха шеи, беги в сторону от телекинеза красного глаза (иначе получишь дебафф 2x урона на минуту!) и отбегай прочь, когда он взлетает вертикально вверх с огнём под себя. (Для бонусного Obsidian Greatsword с хвоста: выманивай планирующий налёт, заходи за спину, провоцируй удар хвостом о землю и бей по кончику).\n• Manus, Father of the Abyss: ДО боя обязательно забери Silver Pendant в Oolacile Township (стена «Let there be light» открывается светом — Sunlight Maggot, Skull Lantern или Cast Light!) и спаси щенка Sif в Chasm of the Abyss (его белый знак призыва появится прямо ВНУТРИ арены Manus слева от входа!). Поставь Silver Pendant в быстрый слот: когда на <60% HP Manus начинает кастовать тёмную магию (дождь сверху, сходящееся кольцо сфер или «дробовик» вперёд), нажимай Silver Pendant — световой барьер полностью рассеивает все снаряды! В ближнем бою при его рёве с замахом руки вверх немедленно отбегай далеко назад (идёт смертельная 6-ударная серия), а наказывай его длинный выпад рукой по земле 1–2 ударами прямо по вытянутой лапе.",
+      "checklistNotes": [
+        {
+          "item": "Sanctuary Guardian",
+          "tip": "Sanctuary Garden. Перекатывайся сквозь порывы ветра, наказывай по 1–2 удара после прыжка и ветряных атак."
+        },
+        {
+          "item": "Knight Artorias",
+          "tip": "Royal Wood. Прерывай заряд его тёмного баффа быстрыми ударами в две руки (или попаданием в голову); не трать его душу после победы (нужна для Ciaran, #7)!"
+        },
+        {
+          "item": "Black Dragon Kalameet (сбит Гофом)",
+          "tip": "Встреча в ущелье → Crest Key из мимика в Oolacile Township → башня Hawkeye Gough → наземный бой. Берегись красного глаза (2x урон) и чёрного огня."
+        },
+        {
+          "item": "Manus, Father of the Abyss",
+          "tip": "Chasm of the Abyss. Возьми Silver Pendant против тёмной магии и призови спасённого щенка Sif внутри арены; отбегай от 6-ударного комбо и бей по вытянутой руке."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "missable": true,
+      "where": "Oolacile Sanctuary (Elizabeth), Royal Wood (Ciaran, Gough), Chasm of the Abyss (щенок Sif) → Darkroot Garden",
+      "how": "Полностью завершить все четыре сюжетные линии персонажей DLC Artorias of the Abyss: отдать Soul of Artorias для Lord's Blade Ciaran, спасти щенка Sif в Chasm of the Abyss (и увидеть секретную кат-сцену со взрослым Sif), попросить Hawkeye Gough сбить Kalameet и получить его лук, а также поговорить с Elizabeth до и после победы над Manus.",
+      "tactics": "Каждая из 4 веток имеет чёткий триггер:\n• Lord's Blade Ciaran: победи Knight Artorias и оставь Soul of Artorias строго в активном инвентаре (не съедай, не куй меч и не убирай в Bottomless Box!). Отдохни у костра Oolacile Township (или сделай Quit/Reload) и вернись к могиле в центре арены Artorias — появится Ciaran. Поговори с ней и ответь «Yes», отдав душу Арториаса → получишь Gold Tracer и Dark Silver Tracer. Если отказать и перезагрузить локацию, она исчезнет навсегда.\n• Спасение щенка Sif: в Chasm of the Abyss (после спуска мимо первых сгустков Человечности) спрыгни через иллюзорный пол/уступ, где появится призрачная кошка Alvina. Иди за ней мимо крупных Humanity Phantoms к иллюзорной стене → ударь стену → убей ВСЕХ Humanity Phantoms вокруг защитного купола внутри комнаты → барьер пропадёт, щенок Sif спасётся и оставит Cleansing Greatshield. Это откроет знак призыва Сифа внутри арены Manus И запустит секретную альтернативную кат-сцену со взрослым Sif в Darkroot Garden (если ты ещё не заходил на его арену!).\n• Hawkeye Gough: встреть Kalameet в ущелье → забери Crest Key из мимика в Oolacile Township → открой башню над ареной Artorias → поговори с Гофом («Yes»), чтобы он сбил Kalameet → после убийства Kalameet обязательно вернись к Гофу и поговори ещё раз, чтобы забрать его великий лук Gough's Greatbow.\n• Elizabeth: поговори с гигантским грибом в Oolacile Sanctuary после Sanctuary Guardian (попросит спасти Dusk), а после победы над Manus вернись к ней в Oolacile Sanctuary — она вручит 3x Elizabeth's Mushroom.",
+      "checklistNotes": [
+        {
+          "item": "Elizabeth (Oolacile Sanctuary)",
+          "tip": "Поговори после Sanctuary Guardian, а затем обязательно вернись после победы над Manus за 3x Elizabeth's Mushroom."
+        },
+        {
+          "item": "Lord's Blade Ciaran",
+          "tip": "Оставь Soul of Artorias в инвентаре → перезайди → вернись на арену Artorias → отдай душу («Yes») ради Gold Tracer и Dark Silver Tracer."
+        },
+        {
+          "item": "Hawkeye Gough",
+          "tip": "Встреть Kalameet → Crest Key (мимик в Oolacile Township) → попроси сбить дракона → вернись после победы над Kalameet за Gough's Greatbow."
+        },
+        {
+          "item": "Спасение щенка Sif",
+          "tip": "Chasm of the Abyss → следуй за фантомом Alvina → иллюзорная стена → убей всех Humanity Phantoms → забери Cleansing Greatshield (и посмотри альтернативную кат-сцену с Sif в Darkroot Garden!)."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "missable": false,
+      "where": "8 ключевых поздних и секретных локаций Лордрана и Олачиля",
+      "how": "Найти все скрытые входы и пройти каждую из 8 локаций целиком: Great Hollow, Valley of Drakes, Crystal Cave, The Abyss, Tomb of the Giants, Lost Izalith, Oolacile Township и Chasm of the Abyss (всё строго ДО победы над Gwyn!).",
+      "tactics": "Ключевые ориентиры и секреты по каждой локации:\n• Great Hollow: иди сюда ПОСЛЕ получения Lordvessel! В нижнем болоте Blighttown заберись по корню гигантского дерева в дальнем конце (противоположном Quelaag) и пробей две иллюзорные стены подряд (вторая прямо за сундуком с Plank Shield). Остерегайся Василисков с проклятием (держи Purging Stone).\n• Valley of Drakes: ущелье между New Londo Ruins (решётка у лифта из Firelink), задним входом в Blighttown и лифтом из Darkroot Basin (у костра в пещере). Обыщи Undead Dragon (Dragon Crest Shield, Astora's Straight Sword) и забери Red Tearstone Ring на башне за синими дрейками.\n• Crystal Cave: открывается за книжным шкафом после тюрьмы Duke's Archives. Главная фишка — невидимые кристальные мосты: смотри, где в воздухе разбиваются падающие снежинки, и кидай вперёд Prism Stones (или пускай стрелы). Главный путь к Seath идёт строго по прямым невидимым мостам.\n• The Abyss: затопленный нижний ярус New Londo Ruins. Получи Key to the Seal у Ingward на крыше дома с призраками (после Lordvessel), спусти воду рычагом в башне, надень кольцо Covenant of Artorias (от Sif) ДО прыжка в глубокий колодец.\n• Tomb of the Giants: сразу за ареной Pinwheel в The Catacombs. Обязательно возьми источник света — идеально подходит шлем Sunlight Maggot (освобождает обе руки!), либо Skull Lantern (с некромантов или из ямы Patches), либо Cast Light. Иди вдоль цветных камней-маяков и опасайся гигантских скелетов-псов.\n• Lost Izalith: вход либо через шорткат Chaos Servant +2 (экономит озеро лавы), либо после Centipede Demon в кольце Orange Charred Ring. В озере лавы с половинами драконов во второй каменной башне прячется иллюзорная стена со скрытым костром! Дальше по корням к храму Bed of Chaos и тоннелю с живым Солером.\n• Oolacile Township: сразу за ареной Artorias. Забери Silver Pendant (стена «Let there be light» открывается светом!), Crest Key (мимик за перекатом с верхнего настила в комнату с камином) и открой лифт-шорткат к костру.\n• Chasm of the Abyss: за костром Oolacile Township Dungeon. Пройди сквозь сгустки Человечности и тёмных магов (контрятся Silver Pendant), открой лифт-шорткат в Royal Wood, спаси щенка Sif за иллюзорной стеной (по пути призрака Alvina) и спустись к Manus.",
+      "checklistNotes": [
+        {
+          "item": "Great Hollow",
+          "tip": "Болото Blighttown → дальнее дерево → ДВЕ иллюзорные стены подряд (вторая за сундуком). Спускайся после получения Lordvessel!"
+        },
+        {
+          "item": "Valley of Drakes",
+          "tip": "Соединяет New Londo, Blighttown и Darkroot Basin. Забери Dragon Crest Shield у Undead Dragon и Red Tearstone Ring."
+        },
+        {
+          "item": "Crystal Cave",
+          "tip": "За садом Duke's Archives. Невидимые мосты проверяй по падающим снежинкам и Prism Stones."
+        },
+        {
+          "item": "The Abyss",
+          "tip": "Дно осушённого New Londo Ruins (Key to the Seal у Ingward). ОБЯЗАТЕЛЬНО надень Covenant of Artorias перед прыжком!"
+        },
+        {
+          "item": "Tomb of the Giants",
+          "tip": "За Pinwheel в Catacombs. Надевай шлем Sunlight Maggot (из #10) или держи Skull Lantern; ориентация по светящимся камням."
+        },
+        {
+          "item": "Lost Izalith",
+          "tip": "После Centipede Demon (с Orange Charred Ring) или через шорткат +2. Скрытый костёр — иллюзорная стена во 2-й башне в лаве."
+        },
+        {
+          "item": "Oolacile Township",
+          "tip": "За ареной Artorias. Обязательно возьми Silver Pendant (нужен свет!) и Crest Key (мимик в комнате с камином)."
+        },
+        {
+          "item": "Chasm of the Abyss",
+          "tip": "За Oolacile Township Dungeon. Открой лифт в Royal Wood, найди фантом Alvina → иллюзорную стену к щенку Sif → Manus."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "missable": true,
+      "where": "Firelink Shrine → Tomb of the Giants (яма Patches у первого костра) → Undead Parish",
+      "how": "Позволить группе Rhea, Vince и Nico отправиться из Firelink Shrine в Catacombs / Tomb of the Giants (они прибывают в Firelink после Capra Demon и уходят вниз после диалога или победы над Pinwheel), спуститься в яму Patches рядом с первым костром Tomb of the Giants, убить двух её полых телохранителей (Vince и Nico), поговорить с Rhea и защитить её от убийства руками Petrus в Undead Parish.",
+      "tactics": "Два железных правила, без которых квест легко сломать:\n1) Не убивай Petrus заранее! Если убить Petrus до прибытия и ухода Rhea с охраной из Firelink Shrine, они станут перманентно враждебными на весь забег (и даже Oswald of Carim не сможет это исправить).\n2) Убей Petrus СРАЗУ после спасения Rhea в Tomb of the Giants! В Tomb of the Giants у первого костра поговори с Patches, дай ему столкнуть себя в яму (либо спрыгни сам — в яме также лежит бесплатный Skull Lantern!), убей полых Vince и Nico и поговори с Rhea. Она подарит чудо Replenishment и уйдёт молиться к алтарю Undead Parish. С этого момента, если убить любых ДВУХ основных боссов, Petrus тайно убьёт её на алтаре! Поэтому сразу после спасения Rhea телепортируйся в Firelink Shrine и убей Petrus (после возвращения Rhea в Parish она НЕ обидится на его смерть) — теперь Rhea в полной безопасности. При желании сбегай к ней в Undead Parish за топовыми чудесами (Wrath of the Gods, Great Heal); имей в виду, что если выкупить абсолютно ВСЕ её товары, она переберётся в Duke's Archives и станет там полой, так что при желании сохранить её живой в соборе оставь у неё в продаже хотя бы 1 предмет.",
+      "checklistNotes": [
+        {
+          "item": "Старт (после Capra Demon)",
+          "tip": "Rhea, Vince и Nico появляются в Firelink Shrine. Поговори с ними, но НЕ трогай Petrus!"
+        },
+        {
+          "item": "Уход в гробницу",
+          "tip": "После диалога или победы над Pinwheel группа уходит в Tomb of the Giants, а Petrus возвращается в Firelink один."
+        },
+        {
+          "item": "Спасение в яме Patches",
+          "tip": "У первого костра Tomb of the Giants попади в яму Patches, убей полых Vince и Nico и поговори с Rhea (получишь Replenishment)."
+        },
+        {
+          "item": "Защита в Undead Parish",
+          "tip": "Сразу после спасения телепортируйся в Firelink Shrine и убей Petrus (до убийства любых 2 следующих боссов!), чтобы он не убил Rhea у алтаря."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "missable": true,
+      "where": "Undead Burg → Anor Londo → Demon Ruins (шорткат перед Demon Firesage) → Lost Izalith → Kiln of the First Flame",
+      "how": "Пройти диалоги с Solaire в Undead Burg и Anor Londo, убить красноглазого жука-паразита (Chaos Bug со шлемом Sunlight Maggot) в тоннеле шортката Lost Izalith ДО входа в Lost Izalith обычным маршрутом, а затем подтвердить его спасение диалогами у костра за Centipede Demon и в тоннеле шортката.",
+      "tactics": "Сначала не пропусти обязательные встречи: 1) балкон в Undead Burg сразу после Taurus Demon (выбери «Yes», получишь White Sign Soapstone); 2) костёр внутри замка Anor Londo после лучников. (Встреча у Sunlight Altar под красным драконом опциональна для спасения, но нужна для вступления в Warrior of Sunlight).\nКак убить красноглазого жука ДО входа в Lost Izalith (выбери любой из двух способов):\n• Способ 1 (через ковенант, 30 Humanity): после Quelaag разбей иллюзорную стену в зале под колоколом, поговори с Fair Lady, вступи в Chaos Servant и сдай ей ровно 30 Humanity до ранга +2 (НЕ покидай ковенант до открытия двери, иначе взнос урежется вдвое!). После установки Lordvessel дойди в Demon Ruins до тумана Demon Firesage, НЕ заходи в туман — сверни направо и спустись по огромным корням к каменной двери, открой её и перебей всех жуков в коридоре. С единственного жука с красными светящимися глазами выпадет шлем Sunlight Maggot — это 100% доказательство, что паразит мёртв!\n• Способ 2 (без траты 30 Humanity — Poison Mist сквозь дверь): возьми пиромантию Poison Mist (лежит в болоте Blighttown или продаётся у Eingyi) либо Toxic Mist. Встань вплотную к центру запертой каменной двери справа от тумана Demon Firesage и кастуй Poison Mist прямо в дверь — яд проходит сквозь камень! Следи за тиками урона и начислением душ (100 душ за красноглазого жука). Сам шлем останется лежать по ту сторону, его заберёшь позже.\nПосле гибели паразита спокойно победи Demon Firesage и Centipede Demon, поговори с подавленным Солером у костра за Centipede Demon, затем пройди в Lost Izalith и дойди до тоннеля шортката — Солер будет сидеть там живой и рассудительный! Поговори с ним, и перед туманом Gwyn появится его золотой знак призыва.",
+      "checklistNotes": [
+        {
+          "item": "Undead Burg и Anor Londo",
+          "tip": "Поговори с Солером на балконе за Taurus Demon («Yes») и у костра внутри замка Anor Londo."
+        },
+        {
+          "item": "Способ A: 30 Humanity (Chaos Servant +2)",
+          "tip": "Сдай 30 Humanity Fair Lady → спустись справа от тумана Firesage → открой дверь → убей красноглазого жука (шлем Sunlight Maggot)."
+        },
+        {
+          "item": "Способ B: Poison Mist сквозь дверь",
+          "tip": "Без ковенанта: встань вплотную к центру запертой двери справа от тумана Firesage и трави жуков через стену Poison Mist / Toxic Mist до получения душ."
+        },
+        {
+          "item": "Финал спасения",
+          "tip": "Поговори с Солером у костра после Centipede Demon → встреть его живым в тоннеле шортката со стороны Lost Izalith → призови перед Gwyn!"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "missable": true,
+      "where": "Blighttown (болото) → Great Hollow (2 иллюзорные стены) → Ash Lake (Everlasting Dragon)",
+      "how": "Пройти через двойную иллюзорную стену в нижнем болоте Blighttown в Great Hollow, спуститься до самого дна в секретную локацию Ash Lake, добежать до древнего каменного Everlasting Dragon, вступить в ковенант Path of the Dragon ради Dragon Head Stone, снять шлем и активировать превращение в голову дракона с огненным дыханием.",
+      "tactics": "Иди сюда строго ПОСЛЕ получения Lordvessel (варпа от костров): возле Everlasting Dragon стоит полноценный костёр для телепорта, так что выбираться обратно вверх по неудобным корням Great Hollow не придётся!\n• Секретный вход: в нижнем болоте Blighttown иди налево от костра (в противоположную от логова Quelaag сторону) к гигантскому стволу дерева, поднимись по корню → ударь первую иллюзорную стену (за ней сундук с Plank Shield) → обойди сундук и ударь ВТОРУЮ иллюзорную стену прямо за ним.\n• Спуск и пробежка по Ash Lake: аккуратно спускайся по веткам (держи Purging Stone на случай Василисков с проклятием). Выйдя на пляж Ash Lake, просто пробеги вдоль кромки воды мимо озёрной Гидры (перекатывайся от водяных залпов!) и раковин Man-Eater Shell до самого дальнего конца песчаной косы.\n• Everlasting Dragon и Dragon Head Stone: зажги костёр, зайди дракону за спину и при желании отруби хвост ради Dragon Greatsword — древний дракон ВООБЩЕ НЕ агрится и не разрывает ковенант! Затем преклони колени перед ним, вступи в Path of the Dragon и получи Dragon Head Stone. Чтобы активировать его, ОБЯЗАТЕЛЬНО сними любой шлем (слот головы должен быть полностью пуст!), затем используй Dragon Head Stone — голова героя станет драконьей. Повторное нажатие на камень в быстром слоте запускает огненное дыхание (удерживай кнопку, пока есть выносливость). Вернуть обычную голову можно только после смерти персонажа.",
+      "checklistNotes": [
+        {
+          "item": "Двойная иллюзорная стена",
+          "tip": "Дальний ствол дерева в болоте Blighttown: 1-я стена → сундук → 2-я иллюзорная стена прямо за сундуком."
+        },
+        {
+          "item": "Great Hollow → Ash Lake",
+          "tip": "Спускайся с Lordvessel (чтобы улететь обратно варпом!), берегись Василисков и просто пробеги Гидру по пляжу."
+        },
+        {
+          "item": "Бонус: хвост Everlasting Dragon",
+          "tip": "Можно безопасно отрубить ему хвост ради Dragon Greatsword — дракон не агрится."
+        },
+        {
+          "item": "Path of the Dragon и Dragon Head Stone",
+          "tip": "Вступи в ковенант, СНИМИ ШЛЕМ, используй Dragon Head Stone для превращения и нажми ещё раз для огненного дыхания."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "missable": true,
+      "where": "Lower Undead Burg, The Depths, Darkroot Garden, Northern Undead Asylum (возврат), Demon Ruins",
+      "how": "Победить все 6 оставшихся опциональных боссов основной игры — Capra Demon, Gaping Dragon, Moonlight Butterfly, Stray Demon, Ceaseless Discharge и Centipede Demon — доведя общий счёт побед до полных 26 из 26 боссов Dark Souls: Remastered (13 из #2 + 3 из #3 + 4 DLC из #6 + 6 из #24) строго ДО убийства Gwyn.",
+      "tactics": "Проверенные тактики на каждого из 6 боссов:\n• Capra Demon (Lower Undead Burg): тесная арена + два быстрых пса. Надень Wolf Ring из Darkroot Garden (+40 Poise, собаки не собьют твои движения!). Сразу на входе сделай перекат вправо мимо первого удара Capra, проскочи налево по лестнице наверх на узкую арку: псы подбегут первыми — перебей их сверху, после чего Capra элементарно добивается атаками в падении (Plunging Attack) с арки.\n• Gaping Dragon (The Depths): ПЕРЕД боем обязательно убей Channeler-мага на верхнем ярусе над ареной (иначе он будет усиливать босса и стрелять в спину!). В бою держись перед боссом на средней дистанции, выманивай удар пастью о пол, отходи вбок (он всегда сразу бежит вперёд по прямой) и бей по задним лапам/хвосту (отрубив хвост, получишь Dragon King Greataxe).\n• Moonlight Butterfly (Darkroot Garden): перекатывайся сквозь магические стрелы и лазер (или блокируй Crest Shield), наказывай, когда она садится на край моста. В форме человека под лестницей в кустах у основания башни лежит знак призыва Witch Beatrice — она уничтожает босса сама! После победы забери наверху башни Divine Ember и Watchtower Basement Key (открывает Хавела).\n• Stray Demon (Undead Asylum, возврат): обвалив пол центрального зала, мгновенно отбегай в сторону и лечись после урона от падения. Босс крайне уязвим к кровотечению (Uchigatana, Bandit's Knife) и бьёт МАГИЧЕСКИМИ взрывами (блокируй Crest Shield!). Держись у него прямо за спиной, делая пару шагов назад при ударе посохом о землю. Награда — редчайший Titanite Slab.\n• Ceaseless Discharge (Demon Ruins): официальный трюк у обрыва — забери комплект Gold-Hemmed Black Set с алтаря, чтобы разбудить босса, и беги без остановки обратно к самому туману входа (если умер в первую попытку, в следующий раз снова добеги до алтаря, чтобы он вырвал руку из груди, и потом обратно к туману!). У тумана босс прыгнет и повиснет на краю пропасти на одной руке — 5–6 ударов по пальцам сбрасывают его вниз мгновенной смертью.\n• Centipede Demon (Demon Ruins): сразу беги/перекатывайся направо через узкий участок лавы на просторную сухую площадку в глубине пещеры! Там удобно стоять прямо под его ногами, отбегая на прыжок-приземление. Если отрубить ему хвост во время боя, ты получишь Orange Charred Ring прямо посреди схватки (иначе оно выпадет за победу).",
+      "checklistNotes": [
+        {
+          "item": "Capra Demon (Lower Undead Burg)",
+          "tip": "Возьми Wolf Ring (+40 Poise), пробеги на лестницу слева → убей двух псов на арке → добивай босса атаками в падении."
+        },
+        {
+          "item": "Gaping Dragon (The Depths)",
+          "tip": "Заранее убей Channeler-мага на верхнем балконе! Выманивай удар головой о землю + рывок вперёд и бей в задние лапы/хвост."
+        },
+        {
+          "item": "Moonlight Butterfly (Darkroot Garden)",
+          "tip": "Призови Witch Beatrice в кустах под лестницей (в форме человека) или дождись посадки на мост. Забери Divine Ember и ключ к Хавелу на башне."
+        },
+        {
+          "item": "Stray Demon (Undead Asylum)",
+          "tip": "Возврат через гнездо вороны (#4). Сразу лечись после падения, держись строго за спиной, бей кровотечением; Crest Shield от взрывов. Даёт Titanite Slab."
+        },
+        {
+          "item": "Ceaseless Discharge (Demon Ruins)",
+          "tip": "Забери Gold-Hemmed Black Set с алтаря → беги обратно к туману → бей по повисшей на краю обрыва руке ради мгновенного падения."
+        },
+        {
+          "item": "Centipede Demon (Demon Ruins)",
+          "tip": "Переберись направо на большой сухой остров и бей под ногами. Даёт Orange Charred Ring для ходьбы по лаве."
+        },
+        {
+          "item": "Полный счёт всех боссов: 26 / 26",
+          "tip": "13 сюжетных (#2) + 3 опциональных (#3) + 4 босса DLC (#6) + 6 опциональных (#24) = все 26 боссов Dark Souls: Remastered."
+        }
+      ]
+    }
+  ]
+}
