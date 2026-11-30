@@ -1,182 +1,189 @@
 {
   "title": "Путеводитель по Lies of P",
-  "summary": "Полный маршрут со всеми спойлерами, точками невозврата и тактиками на 1 прохождение основной игры (главы I–XI) и дополнения Overture: как добраться до Nameless Puppet и точно выйти на нужную концовку, не сорвать ни одной хрупкой NPC-арки (Cecile, Adelina, Eugénie/Alidoro, Belle, Antonia), собрать все 5 загадок Арлекино, 5 Trinity Sanctums и 6 Cryptic Vessels, а в DLC Overture найти скрытого Premetamorphic Green Hunter, завершить все побочки до исчезновения NPC и услышать Lea's Recollection.",
+  "summary": "Исчерпывающий пошаговый путеводитель со всеми спойлерами, точками невозврата и точными ориентирами на одно прохождение основной игры (главы I–XI) и дополнения Overture без ухода в NG+: как управлять шкалой Человечности, гарантированно выйти на бой с Nameless Puppet и концовку Free from the Puppet String (и чем она отличается от Rise of P), не сорвать ни одну хрупкую линию NPC (Cecile, Adelina, Belle, Antonia/Polendina, Eugénie/Alidoro, Julian, Black Cat и Red Fox), решить все 5 загадок Арлекино, открыть 5 Trinity Sanctums и 6 Cryptic Vessels, а в DLC Overture найти скрытого Premetamorphic Green Hunter, завершить все 5 побочных веток и карнавальные игры до точки невозврата и прослушать Lea's Recollection.",
   "meta": {
     "playthroughs": "1 прохождение (основная игра + DLC Overture без перехода в NG+)",
     "difficulty": "Любая",
-    "missables": "9 критических точек невозврата"
+    "missables": "10 критических точек внимания"
   },
   "missables": [
     {
       "severity": "critical",
-      "where": "Глава XI · Arche Abbey · сразу после победы над Simon Manus",
-      "title": "Откажись отдать сердце Джеппетто («Refuse») ради Nameless Puppet и проверь развилку концовки",
-      "detail": "Согласие отдать сердце («Give your heart») сразу запускает концовку Real Boy и навсегда пропускает финального босса Nameless Puppet. Для боя с Nameless Puppet обязательно выбери «Refuse». Разница между двумя «боевыми» концовками решается чуть раньше, у тела Софии после Laxasia: чтобы получить именно Free from the Puppet String (цель #3), выбери «Let her live» (оставь Софию в живых) либо имей человечность ниже максимума (волосы НЕ поседели); для истинной концовки Rise of P требуются высокая человечность (сообщение «Your heart is pounding» и поседевшие волосы) + выбор «Give her peace» Софии. Важно: держи человечность хотя бы на среднем уровне (несколько лживых ответов и пластинок), чтобы игра позволила отказаться от сердца. После титров НЕ запускай NG+, пока не соберёшь письма в Hotel Krat и не завершишь DLC Overture.",
+      "where": "Глава XI · Arche Abbey · зал Софии (после Laxasia) и подземелье под ареной Simon Manus",
+      "title": "Откажись отдать сердце Джеппетто («Refuse») ради Nameless Puppet и точно пройди развилку Софии",
+      "detail": "Учти, что в игре действует непрерывное автосохранение без ручных слотов — перед критическими развилками (комната Софии, вход за Rose Garden Entrance в Overture) обязательно сверяйся с чек-листом. После победы над Simon Manus спустись на лифте в Under the Abyss к Джеппетто. Согласие отдать сердце («Give your heart») сразу запускает концовку Real Boy и навсегда пропускает финального босса Nameless Puppet. Чтобы сразиться с Nameless Puppet, обязательно выбери «Refuse». Критически важно не держать Человечность на абсолютном нуле (при полностью правдивом прохождении без лжи и пластинок опция «Refuse» заблокируется, и игра принудительно отдаст сердце): сделай по ходу игры несколько лживых ответов и прослушай несколько пластинок до конца на граммофоне в Hotel Krat. Развилка между двумя боевыми концовками решается чуть раньше, у тела Софии сразу за ареной Laxasia the Complete: чтобы гарантированно получить именно Free from the Puppet String (цель #3), выбери «Let her live» (волосы останутся тёмными, и концовка Rise of P не сработает). Истинная концовка Rise of P срабатывает только при сочетании высокой Человечности (Tier 4 «Your heart is pounding»), выбора «Give her peace» у Софии (волосы поседеют) и отказа «Refuse» Джеппетто. После финальных титров обязательно откажись от немедленного перехода в New Game+, чтобы остаться в текущем мире.",
       "goals": [1, 3]
     },
     {
       "severity": "critical",
       "where": "Глава IV · St. Frangelico Cathedral Library (Cecile)",
-      "title": "Отдай Cecile знак Archbishop's Holy Mark строго ДО убийства Fallen Archbishop Andreus",
-      "detail": "Поговори с Cecile у Stargazer St. Frangelico Cathedral Library, спустись в затопленную кислотой библиотечную зону и забери на полу на верхнем разрушенном помосте Archbishop's Holy Mark. Верни знак Сесиль ДО победы над боссом главы Fallen Archbishop Andreus! Если убить Андреуса раньше, Сесиль превратится в Каркаса, и ты навсегда потеряешь её исповедь, пластинку Divine Service и жест Pray. После победы над Андреусом обязательно вернись на её место за наградами.",
+      "title": "Отдай Cecile знак Archbishop's Holy Mark строго ДО победы над Fallen Archbishop Andreus",
+      "detail": "Поговори с монахиней Cecile прямо у Stargazer St. Frangelico Cathedral Library. Продвигаясь по собору через затопленный кислотой зал и винтовую лестницу, зайди в кабинет Архиепископа с двумя статуями крылатых ангелов по бокам от входа и подбери на полу Archbishop's Holy Mark. Вернись к Cecile и передай знак СТРОГО ДО боя с Fallen Archbishop Andreus. Если убить босса раньше, Сесиль превратится в Каркаса, и её арка оборвётся навсегда. После победы над Андреусом обязательно вернись на её место за письмом, пластинкой Divine Service и жестом Pray.",
       "goals": [6]
     },
     {
       "severity": "critical",
-      "where": "Глава VI · Estella Opera House (Adelina)",
-      "title": "Отдай Adelina яблоко Bright Red Apple строго ДО победы над King of Puppets",
-      "detail": "Сначала сдай Polendina в Hotel Krat найденный в гл. IV Krat Supply Box, купи у него Bright Red Apple (1000 Ergo) и только потом иди к боссу оперного театра. На втором этаже Estella Opera House найди гримёрку певицы Adelina и отдай ей яблоко ДО боя с King of Puppets (Romeo). Если победить Ромео раньше, Аделина погибнет без завершения своей арки. После победы над боссом вернись в её комнату за пластинкой Fascination и медальончиком.",
+      "where": "Глава VI · Estella Opera House (Adelina Corday)",
+      "title": "Купи Bright Red Apple у Polendina и отдай его Adelina строго ДО победы над King of Puppets",
+      "detail": "Ещё в главе IV в St. Frangelico Cathedral Chapel (наверху деревянной башни за элитным каркасом) забери первый ящик Krat Supply Box и отдай его Polendina в Hotel Krat — в его магазине появится яблоко Bright Red Apple за 1000 Ergo. Купи его заранее, до похода к боссу главы VI. Внутри Estella Opera House поднимись по правой лестнице на второй этаж, найди гримёрку певицы Adelina и отдай ей Bright Red Apple СТРОГО ДО победы над King of Puppets (Romeo). Если победить Ромео раньше, Аделина умрёт с проваленной веткой. После победы над боссом вернись в её комнату за пластинкой Fascination и медальоном.",
       "goals": [6]
     },
     {
       "severity": "critical",
-      "where": "Глава X · Relic of Trismegistus (Eugénie и фейковый Alidoro)",
-      "title": "После казни самозванца Alidoro сначала расшифруй Cryptic Vessel у Venigni и ТОЛЬКО ПОТОМ говори с Eugénie",
-      "detail": "После реванша с Black Rabbit Brotherhood ты встретишь самозванца Alidoro — исчерпай диалоги, атакуй и убей его, чтобы получить Alidoro's Cryptic Vessel. Сразу телепортируйся в Hotel Krat и НЕ ПОДХОДИ к Eugénie! Сначала отдай Alidoro's Cryptic Vessel Вениньи, забери расшифрованное письмо настоящего Алидоро (её брата) и обязательно ПРОЧТИ его в инвентаре. Только после этого говори с Eugénie — тогда появятся правильные реплики для завершения её арки и получения пластинки (после разговора перезагрузи локацию и поговори с ней ещё раз). Если заговорить с ней до расшифровки у Venigni, ветка необратимо сломается.",
+      "where": "Глава VII · Grand Exhibition Gallery (Belle и меч Frozen Feast)",
+      "title": "Поговори с Belle ДО боя с Champion Victor и обменяй душу Victor строго на меч Frozen Feast",
+      "detail": "В главе VII две легко упускаемые ловушки. Первая: перед входом на арену Champion Victor обязательно поднимись по наружной лестнице и перейди мостик на верхние металлические балки под потолком выставки (с бомбометателями и щитовиком) — СРАЗУ НАЛЕВО у самого входа на балки спрятана короткая приставная лестница вниз на боковой балкон к солдату Belle. Поговори с ней ДО боя, чтобы она перебралась в Hotel Krat — сразу после победы над Green Monster of the Swamp (конец главы VIII) возьми у неё в отеле задание найти напарника Atkinson на Krat Central Station Platform. Вторая: получив после победы Reborn Champion's Ergo, НЕ трать душу на валюту и НЕ бери за неё амулет — обязательно обменяй её у Alidoro (или позже у Hugo) на особый двуручный меч Frozen Feast. Без экипированного Frozen Feast невозможно решить шестой сосуд Mechanical Cryptic Vessel в главе XI.",
+      "goals": [6, 7]
+    },
+    {
+      "severity": "critical",
+      "where": "Глава X · Relic of Trismegistus (Eugénie и самозванец Alidoro)",
+      "title": "Убей самозванца Alidoro, но расшифруй его сосуд у Venigni и прочти письмо ДО разговора с Eugénie",
+      "detail": "Сразу за ареной реванша с Black Rabbit Brotherhood ты встретишь самозванца Alidoro (рядом с ним заодно стоит сундук с Great Venigni Collection для Perfection Grindstone!). Исчерпай диалог с Alidoro, затем атакуй и убей его — если пощадишь, навсегда потеряешь Alidoro's Cryptic Vessel. С трупа сразу выпадут Alidoro's Cryptic Vessel и пластинка Proposal, Flower, Wolf Part 1. Телепортируйся в Hotel Krat и НЕ ПОДХОДИ к Eugénie. Сначала отдай сосуд Вениньи на расшифровку, получи расшифрованное письмо настоящего Алидоро и ОБЯЗАТЕЛЬНО открой и прочти его в инвентаре. Только после этого говори с Eugénie и выбери правду («He was Eugénie's older brother»), затем отдохни у Stargazer (или перезайди в отель) и поговори с ней повторно — получишь пластинку Far East Princess и полностью завершишь её сюжетную арку.",
       "goals": [6, 7]
     },
     {
       "severity": "critical",
       "where": "Глава XI · Arche Abbey (Black Cat и Red Fox)",
-      "title": "Чтобы сразиться с Black Cat и Red Fox как с боссами, ОТКАЖИ им в Gold Coin Fruit",
-      "detail": "В Arche Abbey оба сталкера будут просить по 1 Gold Coin Fruit, чтобы пропустить тебя мирно. Если отдашь плод — боя НЕ будет (они просто уйдут и отдадут маски, и опциональных боссов цели #4 придётся переигрывать на NG+). Для выполнения цели #4 обязательно откажи Black Cat (выбери отказ, когда он попросит плод — начнётся поединок), а чуть выше откажи или вступи в бой с Red Fox (она станет враждебной, если убить брата или отказать ей). Обе схватки всё равно корректно завершают их сюжетную арку (цель #6) и отдают их маски.",
+      "title": "Откажи Black Cat и Red Fox в Gold Coin Fruit, чтобы сразиться с обоими как с опциональными боссами",
+      "detail": "В Arche Abbey ты последовательно встретишь Black Cat (в Arche Abbey Outer Wall), а выше по башне, уже ПОСЛЕ Laxasia the Complete и Софии, Red Fox (в Arche Abbey Upper Part - Internal Bridge). Если раньше ты помогал им, они попросят по 1 Gold Coin Fruit, чтобы пропустить тебя мирно и просто отдать маски. Если согласишься и отдашь плоды, боёв НЕ будет, и оба опциональных босса из цели #4 окажутся пропущены до следующего прохождения. Чтобы засчитать обоих как боссов, выбери отказ в диалоге с Black Cat (начнётся поединок); после его гибели Red Fox выше по уровню автоматически вступит в обязательный бой (либо откажи и ей, если не дрался с братом). Обе схватки отдают их маски и полноценно завершают их сюжетную арку (цель #6).",
       "goals": [4, 6]
     },
     {
       "severity": "warning",
-      "where": "Главы VI–IX · Hotel Krat, Grand Exhibition и Krat Central Station (Belle, Antonia/Polendina, Julian)",
-      "title": "Не пропусти триггеры Belle до Victor, лекарство для Antonia от Giangio и обручальное кольцо Julian",
-      "detail": "1) В гл. VII в Grand Exhibition найди и поговори с солдатом Belle на верхних балконах ДО убийства Champion Victor, чтобы она перебралась в Hotel Krat; затем в гл. IX (после нападения на отель) спустись в вагон у Krat Central Station Platform, найди её заражённого напарника Atkinson, забери письмо и вернись к Belle (соври, что он погиб в бою, ради пластинки Why и человечности). 2) Сразу после Champion Victor поговори с Polendina, попроси у Giangio у дерева Gold Coin Fruit лекарство Cure for Antonia и отдай его Polendina с приказом применить (после Laxasia вернись в отель за финалом их линии). 3) В гл. VI у Rosa Isabelle Street Culvert забери кольцо с куклы-жены Julian и соври, что видел послание о любви — получишь Wedding Ring и жест Sad (понадобится в диалоге с Polendina).",
-      "goals": [6]
-    },
-    {
-      "severity": "warning",
-      "where": "Главы III–IV · Workshop Union Culvert (Puppet of the Future) и Moonlight Town (The Atoned)",
-      "title": "Осуши ядовитое болото перед Puppet of the Future и не пропусти поединок с The Atoned",
-      "detail": "В Workshop Union Culvert (гл. III) не прыгай сразу в кислотную яму к гигантской марионетке: пройди по верхнему туннелю с горящими валунами, сверни направо мимо Red Fox и Black Cat и по лестнице поднимись к рычагу — он полностью осушит яд, превратив бой в лёгкую прогулку. В Moonlight Town (гл. IV) сталкер The Atoned у фуникулёра пропустит тебя без боя, если показать жест Stalker's Promise (от Survivor); чтобы засчитать её как босса (цель #4), либо сразу откажись показывать жест, либо вернись к её фуникулёру после убийства Fallen Archbishop Andreus — она нападёт сама.",
-      "goals": [4, 5]
+      "where": "Главы III–VIII · Workshop Union Culvert, Moonlight Town и Hotel Krat",
+      "title": "Осуши кислоту перед Puppet of the Future, не пропусти бой с The Atoned и вылечи Antonia до Laxasia",
+      "detail": "Три важные проверки середины игры. Во-первых, в Workshop Union Culvert (глава III) не прыгай сразу в ядовитую яму к Puppet of the Future: дойди через красную трубу до рычага за элитным врагом с огненной лопатой и полностью осуши болото. Во-вторых, в Moonlight Town (глава IV) сталкер The Atoned у фуникулёра пропустит тебя без боя, если показать жест Stalker's Promise от Survivor — чтобы засчитать бой (цель #4), либо сразу откажись показывать жест и дерись на месте, либо обязательно вернись к фуникулёру после победы над Fallen Archbishop Andreus (она раскроет обман и нападёт сама). В-третьих, в главе VI забери Wedding Ring с куклы-жены Julian, соври ему о любви и покажи кольцо Polendina; сразу после Champion Victor (глава VII) выпроси у Giangio лекарство A Cure for Antonia за 1 Gold Coin Fruit и прикажи Polendina применить его («Use the cure») строго ДО победы над Laxasia the Complete.",
+      "goals": [4, 5, 6]
     },
     {
       "severity": "critical",
-      "where": "DLC Overture · Глава I (Goddard) и точка невозврата перед Arlecchino (Глава V)",
-      "title": "Солги слепой художнице Goddard с первой фразы и заверши ВСЕ побочки Overture ДО убийства Arlecchino",
-      "detail": "1) У Zoo Tram Station / Carnival Garden слепая художница Goddard спросит, что ты видишь на её пустом холсте — ОБЯЗАТЕЛЬНО солги и похвали картину («Incredible! It is a brilliant work of art»). Ответ «It is just a blank canvas» МГНОВЕННО и безвозвратно проваливает всю её линию! Затем найди Goddard's Art Supplies на столе в Elixir Research Zone ДО победы над Two-Faced Overseer и отнеси ей; ближе к финалу забери рядом с ней Painter's Sky и To the One Within the Darkness (объединятся в The Clear Blue Sky) и повесь картину в Eventide Hotel Krat. 2) Глобальная точка невозврата DLC: после победы над финальным боссом Arlecchino the Blood Artist ВСЕ NPC Overture исчезают из мира! Успей сдать все 3 Cipher Machines The Tracker, оба мешка Klaus, решить судьбу Alexander (Brain in a Vat), помочь Salao и пройти все 4 карнавальных автомата ДО входа к Arlecchino.",
+      "where": "DLC Overture · Глава I (Goddard) и точка невозврата Rose Garden Entrance (Глава V)",
+      "title": "Похвали пустой холст Goddard с первой фразы и закрой все побочки Overture до боя с Arlecchino",
+      "detail": "В главе I Overture у Stargazer Zoo Tram Station (после Carnival Garden) слепая художница Goddard попросит поставить холст на мольберт и спросит, что ты на нём видишь. ОБЯЗАТЕЛЬНО солги и выбери «Incredible! It is a brilliant work of art» — правдивый ответ про пустой холст мгновенно и необратимо проваливает всю её линию. Позже в главе II забери в Elixir Research Zone набор Goddard's Art Supplies и сразу отнеси ей, а после победы над Lumacchio (глава IV) вернись к её креслу за картиной Painter's Sky и письмом To the One Within the Darkness (прочти письмо ради пластинки The Clear Blue Sky и повесь картину на стену справа от Stargazer в Eventide Hotel Krat). Глобальная точка невозврата DLC — финальный Stargazer Rose Garden Entrance и победа над Arlecchino: после него все живые NPC Overture исчезают из мира. Успей до входа на арену завершить Goddard, Александра (все 3 диалога Crusher Puppet закрывай по ходу шахт ДО прихода к Brain in a Vat в Pistris Harbor и ДО босса главы III Anguished Guardian), рыбака Salao (обязательно соври «Everyone was impressed with your catch» ради ключа Fisherman's Weathered Key!), все 3 Cipher Machines для The Tracker + его финальный роковой диалог (обязательно солги «They will be, and Krat will be saved» ради пропускаемой пластинки SURVIVOR!), оба мешка Klaus и все 4 карнавальные монеты.",
       "goals": [11]
     },
     {
       "severity": "warning",
-      "where": "DLC Overture · Глава III (Premetamorphic Green Hunter) и Глава V (призыв Lea)",
-      "title": "Спрыгни на секретный уступ с лифта к скрытому боссу и позови Lea перед входом к Arlecchino",
-      "detail": "1) Скрытый босс Premetamorphic Green Hunter находится в Ancient Ruins Excavation Site: открыв шорткат-лифт, спускайся на нём вниз, СМОТРЯ НА СТЕНУ — на полпути (Джемини подаст голосовую подсказку) перекатись на скрытый уступ и спрыгни в провал без урона от падения прямо на арену. 2) В гл. V перед воротами арены Arlecchino (Rose Garden Entrance) сидит израненная Lea — обязательно нажми кнопку взаимодействия рядом с ней, чтобы призвать её на совместный бой (уникальные кат-сцены, командная фатальная атака и возможность поднимать её в бою). 3) Также после победы над Champion Victor в гл. VII основной игры обязательно обменяй его душу на меч Frozen Feast — без него нельзя завершить 6-й Cryptic Vessel в гл. XI!",
-      "goals": [7, 9, 10]
+      "where": "DLC Overture · Глава III (Premetamorphic Green Hunter) и Глава V (призыв Lea и эпилог)",
+      "title": "Спрыгни с лифта на скрытую арену, призови Lea на Arlecchino и открой тайную комнату после титров",
+      "detail": "В главе III Overture (шахты между Ancient Ruins Excavation Site и Ergo Mining Site) скрывается опциональный босс Premetamorphic Green Hunter: открыв деревянный лифт-шорткат, соединяющий Ergo Mining Site обратно с Ancient Ruins Excavation Site, спускайся на нём вниз, стоя лицом к скальной стене — на полпути Джемини подаст голосовую подсказку, и нужно перекатиться в скрытый проём в стене, откуда туннель выведет прямо к провалу на арену босса. В главе V у ворот Rose Garden Entrance обязательно взаимодействуй с раненой Lea, чтобы призвать её на совместный бой с Arlecchino (её можно поднимать, если она упадёт). После победы и сцены после титров получишь Secret Room Key: вернись по следу светлых/белых бабочек в застывший Eventide Hotel Krat, поднимись мимо золотого дерева в Miraculous Flower Garden, открой железную калитку, забери Lea's Recollection и Memory of Halcyon Days и прослушай запись Lea's Recollection до самого конца.",
+      "goals": [9, 10]
+    },
+    {
+      "severity": "info",
+      "where": "Конец Главы IX / Глава X основной игры · Hotel Krat и Path of the Pilgrim (Глава V)",
+      "title": "Лучший момент для входа в DLC Overture (после Главы X ради Perfection Grindstone) и отказ от NG+",
+      "detail": "Технически вход в дополнение Overture открывается сразу в конце главы IX основной игры: после победы над Corrupted Parade Master и починки Stargazer в Hotel Krat в инвентаре появляется Star's Chrysalis, а у Stargazer Path of the Pilgrim (глава V) загорается золотой маркер перехода. Однако 3-й ящик Great Venigni Collection, открывающий у Pulcinella спасительный камень Perfection Grindstone, лежит в короткой главе X (рядом с Alidoro). Поэтому оптимальный маршрут — пройти короткую главу X, купить Perfection Grindstone и уже затем войти в Overture (до главы XI), чтобы иметь идеальный блок на Lumacchio и Arlecchino. Если пойдёшь в Overture сразу после главы IX без него, опирайся на щит Aegis, Acid Grindstone и ручные идеальные блоки. После титров основной игры НЕ переходи в NG+, иначе доступ в DLC снова заблокируется до конца главы IX.",
+      "goals": [1, 2, 9, 10]
     }
   ],
   "roadmap": [
     {
       "step": 1,
-      "stage": "Основная игра · Главы I–III (Krat Central Station → Venigni Works)",
-      "summary": "База боевой системы, первые 4 сюжетных босса, осушение болота для Puppet of the Future, Survivor и 1-я загадка Арлекино.",
+      "stage": "Основная игра · Главы I–III (Krat Central Station, Elysion Boulevard и Venigni Works)",
+      "summary": "Освоение базовой боёвки и слабостей врагов, 4 сюжетных босса, 1-й телефон Арлекино, Survivor, Trinity Sanctum #1 и осушение болота для Puppet of the Future.",
       "points": [
-        "Пройди гл. I–II: Parade Master, Mad Donkey и Scrapped Watchman. Запомни базовую слабость врагов: марионетки горят от Electric Blitz (молния), каркасы — от Fire (огонь), люди/сталкеры — от Acid (кислота).",
-        "В гл. III перед мостом к Workshop Union (у Krat City Hall Courtyard) сверни направо к звенящему телефону #1 Арлекино и ответь «Human» → получишь 1-й Trinity Key.",
-        "В Workshop Union найди боковую комнату с опциональным сталкером Survivor и убей его (получишь жест Stalker's Promise, нужный для The Atoned и трофеев).",
-        "В Workshop Union Culvert НЕ лезь сразу в кислотную яму к Puppet of the Future: пройди в туннель с горящими валунами, сверни направо мимо Red Fox и Black Cat, открой Trinity Sanctum #1 в боковом проходе и поднимись наверх к рычагу осушения болота. После осушения спокойно убей Puppet of the Future, затем победи King's Flame Fuoco и спаси Venigni."
+        "Пройди главы I–II: победи Parade Master, Mad Donkey и Scrapped Watchman. Сразу запомни правило стихий: обычные марионетки уязвимы к Electric Blitz (исключение — Scrapped Watchman, который сам бьёт током и уязвим к Acid), каркасы горят от Fire, а люди и сталкеры слабы к Acid и легко ловятся на удар в спину.",
+        "После победы над Scrapped Watchman выйди из Krat City Hall Courtyard к мосту, ведущему в фабрику Venigni Works. Прямо перед мостом сверни направо в боковой переулок к звенящему телефону #1 Арлекино и ответь «Human» — получишь первый Trinity Key.",
+        "Доберись до Stargazer Workshop Union Culvert (глава III). Зайди в туннель с катящимися огненными шарами, сверни в пролом в ЛЕВОЙ стене и выйди к Black Cat и Red Fox. Справа от них поднимись по ступеням, зайди в комнату прямо под лестницей с висящими куклами и спустись по приставной лестнице вниз к опциональному боссу Survivor (награда — жест Stalker's Promise).",
+        "Вернись к Black Cat и Red Fox и пройди мимо них в тёмный туннель до развилки: направо в тупике откроешь Trinity Sanctum #1 (Blue Blood's Tailcoat и Quartz), а налево через красную трубу с кислотой убьёшь элитную марионетку с огненной лопатой и дёрнешь за ней рычаг осушения болота. Спустись в сухой котлован и спокойно убей Puppet of the Future, затем одолей King's Flame, Fuoco и спаси Venigni."
       ],
       "goals": [1, 2, 4, 5, 7]
     },
     {
       "step": 2,
       "stage": "Основная игра · Главы IV–V (Moonlight Town, Собор Св. Франджелико и Malum District)",
-      "summary": "Первая жёсткая точка невозврата (Cecile), The Atoned, Crafted Cryptic Vessel, 2-й телефон и Братство Чёрного Кролика.",
+      "summary": "The Atoned, первый Krat Supply Box, Crafted Cryptic Vessel, дедлайн Cecile до Andreus, 2-й телефон Арлекино, Братство Чёрного Кролика и Portrait of a Boy.",
       "points": [
-        "В Moonlight Town (гл. IV) поговори с The Atoned у фуникулёра: либо сразу откажись показывать жест Stalker's Promise для боя, либо пройди мирно, но запомни вернуться к ней сразу после убийства Fallen Archbishop Andreus.",
-        "В St. Frangelico Cathedral Chapel на верхних деревянных балках сбрось горящую жаровню в кислоту — внизу откроется проход к сундуку с Crafted Cryptic Vessel (расшифруй у Venigni и сбей висящую куклу на мосту у Inside the House on Elysion Boulevard). По пути на верхнем ярусе коридора с катящимися шарами открой Trinity Sanctum #2.",
-        "У Stargazer St. Frangelico Cathedral Library поговори с Cecile, забери внизу в кислотном зале Archbishop's Holy Mark и ОБЯЗАТЕЛЬНО отдай ей ДО боя с Fallen Archbishop Andreus! Победи Андреуса и вернись к Сесиль за пластинкой Divine Service и жестом Pray.",
-        "В гл. V (Malum District) загляни в таверну Red Lobster Inn (по пути на втором этаже/в переулке за таверной ответь на телефон #2 Арлекино — «Candle»), победи Eldest of the Black Rabbit Brotherhood и открой лифт к дереву Gold Coin Fruit (познакомься с Giangio и Black Cat/Red Fox)."
+        "В конце Moonlight Town (глава IV) у фуникулёра встреть сталкера The Atoned. Чтобы точно получить с ней поединок для цели #4, либо сразу откажись показывать жест Stalker's Promise и сразись на месте, либо пройди мирно, но сразу после убийства Fallen Archbishop Andreus вернись на фуникулёре назад — она раскроет обман и нападёт сама.",
+        "В St. Frangelico Cathedral Chapel на верхних деревянных балках столкни горящую жаровню вниз в кислотную жижу, чтобы осушить нижнюю комнату и забрать из сундука Crafted Cryptic Vessel (расшифруй у Venigni, сбей висящую куклу на Alchemist Bridge, вернись к Inside the House on Elysion Boulevard, перейди по деревянному мостику на крышах и открой квартиру 221b). Наверху деревянной башни за элитным каркасом забери первый Krat Supply Box и отдай Polendina в отеле — сразу купи у него Bright Red Apple за 1000 Ergo для главы VI.",
+        "У Stargazer St. Frangelico Cathedral Library поговори с Cecile. Пройди через нижний зал с кислотной водой и винтовую лестницу в кабинет Архиепископа с двумя статуями крылатых ангелов, подбери Archbishop's Holy Mark и ОБЯЗАТЕЛЬНО отдай его Сесиль ДО боя с Fallen Archbishop Andreus. Победи босса и вернись к месту Сесиль за письмом, пластинкой Divine Service и жестом Pray. (Также в библиотеке поднимись на лифте к Alidoro — если ради Человечности отправишь его в Venigni Works вместо Hotel Krat, обязательно загляни к нему потом у Stargazer Workshop Union Entrance, чтобы он переехал в отель.)",
+        "В главе V (Malum District) от Stargazer дойди до таверны Red Lobster Inn (вывеска с лобстером): внутри главного зала открой заднюю дверь-шорткат обратно к Stargazer (а за бочками у стены внутри таверны найди приставную лестницу на 2-й этаж к торговцу с бесконечными Shot Put и гранатами — чтобы он открыл лавку, покажи ему Smiling Bunny Mark с могилы на кладбище в Path of the Pilgrim либо просто зайди сразу после победы над Eldest of the Black Rabbit Brotherhood). Выйдя из таверны на центральную площадь с большим горящим костром (осторожно: каркасы на крышах кидают Decay), пересеки её в узкий боковой переулок (из калитки справа выбежит пёс-каркас) и в конце переулка залезь по лестнице к телефону #2 Арлекино — ответь «Candle» (2-й Trinity Key → сразу вернись в St. Frangelico Cathedral Chapel открыть Trinity Sanctum #2 в коридоре с электрическими шарами). Победи Eldest of the Black Rabbit Brotherhood, в их убежище за ареной сними со стены Portrait of a Boy (отдай Джеппетто в отеле) и поднимись на лифте к дереву Gold Coin Fruit (познакомься с Giangio)."
       ],
       "goals": [1, 2, 4, 6, 7]
     },
     {
       "step": 3,
-      "stage": "Основная игра · Главы VI–VII (Rosa Isabelle Street, Опера Эстелла и Большая Выставка)",
-      "summary": "Adelina до Ромео, Julian, Belle до Виктора, лекарство для Антонии и покупка меча Frozen Feast для 6-го сосуда.",
+      "stage": "Основная игра · Главы VI–VII (Rosa Isabelle Street, Estella Opera House и Grand Exhibition)",
+      "summary": "Ключ Антонии на 2-й этаж отеля, White Lady, Julian, Mad Clown Puppet, Adelina до Ромео, Incredible Venigni Collection, Belle до Виктора, телефон #3 со статуей, Red Fox/Black Cat после Виктора, лекарство Антонии и меч Frozen Feast.",
       "points": [
-        "Перед уходом в гл. VI передай Polendina первый Krat Supply Box и купи у него Bright Red Apple (1000 Ergo).",
-        "На Rosa Isabelle Street победи White Lady; сразу за ней у Rosa Isabelle Street Culvert возьми квест Julian the Gentleman, подбери кольцо с его куклы-жены и соври о послании любви (получишь Wedding Ring и жест Sad — покажи кольцо Polendina в отеле). Пройди мимо (или убей) Mad Clown Puppet — лучше добежать до Stargazer Estella Opera House Entrance и потом спокойно вернуться добить его.",
-        "В Estella Opera House: забери Jeweled Cryptic Vessel (в комнате с двумя лестницами; решение — жест Check Ground на обрыве у Cerasani Alley), открой Trinity Sanctum #3 под горящей люстрой и ОБЯЗАТЕЛЬНО отдай Bright Red Apple певице Adelina ДО боя с King of Puppets! Убей Ромео и вернись в гримёрку Аделины.",
-        "В гл. VII (Grand Exhibition): поговори с Belle на верхних балконах ДО боя с Champion Victor; ответь на телефон #3 («Egg») и поверни статую внизу по лестнице ради ключа; дай Black Cat плод Gold Coin Fruit; победи Champion Victor и поговори с Simon Manus. В отеле: 1) попроси у Giangio лекарство Cure for Antonia и отдай Polendina; 2) ОБЯЗАТЕЛЬНО обменяй Reborn Champion's Ergo на особый меч Frozen Feast (нужен для Mechanical Cryptic Vessel в гл. XI!)."
+        "В Hotel Krat поговори с Джеппетто, затем забери у Lady Antonia на 1-м этаже ключ Rosa Isabelle Street Entrance Key и открой боковую дверь в восточном крыле 2-го этажа самого Hotel Krat (над мастерской Eugénie), ведущую в главу VI. На Rosa Isabelle Street победи White Lady, у Stargazer Rosa Isabelle Street Culvert возьми задание Julian, забери Wedding Ring с куклы-жены в чёрном платье и соври о любви (получишь Wedding Ring и жест Sad — покажи кольцо Polendina в отеле). Пробеги мимо Mad Clown Puppet во двор, активируй Stargazer Estella Opera House Entrance и вернись добить клоуна на чистой арене.",
+        "Внутри Estella Opera House: забери Jeweled Cryptic Vessel в комнате с двумя лестницами (расшифруй у Venigni и вручную примени стартовый жест Check Ground на краю обрыва у Cerasani Alley), спрыгни в провал под горящей люстрой — ЗАПОМНИ здесь запертый Trinity Sanctum #3 (ключ #2 уже потрачен на собор, вернёшься сюда после 3-го телефона в главе VII!) и пройди в правый коридор к сейфу с 1-й коробкой Incredible Venigni Collection (отдай Pulcinella). Поднимись по правой лестнице на 2-й этаж и ОБЯЗАТЕЛЬНО отдай Bright Red Apple певице Adelina ДО боя с King of Puppets; после победы вернись в её гримёрку за пластинкой Fascination.",
+        "В Lorenzini Arcade дойди через подвал до двора с фонтаном и бродячим торговцем (открывает короткий путь к двойным дверям с вывеской «Clemente» прямо за Stargazer Lorenzini Arcade), забери в кабинке общественного туалета рядом с торговцем книгу Scandal! V и ОБЯЗАТЕЛЬНО ПРОЧТИ её в инвентаре (плюс исчерпай реплики Venigni о гибели родителей в отеле — понадобится для Арлекино в главе XI). В главе VII (Grand Exhibition Gallery) поднимись по наружной лестнице и перейди мостик на верхние металлические балки под потолком (с бомбометателями и щитовиком) — СРАЗУ НАЛЕВО у входа на балки спустись по короткой приставной лестнице на боковой балкон и ОБЯЗАТЕЛЬНО поговори с Belle ДО боя с Champion Victor. Ответь на телефон #3 Арлекино («Egg»), спустись по лестнице рядом к двум мраморным статуям и ПОВЕРНИ правую статую ДВАЖДЫ ради Trinity Key #3 (сразу телепортируйся к Estella Opera House Entrance и открой Trinity Sanctum #3 под горящей люстрой!); забери Sturdy Krat Supply Box в комнате с лестницей-шорткатом перед ареной босса.",
+        "Победи Champion Victor и поговори с Simon Manus («Hope for a cure» даст Человечность). Выйдя из Grand Exhibition Conference Room по дороге к трамваю, встреть Red Fox и Black Cat — отдай Red Fox 1 Gold Coin Fruit ради пластинки Quixotic и жеста Beg. В Hotel Krat: 1) исчерпай диалог Polendina, купи у Giangio A Cure for Antonia (1 Gold Coin Fruit) и прикажи Polendina «Use the cure»; 2) сдай Polendina Sturdy Krat Supply Box; 3) ОБЯЗАТЕЛЬНО обменяй Reborn Champion's Ergo на двуручный меч Frozen Feast."
       ],
       "goals": [1, 2, 4, 6, 7]
     },
     {
       "step": 4,
-      "stage": "Основная игра · Главы VIII–IX (Barren Swamp, Krat Central Station и открытие DLC Overture)",
-      "summary": "Owl Doctor, Robber Weasel, финал Belle, Hermit's Cave, защита отеля и получение Star's Chrysalis для входа в Overture.",
+      "stage": "Основная игра · Главы VIII–IX (Barren Swamp, Krat Central Station и возвращение в Hotel Krat)",
+      "summary": "Owl Doctor, Fancy Venigni Collection, Old Cryptic Vessel, триггер Belle сразу после Green Monster, верная хронология Главы IX (Atkinson, Robber Weasel, Walker of Illusions, телефон #4, Corrupted Parade Master), ремонт Stargazer в разгромленном отеле, Hermit's Cave и Star's Chrysalis.",
       "points": [
-        "В гл. VIII (Barren Swamp): найди в хижине со спуском опционального босса Owl Doctor; у Stargazer Barren Swamp Bridge поговори с Rookie Explorer Hugo и забери Old Cryptic Vessel (после расшифровки открой хижину у Path of the Pilgrim). Победи Green Monster of the Swamp.",
-        "В гл. IX (Collapsed Street → Krat Central Station): победи Walker of Illusions, спустись на Krat Central Station Platform, убей Robber Weasel и зайди в вагон с раненым Atkinson (напарник Belle) — забери письмо и сдай Belle в отеле (соври, что он погиб в бою).",
-        "На Krat Central Station Street ответь на телефон #4 («Ergo»), в разрушенном холле станции открой Trinity Sanctum #4 (лестница вниз за статуей) и забери 3-й Krat Supply Box (в Collapsed Street), чтобы купить у Polendina Rusty Cryptic Vessel — его расшифровка откроет Hermit's Cave у Hugo в Barren Swamp.",
-        "Победи Corrupted Parade Master, отбей нападение на Hotel Krat и почини Stargazer в отеле — в инвентаре автоматически появится Star's Chrysalis. Это идеальный момент перейти в DLC Overture (пока мир основной игры ещё открыт до финала)."
+        "В главе VIII (Barren Swamp): от Stargazer Barren Swamp сверни по левой тропе к деревянным хижинам и спустись в подвал за опциональным боссом Owl Doctor; в зоне с двумя Puppet of the Future вдоль правой скальной стены под уступом забери 2-ю коробку Fancy Venigni Collection (сдай Pulcinella). Отдай Alidoro перчатку Eugénie (Four-Fingered Glove) строго ДО победы над боссом главы и отчитайся ей в отеле; у Stargazer Barren Swamp Bridge забери у Hugo Old Cryptic Vessel (расшифруй у Venigni и забери ключ у Slum Resident в Path of the Pilgrim). Победи Green Monster of the Swamp.",
+        "СРАЗУ ПОСЛЕ победы над Green Monster of the Swamp (до похода на вокзал!) вернись в Hotel Krat и поговори с Belle на 2-м этаже — она выдаст задание разыскать её напарника Atkinson на Krat Central Station.",
+        "Начни главу IX на Stargazer Krat Central Station Platform (калитка-шорткат справа на первом заходе ЗАПЕРТА с обратной стороны!): иди вперёд и налево через зону со спорами Decay, поднимись по металлической приставной лестнице на верхний ярус, пройди через вагоны, нажми кнопку верхнего шортката и спустись по металлической лестнице на нижнюю платформу (НЕ спускайся по приставной лестнице к крупному каркасу-минибоссу!). У подножия лестницы развернись на 180° и зайди в открытый вагон прямо под ней к заражённому Atkinson (выглядит как каркас — НЕ бей его!) — забери Atkinson's Letter (сдашь Belle после спасения отеля, так как на протяжении всей главы IX телепорт в Hotel Krat заблокирован), затем открой рядом ту самую запертую калитку-шорткат обратно к Stargazer. После этого пройди в старый зал полиции из пролога и победи опционального босса Robber Weasel.",
+        "Открой Krat Central Station Lobby (запомни запертый Trinity Sanctum #4 — поднимись по первым ступеням от Stargazer к выходу и сверни налево вниз по лестнице), пройди Abandoned Apartment и Collapsed Street (просто подбери в инвентарь Special Krat Supply Box с бокового уступа на крышах — телепорт в отель пока закрыт — и победи Walker of Illusions). Спустись на лифте на Krat Central Station Street, ответь на телефон #4 («Ergo» → сразу вернись в Krat Central Station Lobby открыть Trinity Sanctum #4) и победи Corrupted Parade Master на привокзальной площади. После победы вернись в разгромленный Hotel Krat, поговори с выжившими в кабинете Джеппетто на 2-м этаже и почини разбитый Stargazer в отеле (в инвентаре появится Star's Chrysalis). Только ТЕПЕРЬ сдай Special Krat Supply Box дворецкому Polendina, купи Rusty Cryptic Vessel, расшифруй его у Venigni и зачисти Hermit's Cave рядом с Hugo, а также соври Belle о гибели Atkinson ради пластинки Why."
       ],
       "goals": [1, 2, 4, 6, 7, 9]
     },
     {
       "step": 5,
-      "stage": "DLC Overture · Главы I–II (Krat Zoo, Carnival Garden и Zelator Underground Facility)",
-      "summary": "Вход в зимнее прошлое Крата, карнавальные монеты и мини-игры, слепая художница Goddard, The Tracker, Klaus и 4 босса.",
+      "stage": "Основная игра · Глава X (Relic of Trismegistus — пианино Антонии, телефон #5, Perfection Grindstone и Eugénie)",
+      "summary": "Короткая глава перед входом в DLC Overture: открытие Perfection Grindstone для тяжёлых боссов DLC, реванш Братства и безошибочная развязка Eugénie/Alidoro.",
       "points": [
-        "На любом Stargazer выбери телепорт в гл. V «Path of the Pilgrim» (рядом появится маркер DLC) — бабочки перенесут тебя в зимний Krat Zoo (гл. I Overture).",
-        "Победи вводного босса-крокодила Tyrannical Predator в Savanna Experience Center и доберись до хаба Eventide Hotel Krat (познакомься с торговцем Klaus и Lumacchio).",
-        "В Carnival Garden собери все 4 Carnival Coins и закрой все 4 автомата/мини-игры (Tap Dance у часовой башни + исполнение танца на сцене, лопание 12 шариков клоуна ради Maniac's Pinwheel, конвертер +2 и палатку Show Your Talent). У Zoo Tram Station поговори со слепой художницей Goddard и ОБЯЗАТЕЛЬНО похвали её холст («Incredible! It is a brilliant work of art»)!",
-        "Победи Markiona (Puppeteer of Death) в оранжерее. В гл. II (Zelator Underground Facility): победи Veronique (Leader of the Sweepers), встреть The Tracker у молодого дерева Gold Coin Fruit, спустись ниже за Klaus's Luxury Bag (отнеси Klaus в отель) и ОБЯЗАТЕЛЬНО забери со стола Goddard's Art Supplies ДО арены Two-Faced Overseer (сразу отнеси их Goddard!). Победи Two-Faced Overseer (получишь Bloody Cipher Machine — сдай The Tracker и проверь чучело крокодила в Hall of Adventure)."
+        "После атаки на Hotel Krat поднимись на 2-й этаж в кабинет Джеппетто и поговори с Antonia — она научит особой гамме. Спустись на 1-й этаж к пианино и выбери сыграть особую гамму: за портретом Антонии откроется тайный проход к лифту в Relic of Trismegistus Entrance.",
+        "От Stargazer Relic of Trismegistus Entrance спустись по тропе к проходу в руины — справа на стене звонит 5-й телефон Арлекино. На вопрос «Is Geppetto's creation a killer? Confess!» ответь «Yes» (сразу даст The Chosen One's Trinity Key; «No» выдаст King of Riddles' Surprise Box, внутри которого тоже лежит этот ключ).",
+        "Победи Black Rabbit Brotherhood в реванше (доведи двух оставшихся младших до минимума HP и убей почти одновременно, чтобы сразиться со Старшим 1 на 1). Пройдя вверх по тропе за ареной, ОБЯЗАТЕЛЬНО открой сундук прямо рядом с Alidoro — внутри лежит 3-я коробка Great Venigni Collection! Допроси, атакуй и убей самозванца Alidoro (сразу выпадут Alidoro's Cryptic Vessel и пластинка Proposal, Flower, Wolf Part 1).",
+        "В Hotel Krat: 1) сдай Great Venigni Collection дворецкому Pulcinella и сразу купи Perfection Grindstone (бесценно для DLC Overture и главы XI!); 2) НЕ ПОДХОДИ к Eugénie — сначала отдай Alidoro's Cryptic Vessel Вениньи, забери расшифрованное письмо и ОБЯЗАТЕЛЬНО прочти его в инвентаре; 3) теперь поговори с Eugénie («He was Eugénie's older brother»), отдохни у Stargazer и поговори повторно ради пластинки Far East Princess; 4) поговори с Hugo (он заменит Алидоро) и отправляйся в DLC Overture до визита на остров Алхимиков."
       ],
-      "goals": [9, 10, 11]
+      "goals": [1, 2, 6, 7]
     },
     {
       "step": 6,
-      "stage": "DLC Overture · Главы III–IV (Ergo Mining Site, Ancient Ruins и Frozen Coast / Archon Fleet)",
-      "summary": "Скрытый босс Premetamorphic Green Hunter, квесты Alexander и Salao, Lumacchio и оставшиеся шифры The Tracker.",
+      "stage": "DLC Overture · Главы I–II (Krat Zoo, Markiona, Carnival Garden, Eventide Hotel Krat и Zelator Underground Facility)",
+      "summary": "Точная хронология Главы I от Hall of Adventure через Markiona и карнавал до хаба Eventide Hotel Krat, затем спуск на лифте в Главу II к Veronique, The Tracker, первому мешку Klaus и Two-Faced Overseer.",
       "points": [
-        "В гл. III (Ergo Mining Site / Ancient Ruins Excavation Site): 3 раза поговори с Crusher Puppet по ходу руин (старт квеста Trapped Body / Alexander); убей элитника Grand Mining Machine ради Corroded Cipher Machine (после расшифровки взорви гранатой треснувшую стену в шахте ради The Misfit's Diary).",
-        "КРИТИЧЕСКИ ВАЖНО (скрытый босс): открыв шорткат-лифт в Ancient Ruins Excavation Site, спускайся вниз, глядя на стену — когда Джемини подаст реплику, спрыгни на тайный уступ и упади в яму на арену Premetamorphic Green Hunter (уязвим к огню и колющему урону). Затем победи сюжетного Anguished Guardian of the Ruins.",
-        "В Pistris Harbor зайди в боковой отсек напротив подлодки с щитовиком, найди настоящее тело Александра (Brain in a Vat) и помоги ему уйти с миром (человечность + пластинка). В гл. IV у Shipwreck Exterior поговори со старым рыбаком Salao, принеси Old Bottle of Beer с верхнего этажа Krat Lighthouse и ОБЯЗАТЕЛЬНО соври, что вся деревня восхищена уловом → получишь Fisherman's Weathered Key от его хижины.",
-        "В Archon Fleet Shipwrecks забери Premium Luxury Bag из красного сундука (для Klaus), победи двухфазного Lumacchio (Leader of the Bastards), забери из сейфа на нижней ледяной палубе Frosted Cipher Machine, купи у бродячего торговца на корабле Giant's Amulet и после расшифровки у The Tracker встань с надетым Giant's Amulet на нажимную плиту под Krat Lighthouse → отнеси журнал The Tracker."
+        "Телепортируйся в главу V «Path of the Pilgrim» (рядом горит маркер DLC) и активируй золотой Stargazer с бабочками — тебя перенесёт в зимний Strange Forest (глава I Overture). Пройди по строгому маршруту: Hall of Adventure (запомни чучело крокодила на 2-м этаже!) → Jungle Zone Walkway → Savanna Experience Center (победи Tyrannical Predator) → Greenhouse Outdoor Garden и Greenhouse Interior → победи Markiona, Puppeteer of Death в Markiona's Birdcage (получишь ключ Markiona's Key).",
+        "Ключом Markiona's Key открой ворота в Carnival Garden: собери все 4 Carnival Coins, закрой все 4 автомата/палатки (орган ради Tap Dance, палатка с 12 шариками ради Maniac's Pinwheel, шатёр с Juggler Puppet ради Workshop Union Auto-Adaptive Converter, шатёр Show Your Talent ради Full Moonstone of the Covenant + исполни Tap Dance на сцене перед Prize Puppet ради Strategist's Amulet и жеста Cheer), затем встань у колеса обозрения, дождись пустой открытой кабинки, поднимись на ней на верхний уступ и забери в конце дорожки Zoo Tram Station Key (спустись через крышу карусели к торговцу и открой ворота за ним).",
+        "Выйди на Zoo Tram Station: поговори со слепой художницей Goddard, поставь её холст на мольберт и ОБЯЗАТЕЛЬНО солги «Incredible! It is a brilliant work of art». Сядь на трамвай и доберись до хаба Eventide Hotel Krat (финал главы I, знакомство с торговцем Klaus). Из Eventide Hotel Krat спустись на подземном лифте в главу II — Zelator Underground Facility.",
+        "В Zelator Underground Facility победи Veronique в Coolant Control Room, активируй панель управления (уберёт мороз), пройди через открывшийся проход и пещеру на лифт к The Tracker (у маленького золотого дерева исчерпай его диалог, чтобы получить рог Daylight-Wreathed Horn!). В следующей комнате с запиской ПЕРЕД активацией Stargazer Elixir Research Zone спустись по лестнице слева и поверни налево за 1-м мешком Klaus's Luxury Bag (отнеси Klaus). От Stargazer Elixir Research Zone пройди через две открытые двери камер, сверни в первый поворот направо и забери Goddard's Art Supplies у операционного стола (сразу отнеси Goddard на Zoo Tram Station!). Победи Two-Faced Overseer (призови The Tracker рогом из быстрого слота ВНУТРИ арены!), сдай Bloody Cipher Machine переехавшему в Eventide Hotel Krat The Tracker и нажми на нос чучела крокодила на 2-м этаже Hall of Adventure ради Crocodile Necropsy Report."
       ],
       "goals": [9, 10, 11]
     },
     {
       "step": 7,
-      "stage": "DLC Overture · Глава V (Rose Estate), Arlecchino the Blood Artist и Lea's Recollection",
-      "summary": "Проверка всех побочек до точки невозврата, эпичный бой плечом к плечу с Lea и эпилог после титров.",
+      "stage": "DLC Overture · Главы III–IV (Ancient Ruins, Ergo Mining Site, Pistris Harbor и Sea Cliffs → Archon Fleet → Krat Lighthouse)",
+      "summary": "Реальная хронология Глав III и IV: 3 точки Crusher Puppet, Corroded Cipher Machine, скрытый Premetamorphic Green Hunter, Pistris Harbor (Brain in a Vat) ДО Anguished Guardian, затем Archon Fleet (Giant's Amulet и сейф Frosted Cipher Machine ДО Lumacchio), Salao, 2-й мешок Klaus, Krat Lighthouse, финальная ложь The Tracker и Pleroma Forest Cave.",
       "points": [
-        "СТОП-ПРОВЕРКА ДО БОССА: вернись к Goddard у Zoo Tram Station, забери Painter's Sky и To the One Within the Darkness (объединятся в The Clear Blue Sky) и повесь картину в Eventide Hotel Krat; убедись, что сданы все 3 шифра The Tracker, оба мешка Klaus, завершены Alexander, Salao и все 4 карнавальные монеты. После победы над Arlecchino все NPC исчезнут!",
-        "Доберись до Rose Garden Entrance (Monad Charity House). У входа на арену ОБЯЗАТЕЛЬНО подойди к Lea и активируй её призыв — сражайся с Arlecchino the Blood Artist вместе с ней (слабость к Electric Blitz; если Lea упадёт, подбеги и подними её).",
-        "Посмотри финальную сцену и сцену после титров (Джеппетто находит Леа и Ромео). Очнувшись, следуй за синими бабочками к Stargazer и перенесись в застывший во времени Eventide Hotel Krat.",
-        "Поднимись за бабочками в цветочный сад наверху, открой дверь ключом Secret Room Key, подбери на столе Lea's Recollection и фото Memory of Halcyon Days, после чего ОБЯЗАТЕЛЬНО прослушай запись Lea's Recollection до самого конца через инвентарь."
+        "В главе III иди в реальном порядке зон: Ancient Ruins Excavation Site (встреть Lumacchio ради Secret Ruins Key и поговори с 1-й прокси-куклой Crusher Puppet сразу за мостом в начале шахт) → Ergo Mining Site (2-я и 3-я точки Crusher Puppet глубже по выработкам — ОБЯЗАТЕЛЬНО закрой все 3 диалога по ходу шахт ДО прихода к Brain in a Vat в Pistris Harbor и ДО босса главы!). В Ergo Mining Site убей элитного Grand Mining Machine ради Corroded Cipher Machine: после расшифровки у The Tracker телепортируйся на Stargazer Ergo Mining Site, пройди через движущуюся деревянную платформу в пещерный сегмент 3-й точки Crusher Puppet (туда же ведёт шорткат-лестница вниз от Ancient Ruins Excavation Site), разбей треснувшую стену гранатой, Shot Put или другим взрывным метательным предметом, забери The Misfit's Diary и сдай The Tracker.",
+        "СКРЫТЫЙ БОСС и финал Главы III: открыв деревянный лифт-шорткат, соединяющий шахты Ergo Mining Site обратно с Ancient Ruins Excavation Site, поезжай на нём ВНИЗ лицом к скальной стене — по реплике Джемини перекатись в тайный проём и спрыгни в яму на арену Premetamorphic Green Hunter (Fire и Pierce; в конце схватки он сюжетно сбежит, выдав Quartz). Затем спустись в Pistris Harbor (идёт ДО босса главы!): пройди к докам мимо крупной куклы в боковую комнату-лабораторию и отключи аппарат Александра (Brain in a Vat) ради пластинки Nightmare. Только ПОСЛЕ этого выходи на финального босса Главы III — Anguished Guardian of the Ruins (открывает выход в Sea Cliffs).",
+        "В главе IV иди по точной хронологии Stargazers: Sea Cliffs → Archon Fleet Shipwrecks (сразу слева у костра стоит бродячий торговец — купи Giant's Amulet за 120 Ergo; боковым ответвлением на 2-м корабле является Coastal Cave Hideout). На основном пути через Archon Fleet Shipwrecks ДО Shipwreck Exterior и ДО Lumacchio спустись по лестнице в правом углу корабля на нижнюю палубу, перебеги по трескающемуся льду, убей вырывающегося из борта элитника и забери из серебряного сейфа 3-й шифр Frosted Cipher Machine (за поваленной мачтой сразу за ним — спуск к Shipwreck Exterior). Принести шифр The Tracker можно сразу, но полностью расшифрует он его только ПОСЛЕ победы над Lumacchio.",
+        "У Stargazer Shipwreck Exterior сверни налево к рыбаку Salao у гигантской рыбы (он попросит пиво), затем в конце зоны победи двухфазного Lumacchio (после боя выбери «Leave», отдохни у открывшегося Shipwreck Interior и вернись за Lumacchio's Last Letter; победа также открывает расшифровку Frosted Cipher Machine у The Tracker!). От Stargazer Shipwreck Interior дойди до нижней палубы 2-го корабля, убей гиганта, поднимись по рампе и лестнице наверх, спустись по коротким ступеням, резко развернись в комнату под приставной лестницей, вылезь в окно на уступ столкнувшегося корабля и залезь в окно напротив — там красный сундук с Klaus's Premium Luxury Bag (отдай Klaus). Пройди далее через Frozen Coast к Krat Lighthouse: поднимись на 3-й уровень винтовой лестницы за Old Bottle of Beer (рядом с Young Fisherman's Letter) → телепортируйся НАЗАД к Shipwreck Exterior, отдай пиво Salao и ОБЯЗАТЕЛЬНО соври «Everyone was impressed with your catch» ради Fisherman's Weathered Key → вернись к Stargazer Krat Lighthouse, спустись по ступеням, открой его хижину налево (Old Fisherman's Letter), а внизу на нажимной плите НАДЕНЬ Giant's Amulet (принудительный Very Heavy) ради Lighthouse Keeper's Journal → сдай журнал The Tracker за Famed Detective Set и СРАЗУ в финальном диалоге ОБЯЗАТЕЛЬНО СОЛГИ «They will be, and Krat will be saved» ради пропускаемой пластинки SURVIVOR! После маяка иди через Pleroma Forest Cave в Главу V."
       ],
       "goals": [9, 10, 11]
     },
     {
       "step": 8,
-      "stage": "Основная игра · Глава X (Relic of Trismegistus — финал Alidoro, Eugénie и 5-й телефон)",
-      "summary": "Реванш с Братством Чёрного Кролика, правильный порядок расшифровки сосуда Алидоро и ключ Избранного.",
+      "stage": "DLC Overture · Глава V (Rose Estate), Arlecchino the Blood Artist и Lea's Recollection",
+      "summary": "Финал картины Painter's Sky и стоп-проверка побочек до точки невозврата, совместный бой с Lea против Arlecchino (Acid и Strike), сцена после титров и тайная комната в Eventide Hotel Krat.",
       "points": [
-        "У самого Stargazer Relic of Trismegistus Entrance сними трубку телефона #5 Арлекино и ответь «Yes» (вопрос про убийцу родителей Вениньи / человечность) — получишь The Chosen One's Trinity Key для финального святилища.",
-        "Победи Black Rabbit Brotherhood в реванше (используй колонны и мешки для разделения троицы, чтобы добить двоих почти одновременно перед выходом Старшего).",
-        "Сразу за ареной допроси и убей самозванца Alidoro, забери Alidoro's Cryptic Vessel. В отеле ИГНОРИРУЙ Eugénie — сначала отдай сосуд Venigni, прочти расшифрованное письмо в инвентаре и ТОЛЬКО ПОТОМ иди к Eugénie! После диалога перезагрузи отель и забери награду.",
-        "Поговори с Rookie Explorer Hugo (он займёт место торговца оружием боссов вместо Алидоро) и садись на подлодку к острову Алхимиков (гл. XI)."
+        "СТОП-ПРОВЕРКА ДО БОССА: после победы над Lumacchio вернись на Zoo Tram Station — Goddard ушла из жизни, оставив картину Painter's Sky и письмо To the One Within the Darkness. Забери оба предмета, ОБЯЗАТЕЛЬНО прочти письмо в инвентаре (откроется пластинка The Clear Blue Sky) и повесь картину Painter's Sky на стену справа от Stargazer в Eventide Hotel Krat. Убедись, что сданы все 3 шифра The Tracker И выбрана финальная ложь ради пластинки SURVIVOR, сданы оба мешка Klaus, Alexander, Salao и все 4 карнавальные монеты: за воротами Rose Garden Entrance все NPC исчезнут.",
+        "Пройди Monad Charity House до финального Stargazer Rose Garden Entrance. Перед ареной Arlecchino the Blood Artist ОБЯЗАТЕЛЬНО взаимодействуй с раненой Lea, чтобы призвать её на совместный бой. Бей босса стихией Acid и дробящим оружием Strike (Electric Blitz наносит лишь нейтральный урон, а к Fire у босса сильное сопротивление), во 2-й фазе перекрывай кровавые шквалы через Perfection Grindstone и сразу поднимай Lea, если её собьют с ног.",
+        "Досмотри финальный ролик дополнения и сцену после титров (Джеппетто находит в Rose Estate Леа и Ромео). За победу над Arlecchino ты получишь ключ Secret Room Key.",
+        "Очнувшись, следуй за светлыми/белыми бабочками к Stargazer и перенесись в застывший во времени Eventide Hotel Krat. Поднимись за белыми бабочками мимо золотого дерева в верхний сад Miraculous Flower Garden, открой железную калитку ключом Secret Room Key, подбери на столе Lea's Recollection и фото Memory of Halcyon Days, после чего ОБЯЗАТЕЛЬНО прослушай запись Lea's Recollection в инвентаре до самого конца (даст пластинку Survivor (Red))."
       ],
-      "goals": [1, 2, 6, 7]
+      "goals": [9, 10, 11]
     },
     {
       "step": 9,
-      "stage": "Основная игра · Глава XI (Arche Abbey), опциональные боссы, Nameless Puppet и сцена после титров",
-      "summary": "Финальные святилища и боссы, отказ сталкерам в плодах, выбор судьбы Софии и бой с Nameless Puppet.",
+      "stage": "Основная игра · Глава XI (Arche Abbey), финальные боссы, Nameless Puppet и сцена после титров",
+      "summary": "Точная хронология острова Алхимиков: Door Guardian, Outer Wall (Арлекино и Black Cat), Broken Rift (6-й сосуд), Laxasia, выбор Софии, Red Fox, Simon Manus, отказ Джеппетто и Nameless Puppet.",
       "points": [
-        "Победи Door Guardian (бей строго по его правой ноге до падения на колено, затем делай Fatal Attack). В Arche Abbey Broken Rift забери Mechanical Cryptic Vessel (после расшифровки телепортируйся к Abandoned Apartment и покажи торговцу на балконе экипированный меч Frozen Feast).",
-        "В Arche Abbey Outer Wall спустись по балкам к Trinity Sanctum #5, открой дверь The Chosen One's Trinity Key и поговори лично с Arlecchino (заодно принеси его сувенир Venigni в отель). Далее по пути ОТКАЖИ в Gold Coin Fruit сначала Black Cat, а затем Red Fox, чтобы сразиться с обоими как с опциональными боссами (цель #4) и завершить их арку (цель #6).",
-        "Победи Laxasia the Complete (отражай молнии 2-й фазы идеальным блоком обратно в неё!). За её ареной встреть Софию: для выхода на Free from the Puppet String (цель #3) выбери «Let her live» (а для истинной Rise of P — «Give her peace» при высокой человечности). Загляни в Hotel Krat к Polendina, чтобы завершить линию Lady Antonia.",
-        "На вершине аббатства победи Simon Manus, спустись в лифт к Джеппетто, выбери «Refuse» (отказаться отдать сердце) и одолей Nameless Puppet. Досмотри титры и сцену после титров с Paracelsus (Giangio) и Дороти в рубиновых туфельках. После возвращения в меню НЕ уходи в NG+, если хочешь осмотреть финальные письма в отеле."
+        "Сядь на подлодку в конце главы X и высадись на остров Алхимиков. Победи Door Guardian (бей строго по его небронированной правой ноге огнём/колющими ударами до падения на колено, затем делай Fatal Attack в голову).",
+        "В Arche Abbey Outer Wall: 1) спустись мимо огнемётных марионеток на нижний уровень к Trinity Sanctum #5, открой дверь The Chosen One's Trinity Key и поговори лично с Arlecchino (если ты подобрал и ПРОЧЁЛ в инвентаре книгу Scandal! V из Lorenzini Arcade и исчерпал диалоги с Venigni в отеле, расспроси об убийстве родителей Вениньи ради Moon World Warrior Toy для Venigni); 2) выше в зале встреть Black Cat и ОБЯЗАТЕЛЬНО откажи ему в Gold Coin Fruit, чтобы сразиться и победить его (цели #4 и #6). Далее в Arche Abbey Broken Rift забери из сундука Mechanical Cryptic Vessel, расшифруй у Venigni, телепортируйся к Abandoned Apartment (глава IX) и покажи торговцу на балконе экипированный меч Frozen Feast.",
+        "На мосту Arche Abbey Ascension Bridge победи Laxasia the Complete (Acid + отражение воздушных молний 2-й фазы через Perfection Grindstone обратно в неё). В зале сразу за ареной встреть Софию: для гарантированной концовки Free from the Puppet String (цель #3) выбери «Let her live». Сразу слетай в Hotel Krat, поговори с Polendina и на 2-м этаже в кабинете Джеппетто забери с кресла покойной Антонии Cherry-Scented Letter и пластинку Memory of Beach.",
+        "Поднимись в Arche Abbey Upper Part - Internal Bridge и победи враждебную Red Fox (финал цели #4 и #6). На вершине Arche Abbey Cradle of the Gods победи Simon Manus (Acid на обе фазы), ответь на его прощальный вопрос о Софии, спустись на лифте в Under the Abyss к Джеппетто, выбери «Refuse» и одолей Nameless Puppet (Electric Blitz + Perfection Grindstone во 2-й фазе). Досмотри концовку Free from the Puppet String и сцену после титров с Paracelsus и Дороти, после чего откажись от перехода в NG+."
       ],
       "goals": [1, 2, 3, 4, 6, 7]
     }
@@ -185,165 +192,853 @@
     {
       "n": 1,
       "missable": false,
-      "where": "Главы I–XI основной игры · весь Крат до вершины Arche Abbey",
-      "how": "Пройти основную кампанию от пробуждения в поезде на Krat Central Station до победы на острове Алхимиков (Arche Abbey) и обязательно досмотреть сцену после титров, где алхимик Джанджо раскрывает своё настоящее имя Paracelsus и упоминает следующий «ключ» — Дороти, которая идёт по улицам Крата в полосатых чулках и трижды щёлкает каблуками рубиновых туфелек.",
-      "tactics": "Не переходи сразу в New Game+ в диалоговом окне после титров — выбери остаться в текущем мире, чтобы при необходимости дособрать записи в Hotel Krat, прослушать пластинки и пройти DLC Overture (в NG+ вход в Overture снова заблокируется до конца гл. IX). Всю игру держи под рукой три точильных камня под базовые слабости: Electric Blitz против марионеток, Fire против каркасов и Acid против людей/алхимиков.",
-      "checklistNotes": [
-        { "item": "Главы I–III (Krat Central Station, Elysion Boulevard, Venigni Works)", "tip": "Спаси Джеппетто и Вениньи, сними 1-й телефон Арлекино, осуши болото у Puppet of the Future." },
-        { "item": "Главы IV–V (Moonlight Town, Cathedral, Malum District)", "tip": "Успей отдать Archbishop's Holy Mark Сесиль ДО Andreus; открой дерево Gold Coin Fruit." },
-        { "item": "Главы VI–VII (Rosa Isabelle Street, Opera House, Grand Exhibition)", "tip": "Отдай яблоко Adelina ДО Ромео, поговори с Belle ДО Виктора, купи меч Frozen Feast за душу Виктора." },
-        { "item": "Главы VIII–IX (Barren Swamp, Krat Central Station после нападения)", "tip": "Забери письмо Atkinson для Belle, почини Stargazer в отеле и получи Star's Chrysalis (вход в Overture)." },
-        { "item": "Главы X–XI (Relic of Trismegistus, Arche Abbey) + сцена после титров", "tip": "Сначала расшифруй сосуд Алидоро у Venigni до разговора с Eugénie; после титров досмотри тизер Paracelsus и Дороти." }
+      "where": "Главы I–XI основной игры · от поезда на Krat Central Station до вершины Arche Abbey",
+      "how": "Пройти всю основную кампанию Lies of P от пробуждения в поезде до победы на острове Алхимиков и обязательно досмотреть сцену после титров, где Джанджо раскрывает своё настоящее имя Paracelsus и говорит о следующем «ключе» — Дороти, которая идёт по крышам Крата в полосатых чулках и трижды щёлкает каблуками рубиновых туфелек.",
+      "steps": [
+        "Продвигайся по линейно-связной структуре одиннадцати глав основной игры, открывая шорткаты и проверяя после каждого крупного босса меню телепорта Stargazer — портреты NPC рядом с названиями локаций подсказывают, где появились новые диалоги и задания.",
+        "Управляй шкалой Человечности (Humanity) осознанно: она растёт от лжи в диалогах, добрых поступков, молитвы у статуи в соборе и полного прослушивания найденных музыкальных пластинок на граммофоне в Hotel Krat (стоит в главном холле слева от Антонии, рядом со Stargazer). Всего в игре 4 уровня Человечности, которые выводятся текстом на экран: «Your springs are reacting» (уровень 1), «The Ergo is whispering» (уровень 2), «You feel warmth» (уровень 3) и «Your heart is pounding» (максимальный уровень 4). Для доступа к финальному боссу Nameless Puppet нельзя оставаться на нулевой Человечности — обязательно накопи хотя бы средний уровень (несколько лживых ответов и пластинок). Учти, что игра использует непрерывное автосохранение без ручных слотов — перед критическими развилками (комната Софии, вход за Rose Garden Entrance в Overture) обязательно сверяйся с чек-листом, а при желании сделай ручной бэкап файла сохранения.",
+        "Опциональный секрет на максимум Человечности (оружие Golden Lie — не входит в обязательные условия, но полезно знать механику): в главе V после победы над Eldest of the Black Rabbit Brotherhood сними со стены их убежища Portrait of a Boy и отдай Джеппетто в Hotel Krat. По мере роста Человечности нос на портрете в кабинете Джеппетто удлиняется; на пике «Your heart is pounding» деревянный шест засияет золотом, и его можно выдернуть со стены как особое оружие Golden Lie.",
+        "В конце главы IX после ремонта Stargazer в Hotel Krat получишь Star's Chrysalis (ключ ко входу в DLC Overture через Path of the Pilgrim в главе V). Оптимально пройти сначала короткую главу X ради Great Venigni Collection (Perfection Grindstone), затем закрыть всё дополнение Overture и только потом плыть в главу XI.",
+        "После победы на вершине Arche Abbey досмотри титры и сцену после титров с Paracelsus и Дороти. В итоговом окне выбери «Cancel» (НЕ начинать New Game+), чтобы при необходимости свободно вернуться в Hotel Krat, дочитать письма и завершить оставшиеся дела."
+      ],
+      "tactics": "Базовое правило боевой системы Lies of P строится на трёх элементах: марионетки (Puppets) слабы к Electric Blitz (единственное крупное исключение — Scrapped Watchman, который сам бьёт электричеством и слаб к Acid), мутанты-каркасы (Carcasses) горят от Fire, а люди, сталкеры и алхимики (Humans) уязвимы к Acid. В P-Organ первым делом бери дополнительные заряды Pulse Cells, двойной уворот Link Dodge, увеличение окна Stagger, усиление Guard Regain и второй заряд Special Grindstone (особенно для Perfection Grindstone, открываемого у Pulcinella после 3 коробок Venigni Collections). Всегда носи в кармане Shot Put — один бросок ядра мгновенно переводит врага с белой рамкой шкалы здоровья в состояние Stagger с безопасной дистанции.",
+      "subguides": [
+        {
+          "title": "Акт 1: Главы I–III (Krat Central Station, Elysion Boulevard и Venigni Works)",
+          "unlock": "Старт игры в вагоне поезда на Krat Central Station",
+          "steps": [
+            "В главе I выйди из вокзала на Krat Central Station Plaza, победи Parade Master, соври у входной двери Hotel Krat («Human»), чтобы попасть внутрь, и познакомься с Lady Antonia, Polendina, Eugénie и Sophia.",
+            "В главе II пройди Elysion Boulevard, победи сталкера Mad Donkey на мосту (освободив Джеппетто в карете), затем одолей Scrapped Watchman во дворе Krat City Hall.",
+            "Перед мостом к Venigni Works сверни направо к 1-му телефону Арлекино («Human»). В главе III пройди Workshop Union Entrance и Workshop Union Culvert, победи Survivor, открой Trinity Sanctum #1, осуши болото для Puppet of the Future, одолей King's Flame, Fuoco и выведи Venigni с Pulcinella в Hotel Krat."
+          ],
+          "tip": "После спасения Venigni и Pulcinella сразу начни копить Special Grindstones и абразивы нужных стихий."
+        },
+        {
+          "title": "Акт 2: Главы IV–V (Moonlight Town, Собор Св. Франджелико и Malum District)",
+          "unlock": "Через туннель за ареной King's Flame, Fuoco",
+          "steps": [
+            "Пройди Moonlight Town, встреть The Atoned у фуникулёра и поднимись к собору St. Frangelico Cathedral Chapel.",
+            "Внутри собора сбрось горящую жаровню в кислоту ради Crafted Cryptic Vessel, забери первый Krat Supply Box наверху деревянной башни, передай Cecile знак Archbishop's Holy Mark строго ДО боя и победи Fallen Archbishop Andreus.",
+            "В главе V пройди Path of the Pilgrim и Malum District, ответь на 2-й телефон Арлекино («Candle»), победи Eldest of the Black Rabbit Brotherhood, сними в их логове Portrait of a Boy и открой лифт к дереву Gold Coin Fruit с Giangio."
+          ],
+          "tip": "Сразу сдай первый Krat Supply Box дворецкому Polendina и купи Bright Red Apple (1000 Ergo), чтобы не забыть о нём в оперном театре."
+        },
+        {
+          "title": "Акт 3: Главы VI–VII (Rosa Isabelle Street, Estella Opera House и Grand Exhibition)",
+          "unlock": "После Главы V поговори с Джеппетто, забери Rosa Isabelle Street Entrance Key у Lady Antonia на 1-м этаже Hotel Krat и открой боковую дверь в восточном крыле 2-го этажа самого Hotel Krat (над мастерской Eugénie)",
+          "steps": [
+            "На Rosa Isabelle Street победи White Lady, выполни квест Julian (Wedding Ring и жест Sad), пробеги мимо Mad Clown Puppet к Stargazer Estella Opera House Entrance и вернись его добить.",
+            "В Estella Opera House забери Jeweled Cryptic Vessel, ЗАПОМНИ запертый Trinity Sanctum #3 под горящей люстрой (откроешь возвратом после 3-го телефона в главе VII!), забери там же в правом боковом зале из сейфа 1-ю коробку Incredible Venigni Collection, отдай Bright Red Apple певице Adelina строго ДО боя и победи King of Puppets / Romeo.",
+            "Пройди Lorenzini Arcade (дойди до двора с фонтаном и торговцем, где открывается шорткат к двойным дверям «Clemente», забери в кабинке туалета рядом с торговцем книгу Scandal! V и ОБЯЗАТЕЛЬНО ПРОЧТИ её в инвентаре), затем в Grand Exhibition поднимись на верхние балки и СРАЗУ НАЛЕВО у входа на балки спустись по короткой лестнице к Belle ДО боя с Champion Victor, реши 3-й телефон и статую (вернувшись сразу с 3-м ключом в Estella Opera House открыть Trinity Sanctum #3!), забери Sturdy Krat Supply Box, победи Champion Victor, поговори с Simon Manus и за его залом отдай Red Fox плод Gold Coin Fruit."
+          ],
+          "tip": "Сразу после Champion Victor возьми у Giangio лекарство для Антонии, отдай Polendina и обменяй Reborn Champion's Ergo строго на меч Frozen Feast."
+        },
+        {
+          "title": "Акт 4: Главы VIII–IX (Barren Swamp, Krat Central Station и возвращение в Hotel Krat)",
+          "unlock": "Трамвай за ареной Champion Victor и встречей с Red Fox / Black Cat",
+          "steps": [
+            "В Barren Swamp убей Owl Doctor, забери 2-ю коробку Fancy Venigni Collection у правой скальной стены в зоне двух Puppet of the Future, отдай Alidoro перчатку Eugénie строго ДО босса главы, возьми у Hugo Old Cryptic Vessel и победи Green Monster of the Swamp.",
+            "Сразу после победы над Green Monster of the Swamp поговори с Belle на 2-м этаже Hotel Krat, чтобы активировать её квест на поиск Atkinson.",
+            "Пройди главу IX в её реальной последовательности (телепорт в отель на время главы закрыт!): Krat Central Station Platform (калитка справа при первом заходе заперта — иди вперёд и налево через споры Decay, поднимись по металлической лестнице на верхний ярус, пройди через вагоны и кнопку шортката, спустись по металлической лестнице на нижнюю платформу, развернись на 180° в вагон под лестницей к Atkinson и открой рядом калитку-шорткат обратно к Stargazer; затем убей Robber Weasel в старом зале полиции) → Krat Central Station Lobby → Abandoned Apartment → Collapsed Street (подбери Special Krat Supply Box и победи Walker of Illusions) → лифт на Krat Central Station Street (телефон #4 «Ergo» → возврат в Lobby за Trinity Sanctum #4) → бой с Corrupted Parade Master на привокзальной площади → вернись в разгромленный Hotel Krat, поговори с выжившими в кабинете Джеппетто на 2-м этаже и почини разбитый Stargazer (даёт Star's Chrysalis для DLC Overture; теперь сдай Special Krat Supply Box дворецкому Polendina и отдай письмо Belle)."
+          ],
+          "tip": "После ремонта Stargazer в отеле лучше сначала пройти короткую главу X ради Great Venigni Collection (Perfection Grindstone), а затем зачистить всё DLC Overture до визита на остров Алхимиков."
+        },
+        {
+          "title": "Акт 5: Главы X–XI (Relic of Trismegistus, Arche Abbey) и сцена после титров",
+          "unlock": "После атаки на отель поднимись в кабинет Джеппетто к Antonia (она научит особой гамме), спустись на 1-й этаж к пианино и сыграй эту гамму — откроется тайный проход за портретом Антонии к лифту в Relic of Trismegistus",
+          "steps": [
+            "В главе X ответь на 5-й телефон («Yes»), победи в реванше Black Rabbit Brotherhood, забери сундук с 3-й коробкой Great Venigni Collection прямо рядом с Alidoro (сдай Pulcinella и купи Perfection Grindstone!), убей самозванца Alidoro, СНАЧАЛА расшифруй Alidoro's Cryptic Vessel у Venigni и прочти письмо, и только потом говори с Eugénie.",
+            "Сев на подлодку в главу XI (Arche Abbey), иди строго по порядку локаций: Door Guardian → Arche Abbey Outer Wall (Trinity Sanctum #5 с Арлекино и отказ/бой с Black Cat) → Arche Abbey Broken Rift (Mechanical Cryptic Vessel с Frozen Feast) → Laxasia the Complete → развилка у Sophia («Let her live» ради цели #3) и визит в отель за письмом Антонии → Arche Abbey Upper Part - Internal Bridge (бой с Red Fox).",
+            "На вершине аббатства победи Simon Manus, спустись на лифте в Under the Abyss, выбери «Refuse» у Джеппетто, победи Nameless Puppet и досмотри титры вместе со сценой после титров (Paracelsus и Дороти в рубиновых туфельках). После титров откажись от перехода в NG+."
+          ],
+          "tip": "Если нажмёшь переход в New Game+ сразу после титров, мир обнулится, и вернуться за пропущенными письмами или в DLC Overture без повторного прохождения 9 глав будет невозможно."
+        }
       ]
     },
     {
       "n": 2,
       "missable": false,
-      "where": "Главы I–XI · все 15 обязательных сюжетных боссов основной игры",
-      "how": "Победить всех пятнадцать сюжетных боссов основной кампании. Все они стоят на критическом пути и не могут быть пропущены, но многие имеют яркие тактические «ключи», которые резко сокращают число попыток.",
-      "tactics": "Качай ветку P-Organ на дополнительный слот Pulse Cells, увеличение окна Stagger и восстановление HP при Guard Regain. Против резких двуручных и многоударных боссов (Romeo, Laxasia, Simon Manus) бесценны Perfection Grindstone (автоматический идеальный блок на ~15 секунд) и метательные Shot Put — один бросок Shot Put мгновенно ломает белую шкалу Stagger с безопасной дистанции без риска промахнуться заряженной атакой!",
-      "checklistNotes": [
-        { "item": "Parade Master (гл. I)", "tip": "Слабость: Electric Blitz. В 2-й фазе вырывает собственную голову-дубину — уклоняйся от прыжка в сторону и наказывай спину." },
-        { "item": "Mad Donkey (гл. II)", "tip": "Слабость: Acid и бэкстэбы. Обойди его размашистые вертикальные удары за спину — легко ловится на серию ударов в спину (Fatal Attack)." },
-        { "item": "Scrapped Watchman (гл. II)", "tip": "Слабость: Acid. Учи ритм 4-ударной серии и хватайся за электрические лужи в 2-й фазе (взрываются с задержкой после удара кулаком)." },
-        { "item": "King's Flame, Fuoco (гл. III)", "tip": "Слабость: Electric Blitz. Когда пол заливается красным перегревом в 2-й фазе — прячься за стальной колонной или беги к дальней стене." },
-        { "item": "Fallen Archbishop Andreus (гл. IV)", "tip": "Слабость: Fire (Flamberge / огненный камень). Во 2-й фазе обегай арену и бей в старую толстую половину тела (сзади), а не в длинную змеиную шею!" },
-        { "item": "Eldest of the Black Rabbit Brotherhood (гл. V)", "tip": "Слабость: Acid. Сначала идеальным блоком можно сломать его огромный меч; когда спрыгивают младшие — фокусируй их, пока Старший держится пассивно." },
-        { "item": "King of Puppets / Romeo (гл. VI)", "tip": "Слабость: Electric Blitz (1-я фаза) и Acid/Electric (2-я). В 2-й фазе уклоняйся от атак Ромео строго ВЛЕВО; его огненную 10-ударную серию сбивай Shot Put или мощным Fable Art." },
-        { "item": "Champion Victor (гл. VII)", "tip": "Слабость: Fire / Acid. Честный боксёр: уклоняйся сквозь его джебы и заряженный рывок, держись со стороны левого плеча. Его душу обменяй на Frozen Feast!" },
-        { "item": "Green Monster of the Swamp (гл. VIII)", "tip": "Слабость: Fire (1-я) и Fire/Electric (2-я). В 2-й фазе повторяет мувсет Scrapped Watchman + перекаты и яд Decay; держи под рукой Attribute Purification Ampoule." },
-        { "item": "Walker of Illusions (гл. IX)", "tip": "Слабость: Acid. Как только призывает клона — мгновенно сфокусируй и убей иллюзию (у неё мало HP), иначе вдвоём задавят в тесной комнате." },
-        { "item": "Corrupted Parade Master (гл. IX)", "tip": "Слабость: Fire. Избегай его ползучей 4-шаговой серии на полу и держи противоядие от Decay." },
-        { "item": "Black Rabbit Brotherhood — реванш (гл. X)", "tip": "Слабость: Acid. Оставляй в живых двух младших с минимальным HP и убивай их почти одновременно — тогда вылезающий Старший останется с тобой 1 на 1!" },
-        { "item": "Door Guardian (гл. XI)", "tip": "ГИММИК-БОСС: корпус почти не получает урона! Бей ТОЛЬКО по правой (небронированной) ноге до падения на колено — две Fatal Attack снимают почти всё здоровье. Бери ампулы от Shock." },
-        { "item": "Laxasia the Complete (гл. XI)", "tip": "Слабость: Acid (особенно в 2-й фазе). В 1-й фазе можно сломать щит на её спине. В начале 2-й фазы активируй Perfection Grindstone и ОТРАЗИ ВСЕ МОЛНИИ в полёте обратно в неё!" },
-        { "item": "Simon Manus, Awakened God (гл. XI)", "tip": "Слабость: Acid (1-я) и Fire (2-я). Во 2-й фазе при появлении лучей/гигантской руки сверху беги к краю арены — Disruption убивает мгновенно при заполнении шкалы." }
+      "where": "Главы I–XI · все 15 обязательных сюжетных боссов основной кампании",
+      "how": "Победить всех пятнадцать сюжетных боссов основной игры. Ни одного из них нельзя пропустить, так как каждый закрывает продвижение по сюжету, но знание точной стихийной слабости, локаций коробок Venigni Collections для Perfection Grindstone и скрытых механик превращает самые тяжёлые схватки в контролируемый бой.",
+      "steps": [
+        "Перед каждым новым боссом проверь его тип (Марионетка, Каркас или Человек) и заранее поставь нужный Grindstone, абразивы и защитный картридж/конвертер против его статуса (Electric Shock, Overheat, Decay, Shock или Disruption).",
+        "Обязательно собери все 3 коробки Venigni Collections и сдай их дворецкому Pulcinella в Hotel Krat, чтобы открыть в его магазине Perfection Grindstone (15 секунд автоматического Perfect Guard при обычном блоке): 1) Incredible Venigni Collection (гл. VI · Estella Opera House Entrance — спрыгни в провал под горящей люстрой, пройди по правому коридору в главный холл, поверни направо и открой сейф в боковой комнате с безногой марионеткой); 2) Fancy Venigni Collection (гл. VIII · Barren Swamp — в открытой свалке с двумя Puppet of the Future иди вдоль правой скальной стены за высокой травой и найди сундук под мостом/уступом рядом с неактивными белыми куклами); 3) Great Venigni Collection (гл. X · Relic of Trismegistus Combat Field — после реванша с Black Rabbit Brotherhood поднимись по тропе к Alidoro, сундук стоит прямо рядом с ним).",
+        "Когда вокруг полоски здоровья босса загорится белая рамка Stagger, не рискуй долгой заряженной атакой R2 под серией врага — брось Shot Put, чтобы безопасно сбить босса на колени под Fatal Attack. Бесконечные Shot Put (470 Ergo), Thermite, Throwing Cells и Carcass Body Fluid Bottles продаёт торговец чёрного рынка на 2-м этаже таверны Red Lobster Inn (гл. V · Malum District): сама таверна с вывеской лобстера стоит прямо по пути от Stargazer Malum District (внутри её задней комнаты открой дверь-шорткат напрямую обратно к Stargazer для быстрых закупок), а на 2-й этаж к торговцу ведёт деревянная приставная лестница за бочками у стены внутри главного зала (чтобы открыть лавку, покажи ему Smiling Bunny Mark с могилы на кладбище в Path of the Pilgrim либо просто зайди сразу после победы над Eldest of the Black Rabbit Brotherhood).",
+        "Никогда не расходуй особые души боссов (Rare Ergo) ради обычной валюты Ergo — храни их для обмена у Alidoro (позже у Hugo), особенно Reborn Champion's Ergo (меч Frozen Feast обязателен для 6-го сосуда)."
+      ],
+      "tactics": "Лучший универсальный набор расходников и гаджетов на сюжетных боссов: открыв дверь-шорткат в задней комнате таверны Red Lobster Inn (Malum District, глава V) обратно к Stargazer и поднявшись по приставной лестнице за бочками на 2-й этаж к торговцу, ты получаешь быстрый доступ к бесконечным Shot Put, Throwing Cells, Thermite и Carcass Body Fluid Bottles. Из Legion Arms наиболее надёжны Aegis (взрывной щит для безопасного блока и уколов из-за щита) и Puppet String максимального уровня (прыжок сверху с огромным уроном по стойке).",
+      "subguides": [
+        {
+          "title": "1. Parade Master (Глава I)",
+          "unlock": "Krat Central Station Plaza · слабость: Electric Blitz",
+          "steps": [
+            "Фаза 1: босс делает медленные размашистые удары с выраженной задержкой перед опусканием руки. Парируй одиночные удары или уклоняйся вбок, наказывая двумя быстрыми ударами после его двойного слэма по земле.",
+            "Фаза 2 (ниже ~50% HP): Parade Master отрывает собственную голову и использует её как булаву, заметно увеличивая радиус атак. Главную серию с разбегом и прыжком перекатывай в сторону под его руку, затем бей в спину и добивай после Stagger."
+          ],
+          "tip": "Прямо перед входом на арену у бродячего торговца можно купить Electric Blitz Abrasive — он ускорит бой вдвое."
+        },
+        {
+          "title": "2. Mad Donkey (Глава II)",
+          "unlock": "Alchemist Bridge (после Inside the House on Elysion Boulevard) · слабость: Acid и удары в спину",
+          "steps": [
+            "Mad Donkey вооружён огромной пилой и бьёт медленными вертикальными сериями, которые легко обходятся круговым стрейфом вокруг него.",
+            "Вместо размена в лоб обходи его за спину во время его замаха с перекатом вперёд-вбок и проводи Fatal Attack в спину — трёх-четырёх бэкстэбов хватает на всю полоску здоровья."
+          ],
+          "tip": "Не прижимайся к краям моста, чтобы не упереться в карету Джеппетто во время отхода."
+        },
+        {
+          "title": "3. Scrapped Watchman (Глава II)",
+          "unlock": "Krat City Hall Courtyard · слабость: Acid (устойчив к Electric Blitz!)",
+          "steps": [
+            "Несмотря на то что это марионетка, Scrapped Watchman сам использует молнии, поэтому бей его Acid, а не Electric Blitz. В 1-й фазе запомни ритм его 4-ударной серии кулаками и опасного захвата обеими руками (перекат назад или далеко вбок).",
+            "Во 2-й фазе (~50% HP) босс заряжается электричеством: после каждого удара кулаком на полу остаются светящиеся разряды, которые взрываются спустя секунду. Парируй удар кулаком, сразу делай шаг назад из зоны искр и наказывай в короткое окно."
+          ],
+          "tip": "Если сбить ему стойку в конце 1-й фазы, успеешь снять солидный кусок здоровья до начала электрического шторма."
+        },
+        {
+          "title": "4. King's Flame, Fuoco (Глава III)",
+          "unlock": "Venigni Works Control Room · слабость: Electric Blitz",
+          "steps": [
+            "Фаза 1: держись близко к его ногам, парируя или перекатываясь сквозь размахи молотом и таранный разбег (красная Fury Attack уводится спринтом в сторону или идеальным блоком).",
+            "Фаза 2 (~50% HP): Fuoco начинает заливать пол волной красного перегрева (Overheat) и стрелять маслом с огнём. Как только видишь, что он приседает и раздувает топку в центре арены — мгновенно беги прятаться за неразрушенную стальную колонну или к самому дальнему краю зала, иначе получишь мгновенный ожог."
+          ],
+          "tip": "Не позволяй Fuoco разбить все колонны тараном в 1-й фазе — они служат укрытием от волны огня во 2-й."
+        },
+        {
+          "title": "5. Fallen Archbishop Andreus (Глава IV)",
+          "unlock": "St. Frangelico Cathedral Library (после сдачи квеста Cecile!) · слабость: Fire",
+          "steps": [
+            "Фаза 1: используй Flamberge, Flame Abrasive или Thermite. Бей переднюю тушу, парируя удары лапами и перекатываясь вбок от прыжка с раздавливанием; при атаке языком делай двойной идеальный блок.",
+            "Фаза 2 (полная новая полоска HP): из спины вылезает длинная змеиная шея с архиепископом, бьющая быстрыми и неудобными выпадами. ГЛАВНЫЙ СЕКРЕТ: НЕ дерись со змеиной стороной — сразу обеги босса по кругу и бей в старую толстую половину тела, которая повторяет знакомый медленный мувсет 1-й фазы! При зарядке широкого синего луча на земле забегай ему прямо под брюхо или за спину."
+          ],
+          "tip": "Перед входом в туман к Андреусу обязательно проверь, что уже отдал Cecile знак Archbishop's Holy Mark."
+        },
+        {
+          "title": "6. Eldest of the Black Rabbit Brotherhood (Глава V)",
+          "unlock": "Malum District Town Hall · слабость: Acid",
+          "steps": [
+            "В самом начале боя ты один на один со Старшим: сфокусируйся на Perfect Guard его тяжёлых взмахов — примерно через 10–15 идеальных блоков его огромный меч сломается, резко снизив урон и дальность атак.",
+            "На отметках примерно 75%, 50% и 25% HP на арену по очереди спрыгивают младшие участники Братства. Пока активен младший, Старший держится пассивно и вмешивается лишь изредка с разбегом (звучит крик) — сразу переводи фокус на младшего, быстро выбивай его (легко ловится на бэкстэбы) и возвращайся к Старшему."
+          ],
+          "tip": "Если убить Старшего напрямую, бой мгновенно закончится даже при живом младшем, но безопаснее убирать помощников сразу при появлении."
+        },
+        {
+          "title": "7. King of Puppets / Romeo (Глава VI)",
+          "unlock": "Estella Opera House Stage (после передачи яблока Adelina!) · слабости: Electric Blitz (Фаза 1), Acid (Фаза 2)",
+          "steps": [
+            "Фаза 1 (гигантский King of Puppets): мажь оружие Electric Blitz, держись под ним, парируй или перекатывайся под взмахи рук; когда он начинает раскручивать туловище или накапливать ударную волну — отбегай на край арены.",
+            "Фаза 2 (Romeo, King of Puppets — быстрый фехтовальщик с косой): переключи стихию на Acid. Главный ключ ко всей фазе — уклоняйся от его атак строго ВЛЕВО (по часовой стрелке вокруг него), большинство его ударов просто пролетают мимо! Когда Ромео поджигает косу для смертельной 10-ударной огненной серии, либо сбей её в момент поджигания броском Shot Put / тяжёлым Fable Art, либо постоянно перекатывайся влево ему за спину."
+          ],
+          "tip": "Перед боем убедись, что отдал Bright Red Apple певице Adelina в гримёрке на втором этаже."
+        },
+        {
+          "title": "8. Champion Victor (Глава VII)",
+          "unlock": "Grand Exhibition Conference Room (после разговора с Belle!) · слабость: Acid",
+          "steps": [
+            "Фаза 1: честный рукопашный боксёр без грязных статусов. Уклоняйся в сторону его левого плеча сквозь джебы, апперкоты и слэмы, наказывая по окончании 3–4-ударных связок.",
+            "Фаза 2 (~50% HP): срывает оковы, становится быстрее, добавляет захваты и заряженный рывок с тараном через всю арену. Перекатывайся сквозь рывок в последний миг и бей кислотным оружием в спину; его размашистые серии удобно блокировать и отыгрывать здоровье через Guard Regain."
+          ],
+          "tip": "ОБЯЗАТЕЛЬНО обменяй полученный Reborn Champion's Ergo на двуручный меч Frozen Feast — он необходим для 6-го Cryptic Vessel."
+        },
+        {
+          "title": "9. Green Monster of the Swamp (Глава VIII)",
+          "unlock": "Barren Swamp Nest · слабости: Fire (Фаза 1), Electric Blitz (Фаза 2)",
+          "steps": [
+            "Фаза 1 (болотный каркас): жги Fire (Flamberge, Flame Abrasive, Thermite). Держи под рукой Attribute Purification Ampoule против статуса Decay (он быстро ломает прочность оружия). Когда монстр ныряет под землю, просто беги спринтом в сторону, а затем уворачивайся в момент выныривания.",
+            "Фаза 2 (Puppet-Devouring Green Monster — залезает в оболочку Scrapped Watchman): главная стихия меняется на Electric Blitz. Повторяет 4-ударные серии и захваты Watchman, добавляя перекаты бочкой и хлестание щупальцами — держи дистанцию на серии перекатов (три прыжка подряд) и наказывай после третьего."
+          ],
+          "tip": "При заражении Decay мгновенно чини оружие Venigni's Urgent Repair Tool, а сразу после победы загляни к Belle в Hotel Krat за её квестом на Atkinson."
+        },
+        {
+          "title": "10. Walker of Illusions (Глава IX)",
+          "unlock": "Collapsed Street (верхний зал по пути к лифту на площадь вокзала) · слабость: Acid",
+          "steps": [
+            "Очень агрессивный человекоподобный враг в тесной комнате с быстрыми сериями клинков и криком-отбрасыванием. Старайся уклоняться вправо-назад вокруг неё и травить Acid.",
+            "На середине здоровья Walker of Illusions создаёт клона-иллюзию. НЕ пытайся игнорировать двойника: немедленно переключись на клона и сожги его парой ударов или бросков Acid/Thermite (у клона мало здоровья), затем спокойно добей оригинал."
+          ],
+          "tip": "Если стало тяжело в ближнем бою, метательные предметы (Carcass Body Fluid Bottle и Shot Put) после убийства клона мгновенно доводят её до Stagger."
+        },
+        {
+          "title": "11. Corrupted Parade Master (Глава IX)",
+          "unlock": "Выход на привокзальную площадь от Stargazer Krat Central Station Street · слабость: Fire",
+          "steps": [
+            "Каркас-версия первого босса с заражением Decay и призывом мелких каркасов. Используй Fire и держи ампулы от Decay.",
+            "Главная опасность — его падение на живот с ползучей 4-шаговой серией вперёд: отбегай или перекатывайся вбок, не пытаясь блокировать все 4 удара подряд без запаса выносливости. Вылезающих из него мелких миньонов убивай одним широким взмахом, чтобы не мешали под ногами."
+          ],
+          "tip": "Победа над ним открывает возвращение в атакованный Hotel Krat и получение Star's Chrysalis для DLC Overture."
+        },
+        {
+          "title": "12. Black Rabbit Brotherhood — реванш (Глава X)",
+          "unlock": "Relic of Trismegistus Combat Field · слабость: Acid",
+          "steps": [
+            "В начале выходят сразу три младших участника Братства (со стихиями Огня, Молнии и Кислоты), но активно атакует обычно тот, кто бафнул своё оружие — двое других держатся на дистанции и бросают предметы.",
+            "КЛЮЧЕВАЯ ТАКТИКА: убей первого младшего, а у двух оставшихся сведи HP до 10–15% и добей их практически одновременно! Дело в том, что Старший брат вырывается из гроба только после смерти ВТОРОГО младшего — если оставить третьего с крохами здоровья и мгновенно добить его, ты сразишься со Старшим честно 1 на 1.",
+            "Против возрождённого Старшего используй каменные столбы и кучи мусора на арене как преграду от его рывков и синей ударной волны, наказывая после его комбо."
+          ],
+          "tip": "Сразу за ареной рядом с Alidoro стоит сундук с Great Venigni Collection — сдай его Pulcinella и купи Perfection Grindstone!"
+        },
+        {
+          "title": "13. Door Guardian (Глава XI)",
+          "unlock": "Arche Abbey Entrance · слабости: Fire и Pierce (гиммик-бой)",
+          "steps": [
+            "Door Guardian — чистый гиммик-босс: его корпус и бронированная левая нога почти не получают урона. Все атаки и метательные предметы направляй СТРОГО по его небронированной ПРАВОЙ ноге (обёрнутой бинтами).",
+            "У босса нет обычной белой рамки Stagger — вместо этого частые быстрые удары по правой ноге (идеально подходят быстрые колющие клинки с огнём и Flamberge) дважды-трижды сбивают его на колени. Как только он рухнет, подбеги к голове и проведи Fatal Attack — одна такая атака снимает около половины всей полоски HP!",
+            "Следи за статусом Shock (резко замедляет восстановление выносливости): держи в быстром слоте Attribute Purification Ampoule и не разряжай выносливость в ноль."
+          ],
+          "tip": "Для полной победы обычно достаточно всего двух Fatal Attack после двух обрушений — терпеливо бей исключительно по правой ноге."
+        },
+        {
+          "title": "14. Laxasia the Complete (Глава XI)",
+          "unlock": "Arche Abbey Ascension Bridge · слабость: Acid (обе фазы)",
+          "steps": [
+            "Фаза 1: тяжёлый рыцарь с длинной серией взмахов меча и электрическими следами по земле. Используй Acid; если будешь бить по щиту за её спиной во время её раскрытий, щит можно сломать ещё в 1-й фазе (тогда она не сможет им прикрываться во 2-й).",
+            "Фаза 2 (полная новая полоска HP): Laxasia сбрасывает доспехи, взлетает в воздух и выпускает залп из шести молний, завершая пикированием красной Fury Attack. ГЛАВНЫЙ ПРИЁМ: в самом начале 2-й фазы активируй Perfection Grindstone и просто держи блок — все молнии идеальным блоком отразятся обратно прямо в Лаксасию, сняв огромный кусок здоровья, а затем заблокируется и её пикирование!",
+            "В ближнем бою 2-й фазы трави её Acid, держи щит Aegis против резких телепортов и добивай Stagger броском Shot Put."
+          ],
+          "tip": "Отражение воздушных молний Perfect Guard работает в любой момент 2-й фазы — каждый возвращённый разряд наносит Лаксасии солидный урон и копит Stagger."
+        },
+        {
+          "title": "15. Simon Manus, Awakened God (Глава XI)",
+          "unlock": "Arche Abbey Cradle of the Gods · слабость: Acid (обе фазы!)",
+          "steps": [
+            "Фаза 1 (Arm of God): Саймон — человек в обеих фазах, поэтому держи Acid на весь бой. У него тяжеловесные, но предсказуемые взмахи булавой с задержками — парируй их или перекатывайся сквозь удар ближе к спине и наказывай заряженными атаками.",
+            "Фаза 2 (Awakened God): добавляются магические сферы, лучи Эрго, ударные волны и гигантская небесная рука, накладывающая Disruption (мгновенная смерть при заполнении шкалы). Как только видишь синий круг падающей руки или залп лучей — сразу бросай атаку и беги спринтом к противоположному краю арены.",
+            "После его падения обязательно поговори с ним и ответь на вопрос о судьбе Софии, затем спускайся на лифте в Under the Abyss к Джеппетто."
+          ],
+          "tip": "Надень перед боем лучший картридж от Disruption и держи Special Purification Ampoule на быстром доступе."
+        }
       ]
     },
     {
       "n": 3,
       "missable": true,
-      "where": "Глава XI · Arche Abbey · подземелье под ареной Simon Manus",
-      "how": "Спуститься на лифте к Джеппетто после победы над Simon Manus, выбрать «Refuse» (отказаться отдать сердце) и одолеть секретного финального босса Nameless Puppet, получив концовку Free from the Puppet String.",
-      "tactics": "Развилка всех 3 концовок:\n• Real Boy (пропуск Nameless Puppet): отдать сердце Джеппетто («Give your heart»).\n• Free from the Puppet String (цель #3): отказаться отдать сердце («Refuse») и победить Nameless Puppet, при этом НЕ выполняя условия Rise of P — надёжнее всего выбрать «Let her live» у тела Софии после Laxasia (и сказать Саймону «I liberated her» либо иметь человечность ниже Tier 4, без поседевших волос). Важно: не держи человечность на абсолютном нуле (сделай хотя бы пару лживых ответов/пластинок), чтобы опция «Refuse» была доступна.\n• Rise of P (истинная концовка): высокая человечность (Tier 4 «Your heart is pounding» + серые волосы после Софии) + выбрать «Give her peace» Софии + «Refuse» Джеппетто.\n\nТактика на Nameless Puppet (нельзя призвать Спектра!):\n• Фаза 1: идеальный фехтовальщик со слабостью к Electric Blitz и Acid. Серии чёткие и ритмичные — учись парировать (Perfect Guard) или держи щит Aegis (Legion Arm) и колющее оружие (Tyrant Murderer's Dagger / City Longspear / Trident of the Covenant), пробивая его прямо из-за блока.\n• Фаза 2: сбрасывает маску, переходит на парные кровавые клинки и бешеные рывки. Сразу используй Perfection Grindstone (желательно иметь 2 заряда в P-Organ!), чтобы в идеальном блоке пережить его алые комбо и быстро сломать стойку, затем добивай броском Shot Put и Fatal Attack.",
-      "checklistNotes": [
-        { "item": "Выбор у Софии (после Laxasia)", "tip": "Для концовки Free from the Puppet String выбери «Let her live» (для Rise of P — «Give her peace» при максимальной человечности)." },
-        { "item": "Разговор с Джеппетто (после Simon Manus)", "tip": "ОБЯЗАТЕЛЬНО выбери «Refuse» — иначе босс Nameless Puppet будет пропущен навсегда в этом прохождении." },
-        { "item": "Nameless Puppet — Фаза 1", "tip": "Слабость: Electric Blitz. Парируй чёткие серии меча, наказывай заряженным R2 после удара с разворота." },
-        { "item": "Nameless Puppet — Фаза 2", "tip": "Слабость: Acid / Electric. Включай Perfection Grindstone на шквалы алых рывков, уклоняйся вперёд сквозь прыжок с перекрестием, ломай белую шкалу через Shot Put." }
+      "where": "Глава XI · Arche Abbey · комната Софии (после Laxasia) и Under the Abyss (после Simon Manus)",
+      "how": "Дойти до финала основной игры с достаточным уровнем Человечности, выбрать «Let her live» у Софии (чтобы не перейти в Rise of P), затем в подземелье Under the Abyss выбрать «Refuse» в разговоре с Джеппетто и победить секретного финального босса Nameless Puppet, получив концовку Free from the Puppet String.",
+      "steps": [
+        "По ходу глав I–XI набери как минимум средний уровень Человечности (сделай несколько лживых ответов в диалогах и прослушай несколько пластинок до конца на граммофоне в Hotel Krat — ориентир на экране: «The Ergo is whispering» или «You feel warmth»). Не проходи игру со 100% правдой и нулевой Человечностью, иначе игра заблокирует вариант «Refuse» у Джеппетто и принудительно отправит на концовку Real Boy без финального босса.",
+        "После победы над Laxasia the Complete зайди в комнату Софии (Arche Abbey Ascension Bridge). Чтобы со 100% гарантией получить именно концовку Free from the Puppet String (цель #3), выбери «Let her live» — волосы останутся тёмными, и ветка Rise of P не активируется. (Альтернативно, «Give her peace» тоже даёт Free from the Puppet String, но только если Человечность ниже Tier 4 и волосы НЕ поседели — поэтому «Let her live» полностью исключает ошибку.)",
+        "Поднимись на вершину башни, победи Simon Manus и ответь на его прощальный вопрос о Софии.",
+        "Спустись на лифте за ареной в Under the Abyss и поговори с Джеппетто. Когда он попросит отдать сердце, ОБЯЗАТЕЛЬНО выбери «Refuse» (отказаться) — запустится поединок с Nameless Puppet.",
+        "Одолей обе фазы Nameless Puppet в одиночку (призвать Спектра в этом бою нельзя!), посмотри концовку Free from the Puppet String и сцену после титров, после чего в итоговом окне откажись от перехода в NG+."
+      ],
+      "tactics": "Сводка всех трёх концовок для ясности: 1) Real Boy — согласиться отдать сердце Джеппетто («Give your heart»), бой с Nameless Puppet полностью пропускается; 2) Free from the Puppet String (нужна для цели #3) — иметь достаточную Человечность для отказа, выбрать «Let her live» у Софии (или не иметь поседевших волос), выбрать «Refuse» Джеппетто и победить Nameless Puppet; 3) Rise of P (истинная концовка) — достичь максимального Tier 4 Человечности («Your heart is pounding»), выбрать «Give her peace» у Софии (волосы поседеют), затем «Refuse» Джеппетто и победить Nameless Puppet. Для самого боя с Nameless Puppet лучший сетап — два заряда Perfection Grindstone в P-Organ, Legion Arm Aegis максимального уровня, быстрое колющее оружие (Trident of the Covenant или Tyrant Murderer's Dagger на рукояти City Longspear), абразивы Electric Blitz и полный карман Shot Put.",
+      "subguides": [
+        {
+          "title": "Проверка развилки концовок перед боем (Free from the Puppet String)",
+          "unlock": "Сразу после победы над Laxasia the Complete и Simon Manus в Главе XI",
+          "steps": [
+            "Проверь перед разговором с Софией, что у тебя уже всплывали сообщения о росте Человечности («The Ergo is whispering» или «You feel warmth») — при нулевой Человечности нельзя отказать Джеппетто.",
+            "У тела Софии выбери «Let her live», чтобы гарантированно не перескочить в концовку Rise of P (даже если ты собрал максимум лжи и пластинок ради всех квестов и DLC Overture).",
+            "После победы над Simon Manus спустись в Under the Abyss и на требование Джеппетто нажми строго «Refuse»."
+          ],
+          "tip": "Если ранее ты уже выбрал «Give her peace» и волосы персонажа стали серебристо-белыми — эта развилка необратимо выведет на Rise of P вместо Free from the Puppet String."
+        },
+        {
+          "title": "Nameless Puppet — Фаза 1 (механический фехтовальщик)",
+          "unlock": "Under the Abyss · слабость: Electric Blitz · без призыва Спектра",
+          "steps": [
+            "В первой фазе босс работает одним мечом с предельно чётким, ритмичным таймингом: 2- и 3-ударные серии, удар с разворота и прыжковый выпад. Это лучшая фаза для отработки идеального блока Perfect Guard — береги здесь оба заряда Perfection Grindstone строго для 2-й фазы!",
+            "Мажь клинок Electric Blitz (или бей электрическим оружием) и наказывай заряженным R2 сразу после его удара с разворота или после пары отбитых атак. Если босс делает рывок-подсечку, перекатывайся вперёд в его сторону.",
+            "Следи за тем, что в 1-й фазе Nameless Puppet дважды может применить Pulse Cell и подлечиться — прерывай лечение агрессивным давлением или тяжёлым Fable Art."
+          ],
+          "tip": "Если тяжело парировать его комбо в 1-й фазе, держи щит Aegis (L2) и коли копьём/кинжалом прямо из-за блока — полоска здоровья тает без риска."
+        },
+        {
+          "title": "Nameless Puppet — Фаза 2 (парные кровавые клинки)",
+          "unlock": "Автоматический переход после полной потери HP 1-й фазы · слабости: Electric Blitz и Acid",
+          "steps": [
+            "Сбросив маску, босс разделяет меч на два клинка и обрушивает ураганные серии с алыми вспышками и рывками через всю арену. В самом начале фазы активируй первый заряд Perfection Grindstone и просто удерживай блок во время его длинных алых комбо — каждый удар засчитается как Perfect Guard, полностью сохранит здоровье и стремительно заполнит его скрытую шкалу Stagger.",
+            "Обрати особое внимание на две смертельные атаки: 1) когда глаза Nameless Puppet вспыхивают жёлтым, он приседает для мгновенного рывка через всю арену (уклоняйся в сторону строго в момент исчезновения вспышки или принимай под Perfection Grindstone); 2) когда он подпрыгивает и скрещивает клинки — перекатывайся ВПЕРЁД прямо под него, чтобы оказаться за спиной.",
+            "Как только вокруг его шкалы здоровья загорится белая рамка Stagger, не тянись заряженным ударом — немедленно брось Shot Put, сбей его на колени, проведи Fatal Attack, затем включи второй заряд Perfection Grindstone и доведи бой до победы."
+          ],
+          "tip": "Во 2-й фазе у тебя короткие окна на лечение — пей Pulse Cell сразу после его прыжкового удара по земле, когда он на секунду выдёргивает клинки из пола."
+        }
       ]
     },
     {
       "n": 4,
       "missable": true,
-      "where": "Главы III, IV, VI, VIII, IX и XI · 8 опциональных сталкеров и мини-боссов",
-      "how": "Найти и победить всех восьмерых опциональных боссов основной игры. Четверо из них (Survivor, Owl Doctor, The Atoned, Black Cat и Red Fox) легко пропускаются — либо спрятаны в боковых проходах, либо пропускают без боя при «мирном» диалоге.",
-      "tactics": "Почти все сталкеры-люди (кроме Mad Clown Puppet) уязвимы к кислоте (Acid) и легко ловятся на обход за спину с последующим бэкстэбом (Fatal Attack)! Особое внимание к трём пропускаемым боям: 1) The Atoned — не показывай жест Stalker's Promise сразу ИЛИ обязательно вернись к её фуникулёру после убийства Fallen Archbishop Andreus; 2) Black Cat и 3) Red Fox в Arche Abbey — откажись отдавать им Gold Coin Fruit, чтобы инициировать оба поединка.",
-      "checklistNotes": [
-        { "item": "Survivor (гл. III · Workshop Union Culvert)", "tip": "В здании фабрики спустись вниз к запертой комнате с куклами, открой дверь к сталкеру в мышиной маске. Даёт жест Stalker's Promise." },
-        { "item": "The Atoned (гл. IV · Moonlight Town)", "tip": "У входа на фуникулёр. Пропускаема, если соврать жестом Stalker's Promise — либо сразу откажись и дерись, либо вернись к ней после убийства Andreus (нападёт сама)." },
-        { "item": "White Lady (гл. VI · Rosa Isabelle Street)", "tip": "На площади-сцене с белыми лепестками. Быстрые выпады рапирой — уклоняйся ей за спину вправо и бей в спину." },
-        { "item": "Mad Clown Puppet (гл. VI · перед Estella Opera House)", "tip": "На вершине горящей улицы перед оперой. ЛАЙФХАК: сначала пробеги мимо него во двор, активируй Stargazer Estella Opera House Entrance и потом вернись добить с чистой ареной!" },
-        { "item": "Owl Doctor (гл. VIII · Barren Swamp)", "tip": "От Barren Swamp Stargazer обойди болото по левой/дальней стене к костру, зайди в деревянную хижину и спустись по лестнице в подвал." },
-        { "item": "Robber Weasel (гл. IX · Krat Central Station Platform)", "tip": "От Stargazer спустись на нижний ярус через пролом в стене — нападёт по дороге к выходу со станции." },
-        { "item": "Black Cat (гл. XI · Arche Abbey Outer Wall)", "tip": "ПРОПУСКАЕМ! Когда попросит Gold Coin Fruit — ОТКАЖИСЬ, чтобы начался бой. Уязвим к Acid и бэкстэбам." },
-        { "item": "Red Fox (гл. XI · Arche Abbey верхний ярус)", "tip": "ПРОПУСКАЕМА! Станет враждебной, если убил Black Cat или отказал ей в Gold Coin Fruit. Много быстрых серий рапирой — контри блоком/щитом Aegis и кислотой." }
+      "where": "Главы III, IV, VI, VIII, IX и XI · 8 опциональных сталкеров и мини-боссов основной игры",
+      "how": "Найти и победить всех восьмерых опциональных боссов основной кампании. Трое из них (The Atoned, Black Cat и Red Fox) могут пропустить тебя без боя при мирных диалогах, поэтому нужно сознательно выбрать враждебные реплики или вернуться к The Atoned после босса главы IV.",
+      "steps": [
+        "Не пропускай ответвления в локациях глав III, VI, VIII и IX — Survivor, Owl Doctor и Robber Weasel сидят в скрытых или боковых помещениях, мимо которых легко пробежать по сюжетному коридору.",
+        "Соблюдай условие на трёх пропускаемых сталкеров: The Atoned (откажись показывать жест Stalker's Promise сразу либо вернись к её фуникулёру после убийства Fallen Archbishop Andreus), а также Black Cat и Red Fox в Arche Abbey (откажись отдавать Gold Coin Fruit).",
+        "Против семи человекоподобных сталкеров (всех, кроме Mad Clown Puppet) используй Acid, круговой обход за спину ради мгновенных бэкстэбов (Fatal Attack) и взрывной щит Aegis."
+      ],
+      "tactics": "Семь из восьми боссов этой цели — люди-сталкеры с невысоким балансом: они легко ловятся на обход за спину в момент их длинного выпада. Единственное исключение — механический Mad Clown Puppet в главе VI (слаб к Electric Blitz), против которого главная хитрость — сначала пробежать мимо него к Stargazer за его спиной, чтобы зачистить арену от стрелков.",
+      "subguides": [
+        {
+          "title": "1. Survivor (Глава III · Workshop Union Culvert)",
+          "unlock": "Stargazer Workshop Union Culvert · слабость: Acid и бэкстэбы",
+          "steps": [
+            "От Stargazer Workshop Union Culvert поднимись в туннель с катящимися огненными шарами, прячась в боковых нишах.",
+            "Ближе к концу туннеля сверни в пролом в ЛЕВОЙ стене (откуда выбегает белая марионетка) и пройди коридор до площадки с NPC Black Cat и Red Fox.",
+            "Стоя лицом к Black Cat и Red Fox, поднимись по ступеням справа от них, затем зайди в небольшую комнату прямо под/за лестницей (с подвешенными к потолку куклами) и спустись по приставной лестнице в глубине комнаты.",
+            "Внизу поговори со сталкером в мышиной маске (Survivor) и победи его — он быстро машет коротким мечом, но легко ловится на обход вправо-за спину и серию Fatal Attack."
+          ],
+          "tip": "За победу получишь жест Stalker's Promise, Survivor's Mask и Survivor's Hunting Apparel."
+        },
+        {
+          "title": "2. The Atoned (Глава IV · Moonlight Town) — ПРОПУСКАЕМА",
+          "unlock": "Конец Moonlight Town перед кабинкой фуникулёра · слабость: Acid и бэкстэбы",
+          "steps": [
+            "Пройди Moonlight Town до входа на канатную дорогу (фуникулёр), где дорогу преграждает сталкер The Atoned.",
+            "Вариант А (надёжно сразу): в диалоге выбери «Do nothing» (НЕ показывай жест Stalker's Promise) — она сразу нападёт; убей её и забери Cable Railway Key с тела.",
+            "Вариант Б (если показал Stalker's Promise ради Человечности и прошёл мирно): обязательно вернись на фуникулёре обратно к её площадке СРАЗУ после победы над Fallen Archbishop Andreus — подойди к ней вплотную на ступенях, она поймёт обман и сама начнёт бой."
+          ],
+          "tip": "Держись чуть сбоку от её размашистых ударов огромным кувалдо-топором и заходи за спину на бэкстэб."
+        },
+        {
+          "title": "3. White Lady (Глава VI · Rosa Isabelle Street)",
+          "unlock": "Прямо по сюжетному пути от Stargazer Rosa Isabelle Street Entrance · слабость: Acid и бэкстэбы",
+          "steps": [
+            "Пройди от Rosa Isabelle Street Entrance по горящей улице и боковым переулкам к круглой открытой площади-сцене, усыпанной белыми лепестками.",
+            "White Lady сражается рапирой с молниеносными выпадами вперёд и парирует лобовые атаки. Не бей её в лоб — постоянно двигайся вокруг неё вправо-вперёд сквозь выпад и сразу бей в спину (Fatal Attack)."
+          ],
+          "tip": "Сразу за её площадью находится Stargazer Rosa Isabelle Street Culvert и квест Julian."
+        },
+        {
+          "title": "4. Mad Clown Puppet (Глава VI · перед Estella Opera House)",
+          "unlock": "Вершина горящей улицы после Stargazer Rosa Isabelle Street Culvert · слабость: Electric Blitz",
+          "steps": [
+            "Поднявшись от Rosa Isabelle Street Culvert на широкую пылающую улицу, увидишь сверху катящиеся огненные шары и толстого клоуна в конце подъёма.",
+            "ЛАЙФХАК: НЕ дерись с ним на узкой улице под обстрелом стрелков! Пробеги спринтом прямо мимо него во двор оперы и активируй Stargazer Estella Opera House Entrance.",
+            "Отдохни у Stargazer, вымани клоуна на просторный и пустой двор перед входом в оперу, намажь оружие Electric Blitz и парируй его длинный выпад кулаком на пружине (легко читается) и круговую вертушку."
+          ],
+          "tip": "За победу получишь ценный Quartz для улучшения P-Organ."
+        },
+        {
+          "title": "5. Owl Doctor (Глава VIII · Barren Swamp)",
+          "unlock": "Западная сторона болота от Stargazer Barren Swamp · слабость: Acid и бэкстэбы",
+          "steps": [
+            "От Stargazer Barren Swamp выйди к первому участку ядовитого болота и иди по левой тропе мимо костра и деревянных хижин (в сторону западного края зоны).",
+            "Найди многоуровневую деревянную лачугу с проходом внутрь, спустись по лестнице в её подвал — там тебя поджидает Owl Doctor с большой пилой.",
+            "В тесном подвале используй щит Aegis или перекаты ему за спину после тяжёлых замахов, бей кислотой и завершай бой серией Fatal Attack."
+          ],
+          "tip": "В этом же подвале не забудь осмотреть углы, а наградой за победу станет маска Owl Doctor's Mask."
+        },
+        {
+          "title": "6. Robber Weasel (Глава IX · Krat Central Station Platform)",
+          "unlock": "Стартовая зона Главы IX от Stargazer Krat Central Station Platform · слабость: Acid и бэкстэбы",
+          "steps": [
+            "От Stargazer Krat Central Station Platform сначала дойди круговым путём до Atkinson (калитка-шорткат справа при первом заходе заперта: иди вперёд и налево через споры Decay, поднимись по металлической лестнице, пройди через вагоны и кнопку шортката, спустись по металлической лестнице на нижнюю платформу и развернись на 180° в вагон под лестницей, затем открой рядом калитку-шорткат обратно к Stargazer), а после этого продолжай путь с платформы через пролом в стене в старый зал вокзала — то самое помещение, где в главе I ты победил полицейскую марионетку.",
+            "В зале тебя сразу перехватит Robber Weasel с топором и метательными снарядами. Используй колонны как укрытие от её бросков, сокращай дистанцию в момент замаха, заходи за спину и добивай кислотой."
+          ],
+          "tip": "За победу получишь Robber Weasel's Mask и её охотничий костюм."
+        },
+        {
+          "title": "7. Black Cat (Глава XI · Arche Abbey Outer Wall) — ПРОПУСКАЕМ",
+          "unlock": "Внутренний зал по пути после Stargazer Arche Abbey Outer Wall (до Broken Rift) · слабость: Acid и бэкстэбы",
+          "steps": [
+            "Продвигаясь по Arche Abbey после зоны с балками и Trinity Sanctum #5, поднимись к просторному залу, где тебя встретит Black Cat.",
+            "КРИТИЧЕСКИ ВАЖНО: если ты помогал ему раньше, он попросит 1 Gold Coin Fruit за мирный проход. ОБЯЗАТЕЛЬНО выбери отказ (НЕ отдавай плод!), чтобы начался бой. (Если ты отказывал ему в главе VII, он нападёт сразу без вопросов.)",
+            "Black Cat дерётся длинным копьём с выпадами вперёд — шагай ему за спину вбок сквозь колющий удар, бей Acid и лови на бэкстэбы."
+          ],
+          "tip": "После победы получишь Black Cat's Mask, а его сестра Red Fox выше по башне гарантированно выйдет на поединок."
+        },
+        {
+          "title": "8. Red Fox (Глава XI · Arche Abbey Upper Part - Internal Bridge) — ПРОПУСКАЕМА",
+          "unlock": "Зал на верхнем ярусе башни ПОСЛЕ победы над Laxasia the Complete и разговора с Софией · слабость: Acid",
+          "steps": [
+            "После победы над Laxasia the Complete и встречи с Софией поднимись в Arche Abbey Upper Part - Internal Bridge, где дорогу преграждает Red Fox.",
+            "Если ты убил Black Cat ниже по башне (рекомендуемый маршрут), Red Fox сразу нападёт с обвинениями; если же пощадил брата, обязательно откажи ей в Gold Coin Fruit, чтобы запустить поединок.",
+            "Red Fox быстра, машет рапирой в длинных сериях и накладывает разрыв. Блокируй серии щитом Aegis или парируй финальный удар выпада, наказывай кислотой и ударами в спину."
+          ],
+          "tip": "Победа даёт Red Fox's Mask и полностью завершает как цель #4, так и их сюжетную арку в цели #6."
+        }
       ]
     },
     {
       "n": 5,
       "missable": false,
       "where": "Глава III · Workshop Union Culvert (Venigni Works)",
-      "how": "Осушить ядовитое болото в нижней части фабрики Venigni Works и победить гигантскую марионетку Puppet of the Future (награда — Quartz и Radiant Ergo Fragment).",
-      "tactics": "Никогда не дерись с Puppet of the Future в ядовитой жиже — отравление Decay стремительно съест HP и прочность оружия. Сначала от Stargazer Workshop Union Culvert зайди в туннель с катящимися огненными шарами, сверни в пролом в стене направо (мимо Red Fox и Black Cat), пройди по коридору и поднимись по лестнице к большому рычагу на верхнем ярусе. Поверни рычаг — вся кислота исчезнет из ямы! Спускайся на сухое дно, мажь оружие Electric Blitz, держись сбоку у пяток великана (избегая топающих ног и двойного размаха руками) и бей заряженными атаками до Stagger.",
-      "checklistNotes": [
-        { "item": "Рычаг осушения болота", "tip": "Туннель с огненными валунами → поворот направо мимо Black Cat и Red Fox → подъём на верхний мостик → дёрнуть рычаг." },
-        { "item": "Тактика на сухой арене", "tip": "Слабость: Electric Blitz. У гиганта всего 3 медленных удара (топот и размахи руками) — уходи за пятку, наказывай заряженными R2." }
+      "how": "Дойти через туннель с огненными шарами и красную трубу до рычага осушения кислотного болота, спустить ядовитую жижу в нижней чаше фабрики и спокойно победить гигантскую марионетку Puppet of the Future.",
+      "steps": [
+        "От Stargazer Workshop Union Culvert НЕ прыгай сразу в кислотный котлован к гиганту — статус Decay мгновенно съест здоровье и прочность клинка.",
+        "Поднимись по ступеням от Stargazer в длинный туннель, по которому катятся гигантские огненные шары. Пробегай от одной боковой ниши к другой, пережидая прокаты.",
+        "Ближе к концу туннеля сверни в пролом в ЛЕВОЙ стене (откуда вырывается враг) и пройди по коридору на площадку с Black Cat и Red Fox.",
+        "Пройди мимо Black Cat и Red Fox в следующий тёмный проход до развилки: направо ведёт тупик к Trinity Sanctum #1, а тебе для осушения болота нужно НАЛЕВО — внутрь большой красной трубы с ядовитой жижей.",
+        "Пробейся через красную трубу и короткий зал в конце, где дежурит элитная марионетка с раскалённой лопатой. Победи её (слабость к Electric Blitz) и дёрни большой рычаг прямо за её спиной — ролик покажет, как вся кислота полностью уходит из нижнего котлована.",
+        "Вернись к Stargazer Workshop Union Culvert, отдохни при необходимости, намажь оружие Electric Blitz и спрыгни на полностью сухое дно арены Puppet of the Future.",
+        "У гиганта всего три медленных телеграфируемых движения: одиночный топот ногой, двойной топот и широкий взмах рукой по кругу. Держись сбоку у его пяток, уклоняйся от топота к другой ноге, бей заряженными R2 до Stagger, добивай Fatal Attack и забери с него Quartz и Radiant Ergo Chunk."
+      ],
+      "tactics": "Если в главе VIII в Barren Swamp встретишь ещё двух таких же гигантов в болоте — для цели #5 нужен именно этот первый экземпляр в Workshop Union Culvert (глава III), но тактика на суше против них абсолютно идентична: Electric Blitz и работа по пяткам.",
+      "subguides": [
+        {
+          "title": "Этап 1: Точный маршрут до рычага осушения болота",
+          "unlock": "Stargazer Workshop Union Culvert (Глава III)",
+          "steps": [
+            "Поднимись из комнаты Stargazer в наклонный туннель с огненными валунами и пробеги вверх по нишам.",
+            "Сверни в пролом в ЛЕВОЙ стене, выйди к Black Cat и Red Fox и шагай мимо них в тёмный туннель до развилки.",
+            "На развилке иди НАЛЕВО в красную трубу, убей в конце элитного врага с огненной лопатой и потяни рычаг прямо за ним."
+          ],
+          "tip": "Попутно на этой же развилке, свернув направо и в конце налево, сразу открой Trinity Sanctum #1 первым ключом Арлекино."
+        },
+        {
+          "title": "Этап 2: Бой с Puppet of the Future на сухом дне",
+          "unlock": "Сразу после поворота рычага · слабость: Electric Blitz",
+          "steps": [
+            "Вернись на площадку над ямой у Stargazer Workshop Union Culvert, спустись на сухое дно и активируй Electric Blitz Abrasive или Fulminis.",
+            "Не стой перед лицом гиганта — зайди к его внешней пятке и бей заряженными атаками; как только он поднимает ногу для топота, делай перекат к противоположной ноге.",
+            "Когда босс упадёт от Stagger, подойди к светящейся точке на корпусе ради Fatal Attack и добей остаток здоровья."
+          ],
+          "tip": "Если на полу рядом осталась лужица у трубы, не заводи бой туда — дерись в центре сухой чаши."
+        }
       ]
     },
     {
       "n": 6,
       "missable": true,
-      "where": "Главы IV–XI · Hotel Krat и локации основной игры (8 арок NPC)",
-      "how": "Довести до конца все восемь именных сюжетных линий персонажей основной игры, соблюдая строгие дедлайны до убийства боссов глав и правильный порядок расшифровки предметов.",
-      "tactics": "Главное правило в Lies of P: после каждого крупного босса проверяй меню телепорта Stargazer — иконки портретов рядом с локациями показывают, где обновились диалоги NPC. Особо опасны четыре места: Cecile (до Andreus), Adelina (до King of Puppets), Belle (до Champion Victor) и Eugénie (НЕ говорить с ней после убийства фейкового Alidoro, пока не расшифруешь Alidoro's Cryptic Vessel у Venigni!).",
-      "checklistNotes": [
-        { "item": "Cecile (гл. IV · Cathedral Library)", "tip": "ТОЧКА НЕВОЗВРАТА: найди Archbishop's Holy Mark в кислотном зале и отдай Сесиль строго ДО убийства Fallen Archbishop Andreus! После босса забери Divine Service и жест Pray." },
-        { "item": "Adelina (гл. VI · Estella Opera House)", "tip": "ТОЧКА НЕВОЗВРАТА: купи Bright Red Apple у Polendina (сдай ему Krat Supply Box) и отдай Аделине ДО победы над King of Puppets! После босса вернись в её гримёрку за Fascination." },
-        { "item": "Julian the Gentleman (гл. VI · Rosa Isabelle Street Culvert)", "tip": "Стоит сразу за White Lady. Найди труп куклы-жены в проходе дальше, вернись и СОВРИ («I saw the message she left, saying she loves you») — получишь Wedding Ring и жест Sad." },
-        { "item": "Belle (гл. VII–IX · Grand Exhibition → Hotel Krat)", "tip": "Поговори с ней на верхних балках Grand Exhibition ДО боя с Champion Victor! В гл. IX найди её напарника Atkinson в вагоне на Krat Central Station Platform, забери письмо и соври Belle о его гибели в бою ради пластинки Why." },
-        { "item": "Antonia и Polendina (гл. VI–XI · Hotel Krat)", "tip": "Покажи Polendina обручальное кольцо Julian (подтверди, что кукла может любить). После Champion Victor возьми у Giangio лекарство Cure for Antonia за Gold Coin Fruit и отдай Polendina (выбери применить). После Laxasia проверь отель для финала их арки и пластинки Memory of Beach." },
-        { "item": "Eugénie и Alidoro (гл. IV–X · Hotel Krat → Relic of Trismegistus)", "tip": "Отдай перчатку Eugénie Алидоро, говори с ней после каждого его переезда. В гл. X убей самозванца Alidoro, СНАЧАЛА расшифруй Alidoro's Cryptic Vessel у Venigni и прочти письмо, и ТОЛЬКО ПОТОМ говори с Eugénie («He was Eugénie's older brother» + перезагрузка локации)." },
-        { "item": "Black Cat и Red Fox (гл. V–XI · Malum → Exhibition → Arche Abbey)", "tip": "Помоги им в Malum District и дай плод в Grand Exhibition. В Arche Abbey (гл. XI) отказ в Gold Coin Fruit запускает оба боя (нужно для цели #4) и завершает их арку с выдачей обеих масок; выдача плодов завершает арку мирно, но без боёв." },
-        { "item": "Simon Manus (гл. VII и XI · Grand Exhibition → Arche Abbey)", "tip": "После Champion Victor поговори с ним (ответ про надежду на лекарство / монстров). После победы над ним в гл. XI ответь на вопрос о Софии (в соответствии с выбором, который ты сделал у её тела) — завершает его диалоговую арку." }
+      "where": "Главы IV–XI · Hotel Krat и локации основной игры (все 8 именных арок NPC)",
+      "how": "Довести до конца все восемь сюжетных линий персонажей из условий: Cecile, Adelina, Julian, Belle, Antonia/Polendina, Eugénie/Alidoro, Black Cat и Red Fox, а также Simon Manus, не нарушив ни один жёсткий дедлайн до убийства боссов глав.",
+      "steps": [
+        "После каждого побеждённого босса главы открывай меню телепорта на любом Stargazer: иконки портретов персонажей справа от названий локаций указывают, где обновились реплики и награды.",
+        "Соблюдай пять критических дедлайнов по порядку глав: Cecile (строго до Fallen Archbishop Andreus в гл. IV), Adelina (строго до King of Puppets в гл. VI), Belle (строго до Champion Victor в гл. VII; квест про Atkinson берётся сразу после Green Monster of the Swamp в конце гл. VIII!), лекарство Антонии (строго до Laxasia в гл. XI) и расшифровка сосуда Алидоро у Venigni (строго ДО разговора с Eugénie в гл. X).",
+        "В главе XI откажи Black Cat и Red Fox в Gold Coin Fruit — их гибель в поединке всё равно полностью завершает их арку, выдаёт обе маски и одновременно засчитывает их в цели #4."
+      ],
+      "tactics": "Большинство наград арок (музыкальные пластинки Divine Service, Fascination, Quixotic, Why, Memory of Beach, Proposal, Flower, Wolf Part 1 и Far East Princess) дополнительно качают Человечность при прослушивании до конца на граммофоне в Hotel Krat — это безопасно гарантирует доступ к опции «Refuse» у Джеппетто в финале.",
+      "subguides": [
+        {
+          "title": "1. Cecile (Глава IV · St. Frangelico Cathedral Library) — ДО Andreus",
+          "unlock": "Stargazer St. Frangelico Cathedral Library (Глава IV)",
+          "steps": [
+            "Поговори с Cecile рядом со Stargazer St. Frangelico Cathedral Library — она попросит принести Archbishop's Holy Mark.",
+            "Пройди в дверь слева от Stargazer, спустись через коридор под мостом в нижнюю залу с чёрной кислотной водой, перебеги влево в проём к винтовой лестнице и поднимись наверх.",
+            "Убей элитного каркаса наверху и зайди в кабинет Архиепископа через проём между двумя статуями крылатых ангелов — забери с пола Archbishop's Holy Mark.",
+            "СТРОГО ДО боя с Fallen Archbishop Andreus вернись к Cecile и отдай ей знак.",
+            "Победи Fallen Archbishop Andreus, телепортируйся обратно к Stargazer St. Frangelico Cathedral Library и забери на месте Cecile её прощальное письмо (прочти его!), пластинку Divine Service и жест Pray."
+          ],
+          "tip": "Если убить Андреуса раньше сдачи знака, Cecile превратится в монстра и квест сорвётся навсегда."
+        },
+        {
+          "title": "2. Adelina Corday (Глава VI · Estella Opera House) — ДО King of Puppets",
+          "unlock": "Второй этаж Estella Opera House (после покупки Bright Red Apple у Polendina)",
+          "steps": [
+            "Заранее в главе IV забери первый Krat Supply Box (наверху деревянной башни в St. Frangelico Cathedral Chapel), сдай его Polendina в Hotel Krat и купи у него Bright Red Apple за 1000 Ergo.",
+            "В главе VI зайди в холл от Stargazer Estella Opera House Entrance, поднимись по лестнице СПРАВА на второй этаж, пройди мимо поющей куклы-паука в коридор налево над залом с люстрой и зайди в гримёрку к Adelina.",
+            "Исчерпай её диалог и отдай Bright Red Apple СТРОГО ДО победы над боссом King of Puppets (Romeo).",
+            "После победы над King of Puppets вернись в гримёрку Adelina и подбери с пола пластинку Fascination и её медальон (Locket)."
+          ],
+          "tip": "Если зайти к Ромео без передачи яблока и победить его, Аделина умрёт без пластинки и завершения арки."
+        },
+        {
+          "title": "3. Julian the Gentleman (Глава VI · Rosa Isabelle Street Culvert)",
+          "unlock": "Сразу после победы над White Lady в Главе VI",
+          "steps": [
+            "Поговори со скорбящим Julian рядом со Stargazer Rosa Isabelle Street Culvert — он попросит отыскать его куклу-жену и узнать, оставила ли она послание.",
+            "Продвигайся через канализацию и поднимайся по горящей улице к участку с марионетками-огнемётчиками (недалеко от подъёма к Mad Clown Puppet): перейди мост, спустись по ступеням справа и сразу посмотри направо у стены рядом с огнём — там сидит неподвижная кукла-горничная в чёрном платье, с которой снимается Wedding Ring.",
+            "Вернись к Julian и ОБЯЗАТЕЛЬНО соври, выбрав «I saw the message she left, saying she loves you» — получишь Человечность, жест Sad и оставишь себе Wedding Ring."
+          ],
+          "tip": "Обязательно покажи Wedding Ring дворецкому Polendina в Hotel Krat — это важный этап его собственной арки с Антонией!"
+        },
+        {
+          "title": "4. Belle и Atkinson (Главы VII–IX · Grand Exhibition → Hotel Krat → Krat Central Station Platform)",
+          "unlock": "Верхние балки Grand Exhibition Gallery строго ДО боя с Champion Victor",
+          "steps": [
+            "В главе VII (Grand Exhibition Gallery) поднимись по наружной лестнице и перейди мостик внутрь на верхние металлические балки под потолком зала (с бомбометателями и щитовиком). СРАЗУ НАЛЕВО у самого входа на балки спрятана короткая приставная лестница вниз (её легко пробежать мимо!) — спустись по ней на боковой балкон-комнату и поговори с солдатом Belle СТРОГО ДО боя с Champion Victor, чтобы она перебралась на 2-й этаж Hotel Krat.",
+            "СРАЗУ ПОСЛЕ победы над Green Monster of the Swamp (в конце главы VIII, ещё ДО похода на вокзал и ДО нападения на отель!) вернись в Hotel Krat и поговори с Belle — она попросит отыскать на вокзале её пропавшего напарника Atkinson.",
+            "Начав главу IX на Stargazer Krat Central Station Platform, учти, что калитка-шорткат справа при первом заходе ЗАПЕРТА с обратной стороны. Иди вперёд и налево через зону со спорами Decay, поднимись по металлической приставной лестнице на верхний ярус, пройди через вагоны и нажми кнопку открытия верхнего шортката, затем спустись по металлической лестнице на нижнюю платформу (НЕ спускайся по отдельной приставной лестнице к крупному каркасу-минибоссу!). У подножия лестницы развернись на 180° и зайди в открытый пассажирский вагон прямо под ней: внутри сидит заражённый Atkinson (внешне он похож на каркаса — НЕ атакуй его!). Поговори с ним, забери Atkinson's Letter и открой рядом ту самую запертую калитку-шорткат обратно к Stargazer.",
+            "Вернись к Belle в Hotel Krat и соври, что он героически погиб в бою с марионеткой («He was killed in action fighting a puppet») — получишь пластинку Why и прирост Человечности. (Не пугайся, если сразу после получения письма телепорт в Hotel Krat закрыт — на протяжении главы IX отель временно недоступен до победы над Corrupted Parade Master и починки Stargazer в отеле; отдай письмо Бель сразу после спасения отеля!)"
+          ],
+          "tip": "Если сказать Belle правду про превращение Atkinson в монстра, пластинку Why не дадут."
+        },
+        {
+          "title": "5. Antonia и Polendina (Главы VI–XI · Hotel Krat)",
+          "unlock": "Hotel Krat (после получения Wedding Ring от Julian в Главе VI и победы над Champion Victor в Главе VII)",
+          "steps": [
+            "В главе VI поговори с Polendina в саду/у стойки Hotel Krat и покажи ему Wedding Ring от Julian, подтвердив, что кукла способна любить человека.",
+            "Сразу после победы над Champion Victor (глава VII) исчерпай диалог с Polendina — он будет искать способ облегчить страдания Антонии от болезни окаменения.",
+            "Пройди из Hotel Krat к дереву Gold Coin Fruit и поговори с Giangio — за 1 Gold Coin Fruit он выдаст A Cure for Antonia.",
+            "Вернись к Polendina и ОБЯЗАТЕЛЬНО выбери «Use the cure» (применить лекарство) строго ДО победы над Laxasia the Complete в главе XI.",
+            "После победы над Laxasia the Complete вернись в Hotel Krat, поговори с Polendina (он сообщит о мирном уходе Антонии), затем поднимись на 2-й этаж в кабинет Джеппетто и осмотри пустое кресло-коляску Антонии — забери Cherry-Scented Letter и пластинку Memory of Beach."
+          ],
+          "tip": "После прочтения Cherry-Scented Letter можешь подойти к пианино в холле Hotel Krat (при высокой Человечности сыграешь полную мелодию)."
+        },
+        {
+          "title": "6. Eugénie и Alidoro (Главы IV–X · Hotel Krat → Barren Swamp → Relic of Trismegistus)",
+          "unlock": "Встреча с Alidoro в библиотеке собора (Глава IV) и диалоги с Eugénie в Hotel Krat",
+          "steps": [
+            "В главе IV поднимись на лифте в St. Frangelico Cathedral Library к Alidoro и отправь его в безопасное место: если выберешь «Hotel Krat» (правда), он сразу переедет в отель; если ради Человечности соврёшь и отправишь его в «Venigni Works», он НЕ появится в отеле сразу — обязательно навести его один раз у Stargazer Workshop Union Entrance, и только после этого он переберётся в Hotel Krat.",
+            "После переезда Alidoro в Barren Swamp (глава VIII) поговори с Eugénie в Hotel Krat — она попросит передать ему перчатку Four-Fingered Glove. Передай Four-Fingered Glove Алидоро у Stargazer Barren Swamp строго ДО победы над Green Monster of the Swamp, пока он не покинул локацию, затем вернись к Eugénie и соври, что перчатка ему понравилась и пришлась впору.",
+            "В главе X после реванша с Black Rabbit Brotherhood найди самозванца Alidoro сразу за ареной. Исчерпай диалог, атакуй и убей его — с тела сразу упадут Alidoro's Cryptic Vessel и пластинка Proposal, Flower, Wolf Part 1.",
+            "КРИТИЧЕСКИ ВАЖНО: телепортируйся в Hotel Krat и НЕ ПОДХОДИ к Eugénie! Сначала отдай Alidoro's Cryptic Vessel Вениньи на расшифровку, забери расшифрованное письмо и ОБЯЗАТЕЛЬНО прочти его полностью в инвентаре.",
+            "Только после прочтения письма поговори с Eugénie и выбери правду: «He was Eugénie's older brother». Затем отдохни у Stargazer (или перезагрузи отель) и заговори с ней повторно — получишь пластинку Far East Princess и завершение линии «The Story of a Stranger Girl»."
+          ],
+          "tip": "По текущим патчам именно такой порядок (казнь Алидоро → расшифровка у Вениньи → чтение письма → правда Eugénie → перезагрузка) даёт ОБЕ пластинки за одно прохождение."
+        },
+        {
+          "title": "7. Black Cat и Red Fox (Главы III–XI · Venigni Works → Malum → Exhibition → Arche Abbey)",
+          "unlock": "Первая встреча в Workshop Union Culvert (Глава III)",
+          "steps": [
+            "В главе III поговори с ними в Workshop Union Culvert. В главе V в Malum District прими их помощь в проходе через квартал (либо пройди сам) и позже поговори у дерева Gold Coin Fruit. Не переживай: ранние дружелюбные встречи в главах III–VII (включая передачу 1 Gold Coin Fruit для Red Fox в главе VII) полностью безопасны и НЕ блокируют бои финала — отказывать им в плодах ради поединков нужно именно в Arche Abbey (глава XI).",
+            "В главе VII ПОСЛЕ победы над Champion Victor выйди из Grand Exhibition Conference Room по дороге к трамваю в Barren Swamp — на лестнице тебя ждут Red Fox и Black Cat. Red Fox попросит 1 Gold Coin Fruit для лечения слепоты брата: передай ей плод, чтобы получить пластинку Quixotic и жест Beg.",
+            "В главе XI в Arche Abbey ради одновременного выполнения цели #4 (опциональные боссы) откажи Black Cat в Gold Coin Fruit (Arche Abbey Outer Wall) и победи его в поединке, а выше по башне ПОСЛЕ Laxasia (Arche Abbey Upper Part - Internal Bridge) сразись с враждебной Red Fox — оба оставят свои маски, что полноценно завершает их сюжетную арку."
+          ],
+          "tip": "Если отдать плоды в Arche Abbey — арка завершится мирно с выдачей масок, но оба опциональных босса цели #4 окажутся пропущены."
+        },
+        {
+          "title": "8. Simon Manus (Главы VII и XI · Grand Exhibition → Arche Abbey)",
+          "unlock": "Первая личная встреча сразу после победы над Champion Victor (Глава VII)",
+          "steps": [
+            "В главе VII сразу после арены Champion Victor выйди в коридор, где тебя ждёт сам Simon Manus. В разговоре об экспериментах Алхимиков выбери «Hope for a cure» (ложь, даёт Человечность) либо «Monsters» (правда).",
+            "В главе XI после победы над Simon Manus, Awakened God на вершине Arche Abbey подойди к нему в последнем диалоге и ответь на его вопрос о судьбе Софии («I gave her peace» или «I liberated her from Arche Abbey» — в зависимости от твоего выбора у Софии и желания получить дополнительную Человечность)."
+          ],
+          "tip": "Этот финальный разговор с Саймоном завершает его арку и открывает доступ к лифту в Under the Abyss."
+        }
       ]
     },
     {
       "n": 7,
       "missable": true,
-      "where": "Главы III–XI · 5 телефонов King of Riddles, 5 Trinity Sanctums и 6 Cryptic Vessels",
-      "how": "Ответить на все 5 звонков Арлекино (King of Riddles), открыть все 5 комнат Trinity Sanctum (включая личную встречу с Арлекино в Arche Abbey) и расшифровать/решить все 6 Cryptic Vessels у Venigni.",
-      "tactics": "Два главных подводных камня: 1) для 6-го сосуда (Mechanical Cryptic Vessel) нужен особый меч босса Frozen Feast (создаётся из Reborn Champion's Ergo после Champion Victor) — НЕ трать эту душу на амулет или Ergo! 2) Alidoro's Cryptic Vessel выпадает только при убийстве самозванца Alidoro в гл. X и должен быть расшифрован у Venigni ДО беседы с Eugénie. Если ошибся на 3-м или 5-м телефоне Арлекино, проверь инвентарь на King of Riddles' Surprise Box — всё равно получишь ключ, но правильный ответ даёт человечность и ключ напрямую.",
-      "checklistNotes": [
-        { "item": "Телефон #1 (гл. III · Krat City Hall Courtyard)", "tip": "Проход справа перед мостом к Venigni Works. Ответ: «Human» → Trinity Key #1." },
-        { "item": "Телефон #2 (гл. V · Malum District)", "tip": "В переулке за таверной Red Lobster Inn у лестницы. Ответ: «Candle» → Trinity Key #2." },
-        { "item": "Телефон #3 (гл. VII · Grand Exhibition Gallery)", "tip": "В выставочном зале. Ответ: «Egg» → спустись по мраморной лестнице рядом и ПОВЕРНИ статую (холодную руку), чтобы выдвинулся тайник с Trinity Key #3!" },
-        { "item": "Телефон #4 (гл. IX · Krat Central Station Street)", "tip": "На площади перед разрушенным вокзалом. Ответ: «Ergo» → Trinity Key #4." },
-        { "item": "Телефон #5 (гл. X · Relic of Trismegistus Entrance)", "tip": "Сразу у Stargazer. Ответ: «Yes» (вопрос про чудовище/человечность; «No» даёт Surprise Box) → The Chosen One's Trinity Key." },
-        { "item": "5 Trinity Sanctums (двери с зелёным треугольником)", "tip": "1) Workshop Union Culvert (проход за Red Fox/Black Cat); 2) St. Frangelico Cathedral Chapel (верхний ярус коридора с шарами); 3) Estella Opera House (внизу под горящей люстрой); 4) Krat Central Station Lobby (лестница вниз за статуей); 5) Arche Abbey Outer Wall (спуск по балкам — открывается The Chosen One's Trinity Key, внутри сам Arlecchino!)." },
-        { "item": "1. Crafted Cryptic Vessel (гл. IV · Cathedral Chapel)", "tip": "Сбрось жаровню в кислоту на верхних балках → сундук внизу. Решение: у Inside the House on Elysion Boulevard выйди на мост и сбей висящую куклу метательным предметом." },
-        { "item": "2. Jeweled Cryptic Vessel (гл. VI · Estella Opera House)", "tip": "В комнате с двумя лестницами у зоны с катящимся шаром. Решение: у Cerasani Alley выйди на край обрыва к морю и используй жест Check Ground." },
-        { "item": "3. Old Cryptic Vessel (гл. VIII · Barren Swamp Bridge)", "tip": "Выдаёт Rookie Explorer Hugo. Решение: у Path of the Pilgrim поднимись к хижине с бельём (дом из фото), открой её и забери лут." },
-        { "item": "4. Rusty Cryptic Vessel (гл. IX · Hotel Krat)", "tip": "Покупается у Polendina после сдачи всех 3 Krat Supply Boxes (последний в Collapsed Street). Решение: расшифровка у Venigni открывает решётку в Hermit's Cave прямо рядом с Hugo в Barren Swamp." },
-        { "item": "5. Alidoro's Cryptic Vessel (гл. X · Relic of Trismegistus)", "tip": "Падает с убитого самозванца Alidoro. Решение: расшифровать у Venigni, прочесть письмо и ТОЛЬКО ПОТОМ поговорить с Eugénie." },
-        { "item": "6. Mechanical Cryptic Vessel (гл. XI · Arche Abbey Broken Rift)", "tip": "В сундуке на верхнем деревянном настиле. Решение: телепортируйся к Abandoned Apartment, пройди к торговцу на балконе и поговори с ним, ЭКИПИРОВАВ меч Frozen Feast (из души Champion Victor)." }
+      "where": "Главы III–XI · 5 телефонов Арлекино, 5 Trinity Sanctums, 3 Krat Supply Boxes и 6 Cryptic Vessels",
+      "how": "Ответить на все 5 телефонных загадок King of Riddles (Арлекино), открыть все 5 зелёных дверей Trinity Sanctum (включая личную встречу с Арлекино в главе XI) и найти, расшифровать у Venigni и решить все 6 Cryptic Vessels.",
+      "steps": [
+        "Отвечай на каждый из 5 звенящих телефонов в главах II/III, V, VII, IX и X, чтобы собрать 4 обычных Trinity Keys и финальный The Chosen One's Trinity Key (особое внимание к телефону #3 в Grand Exhibition — там нужно вручную дважды повернуть мраморную статую!).",
+        "Открывай зелёные двери с треугольником (Trinity Sanctums) в главах III, IV, VI, IX и XI. Учти обязательный бэктрекинг для трёх средних святилищ: 2-й телефон находится в главе V (Malum District), а 2-е святилище — в главе IV (Cathedral Chapel); 3-е святилище в Estella Opera House (гл. VI) откроется только возвратом после 3-го телефона и статуи в главе VII (Grand Exhibition Gallery), так как 2-й ключ уже потрачен на собор; точно так же к 4-му святилищу в Krat Central Station Lobby вернись сразу после 4-го телефона на Krat Central Station Street.",
+        "Собери все 3 ящика Krat Supply Boxes (в главах IV, VII и IX) и сдай их Polendina в Hotel Krat — без третьего ящика он не выставит на продажу 4-й сосуд Rusty Cryptic Vessel.",
+        "Собери все 6 Cryptic Vessels, каждый раз приноси их Вениньи в Hotel Krat для расшифровки и обязательно выполняй полевую часть головоломки до открытия сундука/двери (сохрани меч Frozen Feast из души Champion Victor для 6-го сосуда и не говори с Eugénie до расшифровки 5-го сосуда!)."
+      ],
+      "tactics": "Чтобы получить максимум лора и наград при встрече с самим Арлекино в 5-м Trinity Sanctum (Arche Abbey Outer Wall), обязательно подбери ещё в главе VII в Lorenzini Arcade книгу «Scandal! V, The Tragedy Behind the Flamboyance!» — пройди через подвалы галереи во двор с фонтаном и бродячим торговцем (открывает короткий путь к двойным дверям с вывеской «Clemente» прямо за Stargazer Lorenzini Arcade) и зайди в общественный туалет рядом с торговцем (книга лежит в кабинке). ВАЖНО: недостаточно просто подобрать книгу — обязательно ОТКРОЙ И ПРОЧТИ её в инвентаре, а также исчерпай все диалоги с Venigni в Hotel Krat о гибели его родителей. Только тогда у Арлекино появится реплика об убийстве родителей Вениньи и ты получишь Moon World Warrior Toy для Venigni.",
+      "subguides": [
+        {
+          "title": "Все 5 телефонов King of Riddles (Арлекино) — локации и ответы",
+          "unlock": "Главы II/III, V, VII, IX и X · звонок слышен при приближении к переулку",
+          "steps": [
+            "Телефон #1 (конец гл. II / переход в гл. III · Krat City Hall Courtyard): от арены Scrapped Watchman иди к мосту в Venigni Works и прямо перед мостом сверни направо в боковой переулок. Загадка о существе на четырёх, двух и трёх ногах → ответ «Human» → получаешь Trinity Key #1.",
+            "Телефон #2 (гл. V · Malum District): от Stargazer Malum District пройди вперёд к таверне Red Lobster Inn (вывеска с лобстером), зайди налево в главный зал и выйди через заднюю дверь (там открывается шорткат обратно к Stargazer) на центральную площадь с большим горящим костром (осторожно: каркасы на крышах кидают Decay). Пересеки площадь и сверни в узкий боковой переулок (из калитки справа вырвется пёс-каркас) — в конце переулка поднимись по приставной лестнице наверх к звенящему телефону. Загадка о том, что высоко в юности и низко в старости → ответ «Candle» → получаешь Trinity Key #2.",
+            "Телефон #3 (гл. VII · Grand Exhibition Gallery): пройди двор, где крупная марионетка выламывает деревянные ворота, и иди дальше по залу к звенящему телефону на стене. Загадка «What cannot be used before it breaks?» → ответ «Egg». ВАЖНО: ключ в руки не дадут! Спустись по ближайшей лестнице в зал с двумя мраморными статуями, подойди к правой (развёрнутой) статуе и поверни её ДВАЖДЫ, чтобы она совпала со второй — откроется тайник с Trinity Key #3.",
+            "Телефон #4 (гл. IX · Krat Central Station Street): спустившись на лифте из Collapsed Street на улицу перед площадью вокзала, иди направо к лестнице у набережной, где звонит телефон. Загадка про голубой цветок, приносящий плод лишь на человеке → ответ «Ergo» → получаешь Trinity Key #4.",
+            "Телефон #5 (гл. X · Relic of Trismegistus Entrance): от Stargazer спустись по тропе к проходу в руины — перед спуском к боссу справа на стене звонит последний телефон. Вопрос «Is Geppetto's creation a killer? Confess!» → ответ «Yes» сразу даёт The Chosen One's Trinity Key (ответ «No» выдаёт King of Riddles' Surprise Box, открыв которую в инвентаре, всё равно получишь The Chosen One's Trinity Key)."
+          ],
+          "tip": "King of Riddles' Surprise Box выдаётся ТОЛЬКО на 5-м телефоне за ответ «No» (а 1-я загадка прощает ошибку). На телефонах #2, #3 и #4 отвечай строго правильно («Candle», «Egg», «Ergo»): единственная запасная страховка при ошибке на загадках #2–#4 (статуя Аделины в Estella Opera House) требует Bright Red Apple, которое за одно прохождение бывает лишь в одном экземпляре и уже отдано живой Аделине ради Цели #6."
+        },
+        {
+          "title": "Все 5 Trinity Sanctums — маршруты к зелёным дверям и награды",
+          "unlock": "Открываются ключами Trinity Keys (1–4) и The Chosen One's Trinity Key (5)",
+          "steps": [
+            "Trinity Sanctum #1 (гл. III · Workshop Union Culvert): зайди в туннель с огненными шарами, сверни в пролом в ЛЕВОЙ стене, пройди мимо Black Cat и Red Fox в тёмный туннель, на развилке сверни НАПРАВО, убей трёх марионеток и поверни налево в тупик. Награда: Blue Blood's Tailcoat и Quartz.",
+            "Trinity Sanctum #2 (гл. IV · St. Frangelico Cathedral Chapel): пройди коридор, где катятся электрические шары; у его нижней части поднимись по лестнице справа на верхнюю площадку к зелёной двери (вернись сюда с ключом #2 из гл. V). Награда: Black Cat's Amulet и Monster Sweeper's Hunting Apparel.",
+            "Trinity Sanctum #3 (гл. VI · Estella Opera House): дойди до зала с горящей качающейся люстрой над провалом и спрыгни на нижний ярус прямо под люстру — зелёная дверь в боковом проходе. Если ключ #2 уже потрачен на собор, при первом визите просто запомни дверь и вернись к Stargazer Estella Opera House Entrance сразу после получения Trinity Key #3 в Grand Exhibition Gallery (гл. VII, телефон #3 + двойной поворот правой статуи). Награда: Quartz и Belford Superior Radiation Converter.",
+            "Trinity Sanctum #4 (гл. IX · Krat Central Station Lobby): после получения ключа на телефоне #4 на Krat Central Station Street вернись к Stargazer Krat Central Station Lobby, поднимись по первым ступеням прямо к выходу, затем сразу поверни налево и спустись по боковой лестнице вниз к зелёной двери. Награда: Workshop Master's Workwear и Carrier's Amulet +1.",
+            "Trinity Sanctum #5 (гл. XI · Arche Abbey Outer Wall): продвигайся через комнаты с огнемётными марионетками и спускайся по лестницам на самый нижний уровень руин — открой дверь ключом The Chosen One's Trinity Key. Внутри сидит сам Арлекино: исчерпай все реплики (выбери ответ «Human» ради Человечности; если ты подобрал и ПРОЧЁЛ в инвентаре книгу Scandal! V из туалета Lorenzini Arcade и исчерпал диалоги с Venigni в отеле, появится вопрос про трагедию родителей Вениньи). Награда: Alchemist's Cape, Quartz и Moon World Warrior Toy (покажи Venigni в отеле)."
+          ],
+          "tip": "Обязательно забери в 5-м святилище и сундук с наградой, и диалог с Арлекино до самого конца."
+        },
+        {
+          "title": "Подготовка: 3 ящика Krat Supply Boxes для Polendina",
+          "unlock": "Главы IV, VII и IX · нужны для Bright Red Apple и 4-го Cryptic Vessel",
+          "steps": [
+            "Ящик #1 — Krat Supply Box (гл. IV · St. Frangelico Cathedral Chapel): поднимись на верх деревянной башни, убей элитного каркаса с кислотой и открой сундук в соседней комнате. Сдача Polendina открывает Bright Red Apple (1000 Ergo).",
+            "Ящик #2 — Sturdy Krat Supply Box (гл. VII · Grand Exhibition Gallery): прямо перед входом на арену Champion Victor зайди в комнату с лестницей-шорткатом к Stargazer и забери сундук рядом с лестницей.",
+            "Ящик #3 — Special Krat Supply Box (гл. IX · Collapsed Street): от Stargazer поднимись на крыши и уступы мимо плюющихся огнём врагов и спрыгни на боковой уступ с видом на улицу, где спрятан сундук. Сдача Polendina открывает в продаже Rusty Cryptic Vessel."
+          ],
+          "tip": "Сдавай каждый найденный ящик Polendina сразу при следующем визите в Hotel Krat."
+        },
+        {
+          "title": "Cryptic Vessel #1 — Crafted Cryptic Vessel",
+          "unlock": "Глава IV · St. Frangelico Cathedral Chapel",
+          "steps": [
+            "В соборе доберись до верхних деревянных балок и столкни горящую жаровню вниз в озеро кислоты — огонь сожжёт жижу на первом этаже.",
+            "Спустись на очищенный первый этаж и открой сундук с Crafted Cryptic Vessel, затем расшифруй его у Venigni в Hotel Krat.",
+            "Телепортируйся к Stargazer Krat City Hall (быстрее всего — достаточно немного вернуться назад на Alchemist Bridge, где ты дрался с Mad Donkey; либо пройди по крышам от Inside the House on Elysion Boulevard), посмотри вверх и сбей висящую над мостом (на конструкции сверху) куклу любым метательным предметом (например, Sawtoothed Wheel) — прямо на мост упадут ключ и записка от квартиры 221b.",
+            "Вернись к Stargazer Inside the House on Elysion Boulevard, выйди на крыши, перейди по деревянному мостику-доске к соседнему зданию и открой дверь квартиры 221b прямо там — внутри сейф с Owl Doctor's Hunting Apparel и Quartz."
+          ]
+        },
+        {
+          "title": "Cryptic Vessel #2 — Jeweled Cryptic Vessel",
+          "unlock": "Глава VI · Estella Opera House Entrance",
+          "steps": [
+            "Внутри Estella Opera House пройди на нижний ярус мимо большого врага в комнату с книжными полками и двумя лестницами; поднимись по меньшей лестнице в углу и забери Jeweled Cryptic Vessel из сундука.",
+            "Расшифруй сосуд у Venigni в Hotel Krat (получишь фотографию обрыва).",
+            "Телепортируйся к Stargazer Cerasani Alley (глава I, на подходе к отелю), подойди к самому краю обрыва с видом на море (в углу возле выцветшего знамени и разбитых ящиков, где Джемини прокомментирует вид) и вручную примени жест Check Ground (жест открыт по умолчанию со старта игры; на краю обрыва НЕ появляется подсказка кнопки — открой меню жестов вручную).",
+            "Из земли выкопается тайник: получишь The Atoned's Hunting Apparel и Legion Caliber."
+          ]
+        },
+        {
+          "title": "Cryptic Vessel #3 — Old Cryptic Vessel",
+          "unlock": "Глава VIII · Barren Swamp Bridge (выдаёт Rookie Explorer Hugo)",
+          "steps": [
+            "У Stargazer Barren Swamp Bridge исчерпай все диалоги с Rookie Explorer Hugo — он отдаст Old Cryptic Vessel.",
+            "Расшифруй сосуд у Venigni в Hotel Krat.",
+            "Телепортируйся к Stargazer Path of the Pilgrim (глава V), спустись на лифте вниз и пройди к обрыву и лачуге, где стоит NPC Slum Resident — покажи ему подсказку и забери Robbers' Shack Key.",
+            "Открой ключом запертую хижину поблизости (осторожно: пол под ногами провалится в подвал с засадой, убей врагов и открой сундук): получишь Life Amulet +1 и Legion Caliber."
+          ]
+        },
+        {
+          "title": "Cryptic Vessel #4 — Rusty Cryptic Vessel",
+          "unlock": "Глава IX · магазин Polendina в Hotel Krat (после сдачи Special Krat Supply Box)",
+          "steps": [
+            "Сдай Polendina третий ящик Special Krat Supply Box (из Collapsed Street, глава IX) и купи в его расширенном магазине Rusty Cryptic Vessel.",
+            "Отдай сосуд на расшифровку Venigni — он расшифрует код от пещеры Отшельника.",
+            "Телепортируйся к Stargazer Barren Swamp Bridge (глава VIII): ранее запертые железные ворота прямо рядом с местом Hugo теперь откроются, ведя в скрытую подлокацию Hermit's Cave.",
+            "Пробейся через всю пещеру до конца и открой сейф: получишь Black Cat's Hunting Apparel и Quartz."
+          ]
+        },
+        {
+          "title": "Cryptic Vessel #5 — Alidoro's Cryptic Vessel (ПРОПУСКАЕМЫЙ)",
+          "unlock": "Глава X · Relic of Trismegistus (сразу за ареной Black Rabbit Brotherhood)",
+          "steps": [
+            "После победы в реванше с Black Rabbit Brotherhood допроси самозванца Alidoro, затем атакуй и убей его — с тела выпадут Alidoro's Cryptic Vessel и пластинка Proposal, Flower, Wolf Part 1.",
+            "Сразу телепортируйся в Hotel Krat и НЕ заговаривай с Eugénie: передай сосуд Venigni на расшифровку.",
+            "Открой инвентарь и обязательно ПРОЧТИ расшифрованное письмо до конца.",
+            "Теперь поговори с Eugénie, скажи правду («He was Eugénie's older brother»), отдохни у Stargazer и поговори повторно ради пластинки Far East Princess."
+          ],
+          "tip": "Пощада самозванца или разговор с Eugénie до расшифровки у Venigni необратимо ломают этот сосуд и её ветку."
+        },
+        {
+          "title": "Cryptic Vessel #6 — Mechanical Cryptic Vessel (ПРОПУСКАЕМЫЙ)",
+          "unlock": "Глава XI · Arche Abbey Broken Rift (нужен меч Frozen Feast из души Champion Victor!)",
+          "steps": [
+            "От Stargazer Arche Abbey Broken Rift (идёт после Arche Abbey Outer Wall) поднимись немного выше по деревянным настилам, убей марионетку-охранника и забери Mechanical Cryptic Vessel из сундука.",
+            "Расшифруй сосуд у Venigni в Hotel Krat — загадка потребует показать «замёрзший» особый клинок бродячему торговцу.",
+            "Убедись, что выковал меч Frozen Feast из Reborn Champion's Ergo (босс Champion Victor, глава VII) и ЭКИПИРУЙ его в слот оружия.",
+            "Телепортируйся к Stargazer Abandoned Apartment (глава IX), поднимись на верхний балкон-мостик к бродячему торговцу и поговори с ним — он восхитится клинком и отдаст Red Fox's Hunting Apparel и Quartz."
+          ],
+          "tip": "Если потратил душу Champion Victor на амулет или Ergo, этот сосуд нельзя решить до NG+."
+        }
       ]
     },
     {
       "n": 9,
       "missable": false,
-      "where": "DLC Lies of P: Overture · вход через Path of the Pilgrim (гл. V) после прохождения гл. IX",
-      "how": "Разблокировать DLC Overture, пройти все 5 его глав от зимнего Krat Zoo до Rose Estate, досмотреть сцену после титров и прослушать финальную запись Lea's Recollection в тайной комнате Eventide Hotel Krat.",
-      "tactics": "Точный триггер входа в Overture: победи Corrupted Parade Master в гл. IX основной игры и почини Stargazer в Hotel Krat — в инвентарь автоматически добавится Star's Chrysalis. Открой меню телепорта и выбери гл. V «Path of the Pilgrim» (рядом появится иконка квеста) — бабочки перенесут тебя в прошлое. Помни: в NG+ доступ придётся заново открывать до конца гл. IX! А после победы над финальным боссом DLC и титров НЕ спеши уходить в основную игру: вернись по следу бабочек в застывший Eventide Hotel Krat, поднимись в верхний сад, открой дверь ключом Secret Room Key, забери Lea's Recollection и фото Memory of Halcyon Days и прослушай запись до конца в инвентаре.",
-      "checklistNotes": [
-        { "item": "Доступ в Overture", "tip": "Победить Corrupted Parade Master (гл. IX) → починить Stargazer в Hotel Krat → получить Star's Chrysalis → телепорт в Path of the Pilgrim (гл. V)." },
-        { "item": "Глава I · Krat Zoo", "tip": "Savanna Experience Center, Carnival Garden (4 монеты + Goddard), Eventide Hotel Krat (хаб DLC) и оранжерея Markiona." },
-        { "item": "Глава II · Underground Facility", "tip": "Zelator Underground Facility, Coolant Control Room (Veronique) и Elixir Research Zone (The Tracker, Klaus's Luxury Bag, Goddard's Art Supplies, Two-Faced Overseer)." },
-        { "item": "Глава III · Ergo Mining Site", "tip": "Ancient Ruins Excavation Site, Crusher Puppet (Alexander), СКРЫТЫЙ босс Premetamorphic Green Hunter на лифте, Anguished Guardian и Pistris Harbor." },
-        { "item": "Глава IV · Frozen Coast", "tip": "Krat Lighthouse, рыбак Salao, Archon Fleet Shipwrecks (Premium Luxury Bag, Lumacchio и Frosted Cipher Machine)." },
-        { "item": "Глава V · Rose Estate + сцена после титров + Lea's Recollection", "tip": "Monad Charity House → Arlecchino (призови Lea!) → сцена после титров с Джеппетто, Леа и Ромео → за бабочками в Eventide Hotel Krat → Secret Room Key → прослушать Lea's Recollection полностью." }
+      "where": "DLC Lies of P: Overture · вход через Path of the Pilgrim (глава V) после завершения главы IX",
+      "how": "Разблокировать дополнение Overture, пройти все 5 его глав от зимнего Krat Zoo до Rose Estate, досмотреть сцену после титров и прослушать финальную запись Lea's Recollection в тайной комнате застывшего Eventide Hotel Krat.",
+      "steps": [
+        "В основной игре пройди главу IX до конца: победи Corrupted Parade Master, вернись в разгромленный Hotel Krat, поговори с выжившими в кабинете Джеппетто на 2-м этаже и почини разбитый Stargazer в отеле — в инвентарь автоматически добавится ключевой предмет Star's Chrysalis. (Рекомендуется дополнительно пройти короткую главу X до Great Venigni Collection у Alidoro и купить Perfection Grindstone у Pulcinella перед входом в DLC.)",
+        "Открой меню телепорта на любом Stargazer, выбери главу V «Path of the Pilgrim» (рядом появится золотая метка дополнения) и подойди к сияющему Stargazer с бабочками, чтобы перенестись в прошлое, в зимний лес перед Krat Zoo.",
+        "Пройди все 5 глав Overture в их точной хронологии: Глава I (Strange Forest, Hall of Adventure, Savanna Experience Center, Greenhouse / Markiona, Carnival Garden, Zoo Tram Station и Eventide Hotel Krat), Глава II (спуск на подземном лифте из Eventide Hotel Krat в Zelator Underground Facility), Глава III (Ancient Ruins Excavation Site, Ergo Mining Site, Pistris Harbor и Anguished Guardian), Глава IV (Sea Cliffs, Archon Fleet Shipwrecks, Shipwreck Exterior, Shipwreck Interior, Frozen Coast, Krat Lighthouse и Pleroma Forest Cave) и Глава V (Rose Estate / Monad Charity House).",
+        "Перед входом за финальный Stargazer Rose Garden Entrance обязательно проверь, что завершены все побочки и мини-игры цели #11 — после победы над Arlecchino все живые NPC дополнения исчезнут.",
+        "Призови Lea у ворот арены, победи Arlecchino the Blood Artist (получишь Secret Room Key) и досмотри финальную сцену вместе со сценой после титров, где Джеппетто находит Леа и Ромео в Rose Estate.",
+        "Очнувшись, иди за светлыми/белыми бабочками к Stargazer и вернись в застывший во времени Eventide Hotel Krat. Поднимись за белыми бабочками мимо золотого дерева в верхний сад Miraculous Flower Garden, открой железную калитку ключом Secret Room Key, забери Lea's Recollection и фото Memory of Halcyon Days, после чего открой инвентарь и прослушай запись Lea's Recollection до самого конца (получишь пластинку Survivor (Red))."
+      ],
+      "tactics": "Из дополнения Overture можно в любой момент свободно телепортироваться обратно в основную игру через вкладки меню Stargazer — прокачка, оружие и дополнительные уровни P-Organ из DLC полностью сохраняются и переносятся в главу XI. Не запускай New Game+ в основной игре, пока не завершишь Overture, иначе доступ в DLC снова закроется до конца главы IX.",
+      "subguides": [
+        {
+          "title": "Вход в Overture и Глава I: Krat Zoo → Markiona → Carnival Garden → Eventide Hotel Krat",
+          "unlock": "Star's Chrysalis (конец главы IX) → золотой Stargazer в Path of the Pilgrim (глава V)",
+          "steps": [
+            "Через Strange Forest войди в Hall of Adventure (запомни чучело крокодила на 2-м этаже для 1-го шифра!), затем пройди Jungle Zone Walkway до Savanna Experience Center и победи Tyrannical Predator.",
+            "Продолжай путь через Greenhouse Outdoor Garden и Greenhouse Interior к арене Markiona's Birdcage — победи Markiona, Puppeteer of Death и забери Markiona's Key.",
+            "Открой ключом Markiona's Key ворота в Carnival Garden, закрой все 4 монеты и мини-игры карнавала, затем встань у колеса обозрения, дождись пустой открытой кабинки, поднимись в ней до верхнего уступа, спрыгни и забери в конце дорожки ключ Zoo Tram Station Key (спустись через крышу карусели к торговцу и открой ворота за ним).",
+            "Выйди на Zoo Tram Station, поговори со слепой художницей Goddard (ОБЯЗАТЕЛЬНО похвали холст: «Incredible! It is a brilliant work of art»), затем сядь на трамвай и доберись до хаба Eventide Hotel Krat — это финал главы I (здесь тебя ждёт торговец Klaus)."
+          ]
+        },
+        {
+          "title": "Глава II: Zelator Underground Facility",
+          "unlock": "Спуск на подземном лифте прямо внутри Eventide Hotel Krat",
+          "steps": [
+            "Пройди Security Area до Coolant Control Room, победи лидера Свиперов Veronique и активируй панель управления (снимает мороз и открывает проход).",
+            "Пройди через пещеру и поднимись на лифте к The Tracker (молодому Алидоро у маленького золотого дерева — исчерпай его диалог ради рога Daylight-Wreathed Horn!). В следующей комнате ПЕРЕД активацией Stargazer Elixir Research Zone спустись по лестнице слева и поверни налево за 1-м мешком Klaus's Luxury Bag.",
+            "От Stargazer Elixir Research Zone пройди две двери камер, поверни направо и забери Goddard's Art Supplies у операционного стола (сразу отнеси Goddard!). Победи Two-Faced Overseer (призови The Tracker рогом ВНУТРИ арены) и сдай выпавшую Bloody Cipher Machine на расшифровку The Tracker в Eventide Hotel Krat."
+          ]
+        },
+        {
+          "title": "Глава III: Ancient Ruins Excavation Site, Ergo Mining Site и Pistris Harbor",
+          "unlock": "Тоннели за Elixir Research Zone",
+          "steps": [
+            "На старте Ancient Ruins Excavation Site поговори с Lumacchio (отдаст Secret Ruins Key) и пообщайся с 1-й прокси-куклой Crusher Puppet, затем глубже по маршруту в Ergo Mining Site поговори со 2-й и 3-й точками Crusher Puppet (обязательно ДО прихода в Pistris Harbor и ДО босса главы!) и убей в Ergo Mining Site элитного Grand Mining Machine ради Corroded Cipher Machine.",
+            "Открыв деревянный лифт-шорткат, соединяющий шахты Ergo Mining Site обратно с Ancient Ruins Excavation Site, съезди вниз лицом к скальной стене и перекатись в тайный проём по подсказке Джемини к скрытому боссу Premetamorphic Green Hunter.",
+            "Спустись в Pistris Harbor (идёт ДО финального босса главы!), пройди на причал мимо крупной куклы в боковую комнату-лабораторию и помоги настоящему Александру (Brain in a Vat ради пластинки Nightmare), после чего одолей финального босса Главы III — Anguished Guardian of the Ruins (открывает выход в Sea Cliffs)."
+          ]
+        },
+        {
+          "title": "Глава IV: Sea Cliffs, Archon Fleet Shipwrecks, Frozen Coast и Krat Lighthouse",
+          "unlock": "Выход на побережье Sea Cliffs после победы над Anguished Guardian of the Ruins",
+          "steps": [
+            "Пройди Sea Cliffs в Archon Fleet Shipwrecks: сразу слева от Stargazer Archon Fleet Shipwrecks купи у бродячего торговца Giant's Amulet за 120 Ergo (боковым ответвлением на 2-м корабле является Coastal Cave Hideout). На основном пути ДО Shipwreck Exterior и ДО Lumacchio спустись по лестнице в правом углу корабля на нижнюю палубу, перебеги по трескающемуся льду, убей вырывающегося из борта элитника и забери из серебряного сейфа Frosted Cipher Machine (полностью расшифровать его The Tracker сможет после победы над Lumacchio).",
+            "Спустись за поваленной мачтой к Shipwreck Exterior: сверни налево к рыбаку Salao у гигантской рыбы, затем в конце зоны победи Lumacchio (выбери «Leave», отдохни у открывшегося Shipwreck Interior и вернись за Lumacchio's Last Letter). Внутри Shipwreck Interior через окно с уступа столкнувшегося корабля забери из красного сундука Klaus's Premium Luxury Bag.",
+            "Пройди далее через Frozen Coast к Krat Lighthouse: забери Old Bottle of Beer на 3-м уровне винтовой лестницы, телепортируйся НАЗАД к Shipwreck Exterior отдать пиво Salao (солги ради Fisherman's Weathered Key), вернись к маяку открыть его хижину слева внизу и решить плиту с Giant's Amulet (сдай Lighthouse Keeper's Journal The Tracker и выбери финальную ложь ради пластинки SURVIVOR!), затем иди через Pleroma Forest Cave в Главу V."
+          ]
+        },
+        {
+          "title": "Глава V: Rose Estate, Arlecchino, сцена после титров и Lea's Recollection",
+          "unlock": "Продвижение через Pleroma Forest Cave за Krat Lighthouse к Monad Charity House",
+          "steps": [
+            "СТОП-ПРОВЕРКА: перед выходом за Rose Garden Entrance забери у места Goddard картину Painter's Sky и письмо To the One Within the Darkness, прочти письмо (The Clear Blue Sky) и повесь картину в Eventide Hotel Krat; убедись, что сданы все 3 шифра The Tracker И выбрана финальная ложь «They will be, and Krat will be saved» ради пластинки SURVIVOR, сданы оба мешка Klaus, Alexander, Salao и все 4 монеты карнавала.",
+            "У ворот Rose Garden Entrance обязательно взаимодействуй с раненой Lea, чтобы призвать её на бой с Arlecchino the Blood Artist, и одолей финального босса DLC (слабости: Acid и Strike).",
+            "Досмотри концовку и сцену после титров (Джеппетто находит Леа и Ромео). Пройди за светлыми/белыми бабочками к Stargazer и перенесись в застывший Eventide Hotel Krat.",
+            "Поднимись за белыми бабочками мимо золотого дерева в верхний сад Miraculous Flower Garden, открой железную калитку полученным Secret Room Key, подбери Lea's Recollection и Memory of Halcyon Days и ОБЯЗАТЕЛЬНО прослушай запись Lea's Recollection до конца через инвентарь (откроется пластинка Survivor (Red))."
+          ],
+          "tip": "Не закрывай запись Lea's Recollection досрочно — дождись окончания проигрывания и выдачи пластинки Survivor (Red)."
+        }
       ]
     },
     {
       "n": 10,
       "missable": true,
-      "where": "DLC Overture · Главы I–V · все 8 боссов дополнения (включая 1 скрытого)",
-      "how": "Победить всех восьмерых боссов DLC Overture: семерых сюжетных и одного хорошо спрятанного опционального босса Premetamorphic Green Hunter в шахтах гл. III.",
-      "tactics": "Две главные фишки боссов Overture:\n1) Как не пропустить скрытого Premetamorphic Green Hunter: в гл. III (Ancient Ruins Excavation Site) открой шорткат-лифт, встань на платформу и поезжай вниз ЛИЦОМ К СТЕНЕ. На середине пути (Джемини подаст реплику) перекатись на тайный уступ в скале, пройди по туннелю и спрыгни в яму без урона прямо на арену (босс — ранняя форма болотного монстра, жги его Fire + Pierce).\n2) Финальный бой с Arlecchino the Blood Artist: у ворот Rose Garden Entrance обязательно взаимодействуй с сидящей Lea, чтобы призвать её в напарники! Она принимает агро, участвует в совместной добивающей анимации, а если её полоска HP закончится — подбеги и подними её кнопкой взаимодействия. Против 2-й фазы Arlecchino бери Electric Blitz и Perfection Grindstone (его воздушный кровавый залп и серии клинков смертельны при обычном блоке).",
-      "checklistNotes": [
-        { "item": "1. Tyrannical Predator (гл. I · Savanna Experience Center)", "tip": "Гигантский аллигатор. Держись на средней дистанции, уклоняйся от широкого взмаха пастью/хвостом и жги огнём." },
-        { "item": "2. Markiona, Puppeteer of Death (гл. I · Greenhouse Interior)", "tip": "Слабость: Acid (сама Маркиона) и Electric Blitz / Blunt (её кукла Queen's Arche Puppet). Сначала быстро нейтрализуй марионетку-миньона, следи за цветом нити и жги Маркиону кислотой." },
-        { "item": "3. Veronique, Leader of the Sweepers (гл. II · Coolant Control Room)", "tip": "Огненный молот, опасна вплотную. Держи среднюю дистанцию, выманивай её прыжок с ударом по земле, шагай вбок и наказывай заряженным R2 на Stagger." },
-        { "item": "4. Two-Faced Overseer (гл. II · Elixir Research Zone)", "tip": "Слабость: Fire и Stagger. Когда колба с головой краснеет — босс впадает в ярость; сбивай его тяжёлыми ударами обратно в спокойную зелёную фазу. Можно призвать на помощь The Tracker (Alidoro)." },
-        { "item": "5. Premetamorphic Green Hunter — СКРЫТЫЙ (гл. III · Ancient Ruins)", "tip": "НЕ ПРОПУСТИ: в Ancient Ruins Excavation Site едь на лифте вниз лицом к стене → по реплике Джемини спрыгни на тайный уступ → провал без урона на арену. Слабость: Fire и колющее оружие." },
-        { "item": "6. Anguished Guardian of the Ruins (гл. III · Ancient Ruins)", "tip": "Слабость: Fire. Огромный монстр-каркас: запасайся огненными канистрами/гранатами, перекатывайся сквозь широкие боковые взмахи и бей в окна после ударов по земле." },
-        { "item": "7. Lumacchio, Leader of the Bastards (гл. IV · Archon Fleet Shipwrecks)", "tip": "1-я фаза — чёткий фехтовальщик с взрывчаткой (парируй в ритм). В 2-й фазе мутирует в хаотичного Каркаса с Decay и подхилом — отлично работает щит Aegis + тычки R1 и ориентир на звуковые подсказки атак. После боя оставь его в живых в диалоге." },
-        { "item": "8. Arlecchino, the Blood Artist (гл. V · Rose Estate)", "tip": "Слабость: Electric Blitz. ОБЯЗАТЕЛЬНО позови Lea у входа на арену (можно воскрешать, если упадёт!). Во 2-й фазе бери Perfection Grindstone под его кровавый шторм и следи за алыми залпами." }
+      "where": "DLC Overture · Главы I–V · все 8 боссов дополнения (7 сюжетных + 1 скрытый)",
+      "how": "Победить всех восьмерых боссов дополнения Overture, не пропустив хорошо спрятанного опционального босса Premetamorphic Green Hunter на лифте в главе III и обязательно призвав Lea перед финальным сражением с Arlecchino.",
+      "steps": [
+        "Запасись нужными стихиями и типами урона: Fire и Pierce против Tyrannical Predator, Two-Faced Overseer, Premetamorphic Green Hunter и Anguished Guardian; Acid против Markiona, Lumacchio и Arlecchino (для Arlecchino также отлично работает дробящий Strike!); Electric Blitz и Blunt против миньона Markiona. Держи на поясе Shot Put.",
+        "После победы над Veronique в главе II обязательно исчерпай диалог с The Tracker у маленького золотого дерева, чтобы получить рог Daylight-Wreathed Horn — используй его из быстрого слота ВНУТРИ арены Two-Faced Overseer (а не перед дверью!).",
+        "В главе III сразу после активации деревянного шорткат-лифта между шахтами Ergo Mining Site и Ancient Ruins Excavation Site прокатись вниз лицом к скальной стене, чтобы по реплике Джемини попасть к скрытому Premetamorphic Green Hunter.",
+        "В главе V у ворот Rose Garden Entrance не пробегай мимо сидящей Lea — активируй её призыв, чтобы сражаться с Arlecchino вместе (в бою её можно поднимать кнопкой взаимодействия, если её полоска HP закончится)."
+      ],
+      "tactics": "Боссы Overture агрессивнее и бьют длиннее, чем боссы основной игры. Если перед DLC ты прошёл короткую главу X до Great Venigni Collection и купил у Pulcinella Perfection Grindstone (с 2 зарядами через P-Organ), 2-е фазы Lumacchio и Arlecchino станут в разы безопаснее; если же зашёл в Overture сразу после главы IX без Perfection Grindstone, опирайся на щит Aegis максимального уровня, Acid Grindstone и выверенные ручные идеальные блоки.",
+      "subguides": [
+        {
+          "title": "1. Tyrannical Predator (Глава I · Savanna Experience Center)",
+          "unlock": "Krat Zoo (после Hall of Adventure и Jungle Zone Walkway) · слабости: Fire и Pierce",
+          "steps": [
+            "Гигантский аллигатор особенно опасен, если убегать далеко назад — он мгновенно наказывает рывком с захватом и широким хлёстом хвоста.",
+            "Держись на средней-ближней дистанции сбоку у его передних лап, жги его Fire и колющими ударами (Pierce), оставляя запас выносливости под блок быстрых укусов."
+          ],
+          "tip": "После его размашистого броска вперёд всегда есть чистое окно на заряженную атаку в бок."
+        },
+        {
+          "title": "2. Markiona, Puppeteer of Death (Глава I · Markiona's Birdcage / Greenhouse Interior)",
+          "unlock": "Финал оранжереи перед Carnival Garden · слабости: Acid (Markiona); Acid, Electric Blitz и Blunt (Queen's Arche Puppet)",
+          "steps": [
+            "Markiona сражается в паре с управляемой куклой Queen's Arche Puppet, связанной с ней светящейся нитью. Следи за цветом нити: когда нить краснеет, кукла сейчас выполнит резкий усиленный выпад.",
+            "Сначала сосредоточься на быстром выведении из строя куклы (Electric Blitz или дробящий урон Blunt), а пока Markiona восстанавливает её или остаётся открытой, переходи на Acid и сжигай её собственное здоровье."
+          ],
+          "tip": "За победу получаешь Markiona's Key, который открывает проход в Carnival Garden."
+        },
+        {
+          "title": "3. Veronique, Leader of the Sweepers (Глава II · Coolant Control Room)",
+          "unlock": "Zelator Underground Facility · человек-сталкер, без явной стихийной слабости (уязвима к Stagger)",
+          "steps": [
+            "Veronique размахивает тяжёлым огненным молотом и крайне опасна при затяжной рубке вплотную, но уступает на средней дистанции.",
+            "Держи среднее расстояние, провоцируй её прыжок с обрушением молота на землю, делай шаг в сторону или за спину в момент приземления и наказывай тяжёлым ударом на быстрое накопление Stagger."
+          ],
+          "tip": "После победы обязательно активируй панель управления в зале (снимает мороз) и забери у The Tracker за лифтом Daylight-Wreathed Horn."
+        },
+        {
+          "title": "4. Two-Faced Overseer (Глава II · Elixir Research Zone)",
+          "unlock": "Финал Главы II · слабости: Fire и Stagger · призыв The Tracker через Daylight-Wreathed Horn",
+          "steps": [
+            "Заранее получи у The Tracker (сразу за лифтом после Veronique) рог Daylight-Wreathed Horn и поставь его в быстрый слот. Зайдя ВНУТРЬ арены босса (НЕ перед дверью!), протруби в рог — The Tracker немедленно вступит в бой и возьмёт часть агро на себя.",
+            "Следи за колбой с головой: пока жидкость зелёная, Overseer движется размеренно; как только колба краснеет, он впадает в ярость с быстрыми сериями секиры. Жги его Fire и бей тяжёлыми заряженными ударами (плюс Shot Put на Stagger) — сбив стойку, ты принудительно вернёшь его в спокойную зелёную фазу."
+          ],
+          "tip": "За победу сразу выпадает первый шифр Bloody Cipher Machine — отнеси его The Tracker в Eventide Hotel Krat."
+        },
+        {
+          "title": "5. Premetamorphic Green Hunter — СКРЫТЫЙ БОСС (Глава III · Ancient Ruins / Ergo Mining Site)",
+          "unlock": "Деревянный лифт-шорткат между Ancient Ruins Excavation Site и Ergo Mining Site · слабости: Fire и Pierce",
+          "steps": [
+            "Точный маршрут к скрытой арене: продвигаясь по маршруту Ancient Ruins Excavation Site → Ergo Mining Site, открой деревянный лифт-шорткат, соединяющий шахты Ergo Mining Site обратно с Ancient Ruins Excavation Site (рядом с лестницей к подземному спуску).",
+            "Встань на платформу лифта и поезжай ВНИЗ, стоя лицом вплотную к скальной стене. Примерно на середине спуска Джемини подаст голосовую подсказку — в стене мелькнёт скрытый проём с уступом.",
+            "Перекатись или шагни с движущегося лифта прямо в этот проём, пройди по линейному тоннелю и смело спрыгни вниз в глубокую яму (урона от падения нет) прямо на арену Premetamorphic Green Hunter.",
+            "Босс представляет собой раннюю форму болотного монстра: жги его Fire (Flamberge, Flame Abrasive, Thermite) и колющими ударами Pierce, держи на поясе Attribute Purification Ampoule и Venigni's Urgent Repair Tool против луж Decay, уклоняйся вбок от рывков и уходи спринтом в сторону, когда он ныряет под землю перед выныриванием. ВАЖНО: в конце схватки (около 20% HP) Premetamorphic Green Hunter сюжетно сбежит, а не умрёт окончательно (позже в основной игре он станет болотным монстром) — это НЕ баг: бой считается завершённым и сразу выдаёт награду (Quartz)."
+          ],
+          "tip": "Если проскочил проём на лифте — просто поднимись обратно наверх и повтори спуск, глядя точно на стену."
+        },
+        {
+          "title": "6. Anguished Guardian of the Ruins (Глава III · финал за Pistris Harbor)",
+          "unlock": "Финальный босс Главы III (после Pistris Harbor и Brain in a Vat) · слабости: Fire и Pierce",
+          "steps": [
+            "Огромный монстр-каркас с размашистыми ударами по площади и сокрушительными обрушениями по земле.",
+            "Используй Fire и колющее оружие (Pierce), перекатывайся сквозь его широкие боковые взмахи и фокусируй удары по его левой стороне, руке и рогу — это заметно быстрее вызывает Stagger и открывает голову под Fatal Attack.",
+            "Во 2-й фазе страж заряжается Эрго и добавляет широкие энергетические всплески по площади и сметающие лучи Эрго из пасти: как только видишь сине-голубое свечение зарядки, сразу отбегай спринтом в сторону или забегай ему за фланг, и лишь после разряда возвращайся к левой руке/рогу."
+          ],
+          "tip": "Огненные гранаты Thermite и Shot Put отлично добирают Stagger, когда босс отпрыгивает на дистанцию."
+        },
+        {
+          "title": "7. Lumacchio, Leader of the Bastards (Глава IV · Archon Fleet Shipwrecks)",
+          "unlock": "Shipwreck Exterior / подходы к Shipwreck Interior · слабости: Acid (обе фазы) и Fire (Фаза 2)",
+          "steps": [
+            "Фаза 1: техничный фехтовальщик со взрывными ловушками — парируй его чёткие выпады в ритм и трави Acid, не позволяя зажать себя на узких мостках.",
+            "Фаза 2: Lumacchio мутирует в яростного Каркаса с заражением Decay и способностью подлечиваться. Переключайся на Fire/Acid, активно используй щит Aegis в связке с быстрыми тычками R1 (ориентируясь на звуковые подсказки его атак) и сразу перебивай его лечение агрессивным прессингом.",
+            "После победы в диалоге выбери «Leave» (пощадить), пройди дальше, отдохни у Stargazer Shipwreck Interior и вернись обратно на арену — на теле появится записка Lumacchio's Last Letter."
+          ],
+          "tip": "Держи под рукой Attribute Purification Ampoule от Decay и следи за прочностью оружия во 2-й фазе."
+        },
+        {
+          "title": "8. Arlecchino, the Blood Artist (Глава V · Rose Garden Entrance)",
+          "unlock": "Финал DLC Overture · слабости: Acid (-15% поглощения) и физический Strike · ОБЯЗАТЕЛЬНО призови Lea!",
+          "steps": [
+            "Перед входом на арену у Rose Garden Entrance обязательно подойди к раненой Lea и взаимодействуй с ней — она выйдет в бой вместе с тобой, будет отвлекать Arlecchino и проведёт уникальную совместную Fatal Attack. Если её полоска HP упадёт до нуля, просто подбеги к ней и подними кнопкой взаимодействия.",
+            "Выбор урона: настоящая стихийная слабость Arlecchino — Acid (-15% поглощения), а физическая — дробящий Strike (-10%; отлично подходят тяжёлые дробящие клинки вроде Big Pipe Wrench под Acid Abrasive или Acid Grindstone). Electric Blitz наносит по нему лишь нейтральный урон (0%), а против Fire (+25%), Slash (+10%) и Pierce (+10%) у босса заметное сопротивление — поэтому Acidic Crystal Spear имеет смысл брать отдельно лишь ради быстрого наложения самой стихии Acid, учитывая сопротивление босса к колющему Pierce.",
+            "Фаза 1: быстрые серии клинков и выпадные комбо — бей Acid и Strike, лови в спину, пока он занят Lea, и береги заряды Perfection Grindstone на 2-ю фазу.",
+            "Фаза 2: Arlecchino открывает крылья и начинает воздушный кровавый залп с последующими ураганными сериями клинков (накладывают Break/кровотечение). В самом начале 2-й фазы включай Perfection Grindstone (или перекрывай щитом Aegis, если зашёл в DLC до главы X), принимай шквал в блок, помогай Lea подниматься и ломай его стойку бросками Shot Put."
+          ],
+          "tip": "За победу получишь Secret Room Key — обязательно вернись с ним в Eventide Hotel Krat за Lea's Recollection (цель #9)."
+        }
       ]
     },
     {
       "n": 11,
       "missable": true,
-      "where": "DLC Overture · Главы I–IV · Carnival Garden, Eventide Hotel Krat, Руины и Маяк",
-      "how": "Выполнить все пять побочных сюжетных веток Overture (Goddard, Alexander, Salao, The Tracker, Klaus) и собрать/потратить все 4 Carnival Coins в мини-играх Carnival Garden строго ДО победы над Arlecchino.",
-      "tactics": "Запомни три ловушки на диалоги в Overture, которые ломают награды:\n1) Goddard: при первой встрече ОБЯЗАТЕЛЬНО похвали картину («Incredible! It is a brilliant work of art») — правда «A blank canvas» мгновенно проваливает квест! А её набор Goddard's Art Supplies забери в Elixir Research Zone ДО боя с Two-Faced Overseer.\n2) Salao: после доставки пива ОБЯЗАТЕЛЬНО соври, что жители деревни в восторге от его улова — если сказать правду, он не отдаст Fisherman's Weathered Key от хижины!\n3) Точка невозврата: после победы над Arlecchino ВСЕ NPC Overture исчезают из мира, поэтому до входа в Rose Estate закрой картину Goddard в отеле, все 3 Cipher Machines The Tracker, оба мешка Klaus, Александра и Salao.",
-      "checklistNotes": [
-        { "item": "Goddard и картина (гл. I–V · Zoo Tram Station → Hotel)", "tip": "1) Похвали её пустой холст (НЕ говори правду!). 2) Найди Goddard's Art Supplies на столе в Elixir Research Zone ДО Two-Faced Overseer и отнеси ей. 3) Перед финалом вернись к ней, забери Painter's Sky и To the One Within the Darkness (= The Clear Blue Sky) и повесь картину в Eventide Hotel Krat." },
-        { "item": "Trapped Body — Alexander (гл. III · Ancient Ruins → Pistris Harbor)", "tip": "Поговори с Crusher Puppet 3 раза по пути через Ancient Ruins Excavation Site. В Pistris Harbor (дверь напротив подлодки с щитовиком) найди его настоящее тело — Brain in a Vat — и выбери помочь/отключить (получишь человечность и пластинку)." },
-        { "item": "Salao (гл. IV · Shipwreck Exterior → Krat Lighthouse)", "tip": "Поговори со старым рыбаком слева от Stargazer Shipwreck Exterior у гигантской рыбы-меча. Забери Old Bottle of Beer в первой комнате наверху Krat Lighthouse, принеси Salao и СОВРИ, что все восхищены уловом → получишь Fisherman's Weathered Key от его хижины у маяка." },
-        { "item": "The Tracker — все 3 Cipher Machines", "tip": "1) Bloody Cipher (с Two-Faced Overseer) → расшифровка → нажми кнопку у чучела крокодила в Hall of Adventure. 2) Corroded Cipher (с Grand Mining Machine в Ergo Mining Site) → расшифровка → взорви гранатой треснувшую стену в шахте ради The Misfit's Diary. 3) Frosted Cipher (сейф на нижней ледяной палубе Archon Fleet после Lumacchio) → расшифровка → купи Giant's Amulet у торговца на корабле, НАДЕНЬ его и встань на нажимную плиту внизу Krat Lighthouse → забери журнал и сдай The Tracker." },
-        { "item": "Klaus (Eventide Hotel Krat)", "tip": "Принеси ему два мешка расширения ассортимента: 1) Klaus's Luxury Bag (спуск вниз от The Tracker в Elixir Research Zone, гл. II); 2) Premium Luxury Bag (красный сундук в Archon Fleet Shipwrecks, гл. IV)." },
-        { "item": "Карнавальные игры — 4 Carnival Coins (гл. I · Carnival Garden)", "tip": "Монеты: #1 слева у малой башни с часами; #2 с красного элитника Parade Master; #3 за мостом справа на ледяной тропе у трупа; #4 справа у здания Marion/карусели. Трата на 4 автомата: музыкальный автомат за башней с часами (жест Tap Dance → станцуй на сцене ради доп. награды!), тир клоуна с 12 шариками без красных (оружие Maniac's Pinwheel — удобно сбивать перекатами или Falcon Eyes), автомат с Workshop Union Auto-adaptive Converter +2 и палатка «Show Your Talent» (Full Moonstone of the Covenant)." }
+      "where": "DLC Overture · Главы I–IV · Carnival Garden, Zoo Tram Station, Eventide Hotel Krat, Ancient Ruins и Krat Lighthouse",
+      "how": "Полностью завершить все пять побочных сюжетных линий Overture (Goddard и картина Painter's Sky, Alexander / Trapped Body, Salao, The Tracker и Klaus) и закрыть все 4 карнавальные монеты и мини-игры в Carnival Garden строго ДО пересечения точки невозврата у Rose Garden Entrance (бой с Arlecchino).",
+      "steps": [
+        "В главе I после победы над Markiona открой ключом Markiona's Key Carnival Garden, собери и потрать все 4 Carnival Coins (включая исполнение жеста Tap Dance на сцене Prize Puppet), затем на Zoo Tram Station начни ветку слепой художницы Goddard, обязательно похвалив её холст («Incredible! It is a brilliant work of art»).",
+        "В главе II (Zelator Underground Facility / Elixir Research Zone) забери 1-й мешок Klaus's Luxury Bag (перед активацией Stargazer Elixir Research Zone), Goddard's Art Supplies (сразу отнеси Goddard!) и 1-й шифр Bloody Cipher Machine с Two-Faced Overseer.",
+        "В главе III (в порядке Ancient Ruins Excavation Site → Ergo Mining Site → Pistris Harbor → Anguished Guardian) трижды поговори с Crusher Puppet вдоль шахт (обязательно ДО прихода в Pistris Harbor и ДО босса!), выбей Corroded Cipher Machine с Grand Mining Machine в Ergo Mining Site, разбей треснувшую стену в пещере 3-й точки Crusher Puppet (от Stargazer Ergo Mining Site) и освободи тело Александра (Brain in a Vat) в Pistris Harbor ДО боя с Anguished Guardian.",
+        "В главе IV (в порядке Sea Cliffs → Archon Fleet Shipwrecks → Shipwreck Exterior → Shipwreck Interior → Frozen Coast → Krat Lighthouse) купи Giant's Amulet (120 Ergo) слева от Stargazer Archon Fleet Shipwrecks и забери Frosted Cipher Machine из сейфа на ледяной палубе ДО Shipwreck Exterior и Lumacchio (расшифровывается у The Tracker после победы над Lumacchio); поговори с Salao на Shipwreck Exterior, забери через окно 2-й мешок Klaus's Premium Luxury Bag в Shipwreck Interior, а дойдя до Krat Lighthouse забери пиво с 3-го уровня, вернись к Salao на Shipwreck Exterior (солги ради ключа от хижины) и реши плиту под маяком.",
+        "После победы над Lumacchio и СТРОГО ДО боя с Arlecchino забери у места Goddard картину Painter's Sky и письмо To the One Within the Darkness, прочти письмо ради пластинки The Clear Blue Sky, повесь картину в Eventide Hotel Krat и проверь, что сданы все 3 шифра The Tracker (плюс выбрана финальная ложь «They will be, and Krat will be saved» ради пластинки SURVIVOR!) и оба мешка Klaus."
+      ],
+      "tactics": "Запомни четыре главные ошибки, которые срывают награды Overture: 1) сказать Goddard правду о пустом холсте (мгновенный провал ветки); 2) сказать рыбаку Salao правду вместо лжи про восторг деревни (не выдаст Fisherman's Weathered Key); 3) выбрать у The Tracker после 3-го шифра правду «They won't be» вместо лжи «They will be, and Krat will be saved» (навсегда лишит пропускаемой пластинки SURVIVOR); 4) убить Arlecchino до завершения побочек (все живые NPC дополнения покинут локации, и сдать незавершённые квесты станет невозможно).",
+      "subguides": [
+        {
+          "title": "1. Goddard (слепая художница) и картина Painter's Sky (пластинка The Clear Blue Sky)",
+          "unlock": "Глава I · Stargazer Zoo Tram Station (после Carnival Garden; завершить строго ДО Arlecchino)",
+          "steps": [
+            "У Stargazer Zoo Tram Station поговори со слепой художницей Goddard в кресле у перил. Подбери с земли пустой холст рядом с её мольбертом и поставь его обратно на мольберт.",
+            "Снова поговори с Goddard, выбери «Listen», а на вопрос о том, что ты видишь на картине, ОБЯЗАТЕЛЬНО солги: «Incredible! It is a brilliant work of art». (Ответ про пустой холст мгновенно и безвозвратно проваливает весь квест!)",
+            "В главе II от Stargazer Elixir Research Zone пройди прямо через первые две открытые двери камер в большой зал, поверни в первый поворот направо и забери со стола рядом с операционным столом синий светящийся предмет Goddard's Art Supplies.",
+            "Сразу вернись к Goddard на Zoo Tram Station и отдай художественные принадлежности (награда — Dim Ergo Chunk).",
+            "После победы над Lumacchio в главе IV (и строго ДО боя с Arlecchino!) вернись к креслу Goddard на Zoo Tram Station — она скончалась, оставив картину Painter's Sky и письмо «To the One Within the Darkness». Подбери оба предмета.",
+            "Открой инвентарь и обязательно ПРОЧТИ письмо «To the One Within the Darkness», чтобы получить пластинку The Clear Blue Sky. Затем перенесись в Eventide Hotel Krat и повесь картину Painter's Sky на стену справа от Stargazer."
+          ],
+          "tip": "Не откладывай доставку Goddard's Art Supplies до главы V — отдай набор сразу, как только подберёшь его в Elixir Research Zone."
+        },
+        {
+          "title": "2. Trapped Body — Alexander (3 точки Crusher Puppet и Brain in a Vat)",
+          "unlock": "Глава III · Ancient Ruins Excavation Site → Ergo Mining Site → Pistris Harbor (все 3 диалога с прокси-куклами закрывай по ходу шахт ДО прихода к Brain in a Vat и ДО босса Anguished Guardian!)",
+          "steps": [
+            "Встреча #1 (Ancient Ruins Excavation Site): войдя в стартовую зону Главы III, сначала поговори с Lumacchio на тропе (он отдаст Secret Ruins Key), затем перейди первый деревянный мост в сторону шахтного тоннеля — услышишь зов о помощи от первой сломанной прокси-куклы Crusher Puppet. Поговори с ней и согласись помочь найти её «настоящее тело» (отдыхать у Stargazer между встречами не нужно).",
+            "Встреча #2 (Ergo Mining Site, средний ярус шахт): продвинувшись дальше в Ergo Mining Site, воспользуйся движущейся платформой/подъёмником на верхний участок за вагонетками и сверни по правой тропе (мимо врагов и взрывных бочек) ко второй прокси-кукле Crusher Puppet — исчерпай её диалог.",
+            "Встреча #3 (Ergo Mining Site, пещера за длинным деревянным мостом): глубже по шахтам Ergo Mining Site, в пещерном сегменте за длинным деревянным мостом (рядом с зоной водопада и треснувшей стеной для 2-го шифра The Tracker), найди третью прокси-куклу Crusher Puppet — она раскроет своё имя (алхимик Alexander) и попросит отыскать его настоящее тело ниже. Обязательно заверши все 3 разговора по ходу шахт ДО прихода к Brain in a Vat в Pistris Harbor и ДО перехода дальше за Anguished Guardian of the Ruins!",
+            "Финал в Pistris Harbor (идёт ДО босса Anguished Guardian of the Ruins!): дойдя до Stargazer Pistris Harbor, спустись к докам, убей или обойди крупную тяжёлую куклу на причале и сверни в боковую комнату-лабораторию с аппаратурой. Справа внутри стоит мозг в колбе — Brain in a Vat (настоящий Alexander; в этой же комнате есть приставная лестница наверх к бонусному Storyteller's Amulet).",
+            "Поговори с Brain in a Vat и выбери помочь / отключить машину («Help Him»), чтобы прекратить его мучения — получишь прирост Человечности и музыкальную пластинку Nightmare (отказ оставляет его в колбе без награды). После этого можешь выходить на финального босса главы — Anguished Guardian of the Ruins."
+          ]
+        },
+        {
+          "title": "3. Salao (старый рыбак), Old Bottle of Beer и хижина у маяка",
+          "unlock": "Глава IV · встреча на Shipwreck Exterior → пиво позже в Krat Lighthouse",
+          "steps": [
+            "От Stargazer Shipwreck Exterior сверни налево — там рядом с гигантской рыбой отдыхает старый рыбак Salao. Поговори с ним: он попросит принести особую бутылку пива из деревни.",
+            "Пройди главу IV дальше (после Lumacchio, Shipwreck Interior и Frozen Coast) до Stargazer Krat Lighthouse, поднимись по винтовой лестнице башни до 3-го уровня (примерно на полпути наверх) и забери с полки в небольшой комнате Old Bottle of Beer (рядом с запиской Young Fisherman's Letter).",
+            "Телепортируйся НАЗАД к Salao на Shipwreck Exterior и отдай бутылку. Когда он спросит о реакции деревни на его улов, ОБЯЗАТЕЛЬНО солги, выбрав «Everyone was impressed with your catch» (правда лишит тебя ключа!).",
+            "Salao мирно уйдёт из жизни и передаст Fisherman's Weathered Key. Телепортируйся обратно к Stargazer Krat Lighthouse, спустись по ступеням вниз и сразу поверни налево к запертой хижине Salao — открой дверь ключом и забери с кровати Old Fisherman's Letter."
+          ]
+        },
+        {
+          "title": "4. The Tracker (молодой Alidoro) — все 3 Cipher Machines",
+          "unlock": "Встреча после Veronique (Глава II) → переезд к стойке ресепшн на 1-м этаже Eventide Hotel Krat (после победы над Two-Faced Overseer)",
+          "steps": [
+            "Знакомство и рог (гл. II): победив Veronique и поднявшись на лифте к маленькому золотому дереву, исчерпай диалог с The Tracker — он отдаст Daylight-Wreathed Horn (применяется из быстрого слота ВНУТРИ арены Two-Faced Overseer). После победы над Two-Faced Overseer The Tracker переедет в Eventide Hotel Krat и будет стоять у стойки ресепшн на 1-м этаже, расшифровывая все твои Cipher Machines.",
+            "Шифр #1 — Bloody Cipher Machine (гл. II): выпадает автоматически с Two-Faced Overseer. Отнеси The Tracker в Eventide Hotel Krat на расшифровку, затем телепортируйся в Hall of Adventure (гл. I), поднимись на 2-й этаж и нажми на нос чучела крокодила — пасть откроется и выдаст Crocodile Necropsy Report. Отчитайся The Tracker ради Whirlwind Amulet.",
+            "Шифр #2 — Corroded Cipher Machine (гл. III): в Ergo Mining Site иди по главному маршруту шахты через деревянный лифт-переправу к арене с тяжёлым бульдозероподобным элитником Grand Mining Machine, убей его и забери шифр. Расшифруй у The Tracker, затем телепортируйся к Stargazer Ergo Mining Site, переправься на движущейся деревянной платформе в пещерный сегмент 3-й точки Crusher Puppet мимо сломанной шахтёрской куклы (в эту же нижнюю ветку шахты можно спуститься через шорткат-лестницу от Ancient Ruins Excavation Site) и разбей треснувшую стену гранатой, Shot Put или любым взрывным метательным предметом (обычные удары стену не ломают!). Внутри подбери с трупа The Misfit's Diary и сдай The Tracker (реплика про «secret of the Spider Cave») ради Ancient Disk.",
+            "Шифр #3 — Frosted Cipher Machine (гл. IV): серебряный сейф с 3-м шифром лежит на основном пути через Archon Fleet Shipwrecks ещё ДО Stargazer Shipwreck Exterior и ДО боя с Lumacchio! Спустись по лестнице в правом углу корабля на нижнюю ледяную палубу, перебеги по трескающемуся льду, убей вырывающегося из борта элитника и забери шифр из серебряного сейфа рядом (сразу за поваленной мачтой после сейфа — спуск к Shipwreck Exterior). ВАЖНО ПО ТАЙМИНГУ: принести шифр The Tracker можно сразу, но полностью расшифровать его The Tracker сможет только ПОСЛЕ победы над Lumacchio, Leader of the Bastards.",
+            "Решение 3-го шифра и ФИНАЛЬНЫЙ ПРОПУСКАЕМЫЙ ВЫБОР: купи амулет Giant's Amulet за 120 Ergo у бродячего торговца, стоящего сразу слева от Stargazer Archon Fleet Shipwrecks (амулет принудительно даёт статус «Very Heavy» независимо от параметра Capacity!). Телепортируйся к Stargazer Krat Lighthouse, спустись вниз по ступеням к нажимной плите в подвале маяка, НАДЕНЬ Giant's Amulet и встань на плиту — откроется тайник с Lighthouse Keeper's Journal. Отнеси журнал The Tracker и получи комплект Famed Detective Set. СРАЗУ ПОСЛЕ ЭТОГО (строго ДО боя с Arlecchino!) исчерпай финальный диалог The Tracker и на его вопрос о будущем Крата ОБЯЗАТЕЛЬНО СОЛГИ — выбери «They will be, and Krat will be saved»! Этот ответ выдаёт пропускаемую пластинку SURVIVOR (отдельную от Survivor (Red) из Lea's Recollection) и полностью завершает его сюжетную линию (достижение «Tracker of Dark Secrets»); правда «They won't be» навсегда лишает пластинки в этом прохождении."
+          ],
+          "tip": "Все 3 шифра и финальный диалог The Tracker с ложью ради пластинки SURVIVOR нужно закрыть строго ДО боя с Arlecchino."
+        },
+        {
+          "title": "5. Klaus (торговец Eventide Hotel Krat) — точные маршруты к обоим мешкам",
+          "unlock": "Eventide Hotel Krat · мешки в Главах II и IV",
+          "steps": [
+            "Мешок #1 — Klaus's Luxury Bag (гл. II · Elixir Research Zone): после победы над Veronique в Coolant Control Room активируй панель управления (снимает мороз), пройди через открывшуюся арку и пещеру к лифту, поднимись наверх, выйди через двойные двери мимо The Tracker в следующую комнату (с запиской на столе) и ПЕРЕД активацией Stargazer Elixir Research Zone сверни в арку слева, спустись по лестнице вниз и поверни налево — сундук с Klaus's Luxury Bag стоит прямо там. Отнеси его Klaus в Eventide Hotel Krat.",
+            "Мешок #2 — Klaus's Premium Luxury Bag (гл. IV · Shipwreck Interior): после победы над Lumacchio от Stargazer Shipwreck Interior дойди до нижней палубы второго корабля, убей гиганта у основания, поднимись по рампе и приставной лестнице на верхнюю палубу, затем спустись по коротким ступеням и сделай резкий разворот на 180 градусов в маленькую комнату прямо под приставной лестницей. Вылезь через открытое окно на внешний уступ-балкон столкнувшегося соседнего корабля и залезь в окно прямо напротив — в углу стоит красный сундук с Klaus's Premium Luxury Bag. Отнеси его Klaus, чтобы полностью открыть его магазин."
+          ]
+        },
+        {
+          "title": "6. Карнавальные игры (Carnival Garden) — все 4 Carnival Coins и сцена Show Your Talent",
+          "unlock": "Глава I · Carnival Garden (главные ворота открываются ключом Markiona's Key сразу после победы над Markiona)",
+          "steps": [
+            "Монета #1: сразу за главными воротами Carnival Garden поверни налево мимо первого столба к малой башне с часами — монета лежит на земле прямо перед башней.",
+            "Монета #2: выпадает после победы над крупным красным элитным врагом (вариант Parade Master) чуть глубже на площади карнавала.",
+            "Монета #3: перейди мост за элитником, сверни направо на узкую тропу к замёрзшей реке и иди вдоль левого края до светящегося предмета у трупа.",
+            "Монета #4: пройди дальше вокруг карусели к зданию с вывеской «Marion» — четвёртая монета лежит на трупе справа от здания.",
+            "Монета #1 → Механический орган (жест Tap Dance): к северу от малой часовой башни зайди в оранжевое здание слева, вставь монету в механический орган рядом с афишей Carnival Prize Announcement и досмотри представление — получишь жест Tap Dance.",
+            "Монета #2 → Палатка клоуна с шариками (оружие Maniac's Pinwheel): в цирковой палатке справа за местом боя с красным элитником вставь монету у стойки и за отведённое время лопни 12 обычных шариков клоуна, НЕ задевая светящиеся красные (удобно сбивать быстрыми ударами, перекатами или Falcon Eyes) — получишь клинок и рукоять Maniac's Pinwheel.",
+            "Монета #3 → Цирковой шатёр с Juggler Puppet (Workshop Union Auto-Adaptive Converter): в палатке дальше за мостом вставь монету, победи элитного Juggler Puppet и забери из сейфа в пасти клоуна защитный конвертер Workshop Union Auto-Adaptive Converter.",
+            "Монета #4 и секрет сцены Show Your Talent / Prize Puppet: в дальней части карнавала (в цирковом шатре с вывеской «Clown's Circus» на пути к колесу обозрения и калитке-шорткату Stargazer) найди сцену Show Your Talent с куклой Prize Puppet. Сначала вставь 4-ю монету в автомат Show Your Talent ради Full Moonstone of the Covenant, а затем встань прямо на сцену перед Prize Puppet и исполни полученный жест Tap Dance — кукла наградит тебя амулетом Strategist's Amulet и жестом Cheer! (Сразу после этого встань у колеса обозрения, дождись пустой открытой кабинки, поднимись на ней на верхний уступ и забери в конце дорожки Zoo Tram Station Key, затем спустись через крышу карусели к торговцу и открой ворота за ним, чтобы выйти к Goddard.)"
+          ],
+          "tip": "Если не успел лопнуть 12 шариков с первой попытки — мини-игру можно спокойно перезапускать до получения Maniac's Pinwheel."
+        }
       ]
     }
   ]
