@@ -1,8 +1,8 @@
 {
   "title": "Путеводитель по Shin Megami Tensei V: Vengeance",
-  "summary": "Полный маршрут на 2 прохождения (Canon of Creation → NG+ Reborn Canon of Vengeance) без FOMO и лишнего переигрывания: все 4 флага True Neutral и 3-фазный Matter Lucifer, автоматический лок Law / Tao в Vengeance, тактики на всех супербоссов (Shiva, 9 Fiends и Demi-fiend, обычный Masakado, Satan), встроенные и платные DLC, квест патча 1.0.3 (Marici), эксклюзивные арки (Zeus, Huang Long, Saturnus) и мини-квесты Alice и Turbo Granny.",
+  "summary": "Пошаговый маршрут на 2 прохождения (Canon of Creation до True Neutral → NG+ Reborn Canon of Vengeance до Law / Tao) с контроллером в руках и без вики: все 4 флага True Neutral и 3-фазный Matter Lucifer, точный контроль элаймента Law / Tao с двумя страховочными сейвами и связкой Fallen Abdiel/Dazai → Tiamat → Tehom → Lucifer, источники всех Magatsuhi-талисманов и эссенций, подробные тактики на каждого супербосса (Shiva, 9 Fiends и Demi-fiend, обычный Masakado, Samael и Satan), встроенные и платные DLC, патч 1.0.3 (Marici), эксклюзивные арки (Demeter/Zeus, Huang Long, Saturnus) и мини-квесты Alice и Turbo Granny.",
   "meta": {
-    "playthroughs": "2 прохождения (CoC True Neutral → NG+ Reborn CoV Law/Tao)",
+    "playthroughs": "2 прохождения (CoC True Neutral → NG+ Reborn CoV Law / Tao)",
     "difficulty": "Любая",
     "missables": "6 ключевых точек внимания"
   },
@@ -11,131 +11,134 @@
       "severity": "critical",
       "where": "Пролог обоих прохождений · видение с девушкой и меню старта NG+",
       "title": "Выбор руки задаёт канон: сначала откажись (CoC), в NG+ Reborn — возьми (CoV)",
-      "detail": "В самом начале игры девушка (Yoko Hiromine) протягивает руку. Для Прохождения 1 (True Neutral и обычный Masakado) выбери «Не брать руку» — это Canon of Creation (CoC). После титров сохрани Clear Save Data, загрузи её для Прохождения 2, выбери режим переноса Reborn (сохраняет уровень, статы, отряд, Чудеса, Макку, Глори и Компендиум; НЕ выбирай Newborn — он сбрасывает уровень до 1 и забирает предметы!) и теперь «Возьми руку» — это запустит Canon of Vengeance (CoV) с регионом Shinjuku, Сатаной, Сатурнусом и Алисой.",
+      "detail": "В самом начале игры девушка (Yoko Hiromine) протягивает руку. Для Прохождения 1 (True Neutral и обычный Masakado) выбери «Не брать руку» — стартует оригинальный Canon of Creation (CoC). После титров сохрани Clear Save Data, загрузи её для Прохождения 2, выбери режим переноса Reborn (переносит уровень, статы, отряд, Чудеса, Макку, Глори, Компендиум, Эссенции, Талисманы и Периапты; НИКОГДА не выбирай Newborn — он сбрасывает уровень до 1 и забирает инвентарь!) и теперь выбери «Взять руку» — это запустит Canon of Vengeance (CoV) с регионом Shinjuku, Сатаной, Сатурнусом и Алисой.",
       "goals": [1, 2, 5, 6, 9, 10]
     },
     {
       "severity": "critical",
-      "where": "Прохождение 1 (CoC) · Chiyoda / Taito и дверь за Metatron в Temple of Eternity",
-      "title": "Пощади Khonsu и выполни все 4 флага True Neutral ДО двери за Metatron",
-      "detail": "Точка невозврата True Neutral — вход в дверь сразу после победы над Metatron в Temple of Eternity. До этого момента нужно полностью завершить 4 цепочки и убедиться, что все 4 демона открылись в Special Fusion у Софии в World of Shadows: 1) Amanozako («A Power Beyond Control» → «The Destined Leader»); 2) Fionn mac Cumhaill («The Falcon's Head» → «Fionn's Resolve»); 3) Khonsu («The Egyptians' Fate» — ОБЯЗАТЕЛЬНО ПОЩАДИ Khonsu! Убийство навсегда отрезает True Neutral в этом прохождении! → «The Winged Sun» → «The Succession of Ra»); 4) Shiva («A Universe in Peril» в Taito). За дверью выбери «I will destroy the throne», одолей Abdiel и Tsukuyomi — тогда появится Nuwa с секретным вариантом «Create a world for humanity alone» и 3-фазным Matter Lucifer.",
+      "where": "Прохождение 1 (CoC) · Asakusa / Odaiba и дверь за Metatron в Temple of Eternity",
+      "title": "Пощади Khonsu и закрой все 4 цепочки True Neutral ДО двери за Metatron",
+      "detail": "Точка невозврата True Neutral — проход через дверь сразу после победы над Metatron (ур. 78) в Temple of Eternity, где Aogami выдаёт предупреждение (обязательно сделай ручной сейв у фонтана ДО боя с Metatron!). В Canon of Creation накопленные ранее диалоговые ответы (элаймент) НЕ блокируют выбор «I will destroy the throne», но критически важны 4 квестовые цепочки. В «The Egyptians' Fate» (берётся у Dominion на востоке Asakusa Main Street в Da'at: Taito, бой с Khonsu в Odaiba) СТРОГО ПОЩАДИ Khonsu (Stow your weapon / Spare) и сдай квест Dominion — убийство навсегда обрезает «The Winged Sun», «The Succession of Ra» и True Neutral в этом прохождении! До двери за Metatron проверь в World of Shadows → Special Fusion, что открыты все 4 демона: 1) Amanozako («A Power Beyond Control» в полнолуние → «The Destined Leader»); 2) Fionn mac Cumhaill (цепочка Fairy Village в Shinagawa: «The Root of the Problem» → «The One I Love» → «A Goddess Stolen» → «An Unusual Forecast» → «Fionn's Resolve»); 3) Khonsu-Ra («The Falcon's Head» у Isis → «The Egyptians' Fate» с пощадой → «The Winged Sun» → «The Succession of Ra»); 4) Shiva («A Universe in Peril» в Da'at: Taito). За дверью выбери «I will destroy the throne», одолей Nahobino Abdiel и Nahobino Tsukuyomi, затем в диалоге с Nuwa выбери «Create a world for humanity alone».",
       "goals": [1, 3]
     },
     {
       "severity": "critical",
-      "where": "Прохождение 2 (NG+ Reborn CoV) · всё прохождение до входа в The Empyrean",
-      "title": "В Canon of Vengeance нет выбора финала на троне — Law / Tao копится ответами",
-      "detail": "В отличие от Canon of Creation, в Canon of Vengeance мировоззрение фиксируется автоматически по сумме всех диалогов и парных сайд-квестов за прохождение. Чтобы гарантированно выйти на Law / Tao («Genesis from Apocalypse» / Tehom): в диалогах всегда поддерживай Тао, порядок и сохранение мира (обычно это верхние реплики; бунтарские реплики в поддержку Йоко ведут в Chaos), а в парных квестах выбирай сторону Bethel («Reclaiming the Golden Stool» вместо «Liberate the Golden Stool», «In Defense of Tokyo» вместо «The Raid on Tokyo»). Регулярно проверяй иконку Нахобино на глобальной карте реального Токио: вращение по часовой стрелке (clockwise) = Law (Тао), против часовой = Chaos (Йоко).",
+      "where": "Прохождение 2 (NG+ Reborn CoV) · всё прохождение и РУЧНОЙ СЕЙВ №1 строго ДО входа в The Empyrean",
+      "title": "В Canon of Vengeance нет выбора стороны на троне — Law / Tao копится ответами",
+      "detail": "В отличие от Canon of Creation, в Canon of Vengeance концовка фиксируется автоматически при входе в кульминацию The Empyrean по сумме всех диалогов и парных сайд-квестов (самостоятельной нейтральной концовки в CoV нет — только Law / Tao и Chaos / Yoko). Сделай отдельный РУЧНОЙ СЕЙВ №1 строго ДО входа в The Empyrean (до автофиксации элаймента!) и проверь иконку Нахобино на глобальной карте реального Токио: вращение по часовой стрелке (clockwise) = Law (Тао), против часовой = Chaos (Йоко), покачивание = Neutral. Для Law / Tao («Genesis from Apocalypse») в диалогах всегда поддерживай Тао, порядок и сохранение мира (верхние реплики), а в парных сайд-квестах выбирай сторону Law: «Reclaiming the Golden Stool» за Onyankopon к северу от Shinjuku 1st Block (после «Tough Love» у Onyankopon к северу от Konan 2nd Block в Shinagawa; НЕ помогай Anansi!) и «In Defense of Tokyo» за Futsunushi в Ueno Park (вместо «The Raid on Tokyo»). Если перед Empyrean иконка всё ещё качается в Neutral, закрой запасные Law-квесты в ранних регионах: «The Spirit of Love» у Apsaras возле Shiba Leyline (Minato) и «Holding the Line» у Principality к востоку от Shinagawa Pier Leyline (Shinagawa).",
       "goals": [2]
     },
     {
       "severity": "critical",
       "where": "Эксклюзивы канонов · Chiyoda (CoC) против Shinjuku / Taito / Empyrean (CoV)",
-      "title": "Masakado только в CoC; Satan, Saturnus и Alice — только в CoV",
-      "detail": "В Canon of Vengeance регион Chiyoda заменён на Shinjuku, поэтому обычный Masakado («Guardian of Tokyo») доступен строго в Прохождении 1 (CoC). Обратно: Satan («The Great Adversary»), Saturnus («God of Old, Devourer of Kin») и «Alice's Wonderland» существуют только в Прохождении 2 (CoV). Портал к Сатане открывает НЕ точка в Empyrean, а клон Mastema у фонтана Shinjuku 1st Block после достижения Empyrean и победы над Samael («The Serpent King») — при наличии Clear Data на системе. Сделай ручной сейв перед финальным боссом Empyrean на случай, если потребуется прокрутить финал CoV ради триггера Clear Data.",
+      "title": "Обычный Masakado только в CoC; Satan, Saturnus и Alice — строго в CoV",
+      "detail": "В Canon of Vengeance регион Da'at: Chiyoda полностью заменён на Da'at: Shinjuku, поэтому обычный Masakado («Guardian of Tokyo», ур. 94) доступен строго в Прохождении 1 (CoC). Наоборот: Satan («The Great Adversary»), Saturnus («God of Old, Devourer of Kin») и «Alice's Wonderland» существуют только в Прохождении 2 (CoV). Портал к Сатане открывает клон Mastema у фонтана Shinjuku 1st Block (НЕ внутри The Empyrean!) после достижения The Empyrean, победы над Samael («The Serpent King») и при наличии Clear Save Data на системе. Обязательно сделай второй отдельный РУЧНОЙ СЕЙВ №2 у последнего фонтана The Empyrean во 2-м прохождении ДО финальной связки боссов — на случай, если потребуется прокрутить финал CoV ради нового слота Clear Data и вернуться к Сатане.",
       "goals": [5, 6, 9, 10]
     },
     {
       "severity": "warning",
-      "where": "Прохождение 1 (CoC) · Four Heavenly Kings и сдача квеста Huang Long в Minato",
-      "title": "Бери квесты Four Heavenly Kings ДО боя и не принимай бой с Huang Long рано",
-      "detail": "Две частые ошибки экономии времени: 1) Чтобы зарядить Lord's Sword для Масакадо, нужно сначала взять индивидуальный квест у каждого из Четырёх Небесных Царей (Zouchouten, Jikokuten, Koumokuten, Bishamonten), и только потом их бить — убийство без взятого квеста не засчитывается в прогресс меча! 2) После сдачи «The Gold Dragon's Arrival» на дюне у Onarimon Huang Long мгновенно предложит бой «The Benevolent One» (ур. 70) — на 45-м уровне откажись, подкачайся до 68–70+ и вернись позже.",
+      "where": "Прохождение 1 (CoC) · Four Heavenly Kings, Kiou Sword и сдача Huang Long в Minato",
+      "title": "Бери квесты Четырёх Царей ДО боя, не трогай Kiou Sword и не бей Huang Long рано",
+      "detail": "Три частые ошибки Прохождения 1: 1) После получения незаряженного Lord's Sword у Arahabaki («The Ancient Guardian») нужно лично поговорить с каждым из Четырёх Небесных Царей (Zouchouten, Koumokuten, Jikokuten, Bishamonten — все квестовые боссы масштабируются до ур. 65!) и официально принять их квесты «Keeper of the South / West / East / North» — случайное убийство без взятого квеста не заряжает меч. 2) Усиленный True Masakado (ур. 99) активируется только если принести Kiou Sword из Shinjuku (CoV) в NG+ CoC; при маршруте CoC → CoV в 1-м прохождении меча нет, так что ты гарантированно получаешь нужного по цели #5 обычного Masakado (ур. 94). 3) После сдачи «The Gold Dragon's Arrival» на дюне у Onarimon Huang Long сразу предложит бой «The Benevolent One» (ур. 70): если твой уровень ниже 68, спокойно откажись и вернись позже (квест не пропадёт).",
       "goals": [5, 9]
     },
     {
       "severity": "info",
-      "where": "Синергия двух прохождений · перенос наград из CoC в CoV на Сатану",
-      "title": "Забирай Konohana Sakuya, Masakado и Demi-fiend ещё в Прохождении 1",
-      "detail": "В Canon of Vengeance Четыре Всадника Апокалипсиса переезжают из Chiyoda в Shinjuku, поэтому всю цепочку 9 Fiends + Demi-fiend проще и выгоднее пройти целиком в Прохождении 1 (CoC). В NG+ Reborn ты перенесёшь уже прокачанных Konohana Sakuya (лучший хилер/баффер), Masakado (Recalcitrant Execution) и Demi-fiend's Essence с навыком Chaotic Will (уполовинивает Press Turns Сатаны!), а на CoV просто докупишь у Tsukuyomi Essence связку Luminescent Mirage + Paraselene Blur. Кроме того, при маршруте CoC → CoV у тебя на 1-м прохождении нет Kiou Sword из Shinjuku, поэтому ты гарантированно сражаешься с обычным Masakado (ур. 94), не рискуя случайно активировать True Masakado.",
-      "goals": [4, 5, 6, 8]
+      "where": "Синергия двух прохождений · перенос в NG+ Reborn и эссенции Tsukuyomi у Head Researcher",
+      "title": "Закрывай Fiends, Demi-fiend, Masakado и Sakuya в CoC; эссенции Tsukuyomi забирай в Diet Building",
+      "detail": "Цепочку 9 Fiends + Demi-fiend (#4), встроенные и платные DLC, Marici, Demeter/Zeus, Huang Long и Turbo Granny выгоднее пройти целиком в Прохождении 1 (CoC). ВАЖНО про перенос: в NG+ Reborn переносятся прокачанные Konohana Sakuya (Sakuya Sakura), Wargod Masakado (Recalcitrant Execution), Cleopatra (Frolic), Demi-fiend's Essence и уже выученный на Нахобино Chaotic Will — а вот сам гостевой союзник Demi-fiend в NG+ Reborn НЕ переносится (гостевые персонажи покидают отряд и не регистрируются в Компендиуме). В Прохождении 2 (CoV) критическую для Сатаны связку навыков Цукуёми нужно целенаправленно забирать у Head Researcher в Tokyo Diet Building (южный выход из Terminal Room → коридор → вниз по лестнице) по точным вехам сюжета: базовая Tsukuyomi Base даётся по сюжету при объединении с Koshimizu, Tsukuyomi Median (пассивка Intercalation) выдаётся у Head Researcher после достижения Temple of Eternity (проверка при первом входе в Taito ещё преждевременна!), а Tsukuyomi Ultimus (Luminescent Mirage + Paraselene Blur) — у Head Researcher после достижения The Empyrean: Path to the Throne; только после получения у неё копии открываются к покупке у Густава в Cadaver's Hollow.",
+      "goals": [4, 5, 6, 7, 8]
     }
   ],
   "roadmap": [
     {
       "step": 1,
-      "stage": "Прохождение 1 (Canon of Creation) · Пролог, Minato и Shinagawa",
-      "summary": "Отказ от руки девушки, ранний набор ключевых DLC-демонов и старт всех длинных цепочек.",
+      "stage": "Прохождение 1 (Canon of Creation) · Пролог, Da'at: Minato и Da'at: Shinagawa",
+      "summary": "Отказ от руки девушки, запуск цепочки Fiends у Софии, ранний набор DLC-демонов (Artemis, Konohana Sakuya), старт длинных веток, сбор 30 Miman и Turbo Granny.",
       "points": [
-        "В прологе выбери «Не брать руку» — стартует Canon of Creation (CoC).",
-        "В Tokyo Diet Building возьми квесты «A Goddess in Training» (Artemis, ур. 35–37, слабость Fire) и платный DLC «Sakura Cinders of the East» (Konohana Sakuya, слабость Elec) — Sakuya станет ядром твоего отряда до самого Сатаны.",
-        "По пути пройди первых трёх Fiends: Matador (Minato, восток от Tamachi, слабость Elec), Daisoujou (Shinagawa, восток от Tennozu, слабость Fire) и Hell Biker (Nagatacho у Diet Building, слабость Ice).",
-        "В Shinagawa (Konan 2nd Block / Tennozu) возьми у Demeter «The Tyrant of Tennozu» (Belphegor, слабость Fire/Light), а на дюне западнее Onarimon (Minato) — «The Gold Dragon's Arrival» у Huang Long (убей Xuanwu, Zhuque, Baihu, Qing Long, но при сдаче откажись от мгновенного боя с самим Huang Long до ур. 68–70).",
-        "На карте реального Токио в районе Takanawa (западнее Takanawa Tunnel) поговори с Reporter и выполни мини-квест «Supersonic Racing» (перехвати Turbo Granny севернее Репортёра / юго-западнее храма Jozoji)."
+        "В прологе выбери «Не брать руку» — стартует оригинальный Canon of Creation (CoC). По пути подбирай Miman: за 30 Miman Густав в Cadaver's Hollow выдаст Avian Talisman (Magatsuhi-навык Accursed Poison для срыва хила у Ananta и Demi-fiend!).",
+        "Добравшись до Tokyo Diet Building в конце Minato, зайди в World of Shadows и поговори с Sophia — получишь первую Менору и запустишь «Return of the True Demon» (#4). Там же спустись по лестнице за южным выходом из Terminal Room к исследователям Bethel и возьми «A Goddess in Training» (Artemis, ур. 37, слабость Fire) и платный DLC «Sakura Cinders of the East» (Konohana Sakuya, босс ур. 50, рекомендуется ур. 47–50, слабость Elec; Oyamatsumi у Shiba слаб к Fire!) — Sakuya станет ядром отряда до самого Сатаны.",
+        "По пути закрой первых трёх Fiends: Matador (Minato, восток от Tamachi, ур. 24, слабость Elec), Daisoujou (Shinagawa, восток от Tennozu на уступах, ур. 30, слабость Fire) и Hell Biker (Shinagawa, к западу-югу от Konan 3rd Block на разрушенной эстакаде шоссе, ур. 36, слабость Ice). СРАЗУ после Hell Biker зайди к Sophia в World of Shadows, иначе Всадники в Chiyoda не появятся!",
+        "Начни три длинные ветки: 1) в Da'at: Minato на песчаной дюне западнее Onarimon возьми у Huang Long «The Gold Dragon's Arrival» (награда за сдачу — Dragon Talisman для Omagatoki: Dance!) и по мере роста уровня убей четырёх зверей (Xuanwu ур. 23, Zhuque ур. 43, Baihu ур. 43, Qing Long ур. 45), но при сдаче откажись от мгновенного боя «The Benevolent One» до ур. 68–70; 2) в Da'at: Shinagawa (Konan 2nd Block / Tennozu) возьми у Demeter «The Tyrant of Tennozu» (Belphegor, ур. 42–44, слабость Fire/Light); 3) в Fairy Village (Da'at: Shinagawa) закрой три ранних квеста для ветки Fionn — «The Root of the Problem» (Silky, 8 Mandrake Roots), «The One I Love» (Incubus в North Shinagawa → Silky → Incubus) и «A Goddess Stolen» (Jack Frost → Loki, ур. 36+, слабость Light).",
+        "На сюжетном этапе «Save the Students» (после Da'at: Minato при возвращении в реальный Токио перед Shinagawa) найди на глобальной карте Токио Reporter сразу западнее Takanawa Tunnel и выполни «Supersonic Racing»: 3 раза перехвати Turbo Granny наперерез, победи Foul Turbo Granny (ур. 26, слабость Light, Null Dark) и сдай квест Репортёру."
       ],
       "goals": [1, 4, 7, 8, 9, 10]
     },
     {
       "step": 2,
-      "stage": "Прохождение 1 (CoC) · Da'at: Chiyoda — база под True Neutral и Masakado",
-      "summary": "Главная развилка Khonsu, квесты Kunitsukami, Всадники Апокалипсиса и Cleopatra.",
+      "stage": "Прохождение 1 (CoC) · Da'at: Chiyoda — пререквизиты True Neutral, Kunitsukami, Всадники и Cleopatra",
+      "summary": "Четыре Всадника Апокалипсиса, пререквизиты Amanozako/Fionn/Horus, ветка Масакадо и Cleopatra.",
       "points": [
-        "В Tokyo Diet Building возьми «The Rage of a Queen» и победи Cleopatra (автобус у Mita Leyline, ур. 59–61, слабость Dark; защитись от Charm под её Frolic).",
-        "Обязательно пройди египетскую ветку: в финале «The Egyptians' Fate» ПОЩАДИ Khonsu (выбор убить его навсегда рушит True Neutral!), затем продолжай «The Winged Sun».",
-        "Запусти ветку Amanozako («A Power Beyond Control») и Fionn («The Falcon's Head»), а у Demeter пройди «The Horn of Plenty» (Chimera, ур. 50, слабость Force).",
-        "У Okuninushi в Chiyoda начни линию Масакадо: «The Search for Oyamatsumi» → «Clash with the Kunitsukami».",
-        "Победи трёх Всадников в Chiyoda: White Rider (Kanda, слабость Elec), Red Rider (Akihabara, слабость Ice) и Black Rider (Sudacho, слабость Force)."
+        "Вернись к исследователям Bethel в Tokyo Diet Building за «The Rage of a Queen» и победи Cleopatra (автобус у Mita Leyline Crossing в Minato, ур. 61, слабость Dark; защитись от Charm под Frolic и возьми Ice Dampener на Magatsuhi), после боя выбери «Stop her» и сдай квест в Diet Building — обязательно слей её ради Frolic.",
+        "После победы над сюжетным Surt в Chiyoda закрой три важных пререквизита True Neutral: 1) «A Power Beyond Control» (Angel у Awajicho → мост от Konan 3rd Block в Shinagawa → заговори с Amanozako строго в ПОЛНОЛУНИЕ, босс ур. 51, слабость Fire/Ice); 2) «An Unusual Forecast» у Kelpie возле Mansei Bridge (Chiyoda) → Girimekhala (ур. ~47–50) восточнее Mitatebashi в Shinagawa (ОТРАЖАЕТ Phys, слаб к Elec/Force/Light) — завершает пререквизиты Fionn; 3) в Fairy Village (Shinagawa) возьми у Isis «The Falcon's Head», одолей Horus (ур. ~44) в Akihabara (Chiyoda, слабость Force/Dark) и вернись сдать квест Isis.",
+        "В Chiyoda у Otemachi Leyline продолжи ветку Demeter квестом «The Horn of Plenty» (Chimera у Sukibayashi / Ginza, ур. 50, слабость Force) и вернись сдать его Demeter.",
+        "У фонтана Kanda-no-Yashiro (Chiyoda) начни цепочку Масакадо у Take-Minakata / Okuninushi: «The Search for Oyamatsumi» (Oyamatsumi у Shiba в Minato, ур. 48, слабость Fire) → «Clash with the Kunitsukami» (групповой бой с четвёркой Kunitsukami на месте).",
+        "После разговора с Sophia и победы над Surt зачисти всех Четырёх Всадников в Da'at: Chiyoda: White Rider (север вниз по склону от Ginza, ур. 43, слабость Elec), Red Rider (восток от Nihonbashi, ур. 47, слабость Ice), Black Rider (юг от Akihabara Electric Town по балке и крышам, ур. 52, слабость Force) и Pale Rider (юго-запад от Tokyo Station, ур. 57, слабость Fire). ПОСЛЕ Pale Rider обязательно снова зайди к Sophia в World of Shadows!"
       ],
       "goals": [1, 4, 5, 7, 9]
     },
     {
       "step": 3,
-      "stage": "Прохождение 1 (CoC) · Da'at: Taito — все 4 флага True Neutral, Masakado, Demi-fiend и DLC",
-      "summary": "Основной эндгейм-блок до входа в Temple of Eternity: зачищаем почти весь список целей.",
+      "stage": "Прохождение 1 (CoC) · Da'at: Taito — 4 флага True Neutral, талисманы, Shiva, Masakado, Demi-fiend, DLC и Marici",
+      "summary": "Главный эндгейм-этап строго ДО входа в Temple of Eternity: забираем ключевые эссенции/талисманы и закрываем почти весь список целей.",
       "points": [
-        "Добей оставшиеся квесты флагов True Neutral: «The Destined Leader» (Amanozako / Zaou-Gongen), «Fionn's Resolve» (Fionn), «The Succession of Ra» (Khonsu-Ra) и супербосса Shiva в «A Universe in Peril» (портал 80+ за Vasuki, слабость Ice; оставляй Ganesha живым и сноси Ananta Ветром).",
-        "Собери Масакадо: пройди «The Ancient Guardian» (Arahabaki у водопада возле Fairy Village → получи Lord's Sword), ВОЗЬМИ квесты всех Четырёх Небесных Царей (Zouchouten, Jikokuten, Koumokuten, Bishamonten), победи их и заверши «Guardian of Tokyo» против обычного Masakado (ур. 94) в Chiyoda.",
-        "Дочисти DLC и патч 1.0.3: Mephisto («The Doctor's Last Wish» у Kamiyacho, ур. 80, слабость Light), Dagda («Holy Will and Profane Dissent» у Shiba, ур. 80, слабость Light; Taunt + Tetrakarn) и Marici («The Guardian of Light» у Goko в Taito, ур. 78, слабость Dark, отражает Light!).",
-        "Заверши ветки боссов в Taito/Minato: Baal («The Bull God's Lineage» на вершине Tennozu, слабость Ice) и Huang Long («The Benevolent One» у Onarimon, ур. 70, слабость Dark).",
-        "Закрой оставшихся Fiends в Taito: Pale Rider (Ueno Park, слабость Fire), Mother Harlot (Asakusa, слабость Force), Trumpeter (юго-запад от Shinobazu Pond, без слабостей) → зайди в Hall of Chaos в World of Shadows и победи Demi-fiend (ур. 99), забрав Demi-fiend's Essence с Chaotic Will."
+        "Собери три критичных инструмента эндгейма в Taito: 1) Aogami Type-0 Essence (Murakumo + Enduring Soul) — от Main Street Asakusa Leyline иди на восток вниз по склону → поворот на север → на запад вверх на скалистый уступ на северо-западе Asakusa (жёлтый сундук); 2) Herald Talisman (открывает Shield of God при демоне расы Herald в активном отряде!) — побочный квест «The Holy Ring» у Melchizedek в Honjo / возле Umayabashi → центр кратера Asakusa → бой с троицей архангелов ур. 74 (первым сноси Raphael Огнём ради срыва Diarahan, затем Uriel Льдом и Gabriel Электричеством); 3) проверь наличие Avian Talisman (30 Miman у Густава → Accursed Poison) и Dragon Talisman (за «The Gold Dragon's Arrival» → Omagatoki: Dance).",
+        "Закрой оставшиеся квесты флагов True Neutral: 1) «The Destined Leader» (Kurama Tengu у Umayabashi в Taito → Tokyo Tower → Diet Building → Zaou-Gongen ур. 75, слабость Elec); 2) «Fionn's Resolve» (Fionn ур. ~68–70 на вершине Motoasakusa севернее Umayabashi; слабость Elec, блокирует Fire и Light, на Magatsuhi бьёт Maragion — бери Fire Dampener!); 3) египетскую линию — «The Egyptians' Fate» у Dominion на востоке Asakusa Main Street → телепорт Odaiba (Seth ур. 62 → Khonsu ур. 64, оба слабы к Ice) → ОБЯЗАТЕЛЬНО ПОЩАДИ Khonsu и сдай квест Dominion → «The Winged Sun» у Amon возле Ueno Leyline (Asura и Mithras ур. 71 у Demon King's Castle / Tokyo Station в Chiyoda → Amon ур. 73 в Taito, все слабы к Ice) → «The Succession of Ra» (Miyazu в Fairy Village → Isis в Odaiba → Khonsu-Ra ур. 82 со свитой Thoth и Anubis в Fairy Village; берегись Mahamaon на Magatsuhi!); 4) супербосса Shiva в «A Universe in Peril» (портал ур. 80+ на юго-востоке Taito за Vasuki, ур. 96, слабость Ice; оставляй Ganesha живым и мгновенно сноси Ananta Ветром или Accursed Poison).",
+        "Закрой обычного Masakado (#5): вернись к Okuninushi в Kanda-no-Yashiro (Chiyoda) за «The Ancient Guardian» → победи Arahabaki (ур. 65) у водопада в Fairy Village (Shinagawa) и сразу получи Lord's Sword → ВОЗЬМИ и выполни квесты Четырёх Небесных Царей (все масштабируются до ур. 65: Zouchouten у North Shinagawa, Koumokuten у Kamiyacho, Jikokuten в Akihabara/Sotokanda, Bishamonten в Uguisudani) → от Otemachi Leyline (запад/северо-запад Chiyoda севернее Tokyo Station) поднимись по пандусу к монументу Masakado-Zuka и пройди «Guardian of Tokyo» против обычного Masakado (ур. 94).",
+        "Добей встроенные и платные DLC + патч 1.0.3: Mephisto («The Doctor's Last Wish» в Diet Building → крыша к северо-западу от Kamiyacho, ур. 79–80, слабость Light → сдать в Diet Building), Dagda («Holy Will and Profane Dissent» в Diet Building: сначала Head Researcher «Offer assistance», затем соседний исследователь → Danu на Magatsu Rail у Shiba → бой с Dagda в СЕВЕРНОЙ части Minato, ур. 80, слабость Light, Null 4 стихии; освободи слот в отряде!) и Marici («The Guardian of Light» у Goko возле Asakusa Leyline в Taito → активируй 4 Mirage Pagodas в ЧЕТЫРЁХ РАЗНЫХ регионах Da'at: Taito, Minato, Shinagawa и Chiyoda/Shinjuku → вернись к Goko → бой ур. 78 + 3 миража ур. 75, слабость Dark, ОТРАЖАЕТ Light и контратакует Pierce!).",
+        "Заверши побочные арки в Taito/Minato: «The Bull God's Lineage» (Demeter на западе Taito в районе Kuramae / Umayabashi → Baal на вершине Tennozu, ур. 69, слабость Ice → сдать Demeter) и «The Benevolent One» (вернись к Huang Long на дюне у Onarimon на ур. 68–70+, слабость Dark).",
+        "Закрой финальных Fiends в Da'at: Taito: Mother Harlot (от Ueno Leyline на север через пути в Ueno Park, ур. 64; в Vengeance слаба к Force И Ice, Repel Phys, Null Elec, нейтральна к Fire; защита от Confusion под Babylon Goblet и Charm под Death Lust) и Trumpeter (к югу и западу от Shinobazu Pond, ур. 73, без слабостей) → зайди к Sophia в World of Shadows, войди в Hall of Chaos и победи Demi-fiend (ур. 99), получив Demi-fiend's Essence (в NG+ Reborn переносится эссенция и выученный на Нахобино Chaotic Will, но НЕ сам гостевой Demi-fiend!)."
       ],
       "goals": [1, 3, 4, 5, 7, 8, 9]
     },
     {
       "step": 4,
-      "stage": "Прохождение 1 (CoC) · Temple of Eternity и The Empyrean — Zeus и True Neutral",
-      "summary": "Проверка 4 фьюжнов до точки невозврата, финал Demeter и трёхфазный Matter Lucifer.",
+      "stage": "Прохождение 1 (CoC) · Temple of Eternity и The Empyrean — Zeus и True Neutral (3-фазный Lucifer)",
+      "summary": "Контрольная проверка 4 фьюжнов до точки невозврата, финал ветки Demeter и победа над Matter Lucifer.",
       "points": [
-        "ДО входа в дверь за Metatron в Temple of Eternity зайди в World of Shadows → Special Fusion и проверь, что в списке открыты все 4 демона: Amanozako, Fionn mac Cumhaill, Khonsu-Ra и Shiva.",
-        "Войди за дверь Metatron, выбери «I will destroy the throne» (Neutral) и попади в The Empyrean.",
-        "Внутри Empyrean заверши последний квест Demeter — «A Plot Revealed» (рематч с Zeus, ур. 86, слабость Force; Demeter временно присоединится к отряду).",
-        "Победи Nahobino Abdiel и Nahobino Tsukuyomi → появится Nuwa → выбери секретную опцию «Create a world for humanity alone».",
-        "Одолей трёхфазного Matter Lucifer (Фаза 1 — бей Dark/Phys и ломай звёзды Огнём/Льдом; Фаза 2 — слабость Light + Null/Drain Phys; Фаза 3 — Shield of God и Enduring Soul под Morning Star) → сохрани Clear Save Data!"
+        "Сделай ручной сейв у фонтана перед Metatron (ур. 78) в Temple of Eternity. Зайди в World of Shadows → Special Fusion и ПЕРЕПРОВЕРЬ, что в списке открыты все 4 обязательных демона: Amanozako, Fionn mac Cumhaill, Khonsu-Ra и Shiva.",
+        "Победи Metatron (слабостей нет, Blocks Light, Resists 4 стихии — бей Phys/Dark/Almighty и ставь Light Dampener), войди в дверь за ним и выбери «I will destroy the throne» (Neutral, доступен при любом элайменте) для входа в The Empyrean.",
+        "Продвигаясь по основному пути внутри The Empyrean, встреть Demeter и заверши её финальный квест «A Plot Revealed» (рематч с Zeus, ур. 86, слабость Force, Null/Drain Elec, Null Light/Dark; Demeter временно присоединяется к отряду).",
+        "Победи сюжетную связку The Empyrean: Nahobino Abdiel (ур. 83, слабость Ice; сбивай Depraved Arm Светом и Depraved Wing Электричеством) и Nahobino Tsukuyomi (ур. 83, слабость Fire) → появится Nuwa → выбери секретную опцию «Create a world for humanity alone».",
+        "Перед Люцифером выбери силу боя (базовый True Neutral ур. 90 или усиленный «extremely strong opponent» ур. 99 — оба засчитывают True Neutral!), одолей трёхфазного Matter Lucifer (Фаза 1 — Dark/Phys/Almighty + ломай Brimstone/Cocytus Stars Льдом/Огнём; Фаза 2 — слабость Light + защита от Freikugel; Фаза 3 — ломай Morning Star или закрывайся Shield of God и Enduring Soul) → сохрани Clear Save Data!"
       ],
       "goals": [1, 9]
     },
     {
       "step": 5,
-      "stage": "Прохождение 2 (NG+ Reborn · Canon of Vengeance) · Старт Law / Tao и Da'at: Shinjuku",
-      "summary": "Перенос отряда через Reborn, набор очков Law на Тао и эксклюзивный мини-квест Алисы.",
+      "stage": "Прохождение 2 (NG+ Reborn · Canon of Vengeance) · Курс на Law / Tao и Da'at: Shinjuku",
+      "summary": "Перенос прокачанного отряда через Reborn, набор очков Law на Тао с точными фонтанами и мини-квест Алисы.",
       "points": [
-        "Загрузи Clear Save Data → выбери NG+ Reborn → в прологе ВОЗЬМИ руку девушки («Take her hand») для старта Canon of Vengeance (CoV).",
-        "Всю дорогу держи курс на Law / Tao: выбирай ответы в поддержку Тао и сохранения мира (верхние варианты), в парных квестах вставай на сторону Bethel. Периодически проверяй на карте реального Токио, что иконка Нахобино крутится по часовой стрелке.",
-        "Доберись до эксклюзивного региона Da'at: Shinjuku (заменяет Chiyoda) и к северу от фонтана Kabukicho пройди мини-квест «Alice's Wonderland» (управляя самой Алисой, поговори со всеми в стартовой зоне и у маркера цели).",
-        "По сюжету Vengeance ты получишь Tsukuyomi Essence — обязательно изучи на Нахобино связку Luminescent Mirage + Paraselene Blur, она критически упростит бой с Сатаной."
+        "Загрузи Clear Save Data от Прохождения 1 → выбери режим переноса Reborn (НЕ Newborn!) → в прологе ВОЗЬМИ руку девушки («Take her hand») для старта Canon of Vengeance (CoV).",
+        "Всю кампанию держи уверенный курс на Law / Tao: выбирай реплики в поддержку Тао, порядка и спасения людей (верхние варианты). Для надёжного перевеса Law в ранних регионах сразу при желании закрой два парных Law-квеста: «The Spirit of Love» у Apsaras возле Shiba Leyline (Da'at: Minato) и «Holding the Line» у Principality к востоку от Shinagawa Pier Leyline (Da'at: Shinagawa).",
+        "Пререквизит и Law-квест Shinjuku: телепортируйся к Konan 2nd Block Leyline (Da'at: Shinagawa), иди прямо на север к спорящим Onyankopon и Anansi, прими «Tough Love», убей минимум 2 Basilisks строго на РАСТУЩЕЙ фазе луны (от 1/8 до 7/8 при переходе от New Moon к Full Moon) и ОБЯЗАТЕЛЬНО вернись сдать квест Onyankopon до Shinjuku! Затем в Da'at: Shinjuku поднимись на возвышенность к северу от Shinjuku 1st Block Leyline, возьми у Onyankopon «Reclaiming the Golden Stool» (НЕ принимай квест у Anansi у Shinjuku 3rd Block!) и победи Anansi (ур. 49, слабость Fire; обязательно Null/Drain/Repel Dark против его инста-килла).",
+        "В эксклюзивном регионе Da'at: Shinjuku (заменяет Chiyoda) доберись до самой северной части Kabukicho, поговори с Alice у здания и пройди мини-квест «Alice's Wonderland» (управляя самой Алисой в Okubo, поговори со всеми 5 NPC в стартовой зоне, дойди до маркера и снова поговори со всеми).",
+        "По сюжету CoV Нахобино объединится с Koshimizu (Tsukuyomi) и получит базовую Tsukuyomi Base (в ней ещё нет нужных для Сатаны навыков — улучшенные Median и Ultimus заберём у Head Researcher в Tokyo Diet Building после достижения Temple of Eternity и The Empyrean: Path to the Throne)."
       ],
       "goals": [2, 10]
     },
     {
       "step": 6,
-      "stage": "Прохождение 2 (CoV) · Da'at: Taito — Saturnus и выход в The Empyrean",
-      "summary": "Сюжетный Zeus, эксклюзивный квест Saturnus и подготовка предфинального сейва.",
+      "stage": "Прохождение 2 (CoV) · Da'at: Taito — Saturnus, проверка Law, эссенции Tsukuyomi и два сейва",
+      "summary": "Сайд-квест на Law, эксклюзивный Saturnus, получение Tsukuyomi Median/Ultimus у Head Researcher и два раздельных страховочных сейва.",
       "points": [
-        "В Da'at: Taito победи Zeus по ходу основного сюжета, затем найди Saturnus в районе Ueno Park и заверши эксклюзивный для Vengeance квест «God of Old, Devourer of Kin» (ур. 88, слабость Ice, поглощает/отражает Fire).",
-        "Продвигайся до финального данжа The Empyrean (до этого момента убедись, что стрелка на карте Токио вращается по часовой стрелке — игра автоматически закрепит ветку Law / Tao).",
-        "Подготовь команду ур. 99 на Сатану: Nahobino с Luminescent Mirage + Murakumo / Paraselene Blur + Chaotic Will (из Demi-fiend's Essence) + Enduring Soul + Abyssal Mask; в отряде Konohana Sakuya, Masakado и резервные хилеры/бафферы с полным запасом Soma и Chakra Pots.",
-        "Сделай ручной сейв у последнего фонтана в Empyrean перед финальной ареной."
+        "В Da'at: Taito (Ueno Park) возьми у Futsunushi квест «In Defense of Tokyo» и победи Adramelech (ур. 71, слабость Ice; НЕ бери «The Raid on Tokyo» у Umayabashi!). Затем победи сюжетного Zeus в Taito, вернись к Saturnus в Ueno Park и закрой эксклюзивный для CoV квест «God of Old, Devourer of Kin» (Vile Saturnus, ур. 88, слабость Ice, поглощает Fire, обнуляет Light).",
+        "Дойдя по сюжету до Temple of Eternity (именно здесь срабатывает триггер, а не при первом входе в Taito!), вернись в Tokyo Diet Building (вниз по лестнице за южным выходом Terminal Room) и забери у Head Researcher эссенцию Tsukuyomi Median (пассивка Intercalation для Сатаны).",
+        "КРИТИЧЕСКАЯ ПРОВЕРКА ДО ВХОДА В THE EMPYREAN: открой карту реального Токио и проверь, что иконка Нахобино вращается по часовой стрелке (Law / Tao). Сделай РУЧНОЙ СЕЙВ №1 строго ДО входа в The Empyrean (до автоматической фиксации концовки!) — если иконка ещё качается в Neutral, вернись и закрой запасные Law-квесты («The Spirit of Love» у Shiba Leyline в Minato и «Holding the Line» восточнее Shinagawa Pier Leyline в Shinagawa).",
+        "Войди в The Empyrean: Path to the Throne (элаймент закрепится за Tao / Law), затем снова вернись к Head Researcher в Tokyo Diet Building — теперь она выдаст Tsukuyomi Ultimus (Luminescent Mirage + Paraselene Blur!). После получения обеих эссенций их копии появятся в продаже у Густава в Cadaver's Hollow.",
+        "Подготовь команду ур. 99 к Сатане (Gospels + докачка в Empyrean, статы подтянуты Incenses и Demon Haunts; полный запас Soma, Chakra Pots и Elemental Gems) и сделай РУЧНОЙ СЕЙВ №2 у последнего фонтана The Empyrean перед финальной ареной."
       ],
       "goals": [2, 6, 9]
     },
     {
       "step": 7,
-      "stage": "Прохождение 2 (CoV) · Satan «The Great Adversary» и финал Law / Tao (Tehom)",
-      "summary": "Квесты Mastema на Shinjuku 1st Block, победа над Сатаной и завершение линии Тао.",
+      "stage": "Прохождение 2 (CoV) · Satan «The Great Adversary» и финал Law / Tao (Tiamat → Tehom → Lucifer)",
+      "summary": "Квесты Mastema на Shinjuku 1st Block, победа над Сатаной и полный финальный марафон линии Тао («Genesis from Apocalypse»).",
       "points": [
-        "Телепортируйся из Empyrean в Da'at: Shinjuku к фонтану Shinjuku 1st Block и поговори с клоном Mastema → возьми и пройди пререквизит «The Serpent King» (бой с Samael у Government Building 1: слабость Ice, отражает Light и Dark, сноси клонов Qadištu).",
-        "Вернись к Mastema на Shinjuku 1st Block: при наличии Clear Data на системе он выдаст квест «The Great Adversary» и откроет портал прямо рядом с собой (если квест вдруг не появился до финала CoV, просто пройди Tehom, сохрани Clear Data в отдельный слот и загрузи предфинальный сейв).",
-        "Зайди в портал и победи Satan (держи Luminescent Mirage на Нахобино, чтобы сбивать Megido Ark на Megidolaon; режь его Press Turns через Chaotic Will и не давай ему поглощать призванных хилеров).",
-        "Вернись в The Empyrean и заверши ветку Law / Tao: одолей Tiamat и финального босса Tehom (бей строго по 1 стихии за цикл, чтобы она не получила Drain сразу на все элементы, либо добивай Almighty / Phys)."
+        "Находясь на этапе The Empyrean, телепортируйся в Da'at: Shinjuku к фонтану Shinjuku 1st Block и поговори с клоном Mastema → возьми и пройди пререквизит «The Serpent King» (бой с Samael у Government Building 1: ур. 87, слабость Ice, отражает Light и Dark; сноси клонов Qadištu по их точным слабостям: Naamah — Phys, Eisheth — Force, Agrat — Elec, Lilith — точечный Light).",
+        "Вернись к Mastema у Shinjuku 1st Block и сдай «The Serpent King»: при наличии Clear Save Data на системе он выдаст «The Great Adversary» и откроет портал прямо рядом с собой (если квест вдруг не появился до титров CoV — добей финальный марафон Empyrean, сохрани Clear Data в отдельный слот и загрузи РУЧНОЙ СЕЙВ №2).",
+        "Войди в портал и победи Satan (ур. 99): обновляй Luminescent Mirage каждый цикл (сводит Megido Ark к Megidolaon и перекрывает проверку врождённых Null/Repel союзников!), режь Press Turns через Chaotic Will на Нахобино, сноси опасных приспешников (в первую очередь хилеров Sarasvati и Hariti!) до Magatsuhi Harvest и НИКОГДА не вешай статусы.",
+        "Вернись в The Empyrean и закрой финальный марафон Law / Tao («Genesis from Apocalypse»): 1) Fallen Abdiel (слабость Ice, поглощает Fire, блокирует Dark) и Ichiro Dazai → 2) многоголовая Tiamat (все части поглощают Ice; сноси 3 головы по слабостям ради ~2,000 урона телу за каждую) → 3) Void Tehom (ур. 84; World of Ingurgitation превращает пробитую стихию в Drain — каждый ход ОБЯЗАТЕЛЬНО пробивай хотя бы 1 активную не-Drain слабость гемом или магией, иначе последует карательный Almighty со сливом HP/MP; на Magatsuhi Inception of Chaos ставь Guard/Shield of God, после чего все 6 слабостей сбросятся) → 4) финальный эпилог-босс в Тронном зале — стандартный однофазный Lucifer ур. 84–85 (если не перепроходил Шиву в CoV: он призывает Brimstone Star и Cocytus Star, но НЕ переходит в Фазу 2 True Dark со слабостью к Light и НЕ имеет Фазы 3 с Morning Star; бей звёзды Льдом/Огнём, а Люцифера — Dark, Phys и Almighty). После победы идут финал «Genesis from Apocalypse» и титры!"
       ],
       "goals": [2, 6]
     }
@@ -144,128 +147,503 @@
     {
       "n": 1,
       "missable": true,
-      "where": "Прохождение 1 · Canon of Creation (отказ от руки в прологе) → финал в The Empyrean",
-      "how": "Пройти оригинальный сюжет Canon of Creation и до входа в дверь за Metatron в Temple of Eternity выполнить 4 обязательных пререквизита: полностью закрыть ветки Amanozako, Fionn mac Cumhaill, Khonsu (пощадив его!) и победить супербосса Shiva. Перед дверью проверь в Special Fusion, что все 4 демона доступны для слияния. За дверью выбери «I will destroy the throne», победи Nahobino Abdiel и Nahobino Tsukuyomi, после чего появится Nuwa — выбери «Create a world for humanity alone» и одолей трёхфазного Matter Lucifer.",
-      "tactics": "Трёхфазный Matter Lucifer (ур. ~90+, иммунен ко всем статусам, снимает баффы Dekaja и баффает себя) требует дисциплины по фазам:\nФаза 1 (True Light v1): врождённых слабостей нет, блокирует/поглощает 4 стихии и поглощает Light — бей Dark, Phys или Almighty (Murakumo). Когда призовёт Brimstone Star и Cocytus Star, откроется временная слабость к Fire и Ice — срочно бей по ней и ломай звёзды, иначе он обрушит их на пати.\nФаза 2 (True Dark): открывается слабость к Light — разноси Светом (Metatron / Mahamabarion). Его Freikugel и физ-криты легко выбивают демонов в запас, поэтому держи в пати Null/Drain/Repel Phys.\nФаза 3 (True Light v2): 4 Press Turns, звёзды и Morning Star (смертельный Almighty по всем). Обязательны Enduring Soul на всех, Abyssal Mask на Нахобино, стабильные +2/-2 (Luster Candy / Sakuya Sakura + Debilitate) и Shield of God (Magatsuhi расы Herald, обнуляет урон на ход под Morning Star). Копи Omagatoki: Critical на добивание 3-й фазы, чтобы не затягивать размен.",
-      "checklistNotes": [
-        { "item": "Флаг 1 · Amanozako", "tip": "«A Power Beyond Control» → «The Destined Leader» (победа над Zaou-Gongen). Проверить наличие Amanozako в Special Fusion." },
-        { "item": "Флаг 2 · Fionn mac Cumhaill", "tip": "«The Falcon's Head» → «Fionn's Resolve». Проверить наличие Fionn в Special Fusion." },
-        { "item": "Флаг 3 · Khonsu-Ra (ПРОПУСКАЕМО!)", "tip": "«The Egyptians' Fate» — ОБЯЗАТЕЛЬНО ПОЩАДИ Khonsu! Затем «The Winged Sun» → «The Succession of Ra». Проверить Khonsu-Ra в Special Fusion." },
-        { "item": "Флаг 4 · Shiva (цель #3)", "tip": "«A Universe in Peril» в Da'at: Taito (портал 80+ за Vasuki). Проверить Shiva в Special Fusion до двери за Metatron." },
-        { "item": "Точка выбора на троне", "tip": "За Metatron: «I will destroy the throne» → победить Abdiel и Tsukuyomi → в диалоге с Nuwa выбрать «Create a world for humanity alone»." }
+      "where": "Прохождение 1 · Canon of Creation (отказ от руки в прологе) → Temple of Eternity и The Empyrean",
+      "how": "Пройти оригинальную кампанию Canon of Creation, до входа в дверь за Metatron в Temple of Eternity выполнить все 4 обязательные цепочки (Amanozako, Fionn mac Cumhaill, Khonsu-Ra с пощадой Khonsu и супербосс Shiva), выбрать «I will destroy the throne», затем в диалоге с Nuwa выбрать «Create a world for humanity alone» и победить трёхфазного Matter Lucifer.",
+      "steps": [
+        "В самом начале игры выбери «Не брать руку», чтобы зайти в Canon of Creation (True Neutral существует только в CoC). Не переживай за ответы в диалогах в 1-м прохождении: в CoC накопленный элаймент НЕ блокирует выбор «I will destroy the throne» (он доступен при любом элайменте — жёсткое накопление очков действует только в CoV!).",
+        "По ходу Shinagawa, Chiyoda и Taito выполни все 4 обязательные цепочки из разделов ниже: Amanozako, Fionn mac Cumhaill, египетскую линию Khonsu-Ra (начиная с «The Falcon's Head» и СТРОГО ПОЩАДИВ Khonsu в «The Egyptians' Fate» со сдачей Dominion!) и супербосса Shiva (цель #3).",
+        "В Da'at: Taito забери два ключевых эндгейм-усиления: 1) Aogami Type-0 Essence (Murakumo + Enduring Soul) из жёлтого сундука на северо-западном скалистом хребте Asakusa (от Main Street Asakusa Leyline на восток вниз → на север → на запад вверх по склону); 2) Herald Talisman (Shield of God) за побочный квест «The Holy Ring» (взять у Melchizedek в Honjo / у Umayabashi → центр кратера Asakusa → победить троицу архангелов ур. 74: сначала Raphael Огнём ради срыва Diarahan, затем Uriel Льдом и Gabriel Электричеством).",
+        "Доберись до фонтана перед Metatron (ур. 78) в Temple of Eternity и сделай отдельный РУЧНОЙ СЕЙВ до боя.",
+        "Зайди в World of Shadows → Special Fusion и визуально проверь, что для слияния открыты все 4 демона: Amanozako, Fionn mac Cumhaill, Khonsu-Ra и Shiva (само слияние не требуется, важны именно разблокированные рецепты).",
+        "Победи Metatron, пройди через дверь невозврата за ним и в диалоге выбора выбери «I will destroy the throne» (Neutral).",
+        "Внутри The Empyrean одолей Nahobino Abdiel и Nahobino Tsukuyomi — после них появится Nuwa с секретной опцией «Create a world for humanity alone». Выбери именно её, затем выбери сложность Люцифера (базовый True Neutral ур. 90 или усиленный «extremely strong opponent» ур. 99 — оба засчитывают True Neutral!), победи трёхфазного Matter Lucifer и сохрани Clear Save Data для NG+ Reborn."
+      ],
+      "tactics": "Ключевая особенность SMT V: Vengeance на True Neutral: поскольку победа над Шивой обязательна, перед Люцифером игра предложит выбор — сразиться с его обычной версией True Neutral (ур. 90) или с усиленной версией «extremely strong opponent» (ур. 99). Обе версии трёхфазные и обе дают концовку True Neutral и звезду на сейве — выбирай ур. 90 ради надёжного прохождения или ур. 99 ради максимального челленджа. Универсальный костяк на Люцифера: Нахобино (Murakumo + Enduring Soul из Aogami Type-0 Essence, Impaler's Animus, Abyssal Mask), Konohana Sakuya (Sakuya Sakura для хила/MP/баффов), демон расы Herald с Light-уроном (например, Metatron с Mahamabarion для Фазы 2 И активации Shield of God через Herald Talisman из «The Holy Ring» под Morning Star) и демон с Dekunda/Debilitate.",
+      "subguides": [
+        {
+          "title": "Флаг 1 · Цепочка Amanozako («A Power Beyond Control» → «The Destined Leader»)",
+          "unlock": "Da'at: Chiyoda (после победы над Surt) → завершается в Da'at: Taito",
+          "steps": [
+            "После сюжетной победы над Surt в Da'at: Chiyoda поговори с Angel у фонтана Awajicho Leyline — он попросит проверить перекрытый участок в Shinagawa.",
+            "Переместись к фонтану Konan 3rd Block (Da'at: Shinagawa), перейди через ранее заблокированный мост и найди Amanozako.",
+            "Дождись фазы ПОЛНОЛУНИЯ (Full Moon — индикатор луны в углу экрана; фазу можно промотать бегом по карте) и заговори с Amanozako: начнётся бой с Amanozako (ур. 51, слабости — Fire и Ice) в рамках «A Power Beyond Control».",
+            "Добравшись до Da'at: Taito, найди Kurama Tengu у моста за фонтаном Umayabashi Leyline и возьми «The Destined Leader».",
+            "Поговори со вторым Kurama Tengu у Tokyo Tower, затем встреть Amanozako перед Tokyo Diet Building (Minato) и победи босса Zaou-Gongen (ур. 75, слабость — Elec, Repel Fire — закрой Огонь и физ-криты).",
+            "После сдачи квеста убедись, что Amanozako появилась в списке Special Fusion у Софии."
+          ],
+          "tip": "Если Amanozako в Shinagawa не запускает бой — проверь фазу луны в углу экрана: триггер срабатывает строго в Full Moon."
+        },
+        {
+          "title": "Флаг 2 · Цепочка Fionn mac Cumhaill (4 квеста Fairy Village → «Fionn's Resolve»)",
+          "unlock": "Da'at: Shinagawa (Fairy Village) → Chiyoda (Mansei Bridge) → финал в Da'at: Taito (Motoasakusa)",
+          "steps": [
+            "Квест 1 — «The Root of the Problem»: поговори с Silky в Fairy Village (строго Da'at: Shinagawa!), затем выбей 8 Mandrake Roots с бродячих Mandrakes по окрестностям Shinagawa (обходя высокоуровневых Narcissus рядом!) и принеси корни обратно Silky.",
+            "Квест 2 — «The One I Love»: сразу после 1-го квеста найди Incubus возле North Shinagawa, сходи в Fairy Village расспросить Silky и вернись передать её ответ Incubus (можешь заодно отдать ему 5,000 Macca за Magic Incense).",
+            "Квест 3 — «A Goddess Stolen»: поговори с Jack Frost к юго-западу от фонтана Fairy Village (Shinagawa). Доберись до пещеры Loki через зону Basilisks, красные контейнеры/блоки и ж/д пути и победи Loki (рекомендуется ур. 36+; слабость — Light, Null Ice, Resist Force и Dark; на его Magatsuhi ставь Ice Dampener против Mabufula). После победы лучше отказаться и не есть Golden Apple (даёт очки Law, хотя спасение Idun и открытие её Special Fusion сработают в любом случае), затем вернись к Jack Frost.",
+            "Квест 4 — «An Unusual Forecast»: в Da'at: Chiyoda поговори с Kelpie возле фонтана Mansei Bridge → телепортируйся к Mitatebashi (Da'at: Shinagawa) и к востоку от фонтана победи Girimekhala (ур. ~47–50; ОТРАЖАЕТ Phys — не бей физикой! Слабости: Elec, Force и Light; опасен Mamudoon и Deathbound на Magatsuhi — закрой Dark и возьми Phys Dampener) → вернись сдать квест Kelpie.",
+            "Финал — «Fionn's Resolve»: в Da'at: Taito поднимись на самую вершину скалы в Motoasakusa к северу от Umayabashi Leyline (мимо гнезда Garuda и высокоуровневого Abscess), поговори с Fionn mac Cumhaill и победи его (ур. ~68–70; слабость — Elec; БЛОКИРУЕТ Fire и Light — НЕ бей Огнём и Светом!). Опасайся его тяжёлой физики (Mac an Luin, Dark Sword со Seal) и Magatsuhi-хода с массовым Огнём Maragion + Omagatoki: Critical — обязательно держи Fire Dampener и защиту от Fire и Phys! После победы Fionn присоединится и откроется в Special Fusion."
+          ],
+          "tip": "Если Fionn не появляется на вершине Motoasakusa — проверь в журнале все 4 квеста выше; чаще всего забывают сдать «An Unusual Forecast» обратно Kelpie у Mansei Bridge."
+        },
+        {
+          "title": "Флаг 3 · Египетская цепочка Khonsu-Ra (ПРОПУСКАЕМО!)",
+          "unlock": "Старт с Isis в Fairy Village (Shinagawa) → Dominion на Asakusa Main Street (Taito) — СТРОГО ДО двери за Metatron",
+          "steps": [
+            "Пререквизит — «The Falcon's Head»: в Fairy Village (Da'at: Shinagawa) поговори с Isis, отправляйся в Akihabara (Da'at: Chiyoda), победи Horus (ур. ~44; слабости — Force и Dark; бьёт Light и баффает уклонение, бери Dekaja/Sukunda) и ОБЯЗАТЕЛЬНО вернись к Isis в Fairy Village сдать квест! Сам квест не сгорает до Temple of Eternity, но нужен для продолжения египетской ветки к Amon.",
+            "«The Egyptians' Fate» (ПРОПУСКАЕМЫЙ ВЫБОР!): в Da'at: Taito найди Dominion на восточной стороне Asakusa Main Street и прими квест — откроется точка быстрого перемещения Odaiba Leyline Crossing в Da'at: Minato! Телепортируйся в Odaiba: по пути к арене одолей обязательную засаду Seth (ур. 62, слабость Ice), затем победи самого Khonsu (ур. 64, слабость Ice, бьёт Fire/Light). В диалоге после боя ОБЯЗАТЕЛЬНО ВЫБЕРИ ПОЩАДИТЬ ЕГО (Stow your weapon / Spare — убийство навсегда рушит True Neutral!) и ОБЯЗАТЕЛЬНО вернись сдать квест Dominion в Asakusa!",
+            "«The Winged Sun»: в Da'at: Taito поговори с Amon возле фонтана Ueno Leyline. Он отправит тебя в другой регион — Da'at: Chiyoda ко входу в Demon King's Castle (телепорт Tokyo Station) на парный бой с Asura и Mithras (оба ур. 71, оба слабы к Ice; Mithras бьёт Fire/Light, Asura — Fire/Phys). После победы вернись к Amon возле Ueno Leyline в Taito и победи самого Amon (ур. 73, слабость Ice, тяжёлый Fire — бери Null/Drain Fire).",
+            "«The Succession of Ra»: вернись в Fairy Village (Da'at: Shinagawa) и прокликай ВСЕ реплики с Miyazu, затем телепортируйся в Odaiba (Minato) и поговори с Isis на арене Khonsu — квест активируется.",
+            "Вернись в Fairy Village на финальный бой с Khonsu-Ra (ур. 82): он выходит со свитой из Thoth и Anubis — сначала быстро снеси обоих помощников, затем заливай Khonsu-Ra Льдом (слабость Ice, блокирует Fire, поглощает Light). Два важных нюанса: 1) на Magatsuhi-ходе Khonsu-Ra кастует Mahamaon (инста-килл Светом — держи Null/Repel Light или Light Dampener!); 2) когда на нём активен Mesektet's Path, удар по нему вешает на атакующего статус Shroud, который снижает урон его огненного Heliopolis Dawn — смело пробивай его. После победы проверь открытие Khonsu-Ra в Special Fusion."
+          ],
+          "tip": "Перепроверь три сдачи в цепочке: сдать «The Falcon's Head» Isis, выбрать пощаду Khonsu И обязательно сдать «The Egyptians' Fate» обратно Dominion на Asakusa Main Street."
+        },
+        {
+          "title": "Храм Temple of Eternity и сюжетные боссы The Empyrean до Lucifer",
+          "unlock": "После выполнения всех 4 флагов (включая Shiva #3) и проверки 4 рецептов в Special Fusion",
+          "steps": [
+            "Сделай ручной сейв перед Metatron (ур. 78) в Temple of Eternity. У Metatron нет слабостей (сопротивляется Fire/Ice/Elec/Force, блокирует Light, нейтрален к Phys и Dark) — бей Phys/Dark/Almighty и держи Light Dampener против Fire of Sinai и Light-магии.",
+            "Войди в дверь за Metatron, подтверди предупреждение Aogami и на развилке выбери «I will destroy the throne».",
+            "Внутри The Empyrean сначала закрой «A Plot Revealed» у Demeter по основному пути (цель #9), затем выходи на сюжетный дуэт: первый босс — Nahobino Abdiel (ур. 83; сама слаба к Ice, поглощает Fire, обнуляет Dark; её Depraved Arm слаб к Light, а Depraved Wing — к Elec). Сбивай конечности их слабостями, чтобы лишить её бесплатного хила/баффов, и заливай саму Абдииль Льдом (Glacial Blast / Ice Age).",
+            "Второй босс — Nahobino Tsukuyomi (ур. 83; слабость Fire, поглощает Ice, обнуляет Light, сопротивляется Elec). Высочайшая ловкость — держи Sukukaja/Debilitate и бей Огнём (Ragnarok / Agibarion).",
+            "После победы над обоими появится Nuwa — выбери секретную реплику «Create a world for humanity alone», чтобы выйти на трёхфазного Matter Lucifer."
+          ],
+          "tip": "Если реплики «Create a world for humanity alone» нет — загрузи ручной сейв до Metatron и проверь в Special Fusion, какой из 4 демонов (Amanozako, Fionn, Khonsu-Ra, Shiva) не открыт."
+        },
+        {
+          "title": "Трёхфазный Matter Lucifer (ур. 90 базовый или ур. 99 на выбор)",
+          "unlock": "Трон Творения в The Empyrean на ветке «Create a world for humanity alone»",
+          "steps": [
+            "Перед началом боя игра спросит, хочешь ли сразиться с обычным (ур. 90) или «extremely strong opponent» (ур. 99) — оба варианта трёхфазные и оба полностью засчитывают цель #1.",
+            "Фаза 1 (True Light): базово блокирует Fire/Ice/Elec/Force, поглощает Light, сопротивляется Phys и иммунен ко всем статусам — бей Dark, Almighty (Murakumo) или пробивающей физикой. Как только призовёт Brimstone Star (слаба к Ice) и Cocytus Star (слаба к Fire), сам Люцифер временно наследует их уязвимости — НЕМЕДЛЕННО бей Льдом и Огнём и уничтожь обе звезды до его хода, иначе они пробивают команду почти насмерть!",
+            "Фаза 2 (True Dark): полностью меняет профиль — открывается слабость к Light и поглощение Dark. Разноси его Светом (Mahamabarion / Hamabarion). Его Freikugel (высокий крит) способен выбить союзника обратно в сток, а сам он максит свою атаку и режет статы — обязательно держи Dekunda, +2 Def и пассивный Null/Drain/Repel Phys на части команды.",
+            "Фаза 3 (финальная полоска, старт с 50% HP): возвращаются резисты Фазы 1, добавляются высшие стихийные спеллы, Megidolaon, Evil Gleam (Charm — ставь Abyssal Mask!) и призыв смертельной звезды Morning Star. На ходе призыва Morning Star вливай весь бурст (Omagatoki: Critical + Impaler's Animus + Murakumo), чтобы сломать звезду ДО взрыва; если не успеваешь добить — закрывай отряд через Shield of God (Herald Talisman из «The Holy Ring» + демон расы Herald в активном отряде, -90% урона) и Enduring Soul.",
+            "После победы посмотри титры True Neutral и сохрани Clear Save Data в отдельный слот."
+          ],
+          "tip": "Люцифер регулярно сбрасывает твои баффы через Dekaja прямо перед звёздными ходами — держи Konohana Sakuya (Sakuya Sakura) готовой мгновенно вернуть +1/+2."
+        }
       ]
     },
     {
       "n": 2,
       "missable": true,
       "where": "Прохождение 2 · NG+ Reborn → Canon of Vengeance (взять руку в прологе) → The Empyrean",
-      "how": "Загрузить Clear Save Data после Прохождения 1, выбрать режим Reborn (переносит уровень, статы, Чудеса, демонов, Макку и Компендиум) и взять девушку за руку в начале игры. Всю кампанию набирать очки Law в пользу Тао, чтобы при входе в The Empyrean игра автоматически закрепила ветку Law / Tao («Genesis from Apocalypse»), и одолеть её эксклюзивную финальную связку Tiamat → Tehom.",
-      "tactics": "Контроль мировоззрения: в CoV нет финального диалога выбора — ветку определяют накопленные очки. Всегда выбирай реплики в поддержку Тао, порядка и спасения людей (обычно верхний вариант), а в парных сайд-квестах — сторону Bethel («Reclaiming the Golden Stool», «In Defense of Tokyo»). Проверяй вращение иконки Нахобино на карте реального Токио: по часовой стрелке = Law (Тао).\nТактика на Tehom (финальный босс Law/Tao): в начале боя она слаба сразу ко всем 6 стихиям (Fire, Ice, Elec, Force, Light, Dark), кроме Phys. Но после срабатывания её цикла / Magatsuhi-навыка Inception of Chaos все стихии, которыми ты бил её до этого, превращаются в Drain! Не бей по всем слабостям сразу: трать ровно 1 стихию за цикл (например, сначала только Fire, потом только Ice, затем Elec и т.д.), либо вообще продавливай её через Almighty / Phys (Murakumo, Recalcitrant Execution, Freikugel), закрыв у пати все стихийные уязвимости.",
-      "checklistNotes": [
-        { "item": "Старт NG+ Reborn", "tip": "Именно Reborn (НЕ Newborn!), затем «Take her hand» для входа в Canon of Vengeance." },
-        { "item": "Проверка Law на карте Токио", "tip": "Иконка Нахобино на глобальной карте реального Токио должна вращаться по часовой стрелке (clockwise)." },
-        { "item": "Окно перед Tehom", "tip": "Сделай отдельный сейв у последнего фонтана Empyrean и до финала добей Satan (#6), Saturnus (#9) и Alice (#10)." }
+      "how": "Загрузить Clear Save Data после Прохождения 1, выбрать режим переноса Reborn, взять девушку за руку в прологе для входа в Canon of Vengeance, за всю кампанию набрать перевес в сторону Law (Тао) ради автоматического лока ветки «Genesis from Apocalypse» при входе в The Empyrean и одолеть финальный марафон Fallen Abdiel/Dazai → Drake Tiamat → Void Tehom → Lucifer.",
+      "steps": [
+        "В главном меню выбери загрузку Clear Save Data из Прохождения 1 и укажи режим переноса Reborn (сохраняет уровень, статы, отряд, Чудеса, Компендиум, Макку и Глори; НЕ выбирай Newborn!).",
+        "В прологе выбери «Взять руку» (Take her hand), чтобы стартовать альтернативный сюжет Canon of Vengeance.",
+        "На протяжении всей игры выбирай реплики в поддержку Тао, порядка и сохранения жизни (верхние варианты) и закрывай парные сайд-квесты в пользу Law (все фонтаны и запасные Law-квесты расписаны ниже).",
+        "Забирай эссенции Tsukuyomi для Сатаны (#6) по точным вехам у Head Researcher в Tokyo Diet Building (южный выход из Terminal Room → коридор → вниз по лестнице): после объединения с Koshimizu получишь базовую Tsukuyomi Base, после достижения Temple of Eternity забери у Head Researcher Tsukuyomi Median (Intercalation), а после достижения The Empyrean: Path to the Throne вернись к ней за Tsukuyomi Ultimus (Luminescent Mirage + Paraselene Blur). Также закрой эксклюзивы Vengeance — Alice (#10) в Kabukicho и Saturnus (#9) в Ueno Park.",
+        "Сделай два раздельных страховочных сохранения: РУЧНОЙ СЕЙВ №1 строго ДО входа в The Empyrean (предварительно проверив на карте реального Токио, что иконка Нахобино крутится по часовой стрелке — Law!), а после входа в Empyrean и забора Tsukuyomi Ultimus сделай РУЧНОЙ СЕЙВ №2 у последнего фонтана The Empyrean перед финальной ареной (успей закрыть Samael и Satan по цели #6).",
+        "Пройди полный финальный марафон Law / Tao в The Empyrean: Fallen Abdiel и Ichiro Dazai → Drake Tiamat → Void Tehom → финальный эпилог-босс в Тронном зале Lucifer (однофазный ур. 84–85 без повторного убийства Шивы в CoV), после победы над которым запускаются финал «Genesis from Apocalypse» и титры!"
+      ],
+      "tactics": "Главные два отличия CoV от CoC: 1) мировоззрение не выбирается вручную у трона — оно копится всю игру и автоматически фиксируется в The Empyrean (если останешься в Neutral, игра не даст нейтральной концовки, поэтому держи уверенное вращение иконки по часовой стрелке ДО входа в данж!); 2) эксклюзивный кульминационный дуэт Law / Tao — многоголовая Tiamat и Void Tehom (ур. 84, головоломка World of Ingurgitation с карательным сливом HP/MP при пропуске слабости!), а финальную точку в Тронном зале ставит стандартный однофазный Lucifer (ур. 84–85, без Фазы 2 True Dark и без Фазы 3 с Morning Star — не трать слоты под Light-урон!).",
+      "subguides": [
+        {
+          "title": "Контроль элаймента Law / Tao (ответы, точные фонтаны Law-квестов и компас)",
+          "unlock": "Вся кампания Canon of Vengeance — проверка компаса и РУЧНОЙ СЕЙВ №1 строго ДО входа в The Empyrean",
+          "steps": [
+            "В сюжетных диалогах с Тао, Йоко, Дазаем и Мастемой всегда соглашайся с Тао и поддерживай сохранение мира, защиту людей и порядок (верхние варианты); избегай радикальных бунтарских ответов Йоко, уводящих в Chaos.",
+            "Запасные Law-квесты ранних регионов (если нужен гарантированный перевес в Law): 1) Da'at: Minato — «The Spirit of Love» у Apsaras прямо возле фонтана Shiba Leyline Fount (откажись от «The Water Nymph» у Leanan Sidhe); 2) Da'at: Shinagawa — «Holding the Line» у Principality сразу к востоку от фонтана Shinagawa Pier Leyline Fount (не бери «Those Seeking Sanctuary» у Lilim).",
+            "Парный квест Shinjuku — пререквизит «Tough Love»: телепортируйся к Konan 2nd Block Leyline Fount (Da'at: Shinagawa) и иди прямо на север к спорящим Onyankopon и Anansi. Прими «Tough Love», убей минимум 2 Basilisks строго на РАСТУЩЕЙ фазе луны (индикатор от 1/8 до 7/8 при переходе от New Moon к Full Moon — не на убывающей!) и ОБЯЗАТЕЛЬНО вернись сдать квест Onyankopon до перехода в Shinjuku!",
+            "«Reclaiming the Golden Stool» (Shinjuku): поднимись на возвышенность к северу от фонтана Shinjuku 1st Block Leyline и прими квест у Onyankopon (Law; НЕ принимай конкурирующий «Liberate the Golden Stool» у Anansi возле Shinjuku 3rd Block!). Бой с Anansi (ур. 49): слабость — Fire, Null Ice, Resist Dark; его фирменный Dark-навык «What Comes After Four?» имеет колоссальный шанс инста-килла и пробивает обычный Resist Dark — обязательно бери Null/Drain/Repel Dark!",
+            "Парный квест Taito — «In Defense of Tokyo»: в Ueno Park прими у Futsunushi квест и победи Adramelech (ур. 71, слабость — Ice; НЕ бери «The Raid on Tokyo» у Adramelech возле фонтана Umayabashi!).",
+            "Строго ДО входа в The Empyrean открой глобальную карту реального Токио и проверь значок Нахобино: вращение ПО ЧАСОВОЙ стрелке (clockwise) = Law (Тао); против часовой = Chaos (Йоко); покачивание влево-вправо = Neutral. Если значок ещё качается, закрой запасные квесты у Shiba Leyline и Shinagawa Pier Leyline выше, добей вращение по часовой стрелке и сделай РУЧНОЙ СЕЙВ №1."
+          ],
+          "tip": "В NG+ Reborn прокачанный отряд из Прохождения 1 позволяет пролететь сюжет CoV быстро — не прокликивай диалоги вслепую, чтобы случайно не свалиться в Chaos."
+        },
+        {
+          "title": "Подход к трону (Fallen Abdiel и Dazai) и бой с Tiamat в The Empyrean",
+          "unlock": "The Empyrean в Canon of Vengeance (рекомендуется ур. 85–90+)",
+          "steps": [
+            "Стартовый дуэт — Fallen Abdiel (ур. ~80–83) и Ichiro Dazai: сама Fallen Abdiel слаба к Ice, поглощает Fire и блокирует Dark (опасайся её магических щитов — пробивай Glacial Blast / Ice Age или Almighty Murakumo). Убирай цели по очереди под Luster Candy / Debilitate, закрыв Light/Dark-слабости команды.",
+            "Следующий босс — многоголовая Tiamat: убери из ротации ВСЕ ледяные атаки, так как и Main Body, и все 3 головы Tiamat ПОГЛОЩАЮТ Ice!",
+            "Запомни точные слабости трёх голов Tiamat: Dragon Head (в центре) слаба к Light и Dark; Goat Head (справа) слаба к Phys; Camel Head (слева) слаба к Fire, Elec и Force. Само Main Body сопротивляется стихиям и уязвимо к Almighty.",
+            "Ломай головы массовыми атаками (AoE-магия нужной стихии или мощный Almighty): каждая уничтоженная голова мгновенно наносит около 2,000 фиксированного урона по Main Body и лишает врага Press Turns. Головы позже воскресают — просто повторяй цикл, не давая её Mediarama перебить твой ДПС.",
+            "Когда Tiamat заряжает Magatsuhi, на следующий ход ставь Phys Dampener или Phys Block (либо Shield of God от Herald Talisman), а после гибели голов обновляй Debilitate на Main Body."
+          ],
+          "tip": "Смерть головы Tiamat сбрасывает дебаффы на возродившейся части — следи за Debilitate и баффами Konohana Sakuya."
+        },
+        {
+          "title": "Void Tehom (ур. 84) и финальный эпилог-босс Lucifer (ур. 84–85)",
+          "unlock": "Сразу после Tiamat на ветке Law / Tao в The Empyrean",
+          "steps": [
+            "Подготовка к Tehom: закрой эссенциями ВСЕ стихийные слабости у Нахобино и активных демонов (она бьёт массовыми спеллами всех 6 стихий + Almighty Catastrophe / Abyssal Wreckoning) и обязательно закупи у Густава большой запас Elemental Gems всех 6 стихий!",
+            "Механика World of Ingurgitation: на старте Tehom слаба ко ВСЕМ 6 стихиям (Fire, Ice, Elec, Force, Light, Dark), но НЕ слаба к Phys. В начале каждого следующего хода ЛЮБАЯ стихия, которой ты ударил её в прошлом ходу, превращается у неё в DRAIN!",
+            "Правило ротации (строго 1 новая стихия за ход!): Ход 1 — бьём ТОЛЬКО Fire (магия/гемы); Ход 2 — Fire теперь в Drain, бьём ТОЛЬКО Ice; Ход 3 — ТОЛЬКО Elec, затем Force, Light и Dark. Не смешивай несколько стихий за один ход!",
+            "КАРА ЗА ПРОПУСК СЛАБОСТИ (важно при ставке на Almighty!): НИКОГДА не пропускай элементальную механику целиком! Если за свой ход ты не пробьёшь ни одной активной не-Drain слабости (например, бил исключительно Almighty), Tehom немедленно накажет команду тяжёлым Almighty-ударом со сливом HP и MP! Поэтому даже эндгейм-отрядом с Murakumo / Recalcitrant Execution ОБЯЗАТЕЛЬНО трать 1 действие в ход на «пинг» одной активной не-Drain стихии Elemental Gem или заклинанием, а остальные Press Turns вливай в Almighty.",
+            "Фаза Magatsuhi (Inception of Chaos): когда Tehom зарядится, жми Guard всей пати (или Shield of God от Herald Talisman) — её Inception of Chaos бьёт тяжёлым Almighty И СБРАСЫВАЕТ все накопленные Drain обратно в уязвимости ко всем 6 стихиям, начиная цикл заново.",
+            "Финальный эпилог-босс — Lucifer (ур. 84–85): после победы над Tehom пройди в Тронный зал. Поскольку по нашему маршруту Шива закрыт в Прохождении 1 (CoC) и в CoV не перепроходится, здесь тебя ждёт стандартный ОДНОФАЗНЫЙ Lucifer ур. 84–85: он блокирует 4 стихии, поглощает Light и призывает Brimstone Star (слаба к Ice) и Cocytus Star (слаба к Fire), но НЕ переходит в Фазу 2 True Dark со слабостью к Light и НЕ имеет Фазы 3 с Morning Star! Ломай звёзды Льдом и Огнём, а самого Люцифера бей Dark, Phys и Almighty (не бери Light-урон под «Фазу 2»!). Трёхфазный Matter Lucifer ур. 99 в CoV появляется только если в этом же прохождении снова победить Шиву и выбрать «extremely strong opponent». После победы запускаются концовка «Genesis from Apocalypse» и титры!"
+          ],
+          "tip": "Перед заходом на Tehom и Lucifer проверь, сделан ли РУЧНОЙ СЕЙВ №2 у последнего фонтана Empyrean на случай, если ещё не пройден Satan (#6)."
+        }
       ]
     },
     {
       "n": 3,
       "missable": true,
-      "where": "Прохождение 1 (CoC) · Da'at: Taito, портал в юго-восточной зоне за Vasuki (требуется ур. 80+)",
-      "how": "Пройти в Da'at: Taito сюжетную зону Vasuki (слабость Fire, отражает Ice), дойти до фиолетового портала и принять квест «A Universe in Peril». Победить Шиву (ур. 96) строго ДО входа в дверь за Metatron в Temple of Eternity, чтобы квест засчитался в 4-й флаг True Neutral (#1).",
-      "tactics": "Профиль Шивы: слабость — Ice; поглощает Fire и Elec; сопротивляется Phys, Light, Dark.\n1) Первый ход — всегда Tandava (мощный массовый Almighty + мгновенный дебафф защиты всей пати до -2). В этот же ход снимай -2 через Dekunda или перебивай через Luster Candy / Sakuya Sakura, иначе следующий ход убьёт команду.\n2) Трюк с Ganesha: Шива призывает индуистских демонов (Ganesha, Parvati, Kali, Dakini, Barong). Оставь Ganesha в живых! Пока рядом стоит хотя бы один приспешник, Шива не сбрасывает ротацию в повторный спам Tandava + свежих призывов, а урон Ganesha легко блокируется физ-резистами.\n3) Приоритет №1 — Ananta: ниже ~66% HP Шива начинает призывать Ananta, который умеет лечить Шиву. Как только Ananta вышел — мгновенно сноси его Ветром (слабость Force) или запечатывай Seal через Accursed Poison!\n4) Не давай Null/Repel Phys сразу всей четвёрке (иначе Шива перейдёт на спам Megidolaon). Главный ДПС: Ice-сборка (Glacial Blast + Ice Pleroma + High Ice Pleroma + Omagatoki: Dance от Yamata-no-Orochi) и Almighty Нахобино (Murakumo + Impaler's Animus).",
-      "checklistNotes": [
-        { "item": "Сборка против Tandava", "tip": "Демон с Dekunda или Konohana Sakuya (Sakuya Sakura) + Enduring Soul и закрытые слабости к Fire/Elec/Phys." },
-        { "item": "Правило Ganesha и Ananta", "tip": "Ganesha НЕ убиваем (ломает спам Tandava), Ananta убиваем мгновенно Ветром или вешаем Seal (Accursed Poison)." }
+      "where": "Прохождение 1 (CoC) · Da'at: Taito, фиолетовый портал на юго-востоке за зоной Vasuki (вход с ур. 80+)",
+      "how": "Добраться в юго-восточной части Da'at: Taito до фиолетового портала за сюжетной ареной Vasuki (требуется 80-й уровень для входа), принять квест «A Universe in Peril» и победить супербосса Шиву (ур. 96) строго ДО прохода в дверь за Metatron в Temple of Eternity, чтобы квест засчитался 4-м флагом True Neutral (#1).",
+      "steps": [
+        "В Da'at: Taito победи сюжетного босса Vasuki (слабость Fire, отражает Ice) в юго-восточной части карты.",
+        "Пройди дальше за арену Vasuki к фиолетовому порталу и докачайся минимум до ур. 80 (для комфортного боя рекомендуется ур. 90–96+).",
+        "Подготовь ключевые Magatsuhi-талисманы (если хочешь максимальный комфорт): 1) Dragon Talisman (выдаётся за сдачу «The Gold Dragon's Arrival» из цели #9 + демон расы Dragon в активном отряде, например Huang Long, Quetzalcoatl или Fafnir → открывает Omagatoki: Dance для максимального числа ударов Glacial Blast!); 2) Avian Talisman (награда у Густава за 30 Miman + демон расы Avian → открывает Accursed Poison для надёжного Seal по Ananta!); 3) Herald Talisman (квест «The Holy Ring» у Melchizedek в Taito + демон расы Herald → открывает Shield of God под Magatsuhi-ход Шивы).",
+        "Собери команду без слабостей к Fire, Elec и Phys: сильный Ice-ДПС (Glacial Blast + Ice Pleroma + High Ice Pleroma), точечный Force-навык (Zanbarion) против Ananta, Dekunda и Konohana Sakuya (Sakuya Sakura). КРИТИЧНО: НЕ ставь пассивный Null/Repel/Drain Phys одновременно на всех четырёх активных бойцов — иначе ИИ Шивы переключится на спам массового Megidolaon!",
+        "Войди в портал, прими «A Universe in Peril» и победи Шиву по схеме контроля призывов (Ganesha оставляем, Ananta сносим мгновенно).",
+        "После победы проверь в World of Shadows → Special Fusion, что Shiva открылся для слияния — 4-й флаг True Neutral (#1) засчитан!"
+      ],
+      "tactics": "Профиль Шивы (ур. 96): слабость — Ice; поглощает Fire и Elec; сопротивляется Phys, Light и Dark. Главная ошибка новичков — чистить всех призванных демонов массовыми атаками (AoE): при пустом поле Шива сразу перезапускает тяжёлый цикл из Tandava + новых призывов и выжигает твою ману. Правильная схема — точечный контроль призывов и мощный точечный Ice/Almighty-урон прямо по Шиве (отлично работает связка Omagatoki: Dance от демона расы Dragon с Dragon Talisman + Glacial Blast, либо Murakumo + Impaler's Animus).",
+      "subguides": [
+        {
+          "title": "Старт боя (Tandava), Magatsuhi-ход и контроль всех призывов Шивы",
+          "unlock": "Бой с Шивой (ур. 96) внутри портала «A Universe in Peril»",
+          "steps": [
+            "Ход 1 — Tandava: Шива всегда открывает бой фирменным массовым Almighty Tandava, который мгновенно роняет защиту всей твоей пати до -2. В ЭТОТ ЖЕ ход обязательно сними дебафф через Dekunda или перекрой его через Sakuya Sakura / Luster Candy, иначе следующий ход убьёт команду.",
+            "Трюк с Ganesha (НЕ УБИВАЙ ЕГО!): когда Шива призовёт Ganesha, оставь слона в живых! Ganesha бьёт в основном физикой (легко блокируется 1–2 физ-резистами/отражениями и сжигает вражеские Press Turns), а пока на поле стоит живой приспешник, Шива не сбрасывает ротацию в повторный спам Tandava и массовых призывов.",
+            "Приоритет №1 — Ananta (убивай мгновенно!): на снижении HP Шива призывает змея Ananta, который умеет лечить Шиву на огромные объёмы. Как только Ananta вышел — немедленно сноси его точечным Ветром (слабость Force) или накладывай на него Seal через Accursed Poison (Avian Talisman за 30 Miman + Avian-демон) либо сохранённые из сундуков Seal Gems, чтобы полностью заблокировать лечение!",
+            "Остальные призывы: Parvati (слабость Fire; часто тратит ходы впустую на Mahamaon, если пати резистит Light — её тоже допустимо оставить рядом вместо Ganesha), Kali и Dakini (обе слабы к Ice; сноси их точечным Льдом, если начинают докучать статусами вроде Charm/Fogna).",
+            "Magatsuhi-ход Шивы и основной ДПС: когда Шива зарядит Magatsuhi (Omagatoki: Critical → усиленный Tandava и критовые удары), обязательно держи +2 Def и закрывай команду через Guard или Shield of God (Herald Talisman из «The Holy Ring»)! В обычные ходы бей Шиву строго одиночными/случайными ледяными и Almighty-навыками (Glacial Blast под Omagatoki: Dance, Bufubarion, Murakumo + Impaler's Animus), стараясь не задевать Ganesha."
+          ],
+          "tip": "Награды за победу: Shiva's Essence, 3 Gospels и разблокировка слияния Shiva — обязательно закрой этот бой ДО входа в дверь за Metatron в Temple of Eternity!"
+        }
       ]
     },
     {
       "n": 4,
       "missable": false,
-      "where": "Все регионы Da'at → Hall of Chaos в World of Shadows (удобнее закрыть целиком в Прохождении 1 CoC)",
-      "how": "Пройти встроенную DLC-цепочку «Return of the True Demon»: последовательно победить всех 9 Fiends (после убийства каждого на карте открывается следующий), затем зайти в World of Shadows — София откроет вход в Hall of Chaos на бой с Demi-fiend (ур. 99). Победа даёт Demi-fiend's Essence (навык Chaotic Will на Нахобино — золото для Сатаны!) и самого Деми-финда как гостевого союзника.",
-      "tactics": "Тактика на Demi-fiend (ур. 99, слабостей нет, сопротивляется/блокирует почти всё; выходит с Pixie, Girimekhala, Cu Chulainn ур. 90 и допризывает Parvati, Cerberus, Thor, Jack Frost):\n1) Жёсткий таймер Gaea Rage: каждые 4–5 ходов ты ОБЯЗАН убить хотя бы одного призванного демона Деми-финда! Если за 5 ходов никто из свиты не умер, на следующем ходу прилетит Gaea Rage — гарантированный вайп всей пати. Считай ходы и всегда держи одного миньона «на добивании» — его смерть сбрасывает счётчик и тратит ход босса на призыв нового.\n2) Запрет барьеров: НИКОГДА не используй Tetrakarn, Makarakarn и стихийные Dampeners — их срабатывание триггерит внеочередной Gaea Rage! Полагайся на пассивный Drain/Repel Phys (особенно у демонов в запасе, т.к. при выходе свежего демона из стока Деми-финд сразу бьёт по нему критовым Deadly Fury).\n3) Chaotic Will: шанс инста-килла + всегда уполовинивает твои Press Turns на следующий ход. Обязательны Abyssal Mask и Enduring Soul на Нахобино и ключевых демонах.\n4) Прерывание Mediarahan на 50% HP: опускаясь ниже половины здоровья, Деми-финд один раз полностью лечится Mediarahan. Сорвать можно двумя способами: прямо перед порогом 50% повесить на него Seal через Accursed Poison (либо Sleep), чтобы пропустить скрипт лечения, либо забурстить с ~55% сразу в 0 через Omagatoki: Critical + Charge/Impaler's Animus + Murakumo / Freikugel.",
-      "checklistNotes": [
-        { "item": "1. Matador", "tip": "Minato (восток от Tamachi). Слабость: Elec (Null Force). Держи Sukukaja / Dekaja против его Red Capote." },
-        { "item": "2. Daisoujou", "tip": "Shinagawa (восток от Tennozu, на уступе). Слабость: Fire (Null Light/Dark). Остерегайся Meditation (выжигание MP) и Mahamaon." },
-        { "item": "3. Hell Biker", "tip": "Minato / Nagatacho (у Diet Building). Слабость: Ice (Null Fire/Force)." },
-        { "item": "4. White Rider", "tip": "CoC: Chiyoda (Kanda) [CoV: Shinjuku Gyoen]. Слабость: Elec (Repel Fire)." },
-        { "item": "5. Red Rider", "tip": "CoC: Chiyoda (Akihabara) [CoV: юг Shinjuku / Yoyogi]. Слабость: Ice (Repel Elec, Drain Force)." },
-        { "item": "6. Black Rider", "tip": "CoC: Chiyoda (Sudacho) [CoV: центр Shinjuku]. Слабость: Force (Repel Ice)." },
-        { "item": "7. Pale Rider", "tip": "CoC: Taito (Ueno Park) [CoV: глубь Shinjuku]. Слабость: Fire (Null Ice). Снимай Poison, иначе Pestilence ваншотнет." },
-        { "item": "8. Mother Harlot", "tip": "Da'at: Taito (Asakusa). Слабость: Force (Repel Phys, Drain Elec). Закрой Charm под Babylon Goblet." },
-        { "item": "9. Trumpeter", "tip": "Da'at: Taito (юго-запад от Shinobazu Pond, после Mother Harlot). Слабостей нет (Resist 4 стихии, Null Light/Dark) — бей Phys/Almighty." },
-        { "item": "10. Demi-fiend (Hall of Chaos)", "tip": "Вход у Софии после Trumpeter. Убивай миньона раз в 4–5 ходов, не жми барьеры, сорви Mediarahan на 50% через Accursed Poison (Seal), держи Abyssal Mask + Enduring Soul." }
+      "where": "Все регионы Da'at (проще в Прохождении 1 CoC) → Hall of Chaos в World of Shadows",
+      "how": "Взять у Софии в World of Shadows встроенную DLC-цепочку «Return of the True Demon», последовательно победить всех 9 Fiends (обязательно возвращаясь к Софии после 3-го и 7-го, чтобы открыть следующие волны!), затем войти в открывшийся Hall of Chaos и одолеть супербосса Demi-fiend (ур. 99).",
+      "steps": [
+        "Доберись до Tokyo Diet Building в конце Da'at: Minato, зайди в World of Shadows и поговори с Sophia — она выдаст первую Менору и запустит «Return of the True Demon».",
+        "Победи первых трёх Fiends: Matador (Minato), Daisoujou (Shinagawa) и Hell Biker (Shinagawa). ОБЯЗАТЕЛЬНО вернись к Sophia в World of Shadows после Hell Biker, чтобы активировать появление Четырёх Всадников!",
+        "В Da'at: Chiyoda (после сюжетной победы над Surt) последовательно одолей White Rider, Red Rider, Black Rider и Pale Rider. После Pale Rider СНОВА доложи Sophia в World of Shadows!",
+        "В Da'at: Taito победи Mother Harlot (Ueno Park) и Trumpeter (юго-запад от Shinobazu Pond), затем в последний раз поговори с Sophia — в World of Shadows откроется дверь в Hall of Chaos.",
+        "Подготовь команду ур. 99 к Demi-fiend (Drain/Repel Phys у демонов в стоке, Abyssal Mask, Enduring Soul, Accursed Poison через Avian Talisman за 30 Miman или Makajamaon / Marin Karin, БЕЗ барьеров Tetrakarn/Makarakarn/Dampeners!) и победи его ради Demi-fiend's Essence (Chaotic Will)."
+      ],
+      "tactics": "Зачем закрывать всю цепочку именно в Прохождении 1 (CoC): в CoV Четыре Всадника переезжают в лабиринтный Shinjuku, а победа над Demi-fiend в 1-м прохождении сразу даёт тебе Demi-fiend's Essence (навыки Chaotic Will, Gaea Rage, Deadly Fury) — именно эта эссенция и выученный на Нахобино Chaotic Will перенесутся в NG+ Reborn на Сатану (#6). ВАЖНО: сам гостевой союзник Demi-fiend присоединяется только в текущем прохождении и в NG+ Reborn НЕ переносится! Общее правило против всех 9 Fiends: не ставь слишком много тотальных иммунитетов на всю четвёрку сразу, иначе их ИИ переходит на Almighty-спам.",
+      "subguides": [
+        {
+          "title": "Этап 1 · Первые три Fiends (Matador, Daisoujou, Hell Biker)",
+          "unlock": "После разговора с Sophia в World of Shadows у Tokyo Diet Building (Minato)",
+          "steps": [
+            "1. Matador (ур. 24) — Da'at: Minato, восток от Tamachi Leyline Fount. Слабость: Elec (Null Force). Главная угроза — Red Capote (максит себе точность/уклонение): держи Dekaja или Sukukaja и сноси Электричеством.",
+            "2. Daisoujou (ур. 30) — Da'at: Shinagawa, восток от Tennozu Leyline Fount (поднимись на уступы/разрушенные здания к фиолетовому столбу света). Слабость: Fire (Null Light/Dark). Опасайся Meditation (выжигает MP) и Mahamaon (закрой Light-слабости).",
+            "3. Hell Biker (ур. 36) — Da'at: Shinagawa, к западу-югу от Konan 3rd Block Leyline (удобно также добраться по Magatsu Rails у Mitatebashi) на обломке разрушенной эстакады шоссе. Слабость: Ice (Null Fire/Force). Закрой Огонь и Ветер, бей Льдом.",
+            "ОБЯЗАТЕЛЬНЫЙ ШАГ: сразу после Hell Biker зайди в World of Shadows и поговори с Sophia, иначе Четыре Всадника в следующем регионе не появятся!"
+          ],
+          "tip": "Каждый следующий Fiend появляется на карте только после победы над предыдущим (фиолетовый луч света в небе отмечает их местоположение)."
+        },
+        {
+          "title": "Этап 2 · Четыре Всадника Апокалипсиса (в CoC — Da'at: Chiyoda)",
+          "unlock": "В CoC после победы над Surt в Chiyoda и доклада Софии (если идёшь в CoV — все четверо появляются в Shinjuku)",
+          "steps": [
+            "4. White Rider (ур. 43) — Da'at: Chiyoda, прямо вниз по склону на север от Ginza Leyline Fount. Слабость: Elec (Repel Fire). Его призванные Dominion слабы к Dark и Force — сноси их, чтобы не давали ему лишние ходы.",
+            "5. Red Rider (ур. 47) — Da'at: Chiyoda, сразу к востоку от Nihonbashi Leyline Fount. Слабость: Ice (Repel Elec, Drain Force, Resist Light/Dark). Не используй Электричество и Ветер!",
+            "6. Black Rider (ур. 52) — Da'at: Chiyoda, к югу от Akihabara Electric Town Leyline Fount (перейди по наклонной балке и пробеги по крышам вверх по рампе). Слабость: Force (Repel Ice, Resist Elec/Light/Dark). Опасайся Soul Divide (Seal) и Absolute Zero.",
+            "7. Pale Rider (ур. 57) — Da'at: Chiyoda, к юго-западу от Tokyo Station Leyline Fount (мимо широкого здания поверни направо, затем второй поворот направо на запад за деревья). Слабость: Fire (Null Ice, Resist Light/Dark). МГНОВЕННО снимай Poison (Me Patra), иначе Pestilence гарантированно убьёт отравленных!",
+            "ОБЯЗАТЕЛЬНЫЙ ШАГ: после победы над Pale Rider снова вернись к Sophia в World of Shadows, чтобы открыть финальную пару в Taito!"
+          ],
+          "tip": "Если White Rider не появился севернее Ginza — проверь два условия: побеждён ли Surt и поговорил ли ты с Софией после Hell Biker."
+        },
+        {
+          "title": "Этап 3 · Mother Harlot и Trumpeter (Da'at: Taito)",
+          "unlock": "Da'at: Taito после победы над Pale Rider и доклада Софии",
+          "steps": [
+            "8. Mother Harlot (ур. 64) — Da'at: Taito, от Ueno Leyline Fount иди строго на север через железнодорожные пути в Ueno Park. В издании Vengeance её слабости — Force И Ice; она Repel Phys, Null Elec (не Drain!), нейтральна к Fire и Resist Light/Dark. Опасайся сразу двух статусов: Babylon Goblet вешает Confusion (Смятение), а Charm накладывает её навык Death Lust — держи Abyssal Mask и Me Patra, не бей физикой и Электричеством!",
+            "9. Trumpeter (ур. 73) — Da'at: Taito, к югу и затем на запад от Shinobazu Pond. Слабостей нет (Null Light/Dark, нейтрален к Phys и 4 стихиям) — бей крит-физикой и Almighty, следи за его статусными трубами и держи Me Patra.",
+            "После победы над Trumpeter зайди к Sophia в World of Shadows — откроется проход в Hall of Chaos на бой с Demi-fiend."
+          ],
+          "tip": "Перед Hall of Chaos подними уровень команды до 99 (Gospels + фарм эндгейм-мобов в Taito/Empyrean + статы в Demon Haunts), проверь Avian Talisman (30 Miman у Густава → Accursed Poison) и закупи у Густава Chakra Pots (ВАЖНО: Seal Gems Густав НЕ продаёт — береги найденные в сундуках и точках навигатора!)."
+        },
+        {
+          "title": "Финал · Супербосс Demi-fiend (ур. 99, Hall of Chaos)",
+          "unlock": "Дверь в Hall of Chaos у Софии в World of Shadows после Trumpeter",
+          "steps": [
+            "Рекомендуемый состав ур. 99: Нахобино (Murakumo + Enduring Soul из Aogami Type-0 на северо-западном хребте Asakusa, Impaler's Animus, Abyssal Mask — одновременно страхует от Chaotic Will и от Seal с физического Javelin Rain!), Konohana Sakuya (Sakuya Sakura — хил, MP и баффы), сильный дебаффер/покрытие стихий под миньонов (Cleopatra с Frolic / Idun / Beelzebub / Zeus с Dark, Ice, Fire, Elec, Force), демон расы Avian в запасе (для Accursed Poison с Avian Talisman на пороге 50% HP!) и 3–4 запасных демона в стоке с пассивным Drain Phys или Repel Phys.",
+            "Порядок волн и все 7 миньонов (слабости и угрозы!): Волна 1 — Pixie (слабость Dark, ЛЕЧИТ — убивать первой!), Cu Chulainn (слабость Elec), Girimekhala (слабости Force/Elec/Light, ОТРАЖАЕТ Phys — строгий запрет на AoE Phys, пока он жив!); Волна 2 — Cerberus (слабость Ice, отражает Fire); Волна 3 — Thor (слабость Force); Волна 4 — Jack Frost (слабость Fire) и Parvati (слабость Fire, ЛЕЧИТ — убивать первой!), затем пул волн повторяется.",
+            "Точный счётчик Gaea Rage: смертельный Gaea Rage срабатывает на 6-м индивидуальном действии Деми-финда (2-е действие его 4-го хода без смерти среди миньонов; само применение Call Allies счётчик сбрасывает и не увеличивает). Надёжный ритм — добивать минимум одного призванного демона каждые 3 хода! Всегда держи одного миньона «на добивании», чтобы контролируемо сбрасывать счётчик и заставлять босса тратить ход на Call Allies.",
+            "Строгий запрет барьеров и трюк с Deadly Fury: НИКОГДА не используй Tetrakarn, Makarakarn и стихийные Dampeners — они провоцируют внеочередной Gaea Rage! Вместо этого держи в стоке демонов с пассивным Drain/Repel Phys: при первом выходе свежего демона из стока Деми-финд приоритетно бьёт по нему 100%-критовым Deadly Fury — твой Drain/Repel Phys мгновенно сжигает все его оставшиеся Press Turns!",
+            "Защита от Javelin Rain и Chaotic Will: Javelin Rain (массовый Phys + Seal) и Chaotic Will (высокий шанс инста-килла + уполовинивание твоих Press Turns) надёжно гасятся связкой Abyssal Mask + Enduring Soul на Нахобино и ключевых бойцах + резист к Phys.",
+            "Срыв Mediarahan на 50% HP: опустившись до половины здоровья, Деми-финд один раз пытается полностью отлечиться через Mediarahan. Прямо на пороге 50% HP наложи на него Seal или Charm: самый надёжный и бесплатный инструмент — Accursed Poison (Avian Talisman за 30 Miman + выведи Avian-демона на ход), либо навыки Makajamaon / Marin Karin, либо сбережённые из сундуков/точек поиска навигатора Seal Gems (у Густава они не продаются!). Пропустив скрипт под статусом, он больше не вернётся к лечению! Альтернатива — забурстить его с ~55% сразу в 0 через Omagatoki: Critical + Impaler's Animus + Murakumo / Freikugel."
+          ],
+          "tip": "Награды: Demi-fiend присоединяется гостем на остаток ЭТОГО прохождения (в NG+ Reborn гостевые персонажи НЕ переносятся!), а вот Demi-fiend's Essence (Chaotic Will, Gaea Rage, Deadly Fury) и уже выученный на Нахобино Chaotic Will переносятся в NG+ Reborn и станут главным козырем на Сатане (#6)!"
+        }
       ]
     },
     {
       "n": 5,
       "missable": true,
-      "where": "Прохождение 1 (строго Canon of Creation!) · Da'at: Chiyoda, северо-западная платформа (квест #81 «Guardian of Tokyo»)",
-      "how": "Эксклюзив Canon of Creation! В Chiyoda поговори с Okuninushi и пройди «The Search for Oyamatsumi» → «Clash with the Kunitsukami». Дойдя до Taito, выполни «The Ancient Guardian» (победи Arahabaki у водопада возле Fairy Village, слабость Fire/Ice) и получи Lord's Sword. Затем ОБЯЗАТЕЛЬНО возьми и выполни квесты всех Четырёх Небесных Царей (Zouchouten, Jikokuten, Koumokuten, Bishamonten), чтобы зарядить меч. Вернись в Chiyoda на платформу Masakado, возьми «Guardian of Tokyo» и победи обычного Masakado (ур. 94) — НЕ True Masakado!",
-      "tactics": "Важно про обычного vs True Masakado: усиленный True Masakado (ур. 99, 8 Press Turns, без новых наград) открывается только если принести Kiou Sword из Shinjuku (CoV) в NG+ CoC. При маршруте CoC → CoV в 1-м прохождении у тебя его нет, поэтому ты гарантированно сражаешься с обычным Masakado (ур. 94) и забираешь фьюжн + Wargod Masakado Essence + трофей.\nТактика на Masakado (ур. 94, слабостей нет):\n1) Закрой ВСЕ слабости у отряда (Resist — идеально), но избегай тотального Null/Drain/Repel стихий, по которым он бьёт в своей ротации (Javelin Rain / Dracostrikes): при натыкании на Null/Drain/Repel его ИИ подменяет удар на Freikugel (тяжёлый Almighty с Critical Zealot и Murderous Glee).\n2) Постоянно держи +2 Def/Evasion (Konohana Sakuya / Luster Candy) и -2 на боссе (Debilitate), а на всех бойцах — Enduring Soul.\n3) Ниже 30% HP Масакадо добавляет раз в ход Recalcitrant Execution (массовый Силовой Almighty с огромным крит-множителем). Держи под эту фазу Shield of God (Herald Magatsuhi, -90% урона) и заранее заряженный Omagatoki: Critical, чтобы сжечь последние 30% за пару ходов через Murakumo / Akashic Arts.",
-      "checklistNotes": [
-        { "item": "Цепочка Chiyoda + Lord's Sword", "tip": "Okuninushi: «The Search for Oyamatsumi» → «Clash with the Kunitsukami» → «The Ancient Guardian» (Arahabaki у водопада у Fairy Village, слабость Fire/Ice)." },
-        { "item": "Four Heavenly Kings (сначала квест!)", "tip": "Zouchouten (юг Shinagawa у Fairy Village), Jikokuten (Akihabara / Sotokanda), Koumokuten (холм у Kamiyacho — «Keeper of the West»), Bishamonten (Uguisudani у Ueno Park)." },
-        { "item": "Обычный Masakado (ур. 94)", "tip": "Северо-запад Chiyoda (по Magatsu Rail). В награду — фьюжн Masakado с Recalcitrant Execution, который пригодится на Сатане!" }
+      "where": "Прохождение 1 (СТРОГО Canon of Creation!) · Da'at: Chiyoda, Masakado-Zuka в Otemachi",
+      "how": "В Canon of Creation закрыть ветку Kunitsukami в Chiyoda («The Search for Oyamatsumi» → «Clash with the Kunitsukami»), после открытия Taito пройти «The Ancient Guardian» ради Lord's Sword, принять и выполнить квесты всех Четырёх Небесных Царей (все масштабируются до ур. 65), чтобы зарядить меч, затем подняться к монументу Masakado-Zuka в Otemachi (запад/северо-запад Chiyoda севернее Tokyo Station) и победить обычного Masakado (ур. 94) в квесте «Guardian of Tokyo».",
+      "steps": [
+        "Убедись, что находишься в Canon of Creation (в Canon of Vengeance региона Chiyoda и Масакадо нет!).",
+        "В Da'at: Chiyoda (у фонтана Kanda-no-Yashiro после победы над Surt) закрой «The Search for Oyamatsumi» (Oyamatsumi ур. 48, слабость Fire) и групповой бой «Clash with the Kunitsukami».",
+        "Дойдя по сюжету до Da'at: Taito, вернись к Okuninushi у Kanda-no-Yashiro, возьми «The Ancient Guardian», победи Arahabaki (ур. 65) у водопада в Fairy Village (Da'at: Shinagawa) и сразу получи незаряженный Lord's Sword (возвращаться к Okuninushi не нужно).",
+        "Имея Lord's Sword на руках, облети все 4 региона Da'at, ОБЯЗАТЕЛЬНО ПРИМИ индивидуальный квест у каждого из Четырёх Небесных Царей (Zouchouten, Koumokuten, Jikokuten, Bishamonten — бой стартует прямо из диалога, в квестах все четверо ур. 65!) и победи их — меч зарядится.",
+        "Телепортируйся к фонтану Otemachi (западная / северо-западная часть Da'at: Chiyoda, севернее Tokyo Station), поднимись по пандусу на возвышенность к каменному монументу-кургану Masakado-Zuka, взаимодействуй с ним, передай заряженный Lord's Sword и прими «Guardian of Tokyo».",
+        "Победи обычного Masakado (ур. 94), учитывая +1 сдвиг его цикла Dracostrike после каждого Magatsuhi и фазу Recalcitrant Execution, и забери Wargod Masakado + Wargod Masakado Essence."
+      ],
+      "tactics": "Обычный Masakado (ур. 94) против True Masakado (ур. 99): усиленный True Masakado открывается только если принести Kiou Sword из Shinjuku (CoV) в NG+ CoC. При нашем маршруте CoC → CoV на 1-м прохождении Kiou Sword у тебя нет, поэтому ты гарантированно сражаешься именно с обычным Masakado (ур. 94) для цели #5. Главный подвох Масакадо: экран сканирования показывает его слабым ко всем стихиям — это ловушка его жёсткого ИИ! Он бьёт в строго фиксированном цикле (Brave Blade → Fire → Ice → Elec → Force → Light → Dark Dracostrike), который после КАЖДОГО Magatsuhi-хода навсегда сдвигается на +1 позицию вперёд! Если у твоей пати сработает Null/Drain/Repel на удар цикла, Масакадо навсегда заменит этот слот на критовый Freikugel; удар стихией его текущего слота принудительно вызывает лечение Diarama (~2,000 HP) с высшим приоритетом (перебивает даже Freikugel!). Основной безопасный ДПС — Almighty (Murakumo, Freikugel), физика или стихии вне текущего слота цикла, а под Magatsuhi и Recalcitrant Execution (<30–40% HP) держи Shield of God (Herald Talisman из «The Holy Ring» в Taito + Herald-демон), оверхил Demeter и Enduring Soul.",
+      "subguides": [
+        {
+          "title": "Этап 1 · Цепочка Kunitsukami и получение Lord's Sword",
+          "unlock": "Da'at: Chiyoda (Kanda-no-Yashiro, после победы над Surt) → «The Ancient Guardian» после открытия Da'at: Taito",
+          "steps": [
+            "«The Search for Oyamatsumi»: поговори с Take-Minakata / Okuninushi рядом с фонтаном Kanda-no-Yashiro (Da'at: Chiyoda) → вернись в Da'at: Minato к фонтану Shiba и победи гигантского голема Oyamatsumi (ур. 48; слабость — Fire, нейтрален к Force, сопротивляется Ice и Elec, обнуляет Dark!) → сдай квест в Kanda-no-Yashiro.",
+            "«Clash with the Kunitsukami»: сразу прими у Okuninushi в Kanda-no-Yashiro групповой бой с четвёркой Kunitsukami прямо на месте. Точный порядок сноса и слабости: сначала убей Take-Minakata (ур. 39, слабость Fire) и Sukuna-Hikona (ур. 47, слабость Elec), чтобы резко снизить входящий урон; затем добей Oyamatsumi (ур. 43 в этом бою, слабость Fire — баффы и дебаффы) и последним Okuninushi (ур. 50, слабость Ice — лечение).",
+            "Продвинь сюжет до открытия региона Da'at: Taito, после чего снова вернись к Okuninushi в Kanda-no-Yashiro за квестом «The Ancient Guardian».",
+            "Отправляйся в Fairy Village (Da'at: Shinagawa) к водопаду и победи Arahabaki (ур. 65; слаб к 4 базовым стихиям: Fire, Ice, Elec, Force; отражает Phys). Сразу после победы и диалога с ним ты получишь незаряженный Lord's Sword (возвращаться к Okuninushi не нужно)."
+          ],
+          "tip": "Не пугайся, если «The Ancient Guardian» не появляется в середине Chiyoda — он открывается строго после попадания в Da'at: Taito."
+        },
+        {
+          "title": "Этап 2 · Зарядка Lord's Sword у Четырёх Небесных Царей (все ур. 65!)",
+          "unlock": "Сразу после получения Lord's Sword от Arahabaki (с каждым Царём нужно поговорить и ВЗЯТЬ его квест — бой стартует прямо из диалога!)",
+          "steps": [
+            "1. Zouchouten («Keeper of the South», квестовый босс ур. 65) — Da'at: Shinagawa, к югу/юго-западу от фонтана North Shinagawa Leyline на возвышенности возле Fairy Village. Слабость: Force.",
+            "2. Koumokuten («Keeper of the West», квестовый босс ур. 65) — Da'at: Minato, на возвышенности/холме прямо рядом с фонтаном Kamiyacho Leyline (где бродят Bicorn). Слабость: Elec.",
+            "3. Jikokuten («Keeper of the East», квестовый босс ур. 65) — Da'at: Chiyoda, к северо-востоку от Mansei Bridge Leyline в районе Akihabara / Sotokanda (спустись на улицу и поднимись по склону на крышу здания). Слабость: Fire.",
+            "4. Bishamonten («Keeper of the North», квестовый босс ур. 65) — Da'at: Taito, район Uguisudani к северу от Ueno Park Leyline возле ж/д путей. Слабость: Ice.",
+            "После победы над всеми четырьмя Небесными Царями Lord's Sword автоматически обретёт полную силу."
+          ],
+          "tip": "Уровень всех четырёх Царей в квестах масштабируется до 65-го (намного выше их базовых уровней в Компендиуме) — приходи командой 65–70+ с закрытыми слабостями."
+        },
+        {
+          "title": "Этап 3 · Маршрут к Masakado-Zuka и тактика на обычного Masakado (ур. 94)",
+          "unlock": "Da'at: Chiyoda, святилище Masakado-Zuka в Otemachi с заряженным Lord's Sword",
+          "steps": [
+            "Точный маршрут к святилищу: телепортируйся к фонтану Otemachi (западная / северо-западная часть Da'at: Chiyoda, севернее Tokyo Station), найди пологий пандус/подъём на возвышенность рядом с фонтаном, поднимись к каменному монументу-кургану Masakado-Zuka и взаимодействуй с ним, чтобы принять «Guardian of Tokyo».",
+            "Сборка отряда: предпочитай Resist вместо тотального Null/Drain/Repel по стихиям цикла, закрой все слабости, возьми Konohana Sakuya (Sakuya Sakura), Demeter (оверхил Eleusinian Harvest сверх макс. HP от ваншотов) и активного демона расы Herald (для Shield of God с Herald Talisman из «The Holy Ring»).",
+            "Контроль цикла, +1 сдвиг после Magatsuhi и безопасный ДПС: базовый цикл Масакадо — Brave Blade (Phys) → Fire → Ice → Elec → Force → Light → Dark Dracostrike. КРИТИЧЕСКАЯ МЕХАНИКА СДВИГА: после КАЖДОГО Magatsuhi-хода стартовая точка его цикла навсегда сдвигается ровно на 1 шаг вперёд (после 1-го Magatsuhi цикл начинается с Fire, после 2-го — с Ice и т. д.), причём накопленные замены на Freikugel сохраняются! Не подставляй Null/Drain/Repel под удар текущего хода (иначе слот заменится на критовый Freikugel). Основной урон безопасно вноси через Almighty (Murakumo, Freikugel), физику или стихии вне текущего слота цикла. Если срочно нужна передышка или нужно отменить уже назначенный Freikugel — ударь его стихией его текущего слота: вызов Diarama (~2,000 HP) имеет ВЫСШИЙ приоритет и перебивает даже Freikugel!",
+            "Magatsuhi-ход и финальная фаза (<30–40% HP): на зарядке Magatsuhi закрывай отряд через Shield of God (-90% урона) или Guard + оверхил Demeter! Ниже 30–40% HP Масакадо начинает вплетать массовый силовой Almighty Recalcitrant Execution с огромным крит-множителем: держи +2 Def / -2 Atk (Sakuya Sakura + Debilitate), Enduring Soul и заранее заряженный Omagatoki: Critical, чтобы сжечь остаток его HP за пару ходов через Murakumo / Akashic Arts."
+          ],
+          "tip": "Награда: Wargod Masakado присоединяется и открывается в Special Fusion + Wargod Masakado Essence + Lavish Demon Box x4. Его Recalcitrant Execution отлично пригодится на Сатане (#6)!"
+        }
       ]
     },
     {
       "n": 6,
       "missable": true,
-      "where": "Прохождение 2 (строго Canon of Vengeance!) · Da'at: Shinjuku, клон Mastema у фонтана Shinjuku 1st Block (квест #138 «The Great Adversary»)",
-      "how": "Эксклюзив Canon of Vengeance! Требуются: 1) наличие Clear Save Data на системе (уже есть после Прохождения 1 CoC; если вдруг не сработало — пройди финал CoV, сохрани Clear Data в отдельный слот и загрузи ручной сейв до Tehom); 2) сюжетный прогресс до входа в The Empyrean; 3) выполненный у клона Mastema на Shinjuku 1st Block квест «The Serpent King» (победа над Samael у Government Building 1). После этого снова поговори с Mastema на Shinjuku 1st Block — он выдаст «The Great Adversary» и откроет портал прямо рядом с собой (в самом Empyrean портал искать не нужно!). Шаг в портал мгновенно запускает бой.",
-      "tactics": "Satan (ур. 99, ~100k+ HP, сопротивляется Phys, поглощает Fire / Light / Dark, врождённых слабостей нет, полный иммунитет к статусам — обычные статусы вызывают мгновенную контратаку Almighty) — самый сложный бой игры.\n1) Контра на Megido Ark (фишка Vengeance): Сатана открывает бой и периодически карает одноцелевым Megido Ark (мощь от 120 соло до 450 при полном поле — гарантированный ваншот). Поставь на Нахобино навык Luminescent Mirage (из Tsukuyomi Essence в CoV) и обновляй его — пока активен Luminescent Mirage, ИИ Сатаны вместо Megido Ark кастует массовый Megidolaon, который переживается под +2/-2 и Enduring Soul, а уворот открывает Paraselene Blur (осторожно: бей им только если Сатана сейчас не поглощает Light; иначе бей Murakumo!).\n2) Режь Press Turns через Chaotic Will: выучи Chaotic Will на Нахобино с Demi-fiend's Essence (из цели #4) или возьми Деми-финда гостем — это уполовинивает ходы Сатаны и ломает его темп.\n3) Контроль призыва и Magatsuhi Plunder: Сатана призывает демонов и затем «поглощает» их, восстанавливая HP и копируя их аффинитеты. Приоритетно убивай опасных приспешников (особенно хилеров!) — это лишает его лечения и снижает урон Megido Ark.\n4) Рекомендуемый состав (ур. 99, статы подтянуты Incenses / Demon Haunts): Nahobino (Luminescent Mirage + Murakumo + Impaler's Animus + Chaotic Will + Enduring Soul + Abyssal Mask), Konohana Sakuya (Sakuya Sakura — хил + MP + Luster Candy), Masakado (Recalcitrant Execution) и универсальный саппорт/дебаффер (Cleopatra / Danu / Beelzebub) + полная сумка Soma и Chakra Pots.",
-      "checklistNotes": [
-        { "item": "Пререквизит · Samael («The Serpent King»)", "tip": "Берётся у Mastema на Shinjuku 1st Block после входа в Empyrean. Бой у Government Building 1: ур. ~90, слабость Ice, отражает Light/Dark, держи Drain/Null Light и зачищай клонов Qadištu." },
-        { "item": "Точное место портала к Сатане", "tip": "У Mastema на фонтане Shinjuku 1st Block сразу после сдачи «The Serpent King» (при наличии Clear Data на системе)." },
-        { "item": "Награды за победу", "tip": "Primal Talisman, фьюжн Satan (Lucifer + Samael + Mastema), чудо Moral Transcendence (кап ур. 150) и сложность Godborn." }
+      "where": "Прохождение 2 (СТРОГО Canon of Vengeance!) · Da'at: Shinjuku, клон Mastema у фонтана Shinjuku 1st Block",
+      "how": "В Canon of Vengeance (при наличии Clear Save Data на системе) дойти до The Empyrean, забрать Tsukuyomi Median и Ultimus у Head Researcher в Tokyo Diet Building, вернуться в Shinjuku к клону Mastema у фонтана Shinjuku 1st Block, выполнить пререквизит «The Serpent King» (Samael у Government Building 1), снова поговорить с Mastema, принять «The Great Adversary», шагнуть в открывшийся прямо рядом с ним портал и победить Сатану (ур. 99).",
+      "steps": [
+        "Убедись, что идёшь по Canon of Vengeance (в Canon of Creation Сатаны нет!) и на системе лежит Clear Save Data (уже создана в конце Прохождения 1 CoC).",
+        "Продвинь сюжет CoV до входа в The Empyrean: Path to the Throne и сделай РУЧНОЙ СЕЙВ №2 у последнего фонтана The Empyrean перед финальной ареной.",
+        "Собери обе апгрейд-эссенции Цукуёми у Head Researcher в Tokyo Diet Building (южный выход из Terminal Room → коридор → вниз по лестнице): Tsukuyomi Median (пассивка Intercalation — открывается после достижения Temple of Eternity) и Tsukuyomi Ultimus (Luminescent Mirage + Paraselene Blur — открывается после достижения The Empyrean: Path to the Throne).",
+        "Телепортируйся в Da'at: Shinjuku к фонтану Shinjuku 1st Block и поговори с клоном Mastema → прими и закрой пререквизит «The Serpent King» (Samael у Government Building 1) → вернись сдать квест Mastema.",
+        "Прими «The Great Adversary» у Mastema на Shinjuku 1st Block — портал к Сатане откроется прямо рядом с ним (в Empyrean его искать не нужно!). Если квест вдруг не появился до титров CoV — пройди финальную связку Empyrean, сохрани Clear Data в отдельный слот и загрузи РУЧНОЙ СЕЙВ №2.",
+        "Подготовь команду ур. 99 (докачка через Gospels и бои в Empyrean, статы усилены Incenses из Demon Haunts / квестов, полная сумка Soma и Chakra Pots) и победи Сатану по схеме контроля Luminescent Mirage и быстрого сноса призывов до Magatsuhi Harvest."
+      ],
+      "tactics": "Satan (ур. 99, ~100k HP, сопротивляется Phys, поглощает Fire, Light и Dark, врождённых слабостей нет) — самый жёсткий бой игры. Главное правило против Megido Ark и снятие противоречия по иммунитетам: если Сатана атакует цель, у которой есть Null, Drain или Repel к выбранной атаке, он карает одноцелевым ваншотом Megido Ark (мощь от ~120 до ~450). НО пока на Нахобино активен Luminescent Mirage (из Tsukuyomi Ultimus), ИИ Сатаны приоритетно переключается на массовый Megidolaon, чтобы сбить гарантированное уклонение — это ПЕРЕКРЫВАЕТ проверку врождённых Null/Repel союзников (таких как Repel Fire / Null Force у Konohana Sakuya) и спасает от Megido Ark! Критично: в любой ход, когда Luminescent Mirage спал, врождённые иммунитеты снова вызовут Megido Ark — поэтому обновляй Mirage КАЖДЫЙ цикл и не навешивай на пати лишних пассивных иммунитетов поверх базовых! Второй абсолютный запрет: НИКОГДА не вешай на Сатану статусы (мгновенная контратака Almighty).",
+      "subguides": [
+        {
+          "title": "Пререквизит · «The Serpent King» — Samael (Da'at: Shinjuku)",
+          "unlock": "Клон Mastema у фонтана Shinjuku 1st Block после достижения The Empyrean (строго CoV)",
+          "steps": [
+            "Возьми у Mastema на Shinjuku 1st Block квест «The Serpent King» и телепортируйся на запад Shinjuku к фонтану Government Building 1 Leyline (арена прежнего боя с Qadištu).",
+            "Профиль Samael (ур. 87, рекомендуется ур. 90+): слабость — Ice; ОТРАЖАЕТ Light и Dark! Ни в коем случае не бей самого Samael массовым Светом или Тьмой.",
+            "Сам Samael бьёт тяжёлым Светом — поставь команде резист к Light и минимум одного демона с Null/Drain/Repel Light, чтобы сжигать его Press Turns.",
+            "Клоны Qadištu (точные слабости по именам!): Samael регулярно призывает сестёр Qadištu — сноси их быстро по точным слабостям: Naamah (слабость Phys), Eisheth (слабость Force), Agrat (слабость Elec), Lilith (слабость Light — бей строго ТОЧЕЧНЫМ Светом, чтобы не задеть отражающего Light Samael!).",
+            "Самого Samael заливай Льдом (Glacial Blast / Bufubarion), после победы получишь Samael's Essence и ОБЯЗАТЕЛЬНО вернись сдать квест Mastema на Shinjuku 1st Block."
+          ],
+          "tip": "Только после сдачи «The Serpent King» обратно Mastema появится квест «The Great Adversary» и портал к Сатане."
+        },
+        {
+          "title": "Финал · Супербосс Satan (ур. 99, «The Great Adversary»)",
+          "unlock": "У Mastema на Shinjuku 1st Block после сдачи «The Serpent King» и при наличии Clear Save Data",
+          "steps": [
+            "Откуда взять все навыки билда Нахобино (ур. 99): Murakumo и Enduring Soul — Aogami Type-0 Essence (жёлтый сундук на северо-западном хребте Asakusa от Main Street Asakusa Leyline; Enduring Soul также на эссенциях Cerberus / Siegfried / Fionn / Vishnu); Impaler's Animus — эссенции Melchizedek / Siegfried / Futsunushi / Mephisto / Zeus; Abyssal Mask — эссенции Scathach / Bishamonten / Fafnir / Thor / Amon; Intercalation — Tsukuyomi Median (Head Researcher в Tokyo Diet Building после достижения Temple of Eternity); Luminescent Mirage и Paraselene Blur — Tsukuyomi Ultimus (Head Researcher после достижения The Empyrean: Path to the Throne); Chaotic Will — перенесённая из Прохождения 1 Demi-fiend's Essence (помни: гостевой Demi-fiend в NG+ Reborn НЕ переносится, навык должен стоять на Нахобино!).",
+            "Команда и фарм: к Нахобино ставь Konohana Sakuya (Sakuya Sakura — хил, MP и Luster Candy), Wargod Masakado (Recalcitrant Execution) и универсального саппорта/дебаффера (Cleopatra с Frolic, Panagia Tao или Beelzebub) + запасных хилеров. Докачка до ур. 99 и ресурсов: Gospels + эндгейм-бои в Empyrean, бесплатные Incenses за беседы/подарки демонов в Demon Haunts и сундуки, плюс полная сумка Soma и Chakra Pots (покупка/награды квестов).",
+            "Цикл Luminescent Mirage + Intercalation: обновляй Luminescent Mirage на Нахобино КАЖДЫЙ цикл — пока он висит, Сатана вместо ваншота Megido Ark бьёт переживаемым Megidolaon (несмотря на врождённые Repel Fire / Null Force у Sakuya!), а уворот через Intercalation даёт +1 Press Turn! В окно урона бей Murakumo (Paraselene Blur используй только если Сатана временно сменил профиль и сейчас НЕ поглощает Light!) и режь ходы Сатаны через Chaotic Will.",
+            "Точный пул призывов Сатаны и тайминг Magatsuhi Harvest: у тебя есть 1–2 хода, чтобы снести приспешников до Magatsuhi Harvest (Сатана пожирает выживших, лечится и КОПИРУЕТ их аффинитеты и навыки!). Приоритет №1 (убивать мгновенно!): Sarasvati (слабость Fire/Dark, Null Ice — при поглощении даёт фулл-хил Eternal Prayer!) и Hariti (слабость Elec, Null Dark — при поглощении даёт Waters of Youth, полное восстановление HP/MP!). Высокая опасность: Mada (слабость Ice, Drain Fire, Null Dark — даёт пробивной Impaler's Glory!), Ganesha (слабость Elec/Dark, Resist Phys, Null Force — Freikugel EX), Arahabaki (слабости Fire/Ice/Elec/Force, ОТРАЖАЕТ Phys — запрет на AoE Phys!) и Kaiwan (слабость Light, Null Dark).",
+            "Если Сатана всё-таки успел кого-то поглотить через Magatsuhi Harvest — в тот же ход проверь его новые резисты (анализ / Spyglass), чтобы не влететь в унаследованное отражение или поглощение, обновляй +2/-2, заливай MP через Sakuya Sakura / Soma и никогда не вешай статусы."
+          ],
+          "tip": "Награды за победу: фьюжн Satan, чудо Moral Transcendence (поднимает максимальный уровень с 99 до 150) и разблокировка сложности Godborn."
+        }
       ]
     },
     {
       "n": 7,
       "missable": false,
-      "where": "Оба канона · Tokyo Diet Building (Artemis, Cleopatra, Mephisto) и Da'at: Taito у Goko (Marici, патч 1.0.3)",
-      "how": "Пройти три встроенных DLC-квеста оригинальной SMT V (берутся у исследователей Bethel в Tokyo Diet Building по мере роста уровня) и четвёртый квест патча 1.0.3 — «The Guardian of Light» у Goko в Da'at: Taito. Удобнее всего сделать всех четырёх в Прохождении 1, чтобы сразу забрать их элитные фьюжны.",
-      "tactics": "Каждый из четырёх боссов имеет чистую элементальную уязвимость, через которую бой ускоряется вдвое:\n— Artemis (ур. 35–37): слабость Fire. На второй половине HP использует 15-ударный Astral Saintstrike (Phys) — бери физ-резист, Rakukaja и сжигай Огнём.\n— Cleopatra (ур. 59–61): слабость Dark (поглощает Light, резистит 4 стихии). Главная угроза — Frolic (Charm + двойной дебафф). Поставь защиту от Charm / Me Patra и бей Тьмой; после победы обязательно слей Клеопатру — её Frolic шикарен вплоть до супербоссов.\n— Mephisto (ур. 79–80): слабость Light (поглощает Dark, Null Phys). Бьёт Walpurgisnacht (Dark/Almighty) — закрой Dark-слабости (лучше Null/Drain Dark) и сноси Светом.\n— Marici (ур. 78, патч 1.0.3): слабость Dark у неё И у всех трёх её миражей (ур. 75), но Marici ОТРАЖАЕТ Light и обнуляет Fire! Не вздумай бить Светом — закидывай массовой Тьмой (Mamudobarion), снимай спам Luster Candy/Debilitate миражей через Dekaja/Dekunda и защищайся от Ice (Mabufubarion) и Phys (Mist Rush).",
-      "checklistNotes": [
-        { "item": "A Goddess in Training — Artemis", "tip": "Квест в Tokyo Diet Building → Quetzalcoatl перед зданием → Артемида у Tokyo Tower (Minato). Ур. 35–37, слабость Fire." },
-        { "item": "The Rage of a Queen — Cleopatra", "tip": "Квест в Tokyo Diet Building → автобус у Mita Leyline Crossing (Minato). Ур. 59–61, слабость Dark, защищайся от Charm (Frolic)." },
-        { "item": "The Doctor's Last Wish — Mephisto", "tip": "Квест в Tokyo Diet Building → аномалия у Kamiyacho Leyline (Minato). Ур. 79–80, слабость Light, защищайся от Dark." },
-        { "item": "The Guardian of Light — Marici", "tip": "Патч 1.0.3: квест у Goko в Da'at: Taito → активируй 4 Mirage Pagodas → бой с Marici (ур. 78) и 3 миражами. Слабость Dark у всех; НЕ бей Light (отражает!)." }
+      "where": "Оба канона (удобнее в Прохождении 1 CoC) · Tokyo Diet Building (Minato) и Asakusa Leyline (Taito)",
+      "how": "Закрыть три встроенных DLC-квеста оригинальной SMT V (берутся у исследователей Bethel в Tokyo Diet Building — вниз по лестнице за южным выходом Terminal Room, доступны сразу после сюжетного прибытия/возвращения в здание) и бесплатный квест патча 1.0.3 «The Guardian of Light» у Goko возле фонтана Asakusa Leyline в Da'at: Taito.",
+      "steps": [
+        "После сюжетного прибытия/возвращения в Tokyo Diet Building спустись по лестнице за южным выходом из Terminal Room к исследователям Bethel и по мере роста уровня закрой три встроенных DLC-квеста (уровни 37/61/79 — рекомендуемые для победы, а не триггеры спавна): Artemis у Tokyo Tower (ур. 37, слабость Fire), Cleopatra в автобусе у Mita Leyline (ур. 61, слабость Dark → «Stop her» → сдать в Diet Building) и Mephisto на крыше у Kamiyacho Leyline (ур. 79–80, слабость Light → сдать в Diet Building).",
+        "В Da'at: Taito у фонтана Asakusa Leyline поговори с Goko, возьми «The Guardian of Light» (патч 1.0.3), активируй 4 Mirage Pagodas в ЧЕТЫРЁХ РАЗНЫХ регионах Da'at (Taito, Minato, Shinagawa и Chiyoda/Shinjuku), вернись к Goko и победи Marici с тремя миражами (ур. 78, слабость Dark, отражает Light!)."
+      ],
+      "tactics": "Все четыре босса имеют чистую элементальную уязвимость, через которую схватка ускоряется вдвое. Две главные ловушки: 1) у Клеопатры — Frolic (Charm + двойной дебафф), обязательно поставь защиту от Charm, выбери «Stop her» после победы и слей её себе в отряд; 2) у Marici — 4 Mirage Pagodas лежат в 4 РАЗНЫХ регионах Da'at, сама Marici ОТРАЖАЕТ Light, а её пассивка Might of Dawn со 100% шансом контратакует пробивающим Светом + Mirage в ответ на любые Pierce-удары!",
+      "subguides": [
+        {
+          "title": "A Goddess in Training — Artemis (ур. 37)",
+          "unlock": "Исследователи Bethel в Tokyo Diet Building (южный выход Terminal Room → коридор → вниз по лестнице; доступно после сюжетного прибытия, рекомендуется ур. 37+)",
+          "steps": [
+            "Возьми «A Goddess in Training» у исследователя Bethel внизу в Tokyo Diet Building.",
+            "Телепортируйся к Tokyo Tower Leyline Crossing (Da'at: Minato) и поговори с Artemis.",
+            "Вернись к Tokyo Diet Building и победи указанного Quetzalcoatl прямо перед зданием.",
+            "Снова приди к Artemis у Tokyo Tower для боя: её слабость — Fire (Null Ice/Elec, Resist Light/Dark). Ниже 50% HP она пускает 15-ударный Phys Astral Saintstrike (держи Rakukaja и Tarunda), а на её Magatsuhi-ход поставь Ice Dampener."
+          ],
+          "tip": "После победы Artemis присоединяется к отряду и открывается для слияния — её Astral Saintstrike отлично помогает в середине игры."
+        },
+        {
+          "title": "The Rage of a Queen — Cleopatra (ур. 61)",
+          "unlock": "Исследователи Bethel в Tokyo Diet Building (южный выход Terminal Room → вниз по лестнице; доступно после возвращения в здание, рекомендуется ур. 61+)",
+          "steps": [
+            "Возьми «The Rage of a Queen» у исследователя Bethel внизу в Tokyo Diet Building.",
+            "Переместись к Mita Leyline Crossing (Da'at: Minato) и осмотри брошенный автобус прямо рядом с фонтаном — бой начнётся немедленно.",
+            "Слабость Cleopatra — Dark (сильно резистит/поглощает Light и базовые стихии, бьёт Ice и Force). Главная угроза — её Frolic (вешает Charm и роняет Atk/Def на 2 ступени): заранее поставь защиту от Charm или Me Patra, на Magatsuhi-ход используй Ice Dampener, а сам сноси её Тьмой (Mudodyne / Mudobarion).",
+            "После победы в диалоге выбери «Stop her» (чтобы Клеопатра присоединилась!), затем вернись в Tokyo Diet Building и сдай квест исследователю Bethel."
+          ],
+          "tip": "Обязательно держи/слей Cleopatra в эндгейм-отряд: её Frolic — один из лучших дебаффов игры вплоть до Деми-финда и Сатаны."
+        },
+        {
+          "title": "The Doctor's Last Wish — Mephisto (ур. 79–80)",
+          "unlock": "Исследователи Bethel в Tokyo Diet Building (южный выход Terminal Room → вниз по лестнице; доступно после возвращения в здание, рекомендуется ур. 79+)",
+          "steps": [
+            "Возьми «The Doctor's Last Wish» у исследователя Bethel внизу в Tokyo Diet Building.",
+            "Переместись к Kamiyacho Leyline Crossing (Da'at: Minato) и заберись на крышу здания к северо-западу от фонтана, где ждёт Mephisto.",
+            "Слабость Mephisto — Light; он поглощает/блокирует Dark и обычный Phys (не бей Тьмой и не-пробивающей физикой!). Закрой у отряда слабости к Dark (идеально Null/Drain Dark), на его Magatsuhi-ход ставь Dark Dampener против Walpurgisnacht и сноси Светом (Hamabarion / Mahamabarion).",
+            "После победы обязательно вернись к исследователю Bethel в Tokyo Diet Building, чтобы закрыть квест и открыть слияние Мефисто."
+          ],
+          "tip": "Мефисто часто бьёт тяжёлой Тьмой и пробивающими навыками — держи Enduring Soul на Нахобино и стабильные +2/-2."
+        },
+        {
+          "title": "The Guardian of Light — Marici (ур. 78, патч 1.0.3)",
+          "unlock": "Goko возле фонтана Asakusa Leyline Fount в Da'at: Taito — доступен сразу по приходу в Taito в обоих канонах",
+          "steps": [
+            "Поговори с Goko возле Asakusa Leyline Fount (Da'at: Taito), прими «The Guardian of Light» и включи отслеживание квеста в журнале.",
+            "ВАЖНО — 4 Mirage Pagodas находятся в ЧЕТЫРЁХ РАЗНЫХ регионах Da'at (переключай глобальную карту регионов, не ищи все 4 только в Taito!): 1-я — Da'at: Taito (рядом с Goko в районе Asakusa); 2-я — Da'at: Minato (район Tokyo Tower); 3-я — Da'at: Shinagawa (район South Shinagawa); 4-я — 3-й регион (в CoC — отмеченная маркером точка в Da'at: Chiyoda; при прохождении в CoV — Da'at: Shinjuku возле Government Building 2). Пагоды маскируются под марево — подойди к каждой вплотную, чтобы башня проявилась, и взаимодействуй с ней.",
+            "После активации всех 4 пагод ВЕРНИСЬ К GOKO у Asakusa Leyline (Taito) — он предупредит о тяжёлом испытании и при подтверждении запустит бой с Marici (ур. 78) и 3 её миражами ур. 75: Stitching Mirage (Debilitate, Fogna), Warding Mirage (ставит Dark Block!) и Conquering Mirage (Luster Candy, Donum Gladi).",
+            "Все четверо слабы к Dark, сопротивляются Phys/Ice/Elec, обнуляют Fire и ОТРАЖАЮТ Light! Ни в коем случае не бей Светом и НЕ используй против Marici Pierce-навыки (её пассивка Might of Dawn со 100% шансом контратакует пробивающим Светом + Mirage!).",
+            "В приоритете снеси Warding Mirage (чтобы не блокировал твою Тьму через Dark Block) и Conquering Mirage, сбивай Luster Candy через Dekaja и закидывай всю четвёрку массовой Тьмой (Mamudobarion), защитив отряд от Ice (Mabufubarion) и Phys (Mist Rush)."
+          ],
+          "tip": "Награда: Marici (Kishin, ур. 78) присоединяется к отряду и открывается для слияния."
+        }
       ]
     },
     {
       "n": 8,
       "missable": false,
-      "where": "Оба канона · исследователи Bethel в Tokyo Diet Building → Da'at: Minato (Onarimon и Shiba)",
-      "how": "Взять оба платных DLC-квеста в Tokyo Diet Building: «Sakura Cinders of the East» (Konohana Sakuya — рекомендуется забрать как можно раньше в Прохождении 1!) и «Holy Will and Profane Dissent» (Dagda — рассчитан на ур. 75–80).",
-      "tactics": "— Konohana Sakuya: слабость Electric, обнуляет/отражает Fire и Force (иногда ставит Elec Block на ход). С помощью Sakuya Sakura лечит HP/MP и вешает на себя Luster Candy — держи Dekaja/Debilitate, закрой Fire/Force-слабости и бей Электричеством (Ruinous Thunder / Ziodyne / Ziobarion). После победы сразу слей её — она лучший хилер-баффер на Шиву, Масакадо, Деми-финда и Сатану.\n— Dagda (ур. 80): слабость Light, но обнуляет ВСЕ четыре стихии (Fire, Ice, Elec, Force) и бьёт лютой физикой (Lost Hit с шансом инста-килла, Hades Blast). Лучшая контра — поставить танка с Taunt (например, Girimekhala или Hecatoncheires) и накидывать Tetrakarn (Repel Phys): Дагда будет сжигать свои Press Turns об отражение, пока остальная пати пробивает его Светом (Hamabarion / Mahamabarion) и крит-физикой под Debilitate.",
-      "checklistNotes": [
-        { "item": "Sakura Cinders of the East — Konohana Sakuya", "tip": "Head Researcher в Tokyo Diet Building (южный выход вниз) → Sakuya у Onarimon → Oyamatsumi у Shiba → бой с Sakuya (слабость Elec)." },
-        { "item": "Holy Will and Profane Dissent — Dagda", "tip": "Bethel Researcher в Tokyo Diet Building → Danu у Shiba (Minato) → бой с Dagda (ур. 80, слабость Light, Null 4 стихии; Taunt + Tetrakarn)." }
+      "where": "Оба канона (выгоднее в Прохождении 1 CoC) · Tokyo Diet Building → Da'at: Minato (Onarimon, Shiba и север Minato)",
+      "how": "Взять у исследователей Bethel в Tokyo Diet Building оба платных DLC-квеста — «Sakura Cinders of the East» (Konohana Sakuya) и «Holy Will and Profane Dissent» (Dagda) — и победить обоих боссов в Da'at: Minato.",
+      "steps": [
+        "Как только вернёшься в Tokyo Diet Building и наберёшь ~47–50-й уровень, спустись по лестнице за южным выходом из Terminal Room и возьми «Sakura Cinders of the East» у Head Researcher.",
+        "Выполни короткую цепочку Onarimon → Oyamatsumi у Shiba (ур. 48, слабость Fire!) → бой с Konohana Sakuya (босс ур. 50, слабость Elec) и сразу поставь её в основной отряд.",
+        "Ближе к ур. 75–80 вернись вниз в Tokyo Diet Building: сначала поговори с Head Researcher и выбери «Offer assistance», затем прими «Holy Will and Profane Dissent» у соседнего исследователя Bethel.",
+        "Телепортируйся к Shiba Leyline (Minato), доберись по Magatsu Rail к Danu, затем проследуй по обновившемуся маркеру в СЕВЕРНУЮ часть Da'at: Minato (оставив минимум 1 свободный слот в запасе демонов!) и победи Dagda (ур. 80) через Taunt + Tetrakarn и Light-магию."
+      ],
+      "tactics": "Konohana Sakuya — абсолютный MVP всего 100%-закрытия: её пассивка Oath of Plenteousness усиливает лечение HP и MP при поднятых статах, а уникальный навык Sakuya Sakura одновременно лечит HP, восстанавливает MP всей пати и накладывает эффект Luster Candy (+1 ко всем статам). Забрав её в Прохождении 1, ты радикально упростишь бои с Шивой, Масакадо, Деми-финдом, Люцифером и Сатаной!",
+      "subguides": [
+        {
+          "title": "Sakura Cinders of the East — Konohana Sakuya (босс ур. 50, рекомендуется ур. 47–50)",
+          "unlock": "Bethel Head Researcher в Tokyo Diet Building (южный выход из Terminal Room → коридор → лестница вниз)",
+          "steps": [
+            "Прими «Sakura Cinders of the East» у Head Researcher в Tokyo Diet Building.",
+            "Телепортируйся к Onarimon Leyline (Da'at: Minato) и поговори с Konohana Sakuya — она попросит одолеть каменного голема Oyamatsumi.",
+            "Переместись к Shiba Leyline (Da'at: Minato), победи Oyamatsumi (ур. 48; слабость — Fire, нейтрален к Force, сопротивляется Ice и Elec, обнуляет Dark!) и вернись к Sakuya у Onarimon на финальный бой.",
+            "Тактика на Konohana Sakuya (ур. 50): слабость — Elec; отражает Fire, обнуляет Force. Бьёт Огнём (Agidyne, Maragion) и Ветром (Wind Breath), лечится/баффается через Sakuya Sakura и периодически ставит Elec Block на один ход.",
+            "Закрой Fire/Force-слабости у отряда, снимай её баффы через Dekaja/Debilitate, в ход без Elec Block заливай Электричеством (Ruinous Thunder / Ziodyne / Ziobarion), а под Elec Block обновляй баффы или бей Almighty/Phys."
+          ],
+          "tip": "После победы Konohana Sakuya присоединяется к отряду напрямую независимо от уровня Нахобино и открывается в Компендиуме."
+        },
+        {
+          "title": "Holy Will and Profane Dissent — Dagda (ур. 80)",
+          "unlock": "Tokyo Diet Building после сюжетного возвращения в здание: сначала Head Researcher («Offer assistance»), затем соседний Bethel Researcher (рекомендуется ур. 75–80+)",
+          "steps": [
+            "Спустись по лестнице за южным выходом Terminal Room в Tokyo Diet Building: сначала поговори с Head Researcher и выбери «Offer assistance», затем прими «Holy Will and Profane Dissent» у соседнего исследователя Bethel.",
+            "Телепортируйся к Shiba Leyline (Da'at: Minato) и по маркеру проедь на Magatsu Rail до платформы с Danu — поговори с ней.",
+            "После разговора с Danu маркер задания перенесётся в СЕВЕРНУЮ часть Da'at: Minato (не ищи Дагду в Shiba!). Перед началом боя обязательно освободи минимум 1 слот в запасе демонов и следуй по маркеру на север карты к Dagda.",
+            "Профиль Dagda (ур. 80): слабость — Light; ОБНУЛЯЕТ все 4 базовые стихии (Fire, Ice, Elec, Force) — элементальная магия против него не работает! Атакует чудовищной физикой (Lost Hit с шансом инста-килла, Hades Blast, Power Punch) и Freikugel.",
+            "Надёжнейшая контра: поставь в команду танка с Taunt (например, Girimekhala, Arahabaki или Hecatoncheires) и накидывай на него Tetrakarn (или используй врождённый Repel Phys) — Дагда будет сжигать свои Press Turns об отражение. Остальной командой держи Debilitate и пробивай его Светом (Hamabarion / Mahamabarion) и Almighty, защитив Нахобино от инста-килла (Enduring Soul / Abyssal Mask)."
+          ],
+          "tip": "Награда: Dagda (+6 к физ-потенциалу, Lost Hit, Freikugel, Null 4 стихии, Luster Candy по уровню) присоединяется к отряду сразу после победы независимо от реплик в финальном диалоге и открывается для слияния."
+        }
       ]
     },
     {
       "n": 9,
       "missable": true,
-      "where": "Demeter/Zeus и Huang Long — оба канона (удобнее в CoC); Saturnus — строго Canon of Vengeance (Taito)",
-      "how": "Полностью пройти три крупные сюжетные ветки побочных боссов: 4-квестовую арку Demeter → Zeus (от Shinagawa до The Empyrean), арку Четырёх Зверей и Huang Long (от Minato до боя ур. 70) и эксклюзивный для Canon of Vengeance бой с титаном Saturnus в Da'at: Taito после победы над сюжетным Zeus.",
-      "tactics": "1) Арка Demeter → Zeus: веди по порядку Belphegor (Fire/Light) → Chimera (Force) → Baal (Ice, отражает Elec!) → рематч с Zeus в Empyrean (ур. 86, слабость Force, обнуляет Elec/Light/Dark). В «A Plot Revealed» Demeter временно заходит в твой запас и помогает бить Ветром; страхуйся от пробивающего Keraunos через Sukunda / Debilitate и Elec-резист.\n2) Арка Huang Long: собери 4 зверей в Minato, сдай квест на дюне у Onarimon, но если уровень ниже 68 — откажись от мгновенного боя «The Benevolent One» и вернись позже! У Huang Long (ур. 70) слабость к Dark (обнуляет Light), он крутит стихийные блоки и бьёт Almighty — сноси его Тьмой (Mudobarion) под Luster Candy и Debilitate.\n3) Арка Saturnus (ТОЛЬКО CoV!): в Da'at: Taito (Ueno Park) после сюжетной победы над Zeus вернись к Saturnus — начнётся «God of Old, Devourer of Kin» (ур. 88). Слабость — Ice; поглощает/отражает Fire; обнуляет Light. Опасайся Ragnarok, Trisagion, Madness Nails, Eat Whole и Omagatoki: Critical — закрой Огонь (Null/Drain Fire), на зарядке Magatsuhi ставь блок или режь ему точность, и бей Льдом (Glacial Blast / Bufubarion).",
-      "checklistNotes": [
-        { "item": "The Tyrant of Tennozu → A Plot Revealed (Demeter и Zeus)", "tip": "1) Belphegor (Tennozu, Fire/Light) → 2) «The Horn of Plenty» Chimera (ур. 50, Force) → 3) «The Bull God's Lineage» Baal (Tennozu, ур. 69, Ice, Repel Elec) → 4) «A Plot Revealed» Zeus (Empyrean, ур. 86, Force)." },
-        { "item": "The Gold Dragon's Arrival → The Benevolent One (Huang Long)", "tip": "Дюна западнее Onarimon (Minato). Звери: Xuanwu (Kamiyacho, Fire), Zhuque (Shiba, Ice), Baihu (Minato, Force), Qing Long (восток Hamamatsucho, Elec). Затем Huang Long (ур. 70, слабость Dark — не принимай бой раньше ур. 68!)." },
-        { "item": "God of Old, Devourer of Kin (Saturnus — ТОЛЬКО CoV!)", "tip": "Da'at: Taito (Ueno Park), квест #109. Открывается строго в Canon of Vengeance после победы над сюжетным Zeus. Ур. 88, слабость Ice, Drain/Repel Fire." }
+      "where": "Demeter/Zeus и Huang Long — оба канона (удобно в Прохождении 1 CoC); Saturnus — СТРОГО Прохождение 2 CoV (Ueno Park, Taito)",
+      "how": "Полностью закрыть три большие сюжетные арки побочных боссов: четырёхэтапную линию Demeter → Zeus (от Shinagawa до The Empyrean), арку Четырёх Зверей и Huang Long в Minato (до боя ур. 70) и эксклюзивный для Canon of Vengeance бой с титаном Saturnus в Da'at: Taito после сюжетной победы над Zeus.",
+      "steps": [
+        "В Прохождении 1 (CoC) веди линию Demeter через все 4 региона, обязательно возвращаясь к ней для сдачи каждого этапа: Belphegor (Shinagawa) → Chimera (Chiyoda) → Baal (Taito/Shinagawa) → рематч с Zeus в The Empyrean.",
+        "В Прохождении 1 (CoC) возьми на дюне у Onarimon «The Gold Dragon's Arrival», победи четырёх зверей в Minato, сдай квест ради Dragon Talisman (отказавшись от боя раньше ур. 68!) и позже добей Huang Long (ур. 70) в «The Benevolent One».",
+        "В Прохождении 2 (NG+ Reborn CoV) дойди до Da'at: Taito, победи сюжетного Zeus, вернись в Ueno Park и закрой эксклюзивный для Vengeance квест «God of Old, Devourer of Kin» против Vile Saturnus (ур. 88)."
+      ],
+      "tactics": "Ключевое разделение по канонам: «God of Old, Devourer of Kin» (Saturnus) существует СТРОГО в Canon of Vengeance (после победы над сюжетным Zeus в Taito), а полную арку Demeter до «A Plot Revealed» и Huang Long удобнее закрыть ещё в Прохождении 1 (CoC).",
+      "subguides": [
+        {
+          "title": "The Tyrant of Tennozu → A Plot Revealed (Demeter и Zeus)",
+          "unlock": "Старт в Da'at: Shinagawa (Konan 2nd Block / Tennozu) → финал на основном пути The Empyrean",
+          "steps": [
+            "Этап 1 — «The Tyrant of Tennozu»: найди Demeter в районе Konan 2nd Block / Tennozu (Da'at: Shinagawa), победи Belphegor (ур. 42–44; слабости — Fire и Light, Resist Phys, Null Dark) на вершине холма в Tennozu и вернись сдать квест Demeter.",
+            "Этап 2 — «The Horn of Plenty»: найди Demeter возле фонтана Otemachi Leyline (запад/северо-запад Da'at: Chiyoda), победи Chimera (ур. 50; слабость — Force, бьёт Phys, Ziodyne и Maragion) в районе Sukibayashi / Ginza (Chiyoda) и вернись сдать квест Demeter.",
+            "Этап 3 — «The Bull God's Lineage»: найди Demeter в западной части Da'at: Taito возле фонтанов Kuramae / Umayabashi, вернись на тот самый холм в Tennozu (Shinagawa) победить Baal (ур. 69; слабость — Ice, Null Light; периодически ставит Ice Block) и снова сдай квест Demeter в Taito.",
+            "Этап 4 — «A Plot Revealed»: войдя в The Empyrean, иди по главному сюжетному коридору данжа — Demeter стоит прямо на основном пути (непропускаема при закрытых прошлых квестах). Поговори с ней: она временно присоединится к запасу, и прямо в рамках сцены квеста запустится рематч с Zeus (ур. 86).",
+            "Тактика на Zeus (ур. 86): слабость — Force; обнуляет/поглощает Elec, обнуляет Light и Dark. Его коронный Keraunos пробивает резисты и снижает защиту — держи Debilitate, Sukunda и Konohana Sakuya, а сам сноси его Ветром (Zanbarion / Floral Gust)."
+          ],
+          "tip": "Не пропускай Demeter на основном пути The Empyrean до боя с финальными боссами — после победы в «A Plot Revealed» откроются фьюжны Zeus и Demeter (её оверхил Eleusinian Harvest бесценен!)."
+        },
+        {
+          "title": "The Gold Dragon's Arrival → The Benevolent One (Huang Long)",
+          "unlock": "Da'at: Minato, вершина высокой песчаной дюны западнее Onarimon Leyline (за Aitvaras)",
+          "steps": [
+            "Поднимись на высокую дюну к западу от Onarimon Leyline (Da'at: Minato), поговори с Huang Long и прими «The Gold Dragon's Arrival».",
+            "Победи всех четырёх Небесных Зверей в Da'at: Minato с точными ориентирами от фонтанов: 1) Xuanwu (ур. 23) — от Kamiyacho Leyline прямо к Tsuchigumo и направо между зданиями, слабость Fire (высокая физзащита, бей Огнём и Rakunda); 2) Zhuque (ур. 43) — от Shiba Leyline к востоку от зоны Pazuzu на возвышенности, слабость Ice (держи защиту от Fire); 3) Baihu (ур. 43) — от Nagatacho Leyline на юг (юго-западнее Ippon-Datara рядом с Bicorn перед Tokyo Diet Building), слабость Force (высокий физ-крит, бери Sukunda); 4) Qing Long (ур. 45) — от Hamamatsucho Leyline на крайний восток карты возле Agathions и Slime перед Tokyo Tower, слабость Elec.",
+            "Вернись на дюну у Onarimon и сдай «The Gold Dragon's Arrival» (получишь Dragon Talisman — открывает Omagatoki: Dance для цели #3!). Huang Long мгновенно предложит бой «The Benevolent One» (ур. 70): если твой уровень ниже 68, ОТКАЖИСЬ и вернись позже (квест никуда не пропадёт!).",
+            "Тактика на Huang Long (ур. 70): слабость — Dark (обнуляет Light, резистит/блокирует базовые стихии). Бьёт массовыми Ma-Dyne всех 4 стихий и Megidolaon, плюс призывает версии Четырёх Зверей ур. 65.",
+            "Бой заканчивается немедленно со смертью самого Huang Long: поставь отряду разные стихийные Null/Drain (чтобы воровать его ходы), держи Luster Candy + Debilitate и фокусируй тяжёлую Тьму (Mudobarion) и Almighty прямо в дракона."
+          ],
+          "tip": "Награды за «The Benevolent One»: 80,000 Macca, 110,000 EXP, Huang Long's Essence и Special Fusion Huang Long."
+        },
+        {
+          "title": "God of Old, Devourer of Kin — Saturnus (СТРОГО Canon of Vengeance!)",
+          "unlock": "Прохождение 2 (CoV) · Da'at: Taito, Ueno Park — открывается ПОСЛЕ сюжетной победы над Zeus в Taito",
+          "steps": [
+            "В Canon of Vengeance дойди до Da'at: Taito и победи сюжетного Zeus.",
+            "Приди в Ueno Park (в ту самую точку, где в CoC стоял Zeus) и поговори с Saturnus, чтобы принять «God of Old, Devourer of Kin».",
+            "Профиль Vile Saturnus (ур. 88): слабость — Ice; ПОГЛОЩАЕТ Fire; обнуляет Light; сопротивляется Dark.",
+            "Тактика: Saturnus обрушивает пробивающий Огонь Trisagion, Ragnarok, Agibarion/Maragibarion и тяжёлую физику (Madness Nails, Eat Whole). Закрой Fire-слабости (Null/Drain/Repel Fire сожжёт его Press Turns на обычных огненных спеллах, хотя Trisagion пробьёт защиту!), держи +2 Def и Debilitate.",
+            "Разноси титана Льдом (Glacial Blast / Bufubarion + Ice Pleroma) и подстрахуй отряд Enduring Soul на его Magatsuhi-ход."
+          ],
+          "tip": "Награда: Fire Sutra x2 и разблокировка слияния Vile Saturnus (ур. 88). Не ищи этот квест в Прохождении 1 CoC — он эксклюзивен для CoV!"
+        }
       ]
     },
     {
       "n": 10,
       "missable": true,
-      "where": "Alice's Wonderland — строго CoV (Da'at: Shinjuku, Kabukicho); Supersonic Racing — карта реального Токио (Takanawa)",
-      "how": "Закрыть два нестандартных мини-квеста, добавленных в Vengeance: исследовательский квест с игрой за Алису в Kabukicho (выполняется в Прохождении 2 CoV) и сверхзвуковой перехват Turbo Granny на глобальной карте реального Токио (можно сделать уже в Прохождении 1).",
-      "tactics": "— В «Alice's Wonderland» боя нет: главное не проскочить Kabukicho в Shinjuku (квест #129 строго эксклюзив CoV). После принятия квеста ты временно управляешь самой Алисой: поговори со всеми демонами/NPC в стартовой точке, добеги до маркера и снова поговори со всеми, чтобы получить Dark Sutra и Алису-Навигатора.\n— В «Supersonic Racing» бессмысленно гнаться за Turbo Granny со спины — она слишком быстрая. Запомни её кольцевой маршрут по глобальной карте Токио и встань ей наперерез (первая точка перехвата — к северу от Репортёра в Takanawa и к юго-западу от храма Jozoji). После нескольких перехватов начнётся несложный мини-боссфайт (держи стандартный хил и проверку слабостей Spyglass), после которого откроется её фьюжн и дадут Agility Incense.",
-      "checklistNotes": [
-        { "item": "Alice's Wonderland (ТОЛЬКО CoV!)", "tip": "Da'at: Shinjuku — севернее фонтана Kabukicho Leyline (квест #129). Управляешь Alice: поговорить со всеми на старте → дойти до маркера → поговорить со всеми ещё раз." },
-        { "item": "Supersonic Racing (Turbo Granny)", "tip": "Глобальная карта реального Токио — Reporter в районе Takanawa (западнее Takanawa Tunnel). Перехватывай её наперерез (1-я точка: севернее Репортёра / юго-западнее Jozoji) до запуска боя." }
+      "where": "Alice's Wonderland — СТРОГО CoV (Da'at: Shinjuku, Kabukicho); Supersonic Racing — оба канона (карта реального Токио, Takanawa, с этапа Save the Students)",
+      "how": "Закрыть два новых нестандартных мини-квеста Vengeance: бескровное исследование за саму Алису в Kabukicho (выполняется в Прохождении 2 CoV) и сверхзвуковой перехват Turbo Granny на глобальной карте реального Токио (открывается на этапе «Save the Students» после Da'at: Minato).",
+      "steps": [
+        "В Прохождении 1 (или 2), дойдя до сюжетного этапа «Save the Students» (после Da'at: Minato при возвращении в реальный Токио перед Shinagawa), найди на карте Токио Reporter западнее Takanawa Tunnel и закрой «Supersonic Racing» (3 перехвата Turbo Granny + бой ур. 26 → возврат к Репортёру).",
+        "В Прохождении 2 (NG+ Reborn CoV), попав в Da'at: Shinjuku, поднимись на самый север Kabukicho, поговори с Alice и пройди «Alice's Wonderland»."
+      ],
+      "tactics": "В «Alice's Wonderland» боёв нет вовсе — важно лишь не проскочить север Kabukicho в Прохождении 2 (CoV). В «Supersonic Racing» не ищи Репортёра в прологе (он появляется только на этапе «Save the Students»), а саму Turbo Granny не догоняй со спины — заранее вставай прямо на её траекторию и бей Светом в последующем бою.",
+      "subguides": [
+        {
+          "title": "Alice's Wonderland (СТРОГО Canon of Vengeance!)",
+          "unlock": "Прохождение 2 (CoV) · Da'at: Shinjuku, самая северная часть Kabukicho (севернее Kabukicho Leyline)",
+          "steps": [
+            "В Da'at: Shinjuku доберись до самой северной точки района Kabukicho и найди Alice, стоящую у здания.",
+            "Поговори с Alice и прими «Alice's Wonderland» — управление временно переключится на саму Алису в зоне Okubo (боёв в квесте нет).",
+            "Управляя Алисой, обойди ближайшую площадку и поговори со ВСЕМИ 5 NPC/демонами в стартовой зоне.",
+            "Как только переговоришь со всеми, пробеги прямо к появившемуся маркеру цели на карте.",
+            "На финальной точке снова поговори со всеми присутствующими NPC, чтобы завершить сцену и сдать квест."
+          ],
+          "tip": "Награды: Dark Sutra x1 и Alice в роли Демона-Навигатора (отмечает скрытые клады на карте)."
+        },
+        {
+          "title": "Supersonic Racing — Turbo Granny (доступен в обоих канонах)",
+          "unlock": "Сюжетный этап «Save the Students» (после завершения Da'at: Minato и возвращения в реальный Токио перед Shinagawa — в прологе Репортёра нет!) · Reporter сразу к западу от Takanawa Tunnel",
+          "steps": [
+            "Дойдя до этапа «Save the Students», подойди на глобальной карте реального Токио к Reporter чуть западнее Takanawa Tunnel, прими «Supersonic Racing» и получи ключевой предмет Instant Camera.",
+            "На дорогах карты начнёт носиться сверхбыстрый маркер Turbo Granny — НЕ бегай за ней вдогонку! Тебе нужно 3 раза встать заранее прямо на её полосу и нажать кнопку взаимодействия, когда она подлетит вплотную.",
+            "Перехват 1: встань на дороге строго к северу от Репортёра и к юго-западу от храма Jozoji, дождись приближения маркера и нажми действие.",
+            "Перехват 2: Turbo Granny ускорится — сместись к перекрёстку чуть выше к юго-западу от храма Jozoji, перекрой ей полосу и снова нажми действие при сближении.",
+            "Перехват 3: она выйдет на верхнюю/северную часть дорожной петли квестовой зоны на максимальной скорости — проследи 1 круг, встань заранее прямо в её линию и останови третий раз.",
+            "После 3-го перехвата начнётся мини-боссфайт против Foul Turbo Granny (ур. 26): её слабость — Light, а Dark она ОБНУЛЯЕТ! Из-за высокой ловкости держи Sukukaja/Sukunda и быстро сноси её Светом (Hamaon / Hamabarion). После победы фото делается автоматически — вернись напрямую к Репортёру и сдай квест (дополнительные маркеры у Jozoji и общежития на карте Токио — короткие необязательные сопутствующие диалоги)."
+          ],
+          "tip": "Награды: Agility Incense x4 и разблокировка слияния Foul Turbo Granny."
+        }
       ]
     }
   ]
