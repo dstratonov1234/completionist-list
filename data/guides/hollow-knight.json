@@ -1,0 +1,321 @@
+{
+  "title": "Путеводитель по Hollow Knight",
+  "summary": "Полный маршрут по Халлоунесту со спойлерами, точками невозврата, скрытыми входами, сборками амулетов (на 11 ячеек) и пошаговыми тактиками на боссов. Разбираем, как не потерять базовую концовку, Zote, Cloth и ветку Banishment, как пройти White Palace с Path of Pain и Колизей, а также даём детальные разборы вершин Godhome — Pantheon of the Sage (Great Nailsage Sly), Pantheon of the Knight (Pure Vessel) и Nightmare King Grimm в Зале Богов.",
+  "meta": {
+    "playthroughs": "1 прохождение (откат к скамейке Чёрного Яйца после титров)",
+    "difficulty": "Высокая (Godhome и Path of Pain)",
+    "missables": "6 ключевых точек внимания"
+  },
+  "missables": [
+    {
+      "severity": "critical",
+      "where": "The Abyss · перед получением Void Heart (после сборки Kingsoul)",
+      "title": "Победи The Hollow Knight ДО получения Void Heart",
+      "detail": "Как только ты спустишься в Birthplace на дне The Abyss с амулетом Kingsoul и превратишь его в Void Heart, он навсегда займёт ячейку без возможности снять его. После этого в бою с The Hollow Knight всегда будет вмешиваться Hornet, что навсегда блокирует базовую первую концовку «The Hollow Knight» на этом сохранении. Правильный порядок: разбуди трёх Грёзотворцев → сразу сходи в Black Egg Temple и победи The Hollow Knight → посмотри титры → загрузи сохранение (мир откатится на скамейку перед боссом) → собирай Void Heart и иди на истинный финал с The Radiance.",
+      "goals": [1, 2]
+    },
+    {
+      "severity": "critical",
+      "where": "Greenpath · верхний проход к Vengefly King (ДО подбора Mantis Claw!)",
+      "title": "Спаси Zote в Greenpath до того, как заберёшь Mantis Claw",
+      "detail": "Если пройти мимо Zote в пасти Vengefly King (верхняя часть Greenpath) и получить Mantis Claw в Mantis Village (Fungal Wastes), Zote погибнет навсегда. Это заблокирует его дальнейшую линию в Deepnest и Колизее, подвал Bretta в Dirtmouth и босса Grey Prince Zote (цель #9). Второе спасение Zote в паутине Deepnest временем не ограничено, но тоже обязательно для его переезда в Колизей и Dirtmouth. Важное последствие для Godhome: победа над Grey Prince Zote в Dirtmouth добавляет его 7-м боссом в Pantheon of the Sage (#12).",
+      "goals": [8, 9, 12]
+    },
+    {
+      "severity": "critical",
+      "where": "Howling Cliffs · комната с Nightmare Lantern (финал ветки Banishment)",
+      "title": "Не уходи от Brumm в Howling Cliffs до разбития фонаря — и улучши Fragile-амулеты заранее",
+      "detail": "После победы над Troupe Master Grimm поговори с Brumm в хижине Distant Village (Deepnest) с надетым Grimmchild, а затем встреться с ним у фонаря в Howling Cliffs. Как только поговоришь с Brumm в Howling Cliffs — НЕ выходи из комнаты, пока не разобьёшь жаровню ударами гвоздя! Выход из комнаты навсегда убирает Brumm и блокирует концовку Banishment (и амулет Carefree Melody). Кроме того, Banishment навсегда убирает шатёр Гримма и Divine из Dirtmouth: если хочешь улучшить Fragile Strength (15 000 Geo) или Fragile Heart (12 000 Geo) в Unbreakable, сделай это ДО изгнания (если Divine уже съела твой амулет и не успела вернуть — она оставит его на земле). Для цели #14 изгнание безопасно: Nightmare King Grimm всё равно автоматически открывается в Зале Богов — просто ударь Гвоздём Грёз по статуе Troupe Master Grimm.",
+      "goals": [10, 14]
+    },
+    {
+      "severity": "warning",
+      "where": "Ancient Basin · зона с Lesser Mawleks у трамвая (ДО боя с Traitor Lord)",
+      "title": "Выбор судьбы Cloth зависит от момента её спасения в Ancient Basin",
+      "detail": "Линия Cloth имеет две развязки, и обе засчитываются в цель #8, но выбрать можно только одну на сохранение. Если спасти Cloth от Lesser Mawleks в Ancient Basin ДО убийства Traitor Lord в Queen's Gardens, она присоединится к бою с Traitor Lord и героически погибнет (после боя можно поговорить с её призраком). Если же сначала победить Traitor Lord, а спасти Cloth в Ancient Basin позже — она выживет и переберётся в Dirtmouth (где расскажет о желании отправиться дальше). Реши заранее, какой финал её истории тебе ближе.",
+      "goals": [8]
+    },
+    {
+      "severity": "warning",
+      "where": "Dirtmouth · подвал Bretta (статуя Grey Prince Zote)",
+      "title": "Для цели #9 достаточно 1 победы над Grey Prince Zote (после 4-й Bretta уйдёт)",
+      "detail": "С каждой победой над Grey Prince Zote в подвале Bretta босс получает новые титулы, растёт в уроне и сложности, а после 4-й победы Bretta разочаровывается и навсегда покидает Dirtmouth. Для выполнения цели #9 достаточно ровно 1 победы (кстати, и в Pantheon of the Sage используется фиксированная версия GPZ, не зависящая от числа свечей в подвале).",
+      "goals": [8, 9]
+    },
+    {
+      "severity": "info",
+      "where": "Godhome · Зал Богов, Пантеоны 3–4 и секретная комната Lifeblood",
+      "title": "Три правила Godhome, которые экономят часы попыток",
+      "detail": "1) Хрупкие амулеты (Fragile Strength / Fragile Heart) НЕ ломаются при смерти в Godhome и на Dream-боссах (Failed Champion, Soul Tyrant, Lost Kin, White Defender, GPZ), поэтому даже если ты не успел выкупить Unbreakable Strength у Divine до Banishment — смело бери Fragile Strength на Пантеоны и NKG! Но помни: в White Palace / Path of Pain, на The Radiance и на Воинах Грёз в открытом мире хрупкие амулеты ЛОМАЮТСЯ. 2) Статуи Great Nailsage Sly и Pure Vessel открываются в Зале Богов сразу, как только ты ДОШЁЛ до них в Пантеоне (даже если проиграл) — тренируй их отдельно до стабильной серии побед. 3) Выполни 8 любых одиночных оков (Bindings — по одной за забег, например все 4 на Пантеоне 1 и все 4 на Пантеоне 2): слева от входа в Зал Богов откроется дверь; ударь Гвоздём Грёз по синему ловцу снов внутри, и на каждой скамейке отдыха внутри Пантеонов появится кокон Lifeblood (+3 синие маски, при 12 оковах — +4, при 16 — +5).",
+      "goals": [11, 12, 13, 14]
+    }
+  ],
+  "roadmap": [
+    {
+      "step": 1,
+      "stage": "Этап 1 · Основа Халлоунеста и ранние NPC (Crossroads → Greenpath → Fungal Wastes → City of Tears)",
+      "summary": "Сбор базовых способностей передвижения и страховка всех ранних триггеров персонажей.",
+      "points": [
+        "В верхней части Greenpath обязательно убей Vengefly King и спаси Zote ДО того, как заберёшь Mantis Claw в Mantis Village.",
+        "В Fungal Wastes (южнее Mantis Village) найди проход с шипами и спаси Bretta — она переедет в Dirtmouth, а в её доме сразу откроется скамейка и обломок маски.",
+        "По пути встречай Quirrel (Black Egg → Lake of Unn → Queen's Station → Mantis Village → City of Tears), Tiso (Dirtmouth → станция Crossroads → Blue Lake) и Cloth (Fungal Wastes → Deepnest).",
+        "Добудь Dream Nail в Resting Grounds (через Crystal Peak или синий лифт), Desolate Dive в Soul Sanctum и начни прокачивать гвоздь у Nailsmith в City of Tears."
+      ],
+      "goals": [1, 8]
+    },
+    {
+      "step": 2,
+      "stage": "Этап 2 · Три Грёзотворца и первая концовка (ДО Void Heart!)",
+      "summary": "Снятие всех трёх печатей Чёрного Яйца и получение базовой концовки до точки невозврата.",
+      "points": [
+        "Lurien the Watcher (City of Tears, Watcher's Spire): перед ареной Watcher Knights разбей скрытый потолок слева и переруби трос люстры — она навсегда раздавит 1 из 6 рыцарей.",
+        "Monomon the Teacher (Fog Canyon, Teacher's Archives — нужен Isma's Tear или Shade Cloak): победи Uumuu вместе с Quirrel и забери печать. Затем обязательно проведай Quirrel на берегу Blue Lake, чтобы завершить его историю.",
+        "Herrah the Beast (Deepnest, Beast's Den в Distant Village): по пути освободи Zote из паутины в центральной части Deepnest и подбери Tram Pass в Failed Tramway.",
+        "СРАЗУ после 3-го Грёзотворца иди в Black Egg Temple, победи The Hollow Knight и посмотри базовую концовку (#1). После титров загрузи сохранение — игра вернёт тебя на скамейку перед ареной.",
+        "Сразу после снятия всех 3 печатей открой тайный люк под рычагом справа от арены Dung Defender (Desolate Dive) — теперь там спит Ogrim (White Defender)."
+      ],
+      "goals": [1, 8, 9]
+    },
+    {
+      "step": 3,
+      "stage": "Этап 3 · Пробуждение Гвоздя Грёз (1800 / 2400 Essence), боссы мира, Колизей и NPC",
+      "summary": "Фарм Essence через 7 Воинов Грёз и 3 Dream-боссов, скрытые локации, три испытания Колизея и квесты жителей.",
+      "points": [
+        "Закрой всех 7 Warrior Dreams (суммарно 1100 Essence) и 3 Dream-боссов — Failed Champion (300), Soul Tyrant (300) и Lost Kin (400). Уже этого хватит на Awoken Dream Nail (1800 Essence), а с парой Whispering Roots или победой над White Defender / GPZ наберётся 2400 Essence для Вознесения Seer.",
+        "Найди всех 3 опциональных боссов: Nosk (за двойной фальшивой стеной западнее горячего источника Deepnest), The Collector (в Tower of Love — Love Key лежит в юго-восточной части Queen's Gardens) и Hive Knight (секретная стена в Kingdom's Edge восточнее трамвая, где летают две пчелы).",
+        "Изучи все 3 Nail Arts: Mato в Howling Cliffs (Cyclone Slash), Sheo в Greenpath (Great Slash) и Oro в Kingdom's Edge (Dash Slash за 800 Geo). Навести все 10 станций оленя (включая Hidden Station в Palace Grounds), чтобы открыть Stag Nest в Howling Cliffs.",
+        "Пройди все 3 испытания Colosseum of Fools (в 1-м испытании победишь Zote — после этого он уйдёт в Dirtmouth и откроется подвал Bretta для 1 победы над Grey Prince Zote; спустись под Колизей в Kingdom's Edge, чтобы увидеть финал Tiso).",
+        "Выполни доставку Delicate Flower от Grey Mourner (секретная стена под Blue Lake в Resting Grounds) до могилы в Queen's Gardens методом предварительной зачистки маршрута без отдыха на скамейках."
+      ],
+      "goals": [3, 4, 5, 6, 8, 9]
+    },
+    {
+      "step": 4,
+      "stage": "Этап 4 · White Palace, Path of Pain, Void Heart и истинный финал (The Radiance)",
+      "summary": "Сборка Kingsoul, штурм дворца Бледного Короля, трансформация в Void Heart и битва с Лучезарностью.",
+      "points": [
+        "Реши судьбу Cloth до боя с Traitor Lord в Queen's Gardens (спасти её в Ancient Basin заранее для героического финала в Садах, либо убить Traitor Lord первым ради её выживания в Dirtmouth). После Traitor Lord забери первую половину Kingsoul у White Lady.",
+        "В Palace Grounds (Ancient Basin — прямо над Hidden Station) ударь Awoken Dream Nail по телу Kingsmould и пройди White Palace за второй половиной Kingsoul. В самом начале второго яруса над лифтом разбей невидимую стену слева и пройди Path of Pain (будь готов к двум Kingsmoulds в самом конце!).",
+        "С надетым Kingsoul спустись на дно The Abyss, открой провал Birthplace, забери Void Heart и возвращайся в Black Egg Temple.",
+        "В бою с The Hollow Knight дождись, пока Hornet свяжет его нитью и крикнет «Git gud!» — вместо обычного удара примени на босса Гвоздь Грёз и победи The Radiance ради концовки Dream No More."
+      ],
+      "goals": [2, 7, 8, 9]
+    },
+    {
+      "step": 5,
+      "stage": "Этап 5 · The Grimm Troupe (Banishment) и старт Godhome (Пантеоны 1 и 2)",
+      "summary": "Призыв труппы, покупка Unbreakable-амулетов, ветка изгнания и разминка в первых двух Пантеонах.",
+      "points": [
+        "В Howling Cliffs разбей двойную стену, ударь Гвоздём Грёз по трупу крупного жука и зажги Nightmare Lantern. Собери первые два набора огней с надетым Grimmchild и победи Troupe Master Grimm в Dirtmouth (+1 Charm Notch).",
+        "Если хочешь Unbreakable Strength / Heart / Greed — выкупи их у Divine в малом шатре ДО изгнания труппы.",
+        "На 3-й фазе сбора огней поговори с Brumm в Distant Village (Deepnest) с надетым Grimmchild, перейди в Howling Cliffs и НЕ выходя из комнаты разбей фонарь → получи Carefree Melody у Nymm в Dirtmouth.",
+        "Добудь Simple Key (4-й ключ падает с Pale Lurker за разрушаемой стеной восточнее Колизея), пройди в Junk Pit через разбиваемый потолок на северо-западе зоны Flukemarm в Royal Waterways, открой саркофаг Godseeker, забери Godtuner и ударь её Гвоздём Грёз.",
+        "Пройди Pantheon of the Master (финал — Brothers Oro & Mato) и Pantheon of the Artist (финал — Paintmaster Sheo). При желании сделай 8 одиночных оков на этих двух Пантеонах, чтобы открыть кокон Lifeblood на скамейках отдыха для Пантеонов 3 и 4."
+      ],
+      "goals": [10, 11]
+    },
+    {
+      "step": 6,
+      "stage": "Этап 6 · Вершина Godhome — Pantheon of the Sage, Pantheon of the Knight и Nightmare King Grimm",
+      "summary": "Методичная отработка эндгейм-боссов в Зале Богов и три финальных испытания.",
+      "points": [
+        "Pantheon of the Sage (#12): сначала дойди до Great Nailsage Sly, чтобы разблокировать его статую в Зале Богов. Отработай связку Galien → Grey Prince Zote → Uumuu (взрывы Ooma без Quirrel!) → Hornet Sentinel → Sly (2 фазы, дистанция + Mark of Pride / Great Slash).",
+        "Pantheon of the Knight (#13): отработай Enraged Guardian, Lost Kin, Failed Champion (бесконечный хил через Dream Nail и сброс таймера стаггера ударом по броне), Watcher Knights (в Godhome их все 6!) и Soul Tyrant. Дойди до Pure Vessel, открой его статую в Зале Богов и доведи бой с ним до 3–5 побед подряд, прежде чем брать весь 4-й Пантеон.",
+        "Nightmare King Grimm (#14, Hall of Gods, Attuned): поднимись на верхний ярус Зала Богов, найди статую Troupe Master Grimm (справа от Pure Vessel) и ударь её Гвоздём Грёз — откроется NKG без обязательного Grimmchild (все 11 ячеек свободны!). Выучи чистые ответы на все 6 атак и забери победу."
+      ],
+      "goals": [12, 13, 14]
+    }
+  ],
+  "goals": [
+    {
+      "n": 1,
+      "missable": true,
+      "where": "Fog Canyon (Teacher's Archives), City of Tears (Watcher's Spire), Deepnest (Beast's Den) → Black Egg Temple",
+      "how": "Разрушить печати всех трёх Грёзотворцев (Monomon, Lurien, Herrah) с помощью Гвоздя Грёз, после чего войти в Храм Чёрного Яйца в Forgotten Crossroads и победить The Hollow Knight ДО получения амулета Void Heart.",
+      "tactics": "Главная точка невозврата всей игры: получив Void Heart, ты навсегда заблокируешь концовку #1 («The Hollow Knight»), поэтому убей финального босса сразу после третьего Грёзотворца. После титров сохранение откатывается к скамейке у входа в арену.\nВ Watcher's Spire обязательно используй секрет люстры: прямо перед дверью к Watcher Knights в маленькой комнатке под потолком есть разрушаемая стена (подпрыгни и ударь вверх) — переруби трос, и люстра навсегда раздавит 1 из 6 рыцарей (останется 5). Против Watcher Knights отлично работает спам Descending Dark (дает кадры неуязвимости) + Shaman Stone + Quick Slash.\nВ бою с The Hollow Knight держись близко, перепрыгивай рывок и серию из 3 взмахов (или проскакивай через Shade Cloak). В фазе, когда он начинает бить себя гвоздём, он наносит себе урон сам — используй это окно, чтобы спокойно вылечиться или зарядить Душу.",
+      "checklistNotes": [
+        { "item": "Monomon the Teacher", "tip": "Teacher's Archives в Fog Canyon (нужен Isma's Tear или Shade Cloak). В бою с Uumuu просто уклоняйся от молний и жди, пока Quirrel пробьёт оболочку — затем заливай Abyss Shriek." },
+        { "item": "Lurien the Watcher", "tip": "Вершина Watcher's Spire в City of Tears. Обязательно сбрось люстру через тайный потолок слева от арены Watcher Knights." },
+        { "item": "Herrah the Beast", "tip": "Beast's Den в Distant Village (запад Deepnest). Босса нет — после ловушки на скамейке выберись из паучьего логова и разбуди Herrah." },
+        { "item": "The Hollow Knight (концовка 1)", "tip": "Убивай БЕЗ Void Heart. Сборка на 11 ячеек: Unbreakable/Fragile Strength (3) + Quick Slash (3) + Mark of Pride (3) + Sharp Shadow (2)." }
+      ]
+    },
+    {
+      "n": 2,
+      "missable": false,
+      "where": "Queen's Gardens + White Palace → The Abyss (Birthplace) → Black Egg Temple (The Radiance)",
+      "how": "Собрать две половины Kingsoul (у White Lady после Traitor Lord и на троне White Palace), с надетым Kingsoul спуститься на самое дно The Abyss и пройти воспоминание в Birthplace ради Void Heart. Затем вернуться к The Hollow Knight и в момент, когда Hornet схватит его нитью, ударить босса Гвоздём Грёз — начнётся бой с The Radiance.",
+      "tactics": "Внимание: смерть на The Radiance считается настоящей смертью — появляется Тень и хрупкие амулеты ЛОМАЮТСЯ! Поэтому бери либо Unbreakable Strength, либо упор в заклинания.\nПеред входом в The Radiance тебя полностью лечат, а вот накопленная на The Hollow Knight Душа переносится! В конце боя с The Hollow Knight не трать Душу — зайди на The Radiance с полным запасом и сразу в начале боя прожми 3–4 Abyss Shriek с Shaman Stone: это мгновенно снесёт огромную часть первой фазы.\nРекомендуемая сборка (11 ячеек): Shaman Stone (3) + Spell Twister (2) + Unbreakable Strength (3) + Quick Focus (3) — либо вместо Quick Focus возьми Mark of Pride (3) / Quick Slash (3). В фазе платформ не гонись за Лучезарностью по всей арене: стой на нижней центральной платформе, уклоняйся от шаров и лучей, и наказывай её, когда она телепортируется прямо над тобой (2–3 удара вверх + Abyss Shriek). В финальном подъёме наверх прыгай строго в такт лазеру: луч целится туда, где ты был секунду назад — отманивай его в сторону и прыгай к следующей платформе.",
+      "checklistNotes": [
+        { "item": "Половина Kingsoul #1", "tip": "Queen's Gardens — победи Traitor Lord и поговори с White Lady в коконе за ареной." },
+        { "item": "Половина Kingsoul #2", "tip": "White Palace (цель #7) — забери осколок с трона Бледного Короля." },
+        { "item": "Void Heart", "tip": "Надень Kingsoul, спустись на дно The Abyss — откроется провал в полу (Birthplace). Поднимись из бездны после кат-сцены." },
+        { "item": "Вход к The Radiance", "tip": "Когда Hornet свяжет The Hollow Knight и прокричит, НЕ добивай его обычным гвоздём — бей Гвоздём Грёз (Dream Nail)." }
+      ]
+    },
+    {
+      "n": 3,
+      "missable": false,
+      "where": "Forgotten Crossroads (над False Knight), City of Tears (Soul Sanctum), Ancient Basin (Broken Vessel)",
+      "how": "Вернуться к телам трёх поверженных сюжетных боссов и ударить их Гвоздём Грёз, чтобы победить усиленные версии из грёз: Failed Champion (300 Essence), Soul Tyrant (300 Essence) и Lost Kin (400 Essence). Смерть на этих трёх боссах безопасна (Тень не появляется, хрупкие амулеты не ломаются).",
+      "tactics": "Все трое ускорены относительно оригиналов и суммарно дают 1000 Essence — главный вклад в Awoken Dream Nail (1800).\nFailed Champion бьёт на 2 маски, но полностью ломается через стаггер: как только падает броня и вылезает личинка, НЕ бей саму личинку сразу — ударь его Гвоздём Грёз 1–2 раза (полная Душа), подлечись и ОДИН раз ударь по железной броне сзади, чтобы сбросить таймер подъёма! Повторяй цикл до полного здоровья и Души, а затем добивай.\nLost Kin спавнит заражённых шариков, мешающих лечиться — амулет Defender's Crest (1 ячейка) пассивно убивает подлетающие шарики облаком яда и даёт спокойно лечиться во время стаггеров!\nSoul Tyrant требует терпения: не бегай за ним по арене, а встречай его рывком после телепортации; во время вращающихся сфер вставай строго по центру арены — когда сферы начнут возвращаться, в центре есть полностью безопасное окно на 2–3 лечения.",
+      "checklistNotes": [
+        { "item": "Failed Champion (+300 Essence)", "tip": "Секретный проход в стене НАД ареной False Knight (разбей стену справа вверху над выходом, поднимись и ударь тело Гвоздём Грёз). Используй трюк с Dream Nail + ударом по броне на стаггере." },
+        { "item": "Soul Tyrant (+300 Essence)", "tip": "Тело Soul Master в Soul Sanctum (City of Tears). В финальной фазе со slam-прыжками просто чередуй рывок и короткий прыжок, затем бей на паузе при появлении сфер." },
+        { "item": "Lost Kin (+400 Essence)", "tip": "Тело Broken Vessel в западной части Ancient Basin. Надень Defender's Crest (1) + Quick Slash (3) + Fragile/Unbreakable Strength (3) + Mark of Pride (3) + Steady Body (1) — не прыгай без нужды, перепрыгивай только его рывок." }
+      ]
+    },
+    {
+      "n": 4,
+      "missable": false,
+      "where": "7 могил Воинов Грёз по всему Халлоунесту (нужен Dream Nail)",
+      "how": "Найти все 7 душ павших воинов, поговорить с ними и победить в бою — суммарно они дают 1100 Essence и открывают доступ к своим статуям в Godhome. Важно: бои с Воинами Грёз проходят в реальном мире, поэтому смерть на них оставляет Тень и ЛОМАЕТ хрупкие амулеты!",
+      "tactics": "Лучшая универсальная тактика против летающих Воинов Грёз — Shaman Stone (3) + Spell Twister (2) + Abyss Shriek: большинство из них висит прямо над головой и сгорает за 3–5 криков вверх. На Elder Hu и Xero решает Shade Cloak (рывок сквозь кольца и гвозди), на Galien — спам Abyss Shriek прямо под ним (чтобы закончить бой до 3-й косы), а на Marmu — встань в угол или центр и ритмично отбивай её, как мячик, ударами вверх/вбок с Mark of Pride + Quick Slash.",
+      "checklistNotes": [
+        { "item": "Xero (+100 Essence)", "tip": "Resting Grounds, к востоку от трамвая/станции оленя. Прячься от гвоздей и наказывай ударами вверх / Abyss Shriek." },
+        { "item": "Gorb (+100 Essence)", "tip": "Howling Cliffs, на вершине скалы над стартовым подъёмом. Уклоняйся от вееров копий (1, затем 2, затем 3 залпа подряд) и бей в паузах." },
+        { "item": "Elder Hu (+100 Essence)", "tip": "Fungal Wastes, северо-восточнее Mantis Village (над проходом в City of Tears). Со Shade Cloak бой тривиален — просто проскакивай сквозь сходящиеся кольца." },
+        { "item": "Marmu (+150 Essence)", "tip": "Queen's Gardens, прямо возле станции оленя. Надень Quick Slash + Mark of Pride + Steady Body и отбивай её на подлёте." },
+        { "item": "No Eyes (+200 Essence)", "tip": "Greenpath, Stone Sanctuary (возьми Lumafly Lantern!). Не гоняйся по темноте — жди её на центральной нижней платформе, уклоняясь от призраков." },
+        { "item": "Galien (+200 Essence)", "tip": "Deepnest, в глубине ниже Failed Tramway (рядом с тёмным проходом). Залей его 4–5 Abyss Shriek с Shaman Stone с самого старта, прежде чем раскрутятся малые диски." },
+        { "item": "Markoth (+250 Essence)", "tip": "Kingdom's Edge, за чёрным теневым барьером (нужен Shade Cloak). В открытом мире есть пол: копи Душу в 1-й фазе, во 2-й (с двумя щитами) добивай Shade Soul и Abyss Shriek." }
+      ]
+    },
+    {
+      "n": 5,
+      "missable": false,
+      "where": "Deepnest (Nosk), City of Tears / Tower of Love (The Collector), Kingdom's Edge / The Hive (Hive Knight)",
+      "how": "Отыскать три скрытых маршрута и победить трёх необязательных сюжетных боссов, которые также нужны для открытия Пантеонов 2 и 3 в Godhome.",
+      "tactics": "У всех трёх боссов главное — найти секретный вход, а сами бои отлично решаются чистой позиционкой:\nНа Nosk в центре арены есть невысокая ступенька: прижмись вплотную к её левому (или правому) краю — когда Nosk бежит по полу в твою сторону, он проскакивает НАД тобой, и ты можешь бить его вверх абсолютно безопасно! Вылезай из укрытия только на время капель с потолка.\nНа The Collector держи Unbreakable Strength (или Pure Nail): с чистым гвоздём (21 урона) все выпадающие из банок враги погибают с ОДНОГО удара — сразу зачищай банки в приоритете, не давая арене заполниться.\nНа Hive Knight (нужен для доступа к амулету Hiveblood!) уклоняйся от телепортов через Shade Cloak, а когда он выпускает рой пчёл — просто держись в безопасных коридорах между траекториями и наказывай его в коротких паузах.",
+      "checklistNotes": [
+        { "item": "Nosk (Deepnest)", "tip": "От горячего источника в Deepnest иди налево: разбей первую фальшивую стену (где мелькает твой двойник), пройди через тёмный лабиринт и разбей вторую стену, следуя за копией Рыцаря. В бою прячься вплотную у края центральной платформы. Награда: Pale Ore." },
+        { "item": "The Collector (Tower of Love)", "tip": "Сначала забери Love Key в юго-восточной части Queen's Gardens (возле трупа жука чуть выше прохода из Fungal Wastes / Moss Prophet). Затем открой дверь Tower of Love между Kingdom's Edge и восточным City of Tears. Награда: Collector's Map (все гусеницы на карте)." },
+        { "item": "Hive Knight (The Hive)", "tip": "Сядь на трамвай из Ancient Basin в Kingdom's Edge, выйди и иди направо до зоны с летающими пчёлами (Hivelings) — ударь стену справа заклинанием или гвоздём в прыжке, откроется вход в The Hive. Пройди улей до арены Hive Knight — за ним лежит амулет Hiveblood (незаменим в White Palace!)." }
+      ]
+    },
+    {
+      "n": 6,
+      "missable": false,
+      "where": "Kingdom's Edge · самая верхняя точка локации (Colosseum of Fools)",
+      "how": "Пройти последовательно все три испытания на арене Колизея: Trial of the Warrior (награда — Charm Notch, здесь же финальный бой с Zote), Trial of the Conqueror (награда — Pale Ore) и Trial of the Fool (финальный босс — God Tamer).",
+      "tactics": "Главный секрет лёгкого Trial of the Fool — амулет Nailmaster's Glory (1 ячейка) + Pure Nail! Заряженный Great Slash наносит 52.5 урона (хотя Unbreakable Strength на Nail Arts не влияет) и с ОДНОГО удара ваншотит самые ненавистные цели: Primal Aspid (35 HP), Soul Twister (35 HP) и Armored Squit. Держи кнопку удара зажатой между волнами и встречай врагов прямо в точке спавна!\nОптимальная сборка на Trial of the Fool (11 ячеек): Unbreakable Strength (3) + Quick Slash (3) + Shaman Stone (3) + Nailmaster's Glory (1) + Grubsong (1) — либо замени Quick Slash на Quick Focus (3) или Mark of Pride (3), если комфортнее больше лечиться. На самой тяжёлой фазе без пола (сплошные шипы внизу) держись на стене, отпрыгивай и убивай летающих врагов одним Great Slash или Shade Soul, а по одиночным мобам прыгай пого-ударами вниз. Чтобы восстановиться перед волной без пола, оставляй одного медленного Shielded Fool / Mistake и набивай с него полную Душу Гвоздём Грёз.\nНа God Tamer в финале ИГНОРИРУЙ наездницу и фокусируй только огромного Зверя: как только Зверь погибнет, всадница сама сдастся. Прыгай пого по спине Зверя и прожимай Descending Dark, когда он сворачивается в шар.",
+      "checklistNotes": [
+        { "item": "Trial of the Warrior", "tip": "Лёгкая разминка + дуэль с Zote в финале (если спасал его в Greenpath и Deepnest). Открывает 1 Charm Notch и двигает Zote в Dirtmouth." },
+        { "item": "Trial of the Conqueror", "tip": "Средняя сложность, финал — 2 Oblobbles. Старайся равномерно снимать HP обоим, чтобы второй после ярости умер быстро. Награда — Pale Ore." },
+        { "item": "Trial of the Fool", "tip": "17 волн, ключевой барьер — секция без пола с шипами и Primal Aspids. Решает спам заряженного Great Slash (с Nailmaster's Glory) по спавнам + фарм Души Гвоздём Грёз на медленных врагах. Финал — God Tamer (бей только Зверя!)." }
+      ]
+    },
+    {
+      "n": 7,
+      "missable": false,
+      "where": "Ancient Basin · Palace Grounds (ударь Awoken Dream Nail по трупу Kingsmould)",
+      "how": "Пройти основной платформенный лабиринт White Palace до трона Бледного Короля (вторая половина Kingsoul), а также найти скрытый вход в опциональный супериспытательный участок Path of Pain и пройти его до конца (включая засаду из двух Kingsmoulds в финальной комнате).",
+      "tactics": "ВАЖНО: White Palace и Path of Pain считаются реальной смертью — НЕ надевай Fragile-амулеты! Сборка для бессмертного платформинга (11 ячеек): Hiveblood (4) + Grubsong (1) + Deep Focus (4) + Longnail (2) — Hiveblood автоматически восстанавливает последнюю потерянную маску за ~10 секунд, а Grubsong + Deep Focus даёт практически бесконечное лечение. В Path of Pain почти на каждой платформе стоят бесконечные тотемы Души, поэтому туда ещё выгоднее взять Grubsong (1) + Deep Focus (4) + Mark of Pride (3) + Shaman Stone (3) = 11 (или Hiveblood (4) + Grubsong (1) + Shaman Stone (3) + Longnail (2) + Steady Body (1) = 11): удлинённый гвоздь упрощает пого по пилам и шипам, а Shaman Stone жизненно нужен в самом конце!\nВход в Path of Pain: поднимись на центральном лифте White Palace (после 2-й скамейки в атриуме), зайди в первую же верхнюю комнату с пилами — слева вверху находится невидимая разрушаемая стена (просто бей её гвоздём, и откроется проход).\nКРИТИЧЕСКОЕ ПРЕДУПРЕЖДЕНИЕ О ФИНАЛЕ PATH OF PAIN: преодолев последнюю комнату с пилами, ты спрыгнешь в яму с шипами на стенах, где тебя одновременно атакуют ДВА Kingsmoulds (бьют на 2 маски каждый!). Если погибнешь на них — выкинет на скамейку White Palace, и придётся проходить Path of Pain заново (открытым останется только рычаг-шорткат из середины пути!). Перед спрыгиванием набей полный запас Души у последнего тотема и с первой же секунды заспамь обоих Kingsmoulds заклинанием Descending Dark (кадры неуязвимости + огромный урон по площади)!",
+      "checklistNotes": [
+        { "item": "White Palace (основной путь)", "tip": "Нужно 1800 Essence (Awoken Dream Nail), Monarch Wings и Crystal Heart. Не торопись: с Hiveblood после каждой ошибки просто жди ~10 секунд на платформе до регена маски." },
+        { "item": "Секретный вход в Path of Pain", "tip": "Второй ярус White Palace, первая комната сразу над лифтом — ударь невидимую левую стену." },
+        { "item": "Рычаг-шорткат в Path of Pain", "tip": "В конце 2-й крупной секции дёрни рычаг: открытый проход сохраняется даже при смерти или выходе в меню." },
+        { "item": "Финальные два Kingsmoulds", "tip": "Не расслабляйся после последней пилы! Залечись у последнего тотема, набей максимум Души и со старта сноси обоих спамом Descending Dark." }
+      ]
+    },
+    {
+      "n": 8,
+      "missable": true,
+      "where": "Весь Халлоунест · 7 историй персонажей, Провидица (Resting Grounds) и 3 Мастера Гвоздя",
+      "how": "Довести до финала сюжетные линии всех 7 ключевых персонажей (Quirrel, The Last Stag, Cloth, Tiso, Zote, Bretta, Grey Mourner), довести Seer до Awoken Dream Nail (1800 Essence) и Вознесения (2400 Essence), а также выучить все 3 техники гвоздя у Mato, Sheo и Oro.",
+      "tactics": "Главный квест, где чаще всего теряют нервы, — Delicate Flower от Grey Mourner (секретный проход в Resting Grounds: разбей стену в склепе чуть ниже Blue Lake / справа от зоны со взорванными могилами). Цветок ломается от ЛЮБОГО урона, использования станций оленя (Stagway) и телепорта Dreamgate (но трамваи и лифты цветок НЕ ломают!).\nЖелезобетонный способ пройти Delicate Flower с 1–2 попыток:\n1) Поставь Dreamgate прямо у хижины Grey Mourner (но НЕ используй его, пока держишь цветок!).\n2) НЕ беря цветок (или после первой поломки), пройди весь выбранный маршрут пешком до самой могилы в Queen's Gardens и убей КАЖДОГО врага на пути — и НИ РАЗУ НЕ САДИСЬ НА СКАМЕЙКУ! Почти все крупные враги в Hollow Knight возрождаются только после отдыха на скамейке.\n3) Возвращайся к Grey Mourner пешком (или через Dreamgate, пока цветка нет), забирай цветок и спокойно пробегай по уже пустым комнатам! Рекомендуемый безопасный маршрут: Resting Grounds → Blue Lake → Forgotten Crossroads (или через лифт в City of Tears) → Fungal Wastes (верхний проход) → Fog Canyon (аккуратно обходя медуз Ooma — НЕ бери амулеты-миньоны вроде Grimmchild или Weaversong!) → Queen's Gardens → последняя комната с шипами (потренируй финальный рывок заранее!). Сборка на доставку: Grubberfly's Elegy (3, дальние волны на полном HP!) + Mark of Pride (3) + Longnail (2) + Shaman Stone (3).",
+      "checklistNotes": [
+        { "item": "Quirrel (Blue Lake)", "tip": "Встречай по миру и вместе победите Uumuu (Monomon) → после этого найди Quirrel на берегу Blue Lake, посиди рядом с ним и выслушай диалог. Когда выйдешь и вернёшься, останется только его гвоздь." },
+        { "item": "The Last Stag (Stag Nest)", "tip": "Открой все 10 станций оленя (Dirtmouth, Crossroads, Greenpath, Queen's Station, Queen's Gardens, City Storerooms, King's Station, Resting Grounds, Distant Village, Hidden Station в Palace Grounds) → олень вспомнит путь в Stag Nest (Howling Cliffs), где лежит Vessel Fragment." },
+        { "item": "Cloth (Queen's Gardens или Dirtmouth)", "tip": "Встреть в Fungal Wastes и Deepnest → спаси от Lesser Mawleks в Ancient Basin. Спасёшь ДО Traitor Lord — поможет в бою и погибнет героически; убьёшь Traitor Lord раньше — выживет и появится в Dirtmouth." },
+        { "item": "Tiso (Kingdom's Edge)", "tip": "Поговори в Dirtmouth → станция Crossroads → берег Blue Lake → Колизей (комната отдыха). После этого спустись вниз от Колизея к кислоте в Kingdom's Edge — найдёшь его тело." },
+        { "item": "Zote (Greenpath → Deepnest → Колизей → Dirtmouth)", "tip": "КРИТИЧНО: спаси от Vengefly King в Greenpath ДО получения Mantis Claw! Затем спаси из паутины в Deepnest → победи в 1-м испытании Колизея → он переедет в Dirtmouth к Bretta." },
+        { "item": "Bretta (Fungal Wastes → Dirtmouth)", "tip": "Спаси в Fungal Wastes (юго-западнее Mantis Village, паркур с Mantis Claw) → после победы над Zote в Колизее откроется её подвал в Dirtmouth со статуей GPZ." },
+        { "item": "Grey Mourner (Delicate Flower)", "tip": "Зачисти маршрут от Resting Grounds до могилы в Queen's Gardens, НЕ садясь на скамейки, сними всех миньонов и пробеги по пустым комнатам с Grubberfly's Elegy." },
+        { "item": "Seer (1800 и 2400 Essence)", "tip": "В Resting Grounds: на 1800 Essence даст Awoken Dream Nail (для White Palace), на 2400 Essence произнесёт прощальную речь и вознесётся." },
+        { "item": "Nailmasters Mato, Sheo, Oro", "tip": "Mato — Howling Cliffs (Cyclone Slash, бесплатно); Sheo — запад Greenpath за полосой шипов (Great Slash, бесплатно); Oro — юго-восток Kingdom's Edge (Dash Slash за 800 Geo). После всех трёх забери у Sly в Dirtmouth амулет Nailmaster's Glory!" }
+      ]
+    },
+    {
+      "n": 9,
+      "missable": true,
+      "where": "Dirtmouth (подвал Bretta), Royal Waterways (под рычагом у Dung Defender), Ancient Basin (Palace Grounds)",
+      "how": "Победить хотя бы по 1 разу двух дополнительных боссов грёз из обновления Hidden Dreams — Grey Prince Zote и White Defender, а также открыть станцию оленя Hidden Station в Palace Grounds.",
+      "tactics": "Grey Prince Zote (missable, если Zote погиб в Greenpath!): статуя стоит в подвале дома Bretta в Dirtmouth (открывается после победы над Zote в 1-м испытании Колизея). Не пытайся предсказывать его хаотичные беги — держись на средней дистанции, мгновенно убивай всех Zotelings и взрывающиеся шары (1 удар Pure Nail), а когда он проваливается сквозь пол для падения сверху — НЕ метайся раньше времени, дождись звука падения и прожимай Descending Dark (полная неуязвимость + огромный урон). Для цели #9 достаточно 1 победы (на 1-й свече он наносит всего 1 маску урона!).\nWhite Defender: секретная комната открывается ТОЛЬКО после снятия всех 3 печатей Грёзотворцев и победы над Dung Defender. Иди направо от арены Dung Defender к платформе с рычагом насоса — прямо ПОД платформой с рычагом ударь пол заклинанием Desolate Dive / Descending Dark. Спрыгни вниз и ударь спящего Ogrim Гвоздём Грёз. Главный приём на White Defender: его можно удерживать в воздухе жонглированием ударами вверх, а когда он закапывается и выпрыгивает серией атак — перепрыгивай ударные волны и бей Descending Dark в момент выныривания. Достаточно 1 победы (на 1-й победе он бьёт на 1 маску и даёт 300 Essence).",
+      "checklistNotes": [
+        { "item": "Grey Prince Zote (1 победа)", "tip": "Подвал дома Bretta в Dirtmouth (ударь статую Гвоздём Грёз). Сборка: Strength (3) + Quick Slash (3) + Shaman Stone (3) + Spell Twister (2). Спамь Descending Dark при падении сверху." },
+        { "item": "White Defender (1 победа)", "tip": "Royal Waterways — ровно под платформой с рычагом справа от арены Dung Defender, проломи пол Desolate Dive (работает только после убийства всех 3 Грёзотворцев!)." },
+        { "item": "Hidden Station", "tip": "Ancient Basin, Palace Grounds — сразу справа от большого открытого двора с трупом Kingsmould. Стоит 300 Geo, нужна также для открытия Stag Nest." }
+      ]
+    },
+    {
+      "n": 10,
+      "missable": true,
+      "where": "Howling Cliffs (Nightmare Lantern) → Dirtmouth (шатёр) → Distant Village (Brumm) → Howling Cliffs",
+      "how": "Призвать труппу Гримма, собрать два этапа огней с надетым Grimmchild, победить Troupe Master Grimm (+1 Charm Notch), а на финальном этапе выбрать ветку Banishment через Brumm в Distant Village и разбить Nightmare Lantern в Howling Cliffs, получив Carefree Melody у Nymm в Dirtmouth.",
+      "tactics": "Пошаговая последовательность без риска сломать ветку:\n1) В Howling Cliffs за двойной разрушаемой стеной ударь Гвоздём Грёз тело крупного алого жука и ударяй появившийся фонарь, пока он не загорится.\n2) В Dirtmouth поговори с Grimm, надень Grimmchild и собери 3 огня Grimmkin Novice, затем 3 огня Grimmkin Master.\n3) Победи Troupe Master Grimm (в начале боя он кланяется — если ударить его во время поклона, сразу начнётся фаза шара-пуфферфиша! Лучше либо вежливо поклониться, либо сразу зарядить Abyss Shriek под ним, если идёшь на спидран-урон). За победу получишь Charm Notch.\n4) ВАЖНО ДО ИЗГНАНИЯ: зайди в малый шатёр слева к Divine и перекуй Fragile Strength (15 000 Geo) и при желании Fragile Heart (12 000 Geo) / Greed (9 000 Geo) в Unbreakable — после Banishment Divine исчезнет навсегда!\n5) На этапе сбора 3 финальных огней Grimmkin Nightmare иди в Distant Village (Deepnest) с надетым Grimmchild, найди Brumm в хижине — он отдаст огонь даром и позовёт в Howling Cliffs.\n6) Приди к фонарю в Howling Cliffs, поговори с Brumm и БЕЗ ВЫХОДА ИЗ КОМНАТЫ бей фонарь гвоздём, пока он не взорвётся! Если выйти из комнаты после разговора с Brumm — он исчезнет навсегда и Banishment станет недоступен.\n7) Вернись в Dirtmouth: шатёр исчез, а у скамейки играет Nymm — поговори с ним ради амулета Carefree Melody (заменяет Grimmchild). И не переживай за Nightmare King Grimm (#14): в Godhome он всё равно разблокируется автоматически!",
+      "checklistNotes": [
+        { "item": "Призыв труппы (Howling Cliffs)", "tip": "Секретный проход за разрушаемой стеной в средней части Howling Cliffs → Dream Nail на труп → ударить фонарь." },
+        { "item": "Troupe Master Grimm", "tip": "Быстрая тренировка перед NKG: прыгай над огненными мышами и бей 2–3 раза, через верхний апперкот и пикирование уходи Shade Cloak, в фазе шара стой у края и делай короткие прыжки. Награда — 1 Charm Notch." },
+        { "item": "Выкуп у Divine (до Banishment!)", "tip": "Unbreakable Strength = 15 000 Geo, Unbreakable Heart = 12 000 Geo. После изгнания Divine уходит навсегда (впрочем, в Godhome Fragile-версии и так не ломаются)." },
+        { "item": "Финал Banishment", "tip": "Поговори с Brumm в Distant Village (с Grimmchild) → иди к фонарю в Howling Cliffs → НЕ выходи из комнаты, пока не разобьёшь фонарь → забери Carefree Melody у Nymm в Dirtmouth." }
+      ]
+    },
+    {
+      "n": 11,
+      "missable": false,
+      "where": "Royal Waterways → Junk Pit (Simple Key + Dream Nail на Godseeker) → Godhome, Пантеоны 1 и 2",
+      "how": "Попасть в Godhome через Junk Pit в Royal Waterways (разбиваемый потолок на северо-западе от прохода к Flukemarm; 4-й Simple Key падает с Pale Lurker восточнее Колизея), освободить Godseeker и пройти первые два Пантеона: Pantheon of the Master (финал — Brothers Oro & Mato) и Pantheon of the Artist (финал — Paintmaster Sheo).",
+      "tactics": "Базовая универсальная сборка для Пантеонов 1–2 (11 ячеек): Unbreakable/Fragile Strength (3) + Quick Slash (3) + Mark of Pride (3) + Sharp Shadow (2) [или Shaman Stone (3) + Spell Twister (2) вместо Mark of Pride + Sharp Shadow]. Помни: на скамейке в середине каждого Пантеона можно СВОБОДНО менять амулеты под вторую половину!\nВ Pantheon of the Master главная проверка — дуэт Oro & Mato: сначала бьёшь только Oro, затем прибегает Mato и они атакуют по очереди с двух сторон. Не позволяй зажать себя между братьями — всегда держи обоих по ОДНУ сторону от себя (проскакивай Shade Cloak или перепрыгивай), а во время их одновременного Dash Slash / Cyclone Slash жми Descending Dark ради кадров неуязвимости.\nВ Pantheon of the Artist главная опасность до финала — Oblobbles (равномерно снимай HP обоим и спамь Abyss Shriek) и Flukemarm (с Pure Nail + Strength или 3 Abyss Shriek умирает за секунды). Финальный Paintmaster Sheo читается идеально по ЦВЕТУ кисти: синяя краска — волна брызг сверху вниз (встань в разрыв); розовая — дальний выстрел по прямой (прыжок или рывок); красная — широкий горизонтальный взмах (отход или прыжок + пого); жёлтая — прыжок с ударом по земле и брызгами по бокам (отойди и ударь после приземления).\nСовет на будущее для целей #12 и #13: после победы можно пройти по 4 одиночные оковы (по одной за раз) на Пантеонах 1 и 2 — 8 суммарных оков откроют секретную комнату Lifeblood слева от Зала Богов (+3 синие маски на каждой скамейке в Пантеонах 3 и 4!).",
+      "checklistNotes": [
+        { "item": "Вход в Godhome (Junk Pit)", "tip": "В Royal Waterways иди в квадратную комнату рядом с Flukemarm и разбей потолок в северо-западном углу → в Junk Pit открой саркофаг Simple Key → подбери Godtuner → ударь Godseeker Гвоздём Грёз." },
+        { "item": "Pantheon of the Master (10 боссов)", "tip": "Порядок: Vengefly King → Gruz Mother → False Knight → Massive Moss Charger → Hornet (Protector) → [Скамейка] → Gorb → Dung Defender → Soul Warrior → Brooding Mawlek → Brothers Oro & Mato." },
+        { "item": "Pantheon of the Artist (10 боссов)", "tip": "Порядок: Xero → Crystal Guardian → Soul Master → Oblobbles → Mantis Lords → [Скамейка] → Marmu → Nosk → Flukemarm → Broken Vessel → Paintmaster Sheo." }
+      ]
+    },
+    {
+      "n": 12,
+      "missable": false,
+      "where": "Godhome · 3-й Пантеон (Pantheon of the Sage, открывается после Пантеонов 1–2 и победы над боссами в мире)",
+      "how": "Пройти серию из 10 боссов (с учётом спасённого Zote — 10 боссов плюс комната отдыха по центру) и победить финального босса Great Nailsage Sly. Состав в точном порядке: 1) Hive Knight → 2) Elder Hu → 3) The Collector → 4) God Tamer → 5) Troupe Master Grimm → [Горячий источник + Скамейка] → 6) Galien → 7) Grey Prince Zote → 8) Uumuu → 9) Hornet Sentinel → 10) Great Nailsage Sly.",
+      "tactics": "Ключ к стабильному прохождению 3-го Пантеона — две разные сборки до и после скамейки отдыха (меняй прямо на скамейке после Гримма!) и предварительная тренировка в Зале Богов: как только впервые дойдёшь до Great Nailsage Sly, его статуя сразу откроется в Зале Богов (даже при поражении).\nПервая половина (до скамейки — Hive Knight, Elder Hu, Collector, God Tamer, Grimm): идеальна сборка Unbreakable/Fragile Strength (3) + Quick Slash (3) + Mark of Pride (3) + Sharp Shadow (2) = 11 [либо вместо Sharp Shadow: Steady Body (1) + Grubsong (1)]. На The Collector с Pure Nail + Strength все мобы из банок умирают с 1 удара. На God Tamer прыгай пого на Зверя и жми Descending Dark — наездницу не трогай. Перед скамейкой на Гримме можно выйти с любым HP, источник полностью восстановит здоровье.\nВторая половина (самая жёсткая связка — Galien → GPZ → Uumuu → Hornet Sentinel → Sly): сборка на урон и дальность: Unbreakable/Fragile Strength (3) + Quick Slash (3) + Mark of Pride (3) + Longnail (2) = 11 (огромная длина гвоздя делает 2-ю фазу Sly максимально комфортной!) ИЛИ гибрид под заклинания на GPZ и Uumuu: Unbreakable/Fragile Strength (3) + Mark of Pride (3) + Shaman Stone (3) + Sharp Shadow (2) = 11 [либо Spell Twister (2)]. Если трудно держать HP на GPZ и Hornet, отличный защитный вариант на 11 ячеек: Strength (3) + Quick Focus (3) + Mark of Pride (3) + Longnail (2).\nРазбор Great Nailsage Sly (1050 HP: 800 HP 1-я фаза + 250 HP 2-я фаза):\n• ПРАВИЛО #1 в 1-й фазе: НЕ ЖАДНИЧАЙ! Sly восстанавливается молниеносно — делай строго 1 удар (максимум 2 с Quick Slash) после окончания его комбо и сразу отходи.\n• Комбо из 2 взмахов + кувырок-пила: если стоишь близко после 2-го взмаха, Sly подпрыгивает в смертельный крутящийся круг. Всегда отходи/отскакивай назад после первых двух взмахов, пережидай вращение и давай 1 чистый удар при приземлении.\n• Удар сверху (Nail Slam): отойди в сторону, пропусти возможный взмах за спину и бей 1 раз.\n• Great Slash (заряжает ~0.75 с): отойди подальше или перепрыгни за спину (можно наказать Shade Soul).\n• Dash Slash (заряжается у края арены): перепрыгивай и бей сверху/в спину.\n• Cyclone Slash (поднимается и вертится юлой): прыгай сверху и 2–3 раза бей пого по голове либо используй Descending Dark.\n• 2-я фаза (250 HP — около 7–8 ударов Pure Nail + Strength): Sly начинает бешено рикошетить от стен и наводиться на тебя, останавливаясь на секунду рядом в виде крутящейся пилы. Встань в ЦЕНТРЕ арены! Как только он летит в тебя и начинает вращаться — просто сделай короткий рывок (dash) В СТОРОНУ от него, тут же развернись и, как только вращение остановится, дай 1 дальний удар гвоздём (с Mark of Pride + Longnail или заряженным Great Slash с Nailmaster's Glory достаёшь совершенно безопасно!). Если не паниковать и не прыгать в углах, 2-я фаза закрывается за 15–20 секунд без единого попадания.",
+      "checklistNotes": [
+        { "item": "The Collector и God Tamer (1-я половина)", "tip": "На Collector всегда сбивай банки и мелких врагов с 1 удара в приоритете. На God Tamer бей только Зверя пого-ударами и Descending Dark; после его смерти бой сразу заканчивается." },
+        { "item": "Galien (босс #6)", "tip": "Сразу после скамейки с полным HP и Душой: залей его 3–4 Abyss Shriek прямо в стартовые секунды и добей гвоздём, пока не накопились малые диски. На старте Grey Prince Zote у тебя будет окно подлечиться." },
+        { "item": "Grey Prince Zote (босс #7)", "tip": "В самом начале, пока Zote стоит чёрной тенью, ударь его Гвоздём Грёз ради бесплатной Души! Мгновенно убивай Zotelings и бомбы. Когда он проваливается под пол — жди звуковой сигнал и жми Descending Dark (полная неуязвимость + урон). На стаггерах лечись 1–2 маски." },
+        { "item": "Uumuu в Godhome (босс #8 — без Quirrel!)", "tip": "КРИТИЧНОЕ ОТЛИЧИЕ от сюжета: Quirrel нет! Нужно выманивать Uumuu ближе к центру и бить гвоздём (или Shade Soul) по маленьким зелёным медузам Ooma так, чтобы их взрывающееся ядро полетело строго в Uumuu. Как только оболочка лопнет — залей 2 Abyss Shriek или серию ударов. На этом боссе удобно набить полную Душу Гвоздём Грёз (Uumuu медленный!) и вылечиться перед Hornet." },
+        { "item": "Hornet Sentinel (босс #9)", "tip": "Всегда сразу сбивай подвешенные шипы на нитях (одним ударом или Shade Soul — они быстро превращают арену в ад). Не прыгай лишний раз в воздух наперерез её рывку — наказывай после наземного выпада и шторма нитей (Gossamer Storm — здесь же окно на 1 лечение с Quick Focus)." },
+        { "item": "Great Nailsage Sly (финал, 800 + 250 HP)", "tip": "В 1-й фазе — строго по 1 удару после его приземления/комбо, уважай крутящийся 3-й удар. Во 2-й фазе стой в центре: отскок рывком от его наведения → мгновенный разворот → 1 дальний удар (Mark of Pride + Longnail или Great Slash). Обязательно натренируй его в Зале Богов!" }
+      ]
+    },
+    {
+      "n": 13,
+      "missable": false,
+      "where": "Godhome · 4-й Пантеон (Pantheon of the Knight, открывается после Пантеонов 1–3 и победы над боссами в мире)",
+      "how": "Пройти серию из 10 тяжеловесных боссов (все используют стандартные Attuned-арены — в том числе у Markoth ЕСТЬ ПОЛ!) и победить финального босса Pure Vessel. Точный порядок: 1) Enraged Guardian → 2) Lost Kin → 3) No Eyes → 4) Traitor Lord → 5) White Defender → [Горячий источник + Скамейка] → 6) Failed Champion → 7) Markoth → 8) Watcher Knights (все 6!) → 9) Soul Tyrant → 10) Pure Vessel.",
+      "tactics": "Стратегия победы в 4-м Пантеоне строится на трёх опорах: 1) безошибочно дойти до Pure Vessel один раз и затем отработать Pure Vessel в Зале Богов до 5 стабильных побед подряд; 2) использовать трюк с бесконечным лечением на Failed Champion и полное восстановление на Soul Tyrant, чтобы всегда заходить к Pure Vessel с 100% HP и полным запасом Души; 3) при желании открыть кокон Lifeblood (+3/+4 маски на скамейке за 8/12 оков на Пантеонах 1–2).\nСборки на 11 ячеек:\n• Основная боевая (идеальна для всей 2-й половины и Pure Vessel): Unbreakable/Fragile Strength (3) + Quick Slash (3) + Mark of Pride (3) + Sharp Shadow (2) = 11. Sharp Shadow не только удлиняет рывок сквозь выпад и тройной взмах Pure Vessel, но и наносит бесплатный урон при каждом уклонении! Если длинный рывок Sharp Shadow мешает твоему таймингу пого — замени его на Unbreakable Heart (2) или Spell Twister (2), либо Steady Body (1) + Grubsong (1).\n• Заклинательно-гибридная (если тяжело даются Watcher Knights и Markoth): Unbreakable/Fragile Strength (3) + Quick Slash (3) + Shaman Stone (3) + Sharp Shadow (2) [или Longnail (2) / Unbreakable Heart (2)] = 11.\n• Тренировочная на Pure Vessel в Зале Богов: Unbreakable/Fragile Strength (3) + Quick Focus (3) + Mark of Pride (3) + Unbreakable Heart (2) = 11 (Quick Focus позволяет стабильно лечить 2 маски на каждом стаггере и 1–2 маски в фазе Focus!).\nПОЛНЫЙ РАЗБОР PURE VESSEL (1600 HP, 2 маски за любой удар — включая контакт!):\nГлавное правило: ПРЫГАЙ ЗАРАНЕЕ, а не только рассчитывай на Shade Cloak! КД Shade Cloak чуть длиннее паузы между атаками PV, поэтому если использовать теневой рывок на каждую атаку — рано или поздно попадёшь в откат и получишь 2 маски.\n1) Triple Slash (тройной шаг со взмахами): прыгни прямо над ним и сделай 1 пого-удар по голове (отскок подкинет тебя выше третьего взмаха!) — это сохраняет Shade Cloak. Теневой рывок сквозь него используй только как запасной план.\n2) Lunge (молниеносный выпад вперёд): точно так же — короткий прыжок вверх + пого по спине, затем 1 удар вдогонку при приземлении (или Shade Cloak сквозь него).\n3) Soul Daggers (веер из 7 белых кинжалов): ЕДИНСТВЕННАЯ атака, где Shade Cloak — лучший ответ! Рывок сквозь нижнюю часть веера прямо в сторону PV → успеваешь дать 2–3 чистых удара.\n4) Soul Pillars (прыжок/телепорт сверху + столбы мечей из пола): как только PV исчезает вверх — сделай короткий шаг в сторону от точки падения и встань в зазор между светящимися полосами (столбы шире внизу и уже наверху — если сомневаешься, подпрыгни вверх в зазоре или прожми Descending Dark ради неуязвимости!).\n5) Counter / Parry (встаёт в защитную стойку с поднятым гвоздём): НЕ БЕЙ! Если всё-таки случайно задел — мгновенно жми Shade Cloak сквозь него (отлично спасает) или прыгай двойным прыжком за спину.\n6) Focus (открывается на ~66% HP / ~1056 HP): PV сжимается, вокруг растёт большой белый круг, затем появляются 6 малых кругов по арене. Сразу выбеги/отскочи за край большого круга → идеальное окно для 1–2 выстрелов Shade Soul или 1 лечения (до 2 с Quick Focus), просто следи, чтобы под тобой не зажёгся малый круг.\n7) Void Tendrils (открывается на ~33% HP / ~528 HP): PV раскрывает плащ и выпускает чёрные щупальца на 60% арены. Не пытайся убегать назад — вместо этого ПРЫГНИ высоко, сделай рывок в сторону PV и пропрыгай пого ему по голове (прямо над ним и за его спиной абсолютная безопасность!), либо ударь Descending Dark.\nОкна лечения: на каждом стаггере (PV опускается на одно колено) гарантированно лечится 1 маска (2 маски с Quick Focus — не жадничай, без Quick Focus на второй маске часто прилетает удар!).",
+      "checklistNotes": [
+        { "item": "Enraged Guardian → Lost Kin → No Eyes → Traitor Lord → White Defender (1-я половина)", "tip": "На Enraged Guardian (2 маски урона) перепрыгивай лазеры и бей за спину (Shade Cloak спасает при совпадении лучей). На Lost Kin не прыгай лишний раз. На Traitor Lord держись ВПЛОТНУЮ и просто чередуй Shade Cloak сквозь каждый его рывок/прыжок — на ударную волну белой стены тоже хватает Shade Cloak! На White Defender уходи от выныриваний и набивай Душу перед скамейкой." },
+        { "item": "Failed Champion (босс #6 — бесплатный хил!)", "tip": "Наносит 2 маски, но даёт бесплатное восстановление: при стаггере НЕ бей личинку — сделай 2 удара Гвоздём Грёз → подлечись → стукни 1 раз по броне сзади для сброса таймера подъёма! Повторяй до полного HP и Души, затем добивай." },
+        { "item": "Markoth (босс #7 — В P4 ЕСТЬ ПОЛ!)", "tip": "Не пугайся историй про «бездонного Markoth» — без пола он только в 5-м Пантеоне и на Ascended! В 4-м Пантеоне у него обычная арена с полом: спокойно копи Душу в 1-й фазе (удобны Great Slash / Dash Slash через щит), а во 2-й фазе с двумя щитами сжигай его 3–4 Shade Soul / Abyss Shriek." },
+        { "item": "Watcher Knights (босс #8 — все 6 рыцарей)", "tip": "В Godhome секрет люстры НЕ работает — их ровно 6 (по 2 активных одновременно). Лучшее оружие — Descending Dark с Shaman Stone (кадры неуязвимости прямо сквозь двойной перекат!) и быстрый снос первого рыцаря с Quick Slash + Strength до того, как проснётся следующий." },
+        { "item": "Soul Tyrant (босс #9 — подготовка к PV)", "tip": "Сам бой длинный, но предсказуемый. Во время атаки со сферами вставай в центр арены и лечись до полного HP. В финальной фазе перед смертью оставь запас Души, чтобы зайти к Pure Vessel полностью заряженным." },
+        { "item": "Pure Vessel (финал, 1600 HP)", "tip": "Прыгай + пого через Triple Slash и Lunge (береги Shade Cloak!), используй Shade Cloak на Soul Daggers, отходи из круга Focus (окно на Shade Soul / 1 хил), перепрыгивай Void Tendrils к нему на голову. Лечи строго 1 маску на стаггере (2 с Quick Focus)." }
+      ]
+    },
+    {
+      "n": 14,
+      "missable": false,
+      "where": "Godhome · Зал Богов (Hall of Gods), верхний ярус справа — статуя Troupe Master Grimm → Гвоздь Грёз (Attuned)",
+      "how": "Победить Nightmare King Grimm на сложности Attuned в Зале Богов. Даже если ты завершил квест The Grimm Troupe веткой Banishment (#10) и никогда не дрался с NKG в шатре Dirtmouth, он АВТОМАТИЧЕСКИ разблокирован в Godhome! Как открыть бой: зайди в Зал Богов на нижнем этаже Godhome, поднимись на верхний ярус и подойди к статуе Troupe Master Grimm (правая часть верхнего яруса, справа от статуи Pure Vessel). На её постаменте светится символ ловца снов — ударь статую Гвоздём Грёз (Dream Nail): постамент засияет алым и переключится на Nightmare King Grimm. Огромный плюс боя в Зале Богов: здесь НЕ нужно надевать бесполезный в бою Grimmchild — все 11 ячеек амулетов полностью свободны!",
+      "tactics": "Nightmare King Grimm (1500 HP, 2 маски урона за любую атаку) кажется невозможным первые 10 попыток, но на деле это самый честный «танец» в игре: у него нет никакого рандома, и на каждую из 6 атак существует ровно один безошибочный ответ. Традиционного стаггера с оглушением у него нет — каждые 14 ударов он рассыпается на стаю летучих мышей (окно на 2–3 маски лечения!), а прогресс по HP строго показывают 3 фазы шара Pufferfish — на 75%, 50% и 25% HP (после 3-го шара осталось меньше четверти!).\nЛучшие сборки на 11 ячеек (Grimmchild НЕ нужен!):\n1) Сборка максимальной живучести (лучший выбор для первой победы): Unbreakable/Fragile Strength (3) + Quick Focus (3) + Shape of Unn (2) + Mark of Pride (3) = 11. Комбо Quick Focus + Shape of Unn ломает бой: ты можешь ползти улиткой и ЛЕЧИТЬСЯ прямо во время Flame Pillars (успеваешь вылечить 2–3 маски, уползая от столбов!) и даже подползать под верхних Fire Bats!\n2) Сборка контратак через теневой рывок: Unbreakable/Fragile Strength (3) + Quick Focus (3) + Sharp Shadow (2) + Shaman Stone (3) = 11. Sharp Shadow наносит бесплатный урон при каждом рывке сквозь Dash Uppercut и Dive Dash, а Shaman Stone позволяет на 4-м столбе Flame Pillars влить Abyss Shriek прямо в Гримма на 120 урона!\n3) Агрессивная сборка на скорость: Unbreakable/Fragile Strength (3) + Quick Slash (3) + Shaman Stone (3) + Sharp Shadow (2) = 11.\nТОЧНЫЕ ТАЙМИНГИ ВСЕХ 6 АТАК NKG:\n1) Fire Bats (4 огненные мыши: 1-я и 3-я летят высоко, 2-я и 4-я низко) — ЛУЧШЕЕ ОКНО УРОНА! Сделай короткий прыжок над 2-й (первой нижней) мышью и прожми рывок вперёд прямо в коридор между верхней 3-й и нижней 4-й → окажешься вплотную к Гримму и спокойно нанесёшь 2–3 удара гвоздём (если подойти слишком близко раньше времени — он телепортируется и выпустит пару мышей сразу, поэтому жди вылета 2-й мыши!). С Shape of Unn можно просто присесть и вылечиться, проползая под верхними.\n2) Flame Pillars (Гримм зависает в воздухе и по очереди зажигает 4 столба огня строго под тобой) — ВТОРОЕ ЛУЧШЕЕ ОКНО УРОНА И ХИЛА! НЕ беги и НЕ жми рывок без нужды: иди МЕДЛЕННЫМИ шажками в сторону Гримма, выманивая 1-й, 2-й и 3-й столбы компактно рядом друг с другом. Как только зажёгся 4-й столб — делай короткий шаг в сторону прямо под Гримма и бей 2–3 раза вверх ИЛИ прожимай Abyss Shriek! Если нужно лечение: сразу после 4-го столба безопасно лечится 1 маска (а со связкой Quick Focus + Shape of Unn — сразу 2–3 маски прямо во время полёта столбов!).\n3) Dash Uppercut (рывок по полу → вертикальный апперкот → 6 падающих огненных шаров): когда Гримм появляется рядом на земле — либо прожми Shade Cloak / Sharp Shadow СКВОЗЬ него, либо отскочи чуть назад, дай 1 короткий удар и тут же сместись строго на 1 шаг в сторону от того места, где он взлетел вверх! Траектория 6 падающих шаров фиксирована: 1 шаг левее или правее точки его взлёта — полностью безопасная зона, где шары пролетают мимо.\n4) Dive Dash (диагональное пикирование с воздуха + горизонтальный рывок с огненным следом): как только он появляется в воздухе — подпрыгни вверх в сторону ОТ него (или сделай пого-удар прямо по нему в момент пикирования) и перелети его горизонтальный рывок двойным прыжком (Monarch Wings), чтобы не задеть огненный след на полу.\n5) Cloak Spikes (шипы из пола по всей арене, сам Гримм исчезает): НЕ паникуй и НЕ жми рывок! У тебя ~0.5 секунды на телеграф — сделай микрошаг в ближайший пустой просвет и замри. Как только шипы выстрелили (если ты уже стоишь в безопасном промежутке), с Quick Focus можно успеть вылечить 1 маску.\n6) Pufferfish (на 75%, 50% и 25% HP — Гримм раздувается в центре и шлёт волны шаров влево/вправо): встань у самого левого или правого края арены (оставь ~1 корпус до стены). Смотри ТОЛЬКО на нижний ряд шаров и делай ритмичные короткие прыжки (круговое движение чуть вперёд-вверх и назад к краю, чтобы возвращаться в исходную позицию). Никогда не жми рывок в панике — все нижние и двойные нижние шары перепрыгиваются обычным прыжком. Во время шара Гримм неуязвим к гвоздю, но его можно задевать заклинаниями снизу (если уверен, но лучше не рисковать!).\nБонус на стаггерах (каждые 14 ударов — стая летучих мышей): в этом окне безопасно лечатся 2 маски (с Quick Focus — 3 маски!) либо можно пару раз ударить самую красную мышь с горящими глазами.",
+      "checklistNotes": [
+        { "item": "Как открыть NKG после Banishment", "tip": "Зал Богов (нижний этаж Godhome) → верхний ярус, правая сторона → статуя Troupe Master Grimm → ударь Гвоздём Грёз по статуе/символу ловца снов → выбери Attuned. Grimmchild надевать НЕ нужно (11 свободных ячеек!)." },
+        { "item": "Fire Bats и Flame Pillars (главные окна урона)", "tip": "На мышах: короткий прыжок над 1-й нижней мышью + рывок вперёд → 2–3 удара. На столбах: медленные шажки к Гримму → на 4-м столбе 2–3 удара вверх или Abyss Shriek (либо 2–3 маски хила с Shape of Unn + Quick Focus)." },
+        { "item": "Dash Uppercut и Dive Dash", "tip": "На апперкоте: Shade Cloak (с Sharp Shadow = бесплатный урон!) сквозь рывок → встань в 1 шаге от точки его взлёта, 6 шаров пролетят мимо. На пикировании: прыжок + двойной прыжок (или пого) над огненным следом." },
+        { "item": "Cloak Spikes и Pufferfish (75% / 50% / 25% HP)", "tip": "На шипах не нажимай рывок — микрошаг в просвет и замри. На шаре стой почти вплотную к краю арены и делай короткие контролируемые прыжки над нижними шарами." },
+        { "item": "Сборка-фаворит (11 ячеек)", "tip": "Надёжная: Unbreakable/Fragile Strength (3) + Quick Focus (3) + Shape of Unn (2) + Mark of Pride (3). Через Sharp Shadow: Strength (3) + Quick Focus (3) + Sharp Shadow (2) + Shaman Stone (3). Напоминание: Fragile Strength в Зале Богов НЕ ломается!" }
+      ]
+    }
+  ]
+}
